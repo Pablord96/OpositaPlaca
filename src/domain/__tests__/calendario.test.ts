@@ -26,6 +26,8 @@ describe('resumenDia', () => {
     ortografia: [],
     actividad: { '2026-12-04': { preguntas: 100, aciertos: 80 } },
     superadas: { teorica: false, fisicas: false },
+    temas: {},
+    vistas: {},
   };
 
   it('reúne la actividad de un día', () => {
@@ -56,6 +58,8 @@ describe('mapa de calor y rachas', () => {
     ortografia: [],
     actividad: {},
     superadas: { teorica: false, fisicas: false },
+    temas: {},
+    vistas: {},
   };
 
   it('da más intensidad a más trabajo y la máxima a un simulacro', () => {

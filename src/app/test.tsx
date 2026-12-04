@@ -4,8 +4,9 @@ import { Alert, Pressable, ScrollView, Text, View, type ScrollViewInstance } fro
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Boton, Fila, Nota, Subtitulo, Tarjeta, Texto } from '@/components/ui';
-import { buscarExamen, buscarPregunta, ortografia, preguntasDe, preguntasDeBloque, preguntasDeExamen } from '@/data/banco';
-import { tituloExamen, type ExamenOficial } from '@/domain/examenes';
+import { buscarPregunta, buscarTema, ortografia, preguntasDe, temasDe } from '@/data/banco';
+import { elegir, generarSimulacro } from '@/domain/seleccion';
+import { nombreTema, preguntasDeTema } from '@/domain/temario';
 import { formatoNumero, hoy, mmss } from '@/domain/fechas';
 import { calcularNota, estrategiaPenalizacion, notaReferencia, redondear2 } from '@/domain/nota';
 import { pendientes } from '@/domain/repaso';
@@ -19,35 +20,33 @@ import { useAppStore } from '@/store/app-store';
 const LETRAS = 'abcd';
 
 const PREGUNTAS_TEST_ALEATORIO = 20;
+const PREGUNTAS_DEL_DIA = 10;
+const PREGUNTAS_TEST_TEMA = 20;
 
 interface TestPreparado {
   items: ItemTest[];
   titulo: string;
   segundos: number;
-  examen: ExamenOficial | null;
 }
 
-function prepararItems(cuerpo: CuerpoId, modo: ModoTest, opciones: { bloque: number; examen?: string; limite: number }): TestPreparado {
-  const r = REGLAS[cuerpo];
+function prepararItems(cuerpo: CuerpoId, modo: ModoTest, opciones: { tema?: string; limite: number }): TestPreparado {
+  const vistas = useAppStore.getState().cuerpos[cuerpo].vistas ?? {};
   if (modo === 'simulacro') {
-    // Simulacro real: un examen oficial completo, en su orden, con su tiempo.
-    const examen = opciones.examen ? buscarExamen(opciones.examen) : undefined;
-    if (!examen || examen.cuerpo !== cuerpo) return { items: [], titulo: 'Simulacro', segundos: 0, examen: null };
-    return {
-      items: preguntasDeExamen(examen).map((p) => aItem(p, false)),
-      titulo: `Simulacro ${tituloExamen(examen)}`,
-      segundos: examen.minutos * 60,
-      examen,
-    };
+    // Simulacro generado con el formato oficial: mismas preguntas y tiempo, repartidas por todo el temario.
+    const sim = generarSimulacro(cuerpo, temasDe(cuerpo).map(preguntasDeTema), vistas);
+    return { items: sim.preguntas.map((p) => aItem(p, false)), titulo: 'Simulacro', segundos: sim.minutos * 60 };
   }
   let lista: ItemTest[];
   let titulo: string;
-  if (modo === 'bloque') {
-    lista = barajar(preguntasDeBloque(cuerpo, opciones.bloque)).map((p) => aItem(p));
-    titulo = r.bloques[opciones.bloque] ?? 'Test';
+  if (modo === 'tema' || modo === 'dia') {
+    const tema = opciones.tema ? buscarTema(cuerpo, opciones.tema) : undefined;
+    if (!tema) return { items: [], titulo: 'Test', segundos: 0 };
+    const n = modo === 'dia' ? PREGUNTAS_DEL_DIA : PREGUNTAS_TEST_TEMA;
+    lista = elegir(preguntasDeTema(tema), n, vistas, Math.random).map((p) => aItem(p));
+    titulo = modo === 'dia' ? `Preguntas del día · ${nombreTema(tema)}` : `${nombreTema(tema)} · ${tema.titulo}`;
   } else if (modo === 'aleatorio') {
-    lista = barajar(preguntasDe(cuerpo)).slice(0, PREGUNTAS_TEST_ALEATORIO).map((p) => aItem(p));
-    titulo = 'Preguntas de exámenes oficiales';
+    lista = elegir(preguntasDe(cuerpo), PREGUNTAS_TEST_ALEATORIO, vistas, Math.random).map((p) => aItem(p));
+    titulo = 'Test de todo el temario';
   } else if (modo === 'ortografia') {
     lista = barajar(ortografia()).map((p) => aItem(p, false));
     titulo = 'Ortografía y gramática';
@@ -59,14 +58,14 @@ function prepararItems(cuerpo: CuerpoId, modo: ModoTest, opciones: { bloque: num
     });
     titulo = 'Repaso de fallos';
   }
-  return { items: lista.slice(0, opciones.limite), titulo, segundos: 0, examen: null };
+  return { items: lista.slice(0, opciones.limite), titulo, segundos: 0 };
 }
 
 export default function Test() {
   const t = useTema();
   const insets = useSafeAreaInsets();
-  const params = useLocalSearchParams<{ modo?: string; bloque?: string; examen?: string }>();
-  const modo: ModoTest = (['simulacro', 'bloque', 'aleatorio', 'ortografia', 'repaso'] as const).find((m) => m === params.modo) ?? 'bloque';
+  const params = useLocalSearchParams<{ modo?: string; tema?: string }>();
+  const modo: ModoTest = (['simulacro', 'tema', 'dia', 'aleatorio', 'ortografia', 'repaso'] as const).find((m) => m === params.modo) ?? 'aleatorio';
   const cuerpo = useAppStore((s) => s.cuerpoActual);
   const registrarRespuestas = useAppStore((s) => s.registrarRespuestas);
   const guardarSimulacro = useAppStore((s) => s.guardarSimulacro);
@@ -76,10 +75,9 @@ export default function Test() {
   const esSimulacro = modo === 'simulacro';
 
   // El test se prepara una sola vez, al abrir la pantalla.
-  const [{ items, titulo, segundos, examen }] = useState(() =>
+  const [{ items, titulo, segundos }] = useState(() =>
     prepararItems(cuerpo, modo, {
-      bloque: Number(params.bloque ?? 0),
-      examen: params.examen,
+      tema: params.tema,
       limite: esSimulacro ? Infinity : acceso.preguntasRestantes,
     }),
   );
@@ -97,14 +95,14 @@ export default function Test() {
     const contestadas = items.filter((it) => respuestas[it.id] !== undefined);
     registrarRespuestas(
       cuerpo,
-      contestadas.map((it) => ({ preguntaId: it.id, bloque: it.bloque, acierto: respuestas[it.id] === it.correcta })),
+      contestadas.map((it) => ({ preguntaId: it.id, bloque: it.bloque, tema: it.tema, acierto: respuestas[it.id] === it.correcta })),
       { simulacro: esSimulacro },
     );
     const rc = recontar(items, respuestas, dudosas);
     if (esSimulacro) {
       guardarSimulacro(cuerpo, {
         fecha: hoy(),
-        examen: examen?.id,
+        preguntas: items.length,
         nota: redondear2(calcularNota(cuerpo, rc.aciertos, rc.errores, items.length)),
         aciertos: rc.aciertos,
         errores: rc.errores,
@@ -189,7 +187,7 @@ export default function Test() {
       <ScrollView ref={scroll} contentContainerStyle={{ padding: ESPACIO.l, paddingBottom: insets.bottom + 120 }}>
         <Nota>
           {indice + 1} de {items.length}
-          {it.origen && !esSimulacro ? ` · Examen oficial ${it.origen}` : ''}
+          {it.referencia && corregida ? ` · ${it.referencia}` : ''}
           {modo === 'ortografia' ? ` · Errores ${erroresOrto}${reglas.ortografiaElimina ? `/${reglas.ortografiaElimina}` : ''}` : ''}
         </Nota>
         <Text style={{ fontSize: 19, lineHeight: 27, fontWeight: '600', color: t.texto, marginVertical: ESPACIO.m }}>{it.enunciado}</Text>

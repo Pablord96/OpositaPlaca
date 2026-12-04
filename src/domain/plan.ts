@@ -19,7 +19,7 @@ import type { CuerpoId, EstadoCuerpo, FechaISO, PerfilFisico } from './tipos';
 
 export type FasePlan = 'base' | 'intensificacion' | 'final' | 'puesta-a-punto' | 'examen' | 'terminado';
 export type TipoTarea = 'estudio' | 'simulacro' | 'repaso' | 'fisico' | 'descanso' | 'examen';
-export type DestinoTarea = 'estudiar' | 'examenes' | 'repaso' | 'fisicas' | null;
+export type DestinoTarea = 'estudiar' | 'tema' | 'examenes' | 'repaso' | 'fisicas' | null;
 
 export interface Tarea {
   tipo: TipoTarea;
@@ -27,6 +27,8 @@ export interface Tarea {
   /** Por qué se propone esta tarea, en una frase. */
   motivo: string;
   destino: DestinoTarea;
+  /** Tema del temario al que lleva la tarea, si es de estudio. */
+  tema?: string;
 }
 
 export interface PlanDia {
@@ -41,6 +43,20 @@ export interface ContextoPlan {
   estado: EstadoCuerpo;
   perfil: PerfilFisico;
   hoy: FechaISO;
+  /** Temas del temario del cuerpo. Sin ellos, el estudio se organiza por bloques. */
+  temas?: TemaPlan[];
+}
+
+export interface TemaPlan {
+  id: string;
+  numero: number;
+  titulo: string;
+  bloque: number;
+}
+
+export interface TemaDiagnostico extends TemaPlan {
+  total: number;
+  pct: number | null;
 }
 
 /** Diagnóstico del opositor en un cuerpo. Se calcula una vez y sirve para todos los días. */
@@ -59,6 +75,8 @@ export interface Diagnostico {
   fisico: 'sin-datos' | 'flojo' | 'justo' | 'bien';
   /** Prueba física más floja, para centrar el entrenamiento. */
   pruebaFloja: string | null;
+  /** Temas en orden de prioridad: primero los no empezados, después los de peor acierto. */
+  temas: TemaDiagnostico[];
 }
 
 export function faseSegunDias(dias: number | null): FasePlan {
@@ -89,7 +107,7 @@ const DESCRIPCION_FASE: Record<FasePlan, string> = {
   terminado: 'el examen ya se ha celebrado',
 };
 
-export function diagnosticar({ cuerpo, estado, perfil, hoy }: ContextoPlan): Diagnostico {
+export function diagnosticar({ cuerpo, estado, perfil, hoy, temas = [] }: ContextoPlan): Diagnostico {
   const reglas = REGLAS[cuerpo];
   const examen = estado.fechaExamen;
   const diasHastaExamen = (f: FechaISO) => (examen ? diasHasta(examen, f) : null);
@@ -139,7 +157,20 @@ export function diagnosticar({ cuerpo, estado, perfil, hoy }: ContextoPlan): Dia
     }
   }
 
+  const temasOrden = temas
+    .map((t) => {
+      const a = estado.temas?.[t.id];
+      const total = a?.total ?? 0;
+      return { ...t, total, pct: a && total >= 5 ? porcentaje(a.aciertos, total) : null };
+    })
+    .sort((a, b) => {
+      const ea = a.total === 0 ? 0 : 1;
+      const eb = b.total === 0 ? 0 : 1;
+      return ea - eb || (a.pct ?? -1) - (b.pct ?? -1) || a.numero - b.numero;
+    });
+
   return {
+    temas: temasOrden,
     fase: (f) => faseSegunDias(diasHastaExamen(f)),
     diasHastaExamen,
     teoriaPendiente: !estado.superadas.teorica,
@@ -224,6 +255,17 @@ function tareaFisica(d: Diagnostico, fase: FasePlan, contador: number): Tarea {
   };
 }
 
+function tareaTema(d: Diagnostico, indice: number): Tarea {
+  const t = d.temas[indice % d.temas.length];
+  const motivo =
+    t.total === 0
+      ? 'Aún no lo has empezado: lee el resumen y haz las preguntas del día.'
+      : t.pct != null && t.pct < 60
+        ? `Es de tus temas más flojos (${t.pct} % de aciertos): por eso vuelve pronto.`
+        : `Toca repasarlo para no olvidarlo${t.pct != null ? ` (${t.pct} % de aciertos)` : ''}.`;
+  return { tipo: 'estudio', titulo: `Tema ${t.numero}: ${t.titulo}`, motivo, destino: 'tema', tema: t.id };
+}
+
 function tareaEstudio(d: Diagnostico, contador: number): Tarea {
   const conDatos = d.bloques.filter((b) => b.pct != null);
   if (!conDatos.length) {
@@ -298,7 +340,7 @@ export function planDelDia(ctx: ContextoPlan, d: Diagnostico, fecha: FechaISO): 
       tareas.push({ tipo: 'simulacro', titulo: 'Simulacro de diagnóstico', motivo: 'Aún no has hecho ningún simulacro: hazlo para saber tu nivel y ajustar el plan.', destino: 'examenes' });
     } else if (diasSimulacro.includes(dia)) {
       const extra = d.huecoTeoria != null && d.huecoTeoria > 0 ? ' Te faltan puntos para la referencia: los simulacros te acercan al formato real.' : '';
-      tareas.push({ tipo: 'simulacro', titulo: 'Simulacro oficial', motivo: `${motivoFase}${extra}`, destino: 'examenes' });
+      tareas.push({ tipo: 'simulacro', titulo: 'Simulacro', motivo: `${motivoFase}${extra}`, destino: 'examenes' });
     } else if (esHoy && d.repasoHoy >= 10) {
       tareas.push({ tipo: 'repaso', titulo: `Repaso de ${d.repasoHoy} fallos`, motivo: `Tienes ${d.repasoHoy} fallos pendientes hoy: repásalos antes de que se acumulen.`, destino: 'repaso' });
     } else if (diasRepaso.includes(dia)) {
@@ -306,7 +348,7 @@ export function planDelDia(ctx: ContextoPlan, d: Diagnostico, fecha: FechaISO): 
     } else {
       // Cuenta los días de estudio anteriores de la semana para rotar bloques.
       const previos = Array.from({ length: dia }, (_, i) => i).filter((x) => !diasSimulacro.includes(x) && !diasRepaso.includes(x)).length;
-      tareas.push(tareaEstudio(d, indiceSemana * 3 + previos));
+      tareas.push(d.temas.length ? tareaTema(d, Math.max(0, diasHasta(fecha, ctx.hoy))) : tareaEstudio(d, indiceSemana * 3 + previos));
     }
   }
 

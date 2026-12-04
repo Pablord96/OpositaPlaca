@@ -47,6 +47,7 @@ export default function RootLayout() {
             <Stack.Screen name="suscripcion" options={{ title: 'Suscripción', presentation: 'modal' }} />
             <Stack.Screen name="calendario" options={{ title: 'Calendario' }} />
             <Stack.Screen name="perfil" options={{ title: 'Perfil' }} />
+            <Stack.Screen name="tema" options={{ title: 'Tema' }} />
             <Stack.Screen
               name="dia"
               options={{

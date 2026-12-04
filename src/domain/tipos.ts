@@ -32,8 +32,10 @@ export interface Pregunta {
   opciones: string[];
   correcta: number;
   explicacion: string;
-  /** Examen oficial del que sale la pregunta, o null si es de ejemplo. */
-  origen: { examen: string; anio: number; numero: number } | null;
+  /** Tema del temario al que pertenece (p. ej. "PN-T03"), o null si es de ejemplo. */
+  tema: string | null;
+  /** Artículo o apartado de la fuente en que se basa la respuesta. */
+  referencia?: string;
 }
 
 export interface PreguntaOrtografia {
@@ -46,8 +48,10 @@ export interface PreguntaOrtografia {
 
 export interface ResultadoSimulacro {
   fecha: FechaISO;
-  /** Examen oficial que se hizo como simulacro. */
+  /** Resultados antiguos de exámenes oficiales, que ya no se usan. */
   examen?: string;
+  /** Preguntas del simulacro generado. */
+  preguntas?: number;
   nota: number;
   aciertos: number;
   errores: number;
@@ -89,6 +93,10 @@ export interface EstadoCuerpo {
   ortografia: { fecha: FechaISO; errores: number }[];
   /** Preguntas respondidas por día en este cuerpo. */
   actividad: Record<FechaISO, ActividadDia>;
+  /** Aciertos por tema del temario (clave: id del tema). */
+  temas: Record<string, AciertosBloque>;
+  /** Última fecha en que se respondió cada pregunta, para no repetir pronto. */
+  vistas: Record<string, FechaISO>;
   /** Pruebas de este cuerpo que el opositor ya ha superado en la convocatoria actual. */
   superadas: PruebasSuperadas;
 }

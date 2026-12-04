@@ -2,17 +2,15 @@ import { router, useLocalSearchParams, type Href } from 'expo-router';
 import { ScrollView, Text, View } from 'react-native';
 
 import { Boton } from '@/components/ui';
-import { buscarExamen } from '@/data/banco';
 import { huboActividad, resumenDia } from '@/domain/calendario';
 import { NOMBRE_FASE, type DestinoTarea } from '@/domain/plan';
-import { tituloExamen } from '@/domain/examenes';
 import { deISO, diasHasta, esFechaISO, formatoNumero, hoy } from '@/domain/fechas';
 import { useColoresCalendario } from '@/hooks/use-colores-calendario';
 import { usePlan } from '@/hooks/use-plan';
 import { ESPACIO, useTema } from '@/hooks/use-tema';
 import { useCuerpoActual } from '@/store/app-store';
 
-const DESTINO: Record<NonNullable<DestinoTarea>, Href> = {
+const DESTINO: Record<Exclude<DestinoTarea, 'tema' | null>, Href> = {
   examenes: '/examenes',
   fisicas: '/fisicas',
   repaso: '/repaso',
@@ -69,7 +67,12 @@ export default function Dia() {
                 </Text>
                 {esHoy && ta.destino ? (
                   <View style={{ marginTop: 6 }}>
-                    <Boton titulo="Empezar" onPress={() => ir(DESTINO[ta.destino!])} />
+                    <Boton
+                      titulo={ta.tema ? 'Preguntas del día' : 'Empezar'}
+                      onPress={() =>
+                        ir(ta.tema ? { pathname: '/test', params: { modo: 'dia', tema: ta.tema } } : DESTINO[ta.destino as keyof typeof DESTINO])
+                      }
+                    />
                   </View>
                 ) : null}
               </View>
@@ -94,10 +97,9 @@ export default function Dia() {
             ))}
           </View>
           {r.simulacros.map((s, i) => {
-            const ex = s.examen ? buscarExamen(s.examen) : undefined;
             return (
               <View key={i} style={{ backgroundColor: t.acentoSuave, borderRadius: 14, padding: 12, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-                <Text style={{ color: t.texto, fontWeight: '600', flex: 1 }}>{ex ? tituloExamen(ex) : 'Simulacro'}</Text>
+                <Text style={{ color: t.texto, fontWeight: '600', flex: 1 }}>Simulacro</Text>
                 <Text style={{ color: t.acento, fontWeight: '800', fontSize: 18 }}>
                   {formatoNumero(s.nota)} / {reglas.escalaNota}
                 </Text>

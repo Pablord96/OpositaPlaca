@@ -67,16 +67,16 @@ supabase/migrations/  Esquema de la base de datos con RLS
 docs/PLAN.md      Plan de trabajo hasta la publicación
 ```
 
-## Exámenes oficiales
+## Temario y preguntas
 
-Las preguntas y los simulacros salen de los exámenes oficiales. Cada examen es un JSON en `src/data/examenes/` con el formato de `src/domain/examenes.ts` (año, convocatoria, cuerpo, número de preguntas del original, preguntas, reservas, anuladas y respuesta de la plantilla definitiva). Para cargarlos:
+Las preguntas son propias, escritas a partir del temario y la legislación publicados. La app no incluye exámenes oficiales. Cada tema es un JSON en `src/data/temario/` (`PN-T01.json`, `GC-T12.json`...) con el formato de `src/domain/temario.ts`: título, bloque, fuentes oficiales, resumen por secciones y preguntas con explicación y referencia. Para cargarlos:
 
 ```bash
-node scripts/cargar-examenes.mjs <carpeta-con-los-json>
-npm test   # valida cada examen
+node scripts/cargar-temario.mjs <carpeta-con-los-json>
+npm test   # valida cada tema con validarTema
 ```
 
-Mientras un cuerpo no tenga exámenes cargados, la práctica usa el banco de ejemplo y la app lo indica.
+Los simulacros se generan a partir del temario con el formato oficial de cada cuerpo (número de preguntas, tiempo y penalización), repartidos entre todos los temas y empezando por las preguntas no vistas. Mientras un cuerpo no tenga temario cargado, la app muestra temas de ejemplo y lo indica.
 
 ## Publicación
 

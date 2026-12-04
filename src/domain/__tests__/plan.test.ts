@@ -1,4 +1,5 @@
 import { diagnosticar, faseSegunDias, planDelDia, repartoSemanal, type ContextoPlan } from '../plan';
+import { sumarDias } from '../fechas';
 import type { EstadoCuerpo } from '../tipos';
 
 const estadoBase = (extra: Partial<EstadoCuerpo> = {}): EstadoCuerpo => ({
@@ -15,6 +16,8 @@ const estadoBase = (extra: Partial<EstadoCuerpo> = {}): EstadoCuerpo => ({
   ortografia: [],
   actividad: {},
   superadas: { teorica: false, fisicas: false },
+  temas: {},
+  vistas: {},
   ...extra,
 });
 
@@ -131,5 +134,31 @@ describe('independencia entre cuerpos', () => {
     const gc = ctx(estadoBase({ simulacros: [], bloques: [] }), 'GC');
     expect(diagnosticar(gc).sinSimulacros).toBe(true);
     expect(diagnosticar(ctx(estadoBase())).sinSimulacros).toBe(false);
+  });
+});
+
+describe('plan con temario', () => {
+  const temas = [1, 2, 3].map((n) => ({ id: `PN-T0${n}`, numero: n, titulo: `Tema ${n}`, bloque: 0 }));
+
+  it('prioriza los temas sin empezar y después los de peor acierto', () => {
+    const estado = estadoBase({
+      temas: { 'PN-T01': { aciertos: 9, total: 10 }, 'PN-T03': { aciertos: 3, total: 10 } },
+    });
+    const d = diagnosticar({ ...ctx(estado), temas });
+    expect(d.temas.map((t) => t.id)).toEqual(['PN-T02', 'PN-T03', 'PN-T01']);
+  });
+
+  it('los días de estudio llevan a un tema concreto con su motivo', () => {
+    const c = { ...ctx(estadoBase()), temas };
+    const d = diagnosticar(c);
+    const dias = Array.from({ length: 14 }, (_, i) => planDelDia(c, d, sumarDias(c.hoy, i)));
+    const deTema = dias.flatMap((p) => p.tareas).filter((t) => t.tema);
+    expect(deTema.length).toBeGreaterThan(0);
+    for (const t of deTema) {
+      expect(t.destino).toBe('tema');
+      expect(t.motivo.length).toBeGreaterThan(10);
+    }
+    // No siempre el mismo tema.
+    expect(new Set(deTema.map((t) => t.tema)).size).toBeGreaterThan(1);
   });
 });
