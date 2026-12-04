@@ -19,7 +19,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 104.1 CE: bajo la dependencia del Gobierno, tienen como misión proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn2",
@@ -34,7 +34,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 17.2 CE: plazo máximo de setenta y dos horas.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn3",
@@ -49,7 +49,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 9.a LO 2/1986. La Guardia Civil, en cambio, es un instituto armado de naturaleza militar (art. 9.b).",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn4",
@@ -64,7 +64,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 12.1.A.a: DNI y pasaportes son de la Policía Nacional. Armas, explosivos y resguardo fiscal son de la Guardia Civil (art. 12.1.B).",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn5",
@@ -79,7 +79,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 17 LO 9/2015, de Régimen de Personal de la Policía Nacional.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn6",
@@ -94,7 +94,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 234.2 CP: multa de uno a tres meses si la cuantía no excede de 400 euros, salvo que concurra alguna circunstancia del art. 235.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn7",
@@ -109,7 +109,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 33.2.a CP: prisión permanente revisable y prisión superior a cinco años.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn8",
@@ -124,7 +124,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 2 LO 6/1984, reguladora del procedimiento de habeas corpus.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn9",
@@ -139,7 +139,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 39.1 LO 4/2015: leves de 100 a 600, graves de 601 a 30.000 y muy graves de 30.001 a 600.000 euros.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn10",
@@ -154,7 +154,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 159.1 CE: doce miembros nombrados por el Rey, por un periodo de nueve años.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn11",
@@ -169,7 +169,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 2.1 LO 3/1981, del Defensor del Pueblo.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn12",
@@ -184,7 +184,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 21.3 Ley 39/2015, del Procedimiento Administrativo Común.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn13",
@@ -199,7 +199,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "El procedimiento común es la Ley 39/2015 y los contratos, la Ley 9/2017.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn14",
@@ -214,7 +214,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 18.2 CE: el domicilio es inviolable salvo consentimiento, resolución judicial o flagrante delito.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn15",
@@ -229,7 +229,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "LO 5/2000, reguladora de la responsabilidad penal de los menores. La LO 10/1995 es el Código Penal y la LO 6/1985, la LOPJ.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn16",
@@ -244,7 +244,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Firmado el 13 de diciembre de 2007. El 1 de noviembre de 1993 entró en vigor el Tratado de Maastricht.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn17",
@@ -259,7 +259,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "La igualdad efectiva es la LO 3/2007 y la protección de datos, la LO 3/2018.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn18",
@@ -274,7 +274,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Los síntomas al dejar de consumir son el síndrome de abstinencia y el deseo intenso se conoce como craving.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn19",
@@ -289,7 +289,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "El verbo haber con sentido existencial es impersonal y va siempre en singular.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn20",
@@ -304,7 +304,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "El byte es la unidad básica de almacenamiento y está formado por 8 bits.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn21",
@@ -319,7 +319,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "La RAM es memoria de trabajo volátil. La ROM y el SSD conservan los datos sin alimentación.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn22",
@@ -334,7 +334,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 12.1.A.f LO 2/1986. La Guardia Civil colabora en lo relativo a guardas rurales y de caza.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn23",
@@ -349,7 +349,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "El ransomware cifra archivos para pedir un rescate y el DDoS satura un servicio con peticiones.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "pn24",
@@ -364,7 +364,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "1950 es el Convenio Europeo de Derechos Humanos y 1966, los Pactos Internacionales.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc1",
@@ -380,7 +380,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 9.b LO 2/1986. Depende del Ministro del Interior y, en misiones de carácter militar, del Ministro de Defensa.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc2",
@@ -396,7 +396,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Fundada en 1844 bajo la dirección del II Duque de Ahumada.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc3",
@@ -412,7 +412,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 12.1.B.d. DNI, extranjería y juego corresponden a la Policía Nacional.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc4",
@@ -428,7 +428,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "La Policía Nacional actúa en capitales de provincia y en los términos municipales y núcleos urbanos que el Gobierno determine.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc5",
@@ -444,7 +444,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Ley 29/2014, de Régimen del Personal de la Guardia Civil. Sargento y brigada pertenecen a la escala de suboficiales.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc6",
@@ -460,7 +460,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "La LO 11/2007 regula los derechos y deberes y la Ley 29/2014, el régimen de personal.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc7",
@@ -476,7 +476,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 14.1 LO 2/1986.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc8",
@@ -492,7 +492,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "El Estado social y democrático de Derecho aparece en el art. 1.1 CE, pero no es la forma política.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc9",
@@ -508,7 +508,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 68.1 CE. La LOREG fija actualmente 350.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc10",
@@ -524,7 +524,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 122.3 CE, por un periodo de cinco años.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc11",
@@ -540,7 +540,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 12 CE.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc12",
@@ -556,7 +556,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 237 CP. Sin violencia es hurto, con engaño es estafa y lo recibido en depósito es apropiación indebida.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc13",
@@ -572,7 +572,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 131.1 CP: los delitos leves y los de injurias y calumnias prescriben al año.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc14",
@@ -588,7 +588,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 1.2 CE: del pueblo español emanan los poderes del Estado.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc15",
@@ -604,7 +604,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc16",
@@ -620,7 +620,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "La LO 15/1999 fue derogada por la LO 3/2018. La LO 1/1982 protege el honor, la intimidad y la propia imagen.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc17",
@@ -636,7 +636,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "El 10 de diciembre de 1948, en París.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc18",
@@ -652,7 +652,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "4 cm × 50.000 = 200.000 cm = 2.000 m = 2 km.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc19",
@@ -668,7 +668,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Cuanto más juntas están, mayor es la pendiente del terreno.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc20",
@@ -684,7 +684,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Ley de Ohm: V = I × R = 2 × 10 = 20 voltios.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc21",
@@ -700,7 +700,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "El phishing suplanta identidades y el spyware espía la actividad del usuario.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc22",
@@ -716,7 +716,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "GEAS son las actividades subacuáticas, UCO la Unidad Central Operativa y GAR el Grupo de Acción Rápida.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc23",
@@ -732,7 +732,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "Art. 17.2 CE y art. 520 LECrim.",
-    "origen": null
+    "tema": null
   },
   {
     "id": "gc24",
@@ -748,7 +748,7 @@ export const PREGUNTAS_EJEMPLO: Pregunta[] = [
     ],
     "correcta": 0,
     "explicacion": "La violencia de género es la LO 1/2004 y la libertad sexual, la LO 10/2022.",
-    "origen": null
+    "tema": null
   }
 ];
 

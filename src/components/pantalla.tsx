@@ -5,7 +5,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ESPACIO, useTema } from '@/hooks/use-tema';
 
 /** Contenedor con scroll para las pantallas de las pestañas. */
-export function Pantalla({ children }: { children: ReactNode }) {
+/** `conCabecera`: la pantalla ya tiene cabecera de navegación y no necesita el margen superior. */
+export function Pantalla({ children, conCabecera }: { children: ReactNode; conCabecera?: boolean }) {
   const t = useTema();
   const insets = useSafeAreaInsets();
   return (
@@ -13,7 +14,7 @@ export function Pantalla({ children }: { children: ReactNode }) {
       style={{ flex: 1, backgroundColor: t.fondo }}
       contentContainerStyle={{
         paddingHorizontal: ESPACIO.l,
-        paddingTop: insets.top + ESPACIO.m,
+        paddingTop: (conCabecera ? 0 : insets.top) + ESPACIO.m,
         paddingBottom: insets.bottom + ESPACIO.xl * 2,
       }}>
       {children}

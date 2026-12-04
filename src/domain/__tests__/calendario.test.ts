@@ -1,4 +1,4 @@
-import { huboActividad, moverMes, resumenDia, semanasDelMes, tareaDelDia } from '../calendario';
+import { huboActividad, intensidad, moverMes, rachaActual, resumenDia, resumenMes, semanasDelMes } from '../calendario';
 import type { EstadoCuerpo } from '../tipos';
 
 describe('semanasDelMes', () => {
@@ -15,18 +15,6 @@ describe('semanasDelMes', () => {
   });
 });
 
-describe('tareaDelDia', () => {
-  it('sigue la plantilla semanal hasta el examen', () => {
-    expect(tareaDelDia('PN', '2026-12-07', '2027-09-25')).toBe('Test de jurídicas 40′'); // lunes
-    expect(tareaDelDia('GC', '2026-12-12', null)).toBe('Ortografía y simulacro'); // sábado
-  });
-
-  it('marca el día del examen y no planifica después', () => {
-    expect(tareaDelDia('GC', '2027-07-10', '2027-07-10')).toBe('Examen');
-    expect(tareaDelDia('GC', '2027-07-11', '2027-07-10')).toBeNull();
-  });
-});
-
 describe('resumenDia', () => {
   const estado: EstadoCuerpo = {
     activo: true,
@@ -37,6 +25,9 @@ describe('resumenDia', () => {
     marcas: [{ id: 'm', fecha: '2026-12-04', prueba: 'circuito', valor: 9.8 }],
     ortografia: [],
     actividad: { '2026-12-04': { preguntas: 100, aciertos: 80 } },
+    superadas: { teorica: false, fisicas: false },
+    temas: {},
+    vistas: {},
   };
 
   it('reúne la actividad de un día', () => {
@@ -53,5 +44,41 @@ describe('moverMes', () => {
   it('cruza el cambio de año', () => {
     expect(moverMes(2026, 11, 1)).toEqual({ anio: 2027, mes: 0 });
     expect(moverMes(2027, 0, -1)).toEqual({ anio: 2026, mes: 11 });
+  });
+});
+
+describe('mapa de calor y rachas', () => {
+  const base: EstadoCuerpo = {
+    activo: true,
+    fechaExamen: null,
+    simulacros: [],
+    bloques: [],
+    repaso: {},
+    marcas: [],
+    ortografia: [],
+    actividad: {},
+    superadas: { teorica: false, fisicas: false },
+    temas: {},
+    vistas: {},
+  };
+
+  it('da más intensidad a más trabajo y la máxima a un simulacro', () => {
+    const r = (preguntas: number, simulacros = 0) => ({ preguntas, aciertos: 0, simulacros: Array(simulacros).fill({ nota: 5 }), marcas: 0, ortografia: 0 });
+    expect(intensidad(r(0))).toBe(0);
+    expect(intensidad(r(10))).toBe(1);
+    expect(intensidad(r(30))).toBe(2);
+    expect(intensidad(r(80))).toBe(3);
+    expect(intensidad(r(0, 1))).toBe(4);
+  });
+
+  it('cuenta la racha aunque hoy aún no haya actividad', () => {
+    const e = { ...base, actividad: { '2026-12-01': { preguntas: 5, aciertos: 3 }, '2026-12-02': { preguntas: 5, aciertos: 3 }, '2026-12-03': { preguntas: 5, aciertos: 3 } } };
+    expect(rachaActual(e, '2026-12-04')).toBe(3);
+    expect(rachaActual(e, '2026-12-05')).toBe(0);
+  });
+
+  it('resume el mes', () => {
+    const e = { ...base, actividad: { '2026-12-01': { preguntas: 20, aciertos: 10 }, '2026-11-30': { preguntas: 7, aciertos: 1 } } };
+    expect(resumenMes(e, 2026, 11)).toEqual({ diasActivos: 1, preguntas: 20, simulacros: 0 });
   });
 });

@@ -1,6 +1,6 @@
 import type { Pregunta, PreguntaOrtografia } from './tipos';
 
-export type ModoTest = 'simulacro' | 'bloque' | 'aleatorio' | 'ortografia' | 'repaso';
+export type ModoTest = 'simulacro' | 'tema' | 'dia' | 'aleatorio' | 'ortografia' | 'repaso';
 
 /** Pregunta lista para mostrarse, con las opciones ya barajadas. */
 export interface ItemTest {
@@ -10,8 +10,10 @@ export interface ItemTest {
   correcta: number;
   explicacion: string;
   bloque: number | null;
-  /** Texto con el examen oficial de origen, p. ej. "2024 · pregunta 37". */
-  origen: string | null;
+  /** Tema del temario de la pregunta, o null. */
+  tema: string | null;
+  /** Artículo en que se basa la respuesta. */
+  referencia: string | null;
 }
 
 export function barajar<T>(lista: readonly T[], aleatorio: () => number = Math.random): T[] {
@@ -32,7 +34,8 @@ export function aItem(p: Pregunta | PreguntaOrtografia, barajarOpciones = true):
     correcta: orden.indexOf(p.correcta),
     explicacion: p.explicacion,
     bloque: 'bloque' in p ? p.bloque : null,
-    origen: 'origen' in p && p.origen ? `${p.origen.anio} · pregunta ${p.origen.numero}` : null,
+    tema: 'tema' in p ? p.tema : null,
+    referencia: 'referencia' in p && p.referencia ? p.referencia : null,
   };
 }
 

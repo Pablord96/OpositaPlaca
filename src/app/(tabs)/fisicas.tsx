@@ -4,9 +4,10 @@ import { Alert, Pressable, Text, View } from 'react-native';
 
 import { CampoFecha } from '@/components/campo-fecha';
 import { CampoTexto } from '@/components/campo-texto';
+import { CabeceraPestana } from '@/components/cabecera';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
-import { Boton, Etiqueta, Fila, Nota, Subtitulo, Tarjeta, Texto, Titulo } from '@/components/ui';
+import { Boton, Etiqueta, Fila, Nota, Subtitulo, Tarjeta, Texto } from '@/components/ui';
 import {
   aptoGC,
   formatoMarca,
@@ -56,8 +57,8 @@ export default function Fisicas() {
 
   return (
     <Pantalla>
+      <CabeceraPestana titulo="Pruebas físicas" />
       <SelectorCuerpo />
-      <Titulo>Pruebas físicas</Titulo>
 
       {acceso.baremoFisico ? (
         <Tarjeta destacada>

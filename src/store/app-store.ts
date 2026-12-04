@@ -12,6 +12,7 @@ import {
   type EstadoCuerpo,
   type Marca,
   type PerfilFisico,
+  type PruebasSuperadas,
   type ResultadoSimulacro,
 } from '@/domain/tipos';
 
@@ -24,12 +25,17 @@ const estadoCuerpoVacio = (cuerpo: CuerpoId): EstadoCuerpo => ({
   marcas: [],
   ortografia: [],
   actividad: {},
+  superadas: { teorica: false, fisicas: false },
+  temas: {},
+  vistas: {},
 });
 
 export interface RespuestaTest {
   preguntaId: string;
   /** Bloque de la pregunta, o null si no cuenta para el rendimiento por bloque (ortografía). */
   bloque: number | null;
+  /** Tema del temario, si la pregunta es de uno. */
+  tema?: string | null;
   acierto: boolean;
 }
 
@@ -48,6 +54,7 @@ interface Estado {
   actualizarPerfil: (perfil: PerfilFisico) => void;
   activarCuerpo: (cuerpo: CuerpoId, activo: boolean) => void;
   fijarFechaExamen: (cuerpo: CuerpoId, fecha: string | null) => void;
+  marcarSuperada: (cuerpo: CuerpoId, prueba: keyof PruebasSuperadas, superada: boolean) => void;
   registrarRespuestas: (cuerpo: CuerpoId, respuestas: RespuestaTest[], opciones?: { simulacro?: boolean }) => void;
   guardarSimulacro: (cuerpo: CuerpoId, resultado: ResultadoSimulacro) => void;
   guardarOrtografia: (cuerpo: CuerpoId, errores: number) => void;
@@ -102,12 +109,17 @@ export const useAppStore = create<Estado>()(
 
       fijarFechaExamen: (cuerpo, fecha) => set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, fechaExamen: fecha }))),
 
+      marcarSuperada: (cuerpo, prueba, superada) =>
+        set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, superadas: { ...c.superadas, [prueba]: superada } }))),
+
       registrarRespuestas: (cuerpo, respuestas, opciones) =>
         set((s) => {
           const fecha = hoy();
           const cambios = conCuerpo(s, cuerpo, (c) => {
             let repaso = c.repaso;
             const bloques = c.bloques.map((b) => ({ ...b }));
+            const temas = { ...c.temas };
+            const vistas = { ...c.vistas };
             const dia = c.actividad[fecha] ?? { preguntas: 0, aciertos: 0 };
             const actividad = {
               ...c.actividad,
@@ -122,8 +134,13 @@ export const useAppStore = create<Estado>()(
                 bloques[r.bloque].total += 1;
                 if (r.acierto) bloques[r.bloque].aciertos += 1;
               }
+              if (r.tema) {
+                const t = temas[r.tema] ?? { aciertos: 0, total: 0 };
+                temas[r.tema] = { aciertos: t.aciertos + (r.acierto ? 1 : 0), total: t.total + 1 };
+              }
+              if (r.bloque != null) vistas[r.preguntaId] = fecha;
             }
-            return { ...c, repaso, bloques, actividad };
+            return { ...c, repaso, bloques, actividad, temas, vistas };
           });
           return {
             ...cambios,
@@ -147,12 +164,22 @@ export const useAppStore = create<Estado>()(
     }),
     {
       name: 'oposita-placa',
-      version: 2,
+      version: 4,
       migrate: (guardado, version) => {
         const s = guardado as { cuerpos?: Record<CuerpoId, EstadoCuerpo> };
         // v2: actividad diaria por cuerpo para el calendario.
         if (version < 2 && s.cuerpos) {
           for (const c of CUERPOS) s.cuerpos[c] = { ...s.cuerpos[c], actividad: s.cuerpos[c].actividad ?? {} };
+        }
+        // v3: pruebas superadas por cuerpo para el plan adaptativo.
+        if (version < 3 && s.cuerpos) {
+          for (const c of CUERPOS) {
+            s.cuerpos[c] = { ...s.cuerpos[c], superadas: s.cuerpos[c].superadas ?? { teorica: false, fisicas: false } };
+          }
+        }
+        // v4: progreso por tema del temario y preguntas vistas.
+        if (version < 4 && s.cuerpos) {
+          for (const c of CUERPOS) s.cuerpos[c] = { ...s.cuerpos[c], temas: s.cuerpos[c].temas ?? {}, vistas: s.cuerpos[c].vistas ?? {} };
         }
         return s as never;
       },

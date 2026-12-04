@@ -6,7 +6,7 @@ import { CampoFecha } from '@/components/campo-fecha';
 import { CampoTexto } from '@/components/campo-texto';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorSexo } from '@/components/selector-sexo';
-import { Boton, Fila, Nota, Opcion, Subtitulo, Tarjeta, Texto, Titulo } from '@/components/ui';
+import { Boton, Fila, Nota, Opcion, Subtitulo, Tarjeta, Texto } from '@/components/ui';
 import type { Derecho } from '@/domain/acceso';
 import { REGLAS } from '@/domain/reglas';
 import { CUERPOS } from '@/domain/tipos';
@@ -21,6 +21,7 @@ export default function Perfil() {
   const actualizarPerfil = useAppStore((s) => s.actualizarPerfil);
   const activarCuerpo = useAppStore((s) => s.activarCuerpo);
   const fijarFechaExamen = useAppStore((s) => s.fijarFechaExamen);
+  const marcarSuperada = useAppStore((s) => s.marcarSuperada);
   const reiniciar = useAppStore((s) => s.reiniciar);
   const derechos = useDerechos();
   const simulado = useCompras((s) => s.simulado);
@@ -54,9 +55,7 @@ export default function Perfil() {
           : 'Gratis';
 
   return (
-    <Pantalla>
-      <Titulo>Perfil</Titulo>
-
+    <Pantalla conCabecera>
       <Subtitulo>Cuerpos que preparas</Subtitulo>
       {CUERPOS.map((c) => (
         <Opcion
@@ -79,6 +78,29 @@ export default function Perfil() {
           onCambio={(f) => fijarFechaExamen(c, f)}
         />
       ))}
+
+      <Subtitulo>Pruebas ya superadas</Subtitulo>
+      {CUERPOS.filter((c) => cuerpos[c].activo).map((c) => (
+        <Tarjeta key={c}>
+          <Text style={{ fontWeight: '700', color: t.texto, marginBottom: 6 }}>{REGLAS[c].nombre}</Text>
+          {(
+            [
+              ['teorica', 'Prueba teórica'],
+              ['fisicas', 'Pruebas físicas'],
+            ] as const
+          ).map(([prueba, nombre]) => (
+            <Fila key={prueba} style={{ paddingVertical: 4 }}>
+              <Texto>{nombre}</Texto>
+              <Switch
+                accessibilityLabel={`${nombre} superada en ${REGLAS[c].nombre}`}
+                value={cuerpos[c].superadas[prueba]}
+                onValueChange={(v) => marcarSuperada(c, prueba, v)}
+              />
+            </Fila>
+          ))}
+        </Tarjeta>
+      ))}
+      <Nota>Tu plan se centra en lo que te queda. Si ya tienes aprobada la teórica, solo verás entrenamiento físico, y al revés.</Nota>
 
       <Subtitulo>Datos para el baremo físico</Subtitulo>
       <View style={{ flexDirection: 'row', gap: 12 }}>

@@ -27,7 +27,7 @@ Objetivo: publicar el MVP en App Store y Google Play antes de la primavera de 20
 
 ## Fase 2. Contenido real (en paralelo, la parte más larga)
 
-- [x] Formato de importación de exámenes oficiales (`src/domain/examenes.ts`), validación y script `scripts/cargar-examenes.mjs`.
+- [x] Temario propio por cuerpo (`src/domain/temario.ts`), validación, script `scripts/cargar-temario.mjs`, preguntas del día y simulacros generados con formato oficial. Sin exámenes oficiales.
 - [x] Simulacros reales: examen oficial completo, en su orden, con su tiempo y su penalización; las anuladas se sustituyen por las de reserva.
 - [ ] Cargar los exámenes oficiales de los últimos 10 años de cada cuerpo, con su plantilla definitiva.
 - [ ] Clasificar por bloque las preguntas oficiales para el test por bloque.

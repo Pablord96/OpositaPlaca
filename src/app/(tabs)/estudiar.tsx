@@ -1,25 +1,37 @@
 import { router } from 'expo-router';
+import { Pressable, Text, View } from 'react-native';
 
+import { CabeceraPestana } from '@/components/cabecera';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
-import { Boton, Nota, Opcion, Subtitulo, Tarjeta, Texto, Titulo } from '@/components/ui';
-import { examenesDe, preguntasDe, preguntasDeBloque } from '@/data/banco';
-import { preguntasQuePuntuan, tituloExamen } from '@/domain/examenes';
+import { Barra, Boton, Fila, Nota, Opcion, Subtitulo, Tarjeta, Texto } from '@/components/ui';
+import { hayTemario, preguntasDe, temasDe } from '@/data/banco';
 import { LIMITES_GRATIS } from '@/domain/acceso';
+import { hoy } from '@/domain/fechas';
+import { porcentaje } from '@/domain/nota';
+import { nombreTema } from '@/domain/temario';
 import { useAcceso } from '@/hooks/use-acceso';
+import { usePlan } from '@/hooks/use-plan';
+import { useTema } from '@/hooks/use-tema';
 import { useCuerpoActual } from '@/store/app-store';
 
 export default function Estudiar() {
+  const t = useTema();
   const { cuerpo, estado, reglas } = useCuerpoActual();
   const acceso = useAcceso(cuerpo);
+  const { plan, diagnostico } = usePlan();
   const ultimaOrto = estado.ortografia.at(-1);
   const sinPreguntas = acceso.preguntasRestantes <= 0;
-  const examenes = examenesDe(cuerpo);
-  const oficiales = examenes.length > 0;
+  const temas = temasDe(cuerpo);
+  const real = hayTemario(cuerpo);
   const totalPreguntas = preguntasDe(cuerpo).length;
 
+  // Tema del día: el que propone el plan hoy o, si hoy no toca estudio, el de más prioridad.
+  const tareaHoy = plan(hoy()).tareas.find((x) => x.tema);
+  const temaDia = temas.find((x) => x.id === (tareaHoy?.tema ?? diagnostico.temas[0]?.id));
+
   const abrir = (params: Record<string, string>) => {
-    if (sinPreguntas || (params.modo === 'simulacro' && !acceso.puedeSimulacro)) {
+    if (sinPreguntas) {
       router.push('/suscripcion');
       return;
     }
@@ -28,59 +40,94 @@ export default function Estudiar() {
 
   return (
     <Pantalla>
+      <CabeceraPestana titulo="Estudiar" />
       <SelectorCuerpo />
-      <Titulo>Estudiar</Titulo>
 
       {!acceso.premium ? (
         <Tarjeta>
           <Texto>
-            Plan gratis: te quedan {acceso.preguntasRestantes} de {LIMITES_GRATIS.preguntasDia} preguntas hoy
-            {acceso.puedeSimulacro ? ' y 1 simulacro este mes.' : '. Ya has hecho el simulacro de este mes.'}
+            Plan gratis: te quedan {acceso.preguntasRestantes} de {LIMITES_GRATIS.preguntasDia} preguntas hoy.
           </Texto>
           <Boton titulo="Ver planes" variante="secundario" style={{ marginTop: 10 }} onPress={() => router.push('/suscripcion')} />
         </Tarjeta>
       ) : null}
 
-      <Subtitulo>Simulacros con exámenes oficiales</Subtitulo>
-      <Nota>
-        El examen completo, en el mismo orden, con {reglas.opciones} opciones, {reglas.penalizacionTexto} y el tiempo oficial. Las
-        preguntas anuladas se sustituyen por las de reserva, como hace el tribunal.
-      </Nota>
-      {examenes.length ? (
-        examenes.map((e) => (
-          <Opcion
-            key={e.id}
-            letra={String(e.anio).slice(2)}
-            texto={tituloExamen(e)}
-            detalle={`${preguntasQuePuntuan(e).length} preguntas · ${e.minutos} min · ${e.convocatoria}${e.notaTiempo ? `. ${e.notaTiempo}` : ''}`}
-            onPress={() => abrir({ modo: 'simulacro', examen: e.id })}
-          />
-        ))
-      ) : (
-        <Tarjeta>
-          <Texto suave>Todavía no hay exámenes oficiales de {reglas.nombre} cargados en la app.</Texto>
+      {temaDia ? (
+        <Tarjeta destacada>
+          <Nota>Preguntas del día · según tu plan</Nota>
+          <Text style={{ fontSize: 19, fontWeight: '800', color: t.texto, marginTop: 2 }}>
+            {nombreTema(temaDia)}: {temaDia.titulo}
+          </Text>
+          {tareaHoy ? <Nota>{tareaHoy.motivo}</Nota> : <Nota>Hoy tu plan no tiene estudio, pero puedes adelantar este tema.</Nota>}
+          <Fila style={{ gap: 8, marginTop: 10 }}>
+            <Boton titulo="Empezar 10 preguntas" style={{ flex: 1 }} onPress={() => abrir({ modo: 'dia', tema: temaDia.id })} />
+            <Boton
+              titulo="Resumen"
+              variante="secundario"
+              style={{ flex: 0.6 }}
+              onPress={() => router.push({ pathname: '/tema', params: { id: temaDia.id } })}
+            />
+          </Fila>
         </Tarjeta>
-      )}
+      ) : null}
+
+      <Subtitulo>Temario de {reglas.nombre}</Subtitulo>
+      {!real ? (
+        <Nota>El temario se está preparando. Mientras tanto ves temas de ejemplo para probar la app; sus preguntas no son definitivas.</Nota>
+      ) : null}
+      {reglas.bloques.map((nombreBloque, b) => {
+        const delBloque = temas.filter((x) => x.bloque === b);
+        if (!delBloque.length) return null;
+        return (
+          <View key={nombreBloque} style={{ marginBottom: 8 }}>
+            <Text style={{ fontSize: 13, fontWeight: '700', color: t.suave, textTransform: 'uppercase', letterSpacing: 0.5, marginBottom: 6 }}>
+              {nombreBloque}
+            </Text>
+            {delBloque.map((tema) => {
+              const a = estado.temas?.[tema.id];
+              const pct = a && a.total ? porcentaje(a.aciertos, a.total) : null;
+              return (
+                <Pressable
+                  key={tema.id}
+                  accessibilityRole="button"
+                  accessibilityLabel={`${nombreTema(tema)}: ${tema.titulo}`}
+                  onPress={() => router.push({ pathname: '/tema', params: { id: tema.id } })}>
+                  <Tarjeta style={{ paddingVertical: 12 }}>
+                    <Fila style={{ alignItems: 'flex-start', gap: 10 }}>
+                      <View
+                        style={{ width: 34, height: 34, borderRadius: 10, backgroundColor: t.acentoSuave, alignItems: 'center', justifyContent: 'center' }}>
+                        <Text style={{ color: t.acento, fontWeight: '800' }}>{tema.ejemplo ? 'Ej' : tema.numero}</Text>
+                      </View>
+                      <View style={{ flex: 1 }}>
+                        <Text style={{ fontSize: 15, fontWeight: '700', color: t.texto }} numberOfLines={2}>
+                          {tema.titulo}
+                        </Text>
+                        <Nota>
+                          {tema.preguntas.length} preguntas
+                          {a?.total ? ` · ${a.total} respondidas · ${pct} % de aciertos` : ' · sin empezar'}
+                        </Nota>
+                        {pct != null ? (
+                          <View style={{ marginTop: 6 }}>
+                            <Barra porcentaje={pct} />
+                          </View>
+                        ) : null}
+                      </View>
+                    </Fila>
+                  </Tarjeta>
+                </Pressable>
+              );
+            })}
+          </View>
+        );
+      })}
 
       <Subtitulo>Practicar</Subtitulo>
       <Opcion
         letra="?"
-        texto={oficiales ? 'Preguntas al azar de exámenes oficiales' : 'Preguntas al azar'}
-        detalle={`${Math.min(20, totalPreguntas)} preguntas con corrección al momento`}
+        texto="Test de todo el temario"
+        detalle={`${Math.min(20, totalPreguntas)} preguntas al azar, primero las que no has visto`}
         onPress={() => abrir({ modo: 'aleatorio' })}
       />
-      {!oficiales ? <Nota>Mientras no haya exámenes oficiales cargados, la práctica usa preguntas de ejemplo que no son oficiales.</Nota> : null}
-
-      {reglas.bloques.some((_, i) => preguntasDeBloque(cuerpo, i).length) ? <Subtitulo>Test por bloque</Subtitulo> : null}
-      {reglas.bloques.map((b, i) => preguntasDeBloque(cuerpo, i).length === 0 ? null : (
-        <Opcion
-          key={b}
-          letra={String(i + 1)}
-          texto={b}
-          detalle={`${preguntasDeBloque(cuerpo, i).length} preguntas · corrección al momento`}
-          onPress={() => abrir({ modo: 'bloque', bloque: String(i) })}
-        />
-      ))}
 
       <Subtitulo>Ortografía y gramática</Subtitulo>
       <Opcion

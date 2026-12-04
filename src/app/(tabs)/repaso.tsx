@@ -1,10 +1,12 @@
 import { router } from 'expo-router';
 import { Text, View } from 'react-native';
 
+import { CabeceraPestana } from '@/components/cabecera';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
-import { Boton, Nota, Subtitulo, Tarjeta, Titulo } from '@/components/ui';
-import { buscarPregunta, esPreguntaCuerpo } from '@/data/banco';
+import { Boton, Nota, Subtitulo, Tarjeta } from '@/components/ui';
+import { buscarPregunta, buscarTema, esPreguntaCuerpo } from '@/data/banco';
+import { nombreTema } from '@/domain/temario';
 import { formatoFechaCorta, hoy } from '@/domain/fechas';
 import { ACIERTOS_PARA_SALIR, pendientes } from '@/domain/repaso';
 import type { EntradaRepaso } from '@/domain/tipos';
@@ -17,12 +19,17 @@ export default function Repaso() {
   const fecha = hoy();
   const { hoy: deHoy, proximos } = pendientes(estado.repaso, fecha);
 
+  const temaDe = (id: string) => {
+    const tm = buscarTema(cuerpo, id);
+    return tm ? `${nombreTema(tm)} · ${tm.titulo}` : null;
+  };
+
   const fila = ([id, e]: [string, EntradaRepaso]) => {
     const p = buscarPregunta(cuerpo, id);
     if (!p) return null;
     const etiqueta = esPreguntaCuerpo(p)
-      ? p.origen
-        ? `Examen ${p.origen.anio} · pregunta ${p.origen.numero}`
+      ? p.tema
+        ? (temaDe(p.tema) ?? reglas.nombre)
         : p.bloque != null
           ? reglas.bloques[p.bloque]
           : reglas.nombre
@@ -47,8 +54,8 @@ export default function Repaso() {
 
   return (
     <Pantalla>
+      <CabeceraPestana titulo="Repaso de fallos" />
       <SelectorCuerpo />
-      <Titulo>Repaso de fallos</Titulo>
       <Tarjeta destacada style={{ flexDirection: 'row' }}>
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 36, fontWeight: '800', color: t.acento }}>{deHoy.length}</Text>

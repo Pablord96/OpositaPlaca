@@ -1,48 +1,65 @@
-import { preguntasQuePuntuan, type ExamenOficial } from '@/domain/examenes';
+import { REGLAS } from '@/domain/reglas';
+import { preguntasDeTema, type Tema } from '@/domain/temario';
 import type { CuerpoId, Pregunta, PreguntaOrtografia } from '@/domain/tipos';
 
-import { EXAMENES_OFICIALES } from './examenes';
 import { ORTOGRAFIA_EJEMPLO, PREGUNTAS_EJEMPLO } from './preguntas-ejemplo';
+import { TEMARIO } from './temario';
 
 /**
  * Acceso al banco de preguntas.
  *
- * Las preguntas salen de los exámenes oficiales importados. Mientras un cuerpo
- * no tenga ninguno cargado, se usa el banco de ejemplo y la app lo indica.
+ * Las preguntas salen del temario propio de cada cuerpo. Mientras un cuerpo no
+ * tenga temario cargado, se muestran temas de ejemplo (uno por bloque) y la
+ * app lo indica.
  */
 
-export const examenesDe = (cuerpo: CuerpoId): ExamenOficial[] =>
-  EXAMENES_OFICIALES.filter((e) => e.cuerpo === cuerpo).sort((a, b) => b.anio - a.anio || (a.modelo ?? '').localeCompare(b.modelo ?? ''));
-
-export const buscarExamen = (id: string) => EXAMENES_OFICIALES.find((e) => e.id === id);
-
-export const hayOficiales = (cuerpo: CuerpoId) => examenesDe(cuerpo).length > 0;
-
-export const idPreguntaOficial = (examen: ExamenOficial, numero: number) => `${examen.id}-${numero}`;
-
-/** Preguntas de un examen oficial, en el orden del cuestionario y como las puntúa el tribunal. */
-export function preguntasDeExamen(examen: ExamenOficial): Pregunta[] {
-  return preguntasQuePuntuan(examen).map((p) => ({
-    id: idPreguntaOficial(examen, p.numero),
-    cuerpo: examen.cuerpo,
-    bloque: p.bloque,
-    comun: false,
-    enunciado: p.enunciado,
-    opciones: p.opciones,
-    correcta: p.correcta as number,
-    explicacion: `Examen oficial de ${examen.anio}${examen.modelo ? `, modelo ${examen.modelo}` : ''}, pregunta ${p.numero}. Respuesta según la plantilla definitiva.`,
-    origen: { examen: examen.id, anio: examen.anio, numero: p.numero },
-  }));
+/** Temas de ejemplo, agrupando el banco de ejemplo por bloque. */
+function temasEjemplo(cuerpo: CuerpoId): Tema[] {
+  return REGLAS[cuerpo].bloques.flatMap((nombre, bloque) => {
+    const preguntas = PREGUNTAS_EJEMPLO.filter((p) => p.cuerpo === cuerpo && p.bloque === bloque);
+    if (!preguntas.length) return [];
+    return [
+      {
+        id: `${cuerpo}-EJ${bloque + 1}`,
+        cuerpo,
+        numero: bloque + 1,
+        bloque,
+        titulo: nombre,
+        ejemplo: true,
+        fuentes: [],
+        resumen: [
+          {
+            titulo: 'Tema de ejemplo',
+            texto: 'Estas preguntas sirven para probar la app. Cuando se cargue el temario, aquí verás el resumen de cada tema y sus fuentes oficiales.',
+          },
+        ],
+        preguntas: preguntas.map((p) => ({
+          id: p.id,
+          enunciado: p.enunciado,
+          opciones: p.opciones,
+          correcta: p.correcta,
+          explicacion: p.explicacion,
+          referencia: '',
+          dificultad: 2 as const,
+        })),
+      },
+    ];
+  });
 }
 
-export function preguntasDe(cuerpo: CuerpoId): Pregunta[] {
-  const examenes = examenesDe(cuerpo);
-  if (examenes.length) return examenes.flatMap(preguntasDeExamen);
-  return PREGUNTAS_EJEMPLO.filter((p) => p.cuerpo === cuerpo);
+const reales = (cuerpo: CuerpoId) => TEMARIO.filter((t) => t.cuerpo === cuerpo).sort((a, b) => a.numero - b.numero);
+
+/** ¿Tiene el cuerpo temario cargado (no de ejemplo)? */
+export const hayTemario = (cuerpo: CuerpoId) => reales(cuerpo).length > 0;
+
+export function temasDe(cuerpo: CuerpoId): Tema[] {
+  const r = reales(cuerpo);
+  return r.length ? r : temasEjemplo(cuerpo);
 }
 
-export const preguntasDeBloque = (cuerpo: CuerpoId, bloque: number) =>
-  preguntasDe(cuerpo).filter((p) => p.bloque === bloque);
+export const buscarTema = (cuerpo: CuerpoId, id: string) => temasDe(cuerpo).find((t) => t.id === id);
+
+export const preguntasDe = (cuerpo: CuerpoId): Pregunta[] => temasDe(cuerpo).flatMap(preguntasDeTema);
 
 export const ortografia = (): PreguntaOrtografia[] => ORTOGRAFIA_EJEMPLO;
 

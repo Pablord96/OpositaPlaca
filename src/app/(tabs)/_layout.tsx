@@ -14,6 +14,10 @@ export default function PestanasLayout() {
         <NativeTabs.Trigger.Label>Estudiar</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon sf={{ default: 'book', selected: 'book.fill' }} md="menu_book" />
       </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="examenes">
+        <NativeTabs.Trigger.Label>Exámenes</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf={{ default: 'doc.text', selected: 'doc.text.fill' }} md="assignment" />
+      </NativeTabs.Trigger>
       <NativeTabs.Trigger name="fisicas">
         <NativeTabs.Trigger.Label>Físicas</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon sf="stopwatch" md="timer" />
@@ -21,10 +25,6 @@ export default function PestanasLayout() {
       <NativeTabs.Trigger name="repaso">
         <NativeTabs.Trigger.Label>Repaso</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon sf="arrow.counterclockwise" md="replay" />
-      </NativeTabs.Trigger>
-      <NativeTabs.Trigger name="perfil">
-        <NativeTabs.Trigger.Label>Perfil</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon sf={{ default: 'person', selected: 'person.fill' }} md="person" />
       </NativeTabs.Trigger>
     </NativeTabs>
   );
