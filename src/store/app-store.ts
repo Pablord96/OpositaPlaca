@@ -1,0 +1,159 @@
+import Storage from 'expo-sqlite/kv-store';
+import { create } from 'zustand';
+import { createJSONStorage, persist } from 'zustand/middleware';
+
+import { registrarUso, usoVacio, type UsoGratis } from '@/domain/acceso';
+import { hoy } from '@/domain/fechas';
+import { aplicarRespuesta } from '@/domain/repaso';
+import { REGLAS } from '@/domain/reglas';
+import {
+  CUERPOS,
+  type CuerpoId,
+  type EstadoCuerpo,
+  type Marca,
+  type PerfilFisico,
+  type ResultadoSimulacro,
+} from '@/domain/tipos';
+
+const estadoCuerpoVacio = (cuerpo: CuerpoId): EstadoCuerpo => ({
+  activo: false,
+  fechaExamen: null,
+  simulacros: [],
+  bloques: REGLAS[cuerpo].bloques.map(() => ({ aciertos: 0, total: 0 })),
+  repaso: {},
+  marcas: [],
+  ortografia: [],
+});
+
+export interface RespuestaTest {
+  preguntaId: string;
+  /** Bloque de la pregunta, o null si no cuenta para el rendimiento por bloque (ortografía). */
+  bloque: number | null;
+  acierto: boolean;
+}
+
+interface Estado {
+  altaCompletada: boolean;
+  /** Compartido entre cuerpos: solo para el baremo físico. */
+  perfil: PerfilFisico;
+  cuerpoActual: CuerpoId;
+  /** Cada cuerpo con su propio estado. Nada de aquí se comparte entre cuerpos. */
+  cuerpos: Record<CuerpoId, EstadoCuerpo>;
+  /** Uso del plan gratis, también por cuerpo. */
+  uso: Record<CuerpoId, UsoGratis>;
+
+  completarAlta: (datos: { cuerpos: CuerpoId[]; perfil: PerfilFisico; fechas: Partial<Record<CuerpoId, string>> }) => void;
+  cambiarCuerpo: (cuerpo: CuerpoId) => void;
+  actualizarPerfil: (perfil: PerfilFisico) => void;
+  activarCuerpo: (cuerpo: CuerpoId, activo: boolean) => void;
+  fijarFechaExamen: (cuerpo: CuerpoId, fecha: string | null) => void;
+  registrarRespuestas: (cuerpo: CuerpoId, respuestas: RespuestaTest[], opciones?: { simulacro?: boolean }) => void;
+  guardarSimulacro: (cuerpo: CuerpoId, resultado: ResultadoSimulacro) => void;
+  guardarOrtografia: (cuerpo: CuerpoId, errores: number) => void;
+  guardarMarca: (cuerpo: CuerpoId, marca: Omit<Marca, 'id'>) => void;
+  borrarMarca: (cuerpo: CuerpoId, id: string) => void;
+  reiniciar: () => void;
+}
+
+const estadoInicial = () => ({
+  altaCompletada: false,
+  perfil: { sexo: 'H' as const, edad: 25 },
+  cuerpoActual: 'PN' as CuerpoId,
+  cuerpos: { PN: estadoCuerpoVacio('PN'), GC: estadoCuerpoVacio('GC') },
+  uso: { PN: usoVacio(), GC: usoVacio() },
+});
+
+/** Actualiza solo el estado de un cuerpo, sin tocar el otro. */
+const conCuerpo = (s: Estado, cuerpo: CuerpoId, cambio: (c: EstadoCuerpo) => EstadoCuerpo) => ({
+  cuerpos: { ...s.cuerpos, [cuerpo]: cambio(s.cuerpos[cuerpo]) },
+});
+
+const nuevoId = () => `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
+
+export const useAppStore = create<Estado>()(
+  persist(
+    (set) => ({
+      ...estadoInicial(),
+
+      completarAlta: ({ cuerpos, perfil, fechas }) =>
+        set((s) => {
+          const nuevos = { ...s.cuerpos };
+          for (const c of CUERPOS) {
+            nuevos[c] = { ...nuevos[c], activo: cuerpos.includes(c), fechaExamen: fechas[c] ?? nuevos[c].fechaExamen };
+          }
+          return { altaCompletada: true, perfil, cuerpos: nuevos, cuerpoActual: cuerpos[0] };
+        }),
+
+      cambiarCuerpo: (cuerpo) => set((s) => (s.cuerpos[cuerpo].activo ? { cuerpoActual: cuerpo } : {})),
+
+      actualizarPerfil: (perfil) => set({ perfil }),
+
+      activarCuerpo: (cuerpo, activo) =>
+        set((s) => {
+          const otro: CuerpoId = cuerpo === 'PN' ? 'GC' : 'PN';
+          // Siempre tiene que quedar al menos un cuerpo activo.
+          if (!activo && !s.cuerpos[otro].activo) return {};
+          return {
+            ...conCuerpo(s, cuerpo, (c) => ({ ...c, activo })),
+            cuerpoActual: activo ? s.cuerpoActual : otro,
+          };
+        }),
+
+      fijarFechaExamen: (cuerpo, fecha) => set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, fechaExamen: fecha }))),
+
+      registrarRespuestas: (cuerpo, respuestas, opciones) =>
+        set((s) => {
+          const fecha = hoy();
+          const cambios = conCuerpo(s, cuerpo, (c) => {
+            let repaso = c.repaso;
+            const bloques = c.bloques.map((b) => ({ ...b }));
+            for (const r of respuestas) {
+              repaso = aplicarRespuesta(repaso, r.preguntaId, r.acierto, fecha);
+              if (r.bloque != null && bloques[r.bloque]) {
+                bloques[r.bloque].total += 1;
+                if (r.acierto) bloques[r.bloque].aciertos += 1;
+              }
+            }
+            return { ...c, repaso, bloques };
+          });
+          return {
+            ...cambios,
+            uso: { ...s.uso, [cuerpo]: registrarUso(s.uso[cuerpo], fecha, respuestas.length, !!opciones?.simulacro) },
+          };
+        }),
+
+      guardarSimulacro: (cuerpo, resultado) =>
+        set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, simulacros: [...c.simulacros, resultado] }))),
+
+      guardarOrtografia: (cuerpo, errores) =>
+        set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, ortografia: [...c.ortografia, { fecha: hoy(), errores }] }))),
+
+      guardarMarca: (cuerpo, marca) =>
+        set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, marcas: [...c.marcas, { ...marca, id: nuevoId() }] }))),
+
+      borrarMarca: (cuerpo, id) =>
+        set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, marcas: c.marcas.filter((m) => m.id !== id) }))),
+
+      reiniciar: () => set(estadoInicial()),
+    }),
+    {
+      name: 'oposita-placa',
+      version: 1,
+      storage: createJSONStorage(() => Storage),
+      partialize: ({ altaCompletada, perfil, cuerpoActual, cuerpos, uso }) => ({
+        altaCompletada,
+        perfil,
+        cuerpoActual,
+        cuerpos,
+        uso,
+      }),
+    },
+  ),
+);
+
+/** Estado del cuerpo que se está viendo. */
+export const useCuerpoActual = () => {
+  const cuerpo = useAppStore((s) => s.cuerpoActual);
+  const estado = useAppStore((s) => s.cuerpos[s.cuerpoActual]);
+  return { cuerpo, estado, reglas: REGLAS[cuerpo] };
+};
