@@ -1,0 +1,794 @@
+{
+ "id": "PN-T01",
+ "cuerpo": "PN",
+ "numero": 1,
+ "bloque": 0,
+ "titulo": "El Derecho: concepto y acepciones. Las normas jurídicas positivas: concepto, estructura, clases y caracteres. El principio de jerarquía normativa. La persona en sentido jurídico: concepto y clases; su nacimiento y extinción; capacidad jurídica y capacidad de obrar. Adquisición, conservación y pérdida de la nacionalidad española. El domicilio. La vecindad civil.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+  },
+  {
+   "titulo": "Constitución Española (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "El Derecho y las normas jurídicas",
+   "texto": "En sentido objetivo, el Derecho es el conjunto de normas que ordenan la convivencia social y cuyo cumplimiento puede imponerse por la fuerza del Estado. En sentido subjetivo, es la facultad que esas normas reconocen a una persona para exigir algo (por ejemplo, el derecho de propiedad). También se habla del Derecho como ciencia que estudia ese ordenamiento y como ideal de justicia.",
+   "puntos": [
+    "Estructura de la norma: un supuesto de hecho (la situación que describe) y una consecuencia jurídica (el efecto que le atribuye).",
+    "Caracteres: generalidad (se dirige a todos o a una categoría de personas), abstracción (regula supuestos tipo, no casos concretos), imperatividad (obliga) y coercibilidad (su cumplimiento puede imponerse).",
+    "Clases más citadas: imperativas o dispositivas (según admitan o no que la voluntad privada las sustituya), prohibitivas, generales o especiales, comunes o forales, y de Derecho público o privado.",
+    "Estas definiciones son conceptos doctrinales generales. Las preguntas de este tema se centran en lo que dicen literalmente el Código Civil y la Constitución."
+   ]
+  },
+  {
+   "titulo": "Fuentes y jerarquía normativa (arts. 1 a 7 CC y art. 9.3 CE)",
+   "puntos": [
+    "Fuentes del ordenamiento español: la ley, la costumbre y los principios generales del derecho (art. 1.1 CC). No son válidas las disposiciones que contradigan otra de rango superior (art. 1.2 CC). La Constitución garantiza, entre otros, el principio de jerarquía normativa (art. 9.3 CE).",
+    "La costumbre solo rige en defecto de ley aplicable, si no es contraria a la moral o al orden público y resulta probada (art. 1.3). Los principios generales se aplican en defecto de ley o costumbre y además informan todo el ordenamiento (art. 1.4).",
+    "Los tratados internacionales se aplican directamente cuando se publican íntegramente en el BOE (art. 1.5). La jurisprudencia del Tribunal Supremo complementa el ordenamiento con la doctrina que establece de modo reiterado (art. 1.6). Los jueces tienen el deber inexcusable de resolver siempre (art. 1.7).",
+    "Las leyes entran en vigor a los veinte días de su completa publicación en el BOE, salvo que dispongan otra cosa; solo se derogan por otras posteriores; y no tienen efecto retroactivo si no lo disponen (art. 2).",
+    "Interpretación según el sentido propio de las palabras, el contexto, los antecedentes, la realidad social y, fundamentalmente, el espíritu y finalidad de la norma (art. 3.1). Analogía cuando haya identidad de razón, salvo leyes penales, excepcionales y temporales (art. 4).",
+    "Cómputo civil de plazos (art. 5): por días, se excluye el día inicial; por meses o años, de fecha a fecha; no se excluyen los inhábiles.",
+    "La ignorancia de las leyes no excusa de su cumplimiento (art. 6.1). Los actos contrarios a normas imperativas o prohibitivas son nulos de pleno derecho (art. 6.3). Los derechos se ejercen de buena fe y no se ampara el abuso del derecho (art. 7)."
+   ]
+  },
+  {
+   "titulo": "La persona: nacimiento, extinción y capacidad (arts. 29 a 41 y 239 a 248 CC)",
+   "puntos": [
+    "Persona física es el ser humano; persona jurídica es la organización a la que la ley reconoce personalidad propia, como corporaciones, asociaciones y fundaciones (art. 35). La personalidad de las jurídicas empieza cuando quedan válidamente constituidas.",
+    "El nacimiento determina la personalidad, pero el concebido se tiene por nacido para todos los efectos favorables si llega a nacer en las condiciones legales (art. 29). La personalidad se adquiere al nacer con vida, una vez producido el entero desprendimiento del seno materno (art. 30).",
+    "La personalidad civil se extingue por la muerte (art. 32). Si hay duda sobre quién murió primero entre llamados a sucederse, a falta de prueba se presumen muertos al mismo tiempo (conmoriencia, art. 33).",
+    "Capacidad jurídica: aptitud para ser titular de derechos y obligaciones, que tiene toda persona. Capacidad de obrar: aptitud para ejercerlos por uno mismo, que plenamente se alcanza con la mayoría de edad.",
+    "La mayoría de edad empieza a los dieciocho años cumplidos, incluyendo completo el día del nacimiento (art. 240). El mayor de edad puede realizar todos los actos de la vida civil, salvo excepciones (art. 246).",
+    "Emancipación (arts. 239 a 247): por mayoría de edad, por concesión de quienes ejercen la patria potestad (con dieciséis años cumplidos y consentimiento del menor, en escritura pública o ante el Registro Civil, sin posible revocación) o por concesión judicial. El emancipado rige su persona y bienes como si fuera mayor, pero no puede tomar dinero a préstamo ni gravar o vender inmuebles u objetos de extraordinario valor sin consentimiento de sus progenitores."
+   ]
+  },
+  {
+   "titulo": "Nacionalidad española (art. 11 CE y arts. 17 a 26 CC)",
+   "puntos": [
+    "La nacionalidad se adquiere, conserva y pierde según la ley. Ningún español de origen puede ser privado de ella (art. 11 CE).",
+    "Españoles de origen (art. 17 CC): nacidos de padre o madre españoles; nacidos en España de padres extranjeros si uno de ellos también nació en España (salvo hijos de diplomáticos o cónsules acreditados); nacidos en España de padres apátridas o cuya ley no les atribuya nacionalidad; y nacidos en España de filiación no determinada. El extranjero menor de dieciocho años adoptado por un español es español de origen desde la adopción (art. 19).",
+    "Consolidación (art. 18): poseer y usar la nacionalidad durante diez años, de buena fe y con título inscrito en el Registro Civil.",
+    "Opción (art. 20): para quienes estén o hayan estado bajo la patria potestad de un español, o cuyo padre o madre hubiera sido originariamente español y nacido en España, entre otros. Caduca a los veinte años de edad, salvo la del apartado 1.b), que no tiene límite.",
+    "Carta de naturaleza: otorgada discrecionalmente por Real Decreto cuando concurren circunstancias excepcionales (art. 21.1). Residencia: concedida por el Ministro de Justicia (art. 21.2). Las concesiones caducan a los ciento ochenta días si el interesado no comparece para cumplir los requisitos del art. 23.",
+    "Plazos de residencia (art. 22): diez años en general; cinco para refugiados; dos para nacionales de origen de países iberoamericanos, Andorra, Filipinas, Guinea Ecuatorial o Portugal, o sefardíes; un año para, entre otros, el nacido en España, el casado con español desde hace un año sin separación o el viudo de español. La residencia debe ser legal, continuada e inmediatamente anterior a la petición.",
+    "Requisitos comunes (art. 23): el mayor de catorce años jura o promete fidelidad al Rey y obediencia a la Constitución y a las leyes; renuncia a su anterior nacionalidad, salvo los países del art. 24.1 y los sefardíes; e inscripción en el Registro Civil.",
+    "Pérdida (arts. 24 y 25): por adquisición voluntaria de otra nacionalidad o uso exclusivo de la extranjera residiendo habitualmente fuera, tras tres años, salvo que se declare la voluntad de conservarla; por renuncia expresa; y, para los no españoles de origen, por usar tres años solo la nacionalidad renunciada o por entrar al servicio de las armas o ejercer cargo político en un Estado extranjero contra la prohibición del Gobierno. No se pierde si España está en guerra.",
+    "Recuperación (art. 26): ser residente legal (salvo emigrantes e hijos de emigrantes), declararlo ante el encargado del Registro Civil e inscribirlo."
+   ]
+  },
+  {
+   "titulo": "Domicilio y vecindad civil (arts. 14 a 16 y 40 a 41 CC)",
+   "puntos": [
+    "El domicilio de las personas físicas es el lugar de su residencia habitual (art. 40). El de las personas jurídicas, si no lo fijan sus normas, es donde está su representación legal o donde ejercen sus principales funciones (art. 41).",
+    "La vecindad civil determina si una persona se rige por el Derecho civil común o por uno especial o foral (art. 14.1). Se tiene la de los padres; si tienen distinta, la del progenitor cuya filiación se determinó antes, en su defecto la del lugar de nacimiento y, en último término, la de derecho común (art. 14.2 y 3).",
+    "El matrimonio no altera la vecindad civil, aunque cada cónyuge puede optar por la del otro (art. 14.4).",
+    "Se adquiere por residencia continuada de dos años con declaración de voluntad o de diez años sin declaración en contrario (art. 14.5). En caso de duda prevalece la del lugar de nacimiento (art. 14.6)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T01-001",
+   "enunciado": "Según el art. 1.1 del Código Civil, las fuentes del ordenamiento jurídico español son:",
+   "opciones": [
+    "La ley, la costumbre y los principios generales del derecho.",
+    "La ley, la jurisprudencia y la doctrina.",
+    "La Constitución, los tratados y la costumbre."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1 CC.",
+   "referencia": "art. 1.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-002",
+   "enunciado": "Las disposiciones que contradigan otra de rango superior:",
+   "opciones": [
+    "Son válidas si son posteriores.",
+    "Carecen de validez.",
+    "Prevalecen si son especiales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.2 CC, expresión del principio de jerarquía normativa.",
+   "referencia": "art. 1.2 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-003",
+   "enunciado": "¿Qué artículo de la Constitución garantiza expresamente el principio de jerarquía normativa?",
+   "opciones": [
+    "El artículo 1.1.",
+    "El artículo 103.1.",
+    "El artículo 9.3."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.3 CE.",
+   "referencia": "art. 9.3 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-004",
+   "enunciado": "La costumbre solo rige:",
+   "opciones": [
+    "En defecto de ley aplicable, si no es contraria a la moral o al orden público y resulta probada.",
+    "Con preferencia a la ley si es más antigua.",
+    "Si la reconoce expresamente el Tribunal Supremo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.3 CC.",
+   "referencia": "art. 1.3 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-005",
+   "enunciado": "Los principios generales del derecho se aplican:",
+   "opciones": [
+    "Antes que la costumbre.",
+    "En defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento.",
+    "Solo en materia penal."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.4 CC.",
+   "referencia": "art. 1.4 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-006",
+   "enunciado": "Las normas de los tratados internacionales son de aplicación directa en España cuando:",
+   "opciones": [
+    "Se firman por el Gobierno.",
+    "Las ratifica el Tribunal Constitucional.",
+    "Se publican íntegramente en el BOE."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 1.5 CC.",
+   "referencia": "art. 1.5 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-007",
+   "enunciado": "Según el Código Civil, la jurisprudencia:",
+   "opciones": [
+    "Complementa el ordenamiento con la doctrina reiterada del Tribunal Supremo.",
+    "Es una fuente directa equiparada a la ley.",
+    "Solo vincula al juez que la dicta."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.6 CC.",
+   "referencia": "art. 1.6 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-008",
+   "enunciado": "Salvo que dispongan otra cosa, las leyes entran en vigor:",
+   "opciones": [
+    "Al día siguiente de su publicación.",
+    "A los veinte días de su completa publicación en el BOE.",
+    "A los tres meses de su aprobación."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.1 CC.",
+   "referencia": "art. 2.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-009",
+   "enunciado": "Por la simple derogación de una ley, las leyes que esta hubiera derogado:",
+   "opciones": [
+    "Recobran vigencia automáticamente.",
+    "Recobran vigencia si son orgánicas.",
+    "No recobran vigencia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.2 CC.",
+   "referencia": "art. 2.2 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-010",
+   "enunciado": "Según el art. 2.3 del Código Civil, las leyes:",
+   "opciones": [
+    "No tienen efecto retroactivo si no disponen lo contrario.",
+    "Siempre tienen efecto retroactivo.",
+    "Nunca pueden tener efecto retroactivo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.3 CC.",
+   "referencia": "art. 2.3 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-011",
+   "enunciado": "Al interpretar las normas se atenderá fundamentalmente a:",
+   "opciones": [
+    "La opinión de la doctrina.",
+    "Su espíritu y finalidad.",
+    "La voluntad de las partes."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3.1 CC.",
+   "referencia": "art. 3.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-012",
+   "enunciado": "¿Qué normas no se aplican por analogía, según el art. 4.2 del Código Civil?",
+   "opciones": [
+    "Las leyes civiles y mercantiles.",
+    "Los reglamentos.",
+    "Las leyes penales, las excepcionales y las de ámbito temporal."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.2 CC.",
+   "referencia": "art. 4.2 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-013",
+   "enunciado": "En el cómputo civil de un plazo señalado por días a contar desde uno determinado:",
+   "opciones": [
+    "Ese día queda excluido y el cómputo empieza al día siguiente.",
+    "Se incluye el día inicial.",
+    "Se excluyen los sábados y domingos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 5.1 CC.",
+   "referencia": "art. 5.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-014",
+   "enunciado": "En el cómputo civil de los plazos, los días inhábiles:",
+   "opciones": [
+    "Se excluyen siempre.",
+    "No se excluyen.",
+    "Se excluyen solo los festivos nacionales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.2 CC.",
+   "referencia": "art. 5.2 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-015",
+   "enunciado": "¿Qué establece el art. 6.1 del Código Civil sobre la ignorancia de las leyes?",
+   "opciones": [
+    "Que excusa si es inevitable.",
+    "Que atenúa la responsabilidad civil.",
+    "Que no excusa de su cumplimiento."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 6.1 CC.",
+   "referencia": "art. 6.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-016",
+   "enunciado": "Los actos contrarios a las normas imperativas y a las prohibitivas son, salvo que estas dispongan otro efecto:",
+   "opciones": [
+    "Nulos de pleno derecho.",
+    "Anulables.",
+    "Válidos pero sancionables."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.3 CC.",
+   "referencia": "art. 6.3 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-017",
+   "enunciado": "Los actos realizados al amparo del texto de una norma que persiguen un resultado prohibido por el ordenamiento se consideran:",
+   "opciones": [
+    "Abuso del derecho.",
+    "Ejecutados en fraude de ley.",
+    "Actos de buena fe."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 6.4 CC.",
+   "referencia": "art. 6.4 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-018",
+   "enunciado": "Según el art. 7 del Código Civil, los derechos deben ejercitarse conforme a:",
+   "opciones": [
+    "La costumbre del lugar.",
+    "La voluntad del titular sin límites.",
+    "Las exigencias de la buena fe."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7.1 CC.",
+   "referencia": "art. 7.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-019",
+   "enunciado": "¿Qué determina la personalidad según el art. 29 del Código Civil?",
+   "opciones": [
+    "El nacimiento.",
+    "La concepción.",
+    "La inscripción en el Registro Civil."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 29 CC.",
+   "referencia": "art. 29 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-020",
+   "enunciado": "El concebido no nacido, según el Código Civil:",
+   "opciones": [
+    "Tiene plena personalidad jurídica.",
+    "Se tiene por nacido para todos los efectos favorables, si nace en las condiciones del art. 30.",
+    "No tiene ningún tipo de protección civil."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 29 CC.",
+   "referencia": "art. 29 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-021",
+   "enunciado": "¿Cuándo se adquiere la personalidad según el art. 30 del Código Civil?",
+   "opciones": [
+    "A las veinticuatro horas de vida.",
+    "Cuando se inscribe el nacimiento.",
+    "En el momento del nacimiento con vida, una vez producido el entero desprendimiento del seno materno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 30 CC.",
+   "referencia": "art. 30 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-022",
+   "enunciado": "La personalidad civil se extingue por:",
+   "opciones": [
+    "La muerte de las personas.",
+    "La declaración de ausencia.",
+    "La pérdida de la nacionalidad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 32 CC.",
+   "referencia": "art. 32 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-023",
+   "enunciado": "Si se duda cuál de dos personas llamadas a sucederse murió primero y no hay prueba, el Código Civil presume que:",
+   "opciones": [
+    "Murió primero la de mayor edad.",
+    "Murieron al mismo tiempo, sin transmisión de derechos entre ellas.",
+    "Murió primero la de menor edad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 33 CC.",
+   "referencia": "art. 33 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-024",
+   "enunciado": "¿Desde cuándo empieza la personalidad de las corporaciones, asociaciones y fundaciones de interés público reconocidas por la ley?",
+   "opciones": [
+    "Desde su inscripción en el Registro Mercantil, en todo caso.",
+    "Desde su primera actividad.",
+    "Desde que quedan válidamente constituidas con arreglo a derecho."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 35 CC.",
+   "referencia": "art. 35 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-025",
+   "enunciado": "¿Cuándo empieza la mayoría de edad?",
+   "opciones": [
+    "A los dieciocho años cumplidos.",
+    "A los dieciséis años cumplidos.",
+    "A los veintiún años cumplidos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 240 CC. Se incluye completo el día del nacimiento.",
+   "referencia": "art. 240 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-026",
+   "enunciado": "¿Cuál de estas no es una forma de emancipación según el art. 239 del Código Civil?",
+   "opciones": [
+    "Por la mayor edad.",
+    "Por matrimonio.",
+    "Por concesión judicial."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 239 CC: mayor edad, concesión de quienes ejercen la patria potestad y concesión judicial.",
+   "referencia": "art. 239 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-027",
+   "enunciado": "Para la emancipación por concesión de quienes ejercen la patria potestad, el menor debe:",
+   "opciones": [
+    "Tener catorce años cumplidos.",
+    "Tener dieciséis años, aunque no la consienta.",
+    "Tener dieciséis años cumplidos y consentirla."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 241 CC.",
+   "referencia": "art. 241 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-028",
+   "enunciado": "Una vez concedida, la emancipación:",
+   "opciones": [
+    "No puede ser revocada.",
+    "Puede revocarse por los padres en cualquier momento.",
+    "Se revoca automáticamente si el menor vuelve al domicilio familiar."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 242 CC.",
+   "referencia": "art. 242 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-029",
+   "enunciado": "El menor emancipado necesita el consentimiento de sus progenitores para:",
+   "opciones": [
+    "Comparecer en juicio.",
+    "Enajenar bienes inmuebles.",
+    "Regir su persona."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 247 CC.",
+   "referencia": "art. 247 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-030",
+   "enunciado": "Según el art. 11.2 de la Constitución:",
+   "opciones": [
+    "Ningún español podrá perder su nacionalidad.",
+    "La nacionalidad se pierde por sentencia penal.",
+    "Ningún español de origen podrá ser privado de su nacionalidad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 11.2 CE.",
+   "referencia": "art. 11.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-031",
+   "enunciado": "Son españoles de origen:",
+   "opciones": [
+    "Los nacidos de padre o madre españoles.",
+    "Los nacidos en España de padres extranjeros, en todo caso.",
+    "Los extranjeros casados con español."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 17.1.a) CC.",
+   "referencia": "art. 17.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-032",
+   "enunciado": "Un niño nace en España de padres extranjeros, uno de los cuales también nació en España y no es diplomático. Ese niño es:",
+   "opciones": [
+    "Extranjero hasta los dieciocho años.",
+    "Español de origen.",
+    "Español por residencia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.1.b) CC.",
+   "referencia": "art. 17.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-033",
+   "enunciado": "El extranjero menor de dieciocho años adoptado por un español:",
+   "opciones": [
+    "Puede optar a los dieciocho años.",
+    "Debe residir diez años en España.",
+    "Adquiere desde la adopción la nacionalidad española de origen."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 19.1 CC.",
+   "referencia": "art. 19.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-034",
+   "enunciado": "¿Qué plazo de posesión y utilización continuada de la nacionalidad, con buena fe y título inscrito, consolida la nacionalidad española?",
+   "opciones": [
+    "Diez años.",
+    "Cinco años.",
+    "Veinte años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 18 CC.",
+   "referencia": "art. 18 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-035",
+   "enunciado": "¿Cuándo caduca, con carácter general, el derecho a optar por la nacionalidad española?",
+   "opciones": [
+    "A los dieciocho años.",
+    "A los veinte años de edad.",
+    "A los veinticinco años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 20.2.c) CC, salvo la opción del art. 20.1.b), que no tiene límite de edad.",
+   "referencia": "art. 20.2 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-036",
+   "enunciado": "La nacionalidad por carta de naturaleza se otorga:",
+   "opciones": [
+    "Por el Ministro de Justicia tras diez años de residencia.",
+    "Por el encargado del Registro Civil.",
+    "Discrecionalmente mediante Real Decreto cuando concurren circunstancias excepcionales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 21.1 CC.",
+   "referencia": "art. 21.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-037",
+   "enunciado": "¿Quién concede la nacionalidad española por residencia?",
+   "opciones": [
+    "El Ministro de Justicia.",
+    "El Consejo de Ministros.",
+    "El Ministro del Interior."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.2 CC.",
+   "referencia": "art. 21.2 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-038",
+   "enunciado": "Las concesiones de nacionalidad por carta de naturaleza o por residencia caducan si el interesado no comparece para cumplir los requisitos del art. 23 en:",
+   "opciones": [
+    "Un año.",
+    "Ciento ochenta días desde la notificación.",
+    "Treinta días."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 21.4 CC.",
+   "referencia": "art. 21.4 CC",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T01-039",
+   "enunciado": "¿Qué tiempo de residencia se exige con carácter general para la nacionalidad por residencia?",
+   "opciones": [
+    "Cinco años.",
+    "Quince años.",
+    "Diez años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 22.1 CC.",
+   "referencia": "art. 22.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-040",
+   "enunciado": "¿Qué tiempo de residencia se exige a quien ha obtenido la condición de refugiado?",
+   "opciones": [
+    "Cinco años.",
+    "Dos años.",
+    "Un año."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 22.1 CC.",
+   "referencia": "art. 22.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-041",
+   "enunciado": "A un nacional de origen de Portugal le bastan, para la nacionalidad por residencia:",
+   "opciones": [
+    "Cinco años.",
+    "Dos años de residencia.",
+    "Un año."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 22.1 CC.",
+   "referencia": "art. 22.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-042",
+   "enunciado": "Basta un año de residencia para obtener la nacionalidad española a:",
+   "opciones": [
+    "Cualquier ciudadano de la Unión Europea.",
+    "Quien tenga un contrato de trabajo indefinido.",
+    "Quien lleve un año casado con español y no esté separado legalmente o de hecho."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 22.2.d) CC.",
+   "referencia": "art. 22.2 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-043",
+   "enunciado": "La residencia exigida para la nacionalidad debe ser:",
+   "opciones": [
+    "Legal, continuada e inmediatamente anterior a la petición.",
+    "Legal o ilegal, si es continuada.",
+    "Discontinua, pero sumando el plazo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 22.3 CC.",
+   "referencia": "art. 22.3 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-044",
+   "enunciado": "¿Cuál es un requisito común para la validez de la adquisición de la nacionalidad por opción, carta de naturaleza o residencia?",
+   "opciones": [
+    "Que se publique en el BOE.",
+    "Que la adquisición se inscriba en el Registro Civil español.",
+    "Que se apruebe un examen de idiomas extranjeros."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 23.c) CC.",
+   "referencia": "art. 23 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-045",
+   "enunciado": "¿Quiénes deben jurar o prometer fidelidad al Rey y obediencia a la Constitución y a las leyes al adquirir la nacionalidad?",
+   "opciones": [
+    "Todos, incluidos los recién nacidos por medio de sus padres.",
+    "Solo los mayores de dieciocho años.",
+    "Los mayores de catorce años capaces de declarar por sí."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 23.a) CC.",
+   "referencia": "art. 23 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-046",
+   "enunciado": "Un español emancipado que reside habitualmente en el extranjero y adquiere voluntariamente otra nacionalidad pierde la española:",
+   "opciones": [
+    "Transcurridos tres años, salvo que declare su voluntad de conservarla.",
+    "De forma inmediata.",
+    "Transcurridos diez años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 24.1 CC.",
+   "referencia": "art. 24.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-047",
+   "enunciado": "¿Se pierde la nacionalidad española por las causas del art. 24 si España se halla en guerra?",
+   "opciones": [
+    "Sí, de forma inmediata.",
+    "No.",
+    "Solo si se reside en el país enemigo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 24.4 CC.",
+   "referencia": "art. 24.4 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-048",
+   "enunciado": "Un español que no lo es de origen pierde la nacionalidad cuando:",
+   "opciones": [
+    "Viaja al extranjero más de seis meses.",
+    "Se casa con un extranjero.",
+    "Entra voluntariamente al servicio de las armas de un Estado extranjero contra la prohibición expresa del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 25.1.b) CC.",
+   "referencia": "art. 25.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-049",
+   "enunciado": "¿Quién ejercita la acción de nulidad de la adquisición de la nacionalidad por falsedad, ocultación o fraude, y en qué plazo?",
+   "opciones": [
+    "El Ministerio Fiscal, dentro de quince años.",
+    "El Ministro de Justicia, dentro de cinco años.",
+    "Cualquier ciudadano, sin plazo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 25.2 CC.",
+   "referencia": "art. 25.2 CC",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T01-050",
+   "enunciado": "Para recuperar la nacionalidad española hay que declarar la voluntad de recuperarla ante:",
+   "opciones": [
+    "El Ministro del Interior.",
+    "El encargado del Registro Civil.",
+    "El Juez de Primera Instancia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 26.1.b) CC.",
+   "referencia": "art. 26.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-051",
+   "enunciado": "¿Cuál es el domicilio de las personas naturales a efectos civiles?",
+   "opciones": [
+    "El lugar de nacimiento.",
+    "El lugar donde trabajan.",
+    "El lugar de su residencia habitual."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 40 CC.",
+   "referencia": "art. 40 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-052",
+   "enunciado": "¿Qué determina la sujeción al derecho civil común o al especial o foral?",
+   "opciones": [
+    "La vecindad civil.",
+    "La nacionalidad.",
+    "El domicilio fiscal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.1 CC.",
+   "referencia": "art. 14.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T01-053",
+   "enunciado": "Según el Código Civil, el matrimonio:",
+   "opciones": [
+    "Hace adquirir al cónyuge la vecindad del marido.",
+    "No altera la vecindad civil, aunque cada cónyuge puede optar por la del otro.",
+    "Atribuye la vecindad de derecho común a ambos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 14.4 CC.",
+   "referencia": "art. 14.4 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-054",
+   "enunciado": "La vecindad civil se adquiere por residencia continuada de dos años siempre que:",
+   "opciones": [
+    "Lo autorice el Ayuntamiento.",
+    "Se tenga trabajo en ese territorio.",
+    "El interesado manifieste ser esa su voluntad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14.5.1.º CC. Sin declaración, hacen falta diez años.",
+   "referencia": "art. 14.5 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T01-055",
+   "enunciado": "En caso de duda sobre la vecindad civil, prevalece:",
+   "opciones": [
+    "La que corresponda al lugar de nacimiento.",
+    "La de derecho común.",
+    "La del último domicilio."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.6 CC.",
+   "referencia": "art. 14.6 CC",
+   "dificultad": 2
+  }
+ ]
+}
