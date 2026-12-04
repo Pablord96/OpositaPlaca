@@ -6,6 +6,7 @@ import type { CuerpoId, Pregunta } from '@/domain/tipos';
 import { buscarPsico } from './bancos';
 import { PREGUNTAS_EJEMPLO } from './preguntas-ejemplo';
 import { TEMARIO } from './temario';
+import CONVOCATORIA_GC from './temario/convocatoria-GC.json';
 import CONVOCATORIA_PN from './temario/convocatoria-PN.json';
 
 /**
@@ -63,7 +64,7 @@ export function temasDe(cuerpo: CuerpoId): Tema[] {
 /** Temas de la convocatoria vigente, por cuerpo (número, bloque y título literal). */
 const CONVOCATORIA: Record<CuerpoId, { numero: number; bloque: number; titulo: string }[]> = {
   PN: CONVOCATORIA_PN,
-  GC: [],
+  GC: CONVOCATORIA_GC,
 };
 
 export interface EntradaTemario {

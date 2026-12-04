@@ -1,0 +1,127 @@
+[
+ {
+  "numero": 1,
+  "bloque": 0,
+  "titulo": "Derechos humanos"
+ },
+ {
+  "numero": 2,
+  "bloque": 0,
+  "titulo": "Igualdad efectiva de mujeres y hombres"
+ },
+ {
+  "numero": 3,
+  "bloque": 0,
+  "titulo": "Prevención de riesgos laborales"
+ },
+ {
+  "numero": 4,
+  "bloque": 0,
+  "titulo": "Derecho constitucional"
+ },
+ {
+  "numero": 5,
+  "bloque": 0,
+  "titulo": "Derecho de la Unión Europea"
+ },
+ {
+  "numero": 6,
+  "bloque": 0,
+  "titulo": "Instituciones internacionales"
+ },
+ {
+  "numero": 7,
+  "bloque": 0,
+  "titulo": "Derecho civil"
+ },
+ {
+  "numero": 8,
+  "bloque": 0,
+  "titulo": "Derecho penal"
+ },
+ {
+  "numero": 9,
+  "bloque": 0,
+  "titulo": "Derecho procesal penal"
+ },
+ {
+  "numero": 10,
+  "bloque": 0,
+  "titulo": "Derecho administrativo"
+ },
+ {
+  "numero": 11,
+  "bloque": 0,
+  "titulo": "Protección de datos"
+ },
+ {
+  "numero": 12,
+  "bloque": 0,
+  "titulo": "Extranjería. Inmigración"
+ },
+ {
+  "numero": 13,
+  "bloque": 0,
+  "titulo": "Seguridad pública y seguridad privada"
+ },
+ {
+  "numero": 14,
+  "bloque": 0,
+  "titulo": "Ministerio del Interior. Ministerio de Defensa"
+ },
+ {
+  "numero": 15,
+  "bloque": 0,
+  "titulo": "Fuerzas y Cuerpos de Seguridad. Guardia Civil"
+ },
+ {
+  "numero": 16,
+  "bloque": 1,
+  "titulo": "Materias socio-culturales. Protección civil. Desarrollo sostenible. Eficiencia"
+ },
+ {
+  "numero": 17,
+  "bloque": 2,
+  "titulo": "Materias técnico-científicas. Tecnologías de la información y la comunicación"
+ },
+ {
+  "numero": 18,
+  "bloque": 2,
+  "titulo": "Topografía"
+ },
+ {
+  "numero": 19,
+  "bloque": 1,
+  "titulo": "Deontología profesional"
+ },
+ {
+  "numero": 20,
+  "bloque": 0,
+  "titulo": "Responsabilidad penal de los menores"
+ },
+ {
+  "numero": 21,
+  "bloque": 0,
+  "titulo": "Protección integral contra la violencia de género"
+ },
+ {
+  "numero": 22,
+  "bloque": 0,
+  "titulo": "Armas y explosivos"
+ },
+ {
+  "numero": 23,
+  "bloque": 0,
+  "titulo": "Derecho fiscal"
+ },
+ {
+  "numero": 24,
+  "bloque": 1,
+  "titulo": "Inglés"
+ },
+ {
+  "numero": 25,
+  "bloque": 1,
+  "titulo": "Lengua española"
+ }
+]
