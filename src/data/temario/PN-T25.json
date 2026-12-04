@@ -1,0 +1,528 @@
+{
+  "id": "PN-T25",
+  "cuerpo": "PN",
+  "numero": 25,
+  "bloque": 0,
+  "titulo": "Marco normativo básico en prevención de riesgos laborales. La Ley 31/1995, de Prevención de Riesgos Laborales. RD 39/1997, Reglamento de los servicios de prevención. El RD 2/2006, sobre Prevención de Riesgos Laborales en los funcionarios del Cuerpo Nacional de Policía. El RD 67/2010 sobre adaptación de la Prevención de Riesgos Laborales en la Administración General del Estado. Derechos y deberes básicos en materia de Prevención de Riesgos laborales.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+    },
+    {
+      "titulo": "Real Decreto 39/1997, de 17 de enero, Reglamento de los Servicios de Prevención (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-1853"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "Marco normativo y ámbito de aplicación",
+      "puntos": [
+        "La normativa de prevención la forman la Ley 31/1995, sus normas de desarrollo y cualquier otra norma, legal o convencional, con prescripciones preventivas (art. 1 LPRL).",
+        "Se aplica a las relaciones laborales y también al personal administrativo o estatutario de las Administraciones públicas, con sus peculiaridades (art. 3.1 LPRL).",
+        "No se aplica en las actividades cuyas particularidades lo impidan en las funciones públicas de policía, seguridad y resguardo aduanero; servicios operativos de protección civil y peritaje forense en casos de grave riesgo, catástrofe y calamidad pública; y Fuerzas Armadas y actividades militares de la Guardia Civil. Aun así, la ley inspira su normativa específica (art. 3.2 LPRL). Para la Policía Nacional esa normativa específica es el Real Decreto 2/2006, y para la AGE en general, el Real Decreto 67/2010."
+      ]
+    },
+    {
+      "titulo": "Derechos y obligaciones",
+      "puntos": [
+        "Derecho de los trabajadores a una protección eficaz, con el correlativo deber del empresario, que también tienen las Administraciones respecto de su personal (art. 14 LPRL). Ese derecho incluye información, consulta y participación, formación, paralización ante riesgo grave e inminente y vigilancia de la salud.",
+        "Obligaciones del empresario: aplicar los principios preventivos (art. 15), plan de prevención, evaluación de riesgos y planificación (art. 16), equipos y EPI (art. 17), información (art. 18), formación (art. 19), emergencias (art. 20), riesgo grave e inminente (art. 21), vigilancia de la salud (art. 22), documentación (art. 23) y coordinación de actividades empresariales (art. 24).",
+        "Obligaciones de los trabajadores (art. 29): usar adecuadamente máquinas y equipos y correctamente los EPI, no anular los dispositivos de seguridad, informar de inmediato de los riesgos, cumplir las obligaciones de seguridad y cooperar con el empresario. Su incumplimiento es incumplimiento laboral o, en el caso del personal funcionario, falta según su régimen disciplinario."
+      ]
+    },
+    {
+      "titulo": "Servicios de prevención (arts. 30 y 31 LPRL y RD 39/1997)",
+      "puntos": [
+        "Modalidades de organización: asunción personal por el empresario, designación de trabajadores, servicio de prevención propio o servicio de prevención ajeno (art. 10 RD 39/1997).",
+        "El empresario puede asumir personalmente la prevención (salvo la vigilancia de la salud) en empresas de hasta diez trabajadores, o de hasta veinticinco con un único centro, si la actividad no está en el anexo I, trabaja habitualmente en el centro y tiene la capacidad necesaria (art. 11 RD 39/1997).",
+        "Servicio de prevención propio obligatorio en empresas de más de 500 trabajadores, o de 250 a 500 con actividades del anexo I, o cuando lo decida la autoridad laboral (art. 14 RD 39/1997). Debe contar al menos con dos especialidades preventivas (art. 15).",
+        "Especialidades de nivel superior: medicina del trabajo, seguridad en el trabajo, higiene industrial y ergonomía y psicosociología aplicada (art. 34 RD 39/1997).",
+        "Niveles de funciones: básico, intermedio y superior. El nivel básico exige al menos 50 horas de formación en actividades del anexo I y 30 horas en los demás casos (art. 35 RD 39/1997).",
+        "El plan de prevención lo aprueba la dirección, lo asume toda la estructura y lo conocen todos los trabajadores (art. 2 RD 39/1997). La evaluación de riesgos estima la magnitud de los riesgos que no se han podido evitar (art. 3) y se revisa cuando se detectan daños a la salud o medidas insuficientes (art. 6)."
+      ]
+    },
+    {
+      "titulo": "Consulta y participación",
+      "puntos": [
+        "El empresario consulta a los trabajadores con la debida antelación las decisiones con incidencia preventiva (art. 33 LPRL).",
+        "En empresas o centros con seis o más trabajadores la participación se canaliza a través de sus representantes (art. 34 LPRL).",
+        "Delegados de Prevención: representantes con funciones específicas, designados por y entre los representantes del personal según una escala (2 de 50 a 100 trabajadores… hasta 8 desde 4.001). En empresas de hasta treinta trabajadores es el Delegado de Personal (art. 35 LPRL).",
+        "Comité de Seguridad y Salud: órgano paritario y colegiado, obligatorio en empresas o centros de 50 o más trabajadores, formado por los Delegados de Prevención y por el empresario o sus representantes en igual número; se reúne trimestralmente (art. 38 LPRL).",
+        "La Inspección de Trabajo puede ordenar la paralización inmediata de trabajos si aprecia riesgo grave e inminente (art. 44 LPRL)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T25-001",
+      "enunciado": "¿Se aplica la Ley 31/1995 al personal funcionario de las Administraciones públicas?",
+      "opciones": [
+        "Sí, con las peculiaridades previstas en la ley o en sus normas de desarrollo.",
+        "No, solo a los trabajadores con contrato laboral.",
+        "Solo a los funcionarios de la Administración local."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 3.1 Ley 31/1995.",
+      "referencia": "art. 3.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-002",
+      "enunciado": "La Ley 31/1995 no se aplica en las actividades cuyas particularidades lo impidan en las funciones públicas de:",
+      "opciones": [
+        "Sanidad y educación.",
+        "Policía, seguridad y resguardo aduanero.",
+        "Hacienda y Seguridad Social."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 3.2 Ley 31/1995; la ley inspira la normativa específica de esas actividades.",
+      "referencia": "art. 3.2 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-003",
+      "enunciado": "En las actividades excluidas por el art. 3.2, la Ley 31/1995:",
+      "opciones": [
+        "No tiene ningún efecto.",
+        "Se aplica de forma supletoria en todo caso.",
+        "Inspira la normativa específica que regule la seguridad y salud de esos trabajadores."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 3.2, último párrafo, Ley 31/1995.",
+      "referencia": "art. 3.2 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-004",
+      "enunciado": "¿Qué actividades de la Guardia Civil quedan excluidas de la Ley 31/1995 según su art. 3.2?",
+      "opciones": [
+        "Las actividades militares de la Guardia Civil.",
+        "Cualquier actividad de la Guardia Civil, sin distinción.",
+        "Las actividades administrativas de la Guardia Civil."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 3.2 Ley 31/1995.",
+      "referencia": "art. 3.2 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-005",
+      "enunciado": "¿Forma parte de la normativa de prevención un convenio colectivo con medidas preventivas?",
+      "opciones": [
+        "No, solo las leyes y reglamentos.",
+        "Sí, la normativa incluye normas legales o convencionales con prescripciones preventivas.",
+        "Solo si lo homologa la Inspección de Trabajo."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 1 Ley 31/1995.",
+      "referencia": "art. 1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-006",
+      "enunciado": "El deber de protección de los trabajadores frente a los riesgos laborales, respecto del personal a su servicio, corresponde también:",
+      "opciones": [
+        "Solo a la Inspección de Trabajo.",
+        "A las mutuas exclusivamente.",
+        "A las Administraciones públicas."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 14.1 Ley 31/1995.",
+      "referencia": "art. 14.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-007",
+      "enunciado": "¿Cuál de las siguientes es una obligación del trabajador según el art. 29 de la Ley 31/1995?",
+      "opciones": [
+        "No poner fuera de funcionamiento los dispositivos de seguridad existentes.",
+        "Elaborar el plan de prevención.",
+        "Contratar el servicio de prevención ajeno."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 29.2.3.º Ley 31/1995.",
+      "referencia": "art. 29.2 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-008",
+      "enunciado": "El trabajador debe informar de inmediato a su superior y a los encargados de prevención de:",
+      "opciones": [
+        "Solo los accidentes con baja.",
+        "Cualquier situación que, a su juicio, entrañe un riesgo para la seguridad y la salud.",
+        "Las faltas de puntualidad de sus compañeros."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 29.2.4.º Ley 31/1995.",
+      "referencia": "art. 29.2 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-009",
+      "enunciado": "¿Qué documentación debe elaborar y conservar el empresario a disposición de la autoridad laboral?",
+      "opciones": [
+        "Solo el registro de jornada.",
+        "Solo los partes de accidente.",
+        "El plan de prevención, la evaluación de riesgos, la planificación preventiva y los controles de salud, entre otros."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 23.1 Ley 31/1995.",
+      "referencia": "art. 23.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-010",
+      "enunciado": "Cuando en un mismo centro de trabajo trabajan empleados de dos o más empresas, estas deben:",
+      "opciones": [
+        "Cooperar en la aplicación de la normativa de prevención y establecer los medios de coordinación necesarios.",
+        "Actuar cada una de forma independiente.",
+        "Dejar la prevención en manos de la empresa más grande."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 24.1 Ley 31/1995.",
+      "referencia": "art. 24.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-011",
+      "enunciado": "¿Cuál de las siguientes NO es una modalidad de organización preventiva del art. 10 del RD 39/1997?",
+      "opciones": [
+        "Asunción personal por el empresario.",
+        "Encomendar la prevención al comité de empresa.",
+        "Servicio de prevención ajeno."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 10.1 RD 39/1997: asunción personal, trabajadores designados, servicio propio o servicio ajeno.",
+      "referencia": "art. 10 RD 39/1997",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-012",
+      "enunciado": "¿Qué actividad preventiva no puede asumir personalmente el empresario?",
+      "opciones": [
+        "La evaluación de riesgos.",
+        "La formación de los trabajadores.",
+        "La vigilancia de la salud de los trabajadores."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 11.1 RD 39/1997.",
+      "referencia": "art. 11.1 RD 39/1997",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-013",
+      "enunciado": "El empresario puede asumir personalmente la actividad preventiva en empresas de hasta:",
+      "opciones": [
+        "Diez trabajadores, o veinticinco si tienen un único centro de trabajo.",
+        "Cincuenta trabajadores.",
+        "Cinco trabajadores en todo caso."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 11.1.a) RD 39/1997, además de los demás requisitos.",
+      "referencia": "art. 11.1 RD 39/1997",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-014",
+      "enunciado": "¿Cuándo es obligatorio constituir un servicio de prevención propio?",
+      "opciones": [
+        "En empresas de más de 50 trabajadores.",
+        "En empresas de más de 500 trabajadores, entre otros supuestos.",
+        "Nunca, siempre puede concertarse uno ajeno."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 14.a) RD 39/1997.",
+      "referencia": "art. 14 RD 39/1997",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-015",
+      "enunciado": "Una empresa de 300 trabajadores con actividades del anexo I del RD 39/1997:",
+      "opciones": [
+        "Puede elegir libremente cualquier modalidad.",
+        "Debe designar un único trabajador.",
+        "Debe constituir un servicio de prevención propio."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 14.b) RD 39/1997: empresas de 250 a 500 trabajadores con actividades del anexo I.",
+      "referencia": "art. 14 RD 39/1997",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-016",
+      "enunciado": "¿Cuántas especialidades preventivas debe tener como mínimo un servicio de prevención propio?",
+      "opciones": [
+        "Dos.",
+        "Una.",
+        "Las cuatro."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 15.2 RD 39/1997.",
+      "referencia": "art. 15.2 RD 39/1997",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-017",
+      "enunciado": "¿Cuál de las siguientes NO es una especialidad de nivel superior según el art. 34 del RD 39/1997?",
+      "opciones": [
+        "Higiene industrial.",
+        "Psicología clínica.",
+        "Ergonomía y psicosociología aplicada."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 34.c) RD 39/1997: medicina del trabajo, seguridad en el trabajo, higiene industrial y ergonomía y psicosociología aplicada.",
+      "referencia": "art. 34 RD 39/1997",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-018",
+      "enunciado": "Los integrantes del servicio de prevención propio:",
+      "opciones": [
+        "Pueden compaginarlo con cualquier otro puesto.",
+        "Deben ser siempre médicos.",
+        "Dedican de forma exclusiva su actividad en la empresa a la finalidad del servicio."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 15.1 RD 39/1997.",
+      "referencia": "art. 15.1 RD 39/1997",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-019",
+      "enunciado": "La formación mínima para funciones de nivel básico en empresas que no desarrollan actividades del anexo I es de:",
+      "opciones": [
+        "30 horas.",
+        "50 horas.",
+        "300 horas."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 35.2.a) RD 39/1997; 50 horas si la empresa desarrolla actividades del anexo I.",
+      "referencia": "art. 35.2 RD 39/1997",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-020",
+      "enunciado": "¿Quién debe aprobar el plan de prevención de riesgos laborales?",
+      "opciones": [
+        "El Comité de Seguridad y Salud.",
+        "La dirección de la empresa.",
+        "La Inspección de Trabajo."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 2.1 RD 39/1997; además lo asume toda la estructura y lo conocen todos los trabajadores.",
+      "referencia": "art. 2.1 RD 39/1997",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-021",
+      "enunciado": "La evaluación de riesgos es el proceso dirigido a:",
+      "opciones": [
+        "Calcular la indemnización por accidente.",
+        "Sancionar a los trabajadores que incumplen.",
+        "Estimar la magnitud de los riesgos que no hayan podido evitarse para decidir sobre las medidas preventivas."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 3.1 RD 39/1997.",
+      "referencia": "art. 3.1 RD 39/1997",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-022",
+      "enunciado": "La evaluación de riesgos debe revisarse en todo caso cuando:",
+      "opciones": [
+        "Se hayan detectado daños a la salud de los trabajadores o las actividades de prevención resulten inadecuadas.",
+        "Cambie el director de la empresa.",
+        "Pase un año natural, sin excepción."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 6.1 RD 39/1997.",
+      "referencia": "art. 6.1 RD 39/1997",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-023",
+      "enunciado": "¿En qué empresas se canaliza la participación de los trabajadores en prevención a través de sus representantes?",
+      "opciones": [
+        "En las de más de cincuenta trabajadores.",
+        "En las que cuenten con seis o más trabajadores.",
+        "En todas, sin excepción."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 34.1 Ley 31/1995.",
+      "referencia": "art. 34.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-024",
+      "enunciado": "Los Delegados de Prevención son designados:",
+      "opciones": [
+        "Por el empresario.",
+        "Por la Inspección de Trabajo.",
+        "Por y entre los representantes del personal."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 35.2 Ley 31/1995.",
+      "referencia": "art. 35.2 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-025",
+      "enunciado": "En una empresa de 80 trabajadores, ¿cuántos Delegados de Prevención corresponden?",
+      "opciones": [
+        "Dos.",
+        "Uno.",
+        "Tres."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 35.2 Ley 31/1995: de 50 a 100 trabajadores, 2 Delegados de Prevención.",
+      "referencia": "art. 35.2 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-026",
+      "enunciado": "En las empresas de hasta treinta trabajadores, el Delegado de Prevención es:",
+      "opciones": [
+        "El propio empresario.",
+        "El Delegado de Personal.",
+        "Un técnico externo."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 35.2 Ley 31/1995.",
+      "referencia": "art. 35.2 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-027",
+      "enunciado": "¿Cuál es el número máximo de Delegados de Prevención según la escala del art. 35?",
+      "opciones": [
+        "Diez, a partir de 5.000 trabajadores.",
+        "Seis, a partir de 2.001 trabajadores.",
+        "Ocho, a partir de 4.001 trabajadores."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 35.2 Ley 31/1995.",
+      "referencia": "art. 35.2 Ley 31/1995",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T25-028",
+      "enunciado": "¿Cuál de estas es una competencia de los Delegados de Prevención?",
+      "opciones": [
+        "Ejercer una labor de vigilancia y control sobre el cumplimiento de la normativa de prevención.",
+        "Imponer sanciones al empresario.",
+        "Ordenar la paralización de la empresa por sí solos en cualquier caso."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 36.1.d) Ley 31/1995.",
+      "referencia": "art. 36.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-029",
+      "enunciado": "El tiempo dedicado por los Delegados de Prevención a las reuniones del Comité de Seguridad y Salud:",
+      "opciones": [
+        "Se descuenta de su crédito horario.",
+        "Se considera tiempo de trabajo efectivo, sin imputación al crédito horario.",
+        "No se retribuye."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 37.1 Ley 31/1995.",
+      "referencia": "art. 37.1 Ley 31/1995",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T25-030",
+      "enunciado": "El Comité de Seguridad y Salud es:",
+      "opciones": [
+        "Un órgano unipersonal designado por el empresario.",
+        "Un órgano de la Inspección de Trabajo.",
+        "El órgano paritario y colegiado de participación destinado a la consulta regular y periódica en materia de prevención."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 38.1 Ley 31/1995.",
+      "referencia": "art. 38.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-031",
+      "enunciado": "¿A partir de cuántos trabajadores debe constituirse un Comité de Seguridad y Salud?",
+      "opciones": [
+        "50 o más trabajadores.",
+        "30 o más trabajadores.",
+        "100 o más trabajadores."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 38.2 Ley 31/1995.",
+      "referencia": "art. 38.2 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-032",
+      "enunciado": "¿Con qué periodicidad se reúne el Comité de Seguridad y Salud?",
+      "opciones": [
+        "Mensualmente.",
+        "Trimestralmente y siempre que lo solicite alguna de las representaciones.",
+        "Una vez al año."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 38.3 Ley 31/1995.",
+      "referencia": "art. 38.3 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T25-033",
+      "enunciado": "Los Delegados Sindicales que no forman parte del Comité de Seguridad y Salud participan en sus reuniones:",
+      "opciones": [
+        "Con voz y voto.",
+        "No pueden asistir.",
+        "Con voz pero sin voto."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 38.2 Ley 31/1995.",
+      "referencia": "art. 38.2 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-034",
+      "enunciado": "En las empresas sin Comité de Seguridad y Salud por no alcanzar el mínimo de trabajadores, sus competencias las ejercen:",
+      "opciones": [
+        "Los Delegados de Prevención.",
+        "El empresario.",
+        "El servicio de prevención ajeno."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 36.1, último párrafo, Ley 31/1995.",
+      "referencia": "art. 36.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-035",
+      "enunciado": "¿Quién puede ordenar la paralización inmediata de trabajos cuando aprecie riesgo grave e inminente por incumplir la normativa?",
+      "opciones": [
+        "El Delegado de Personal.",
+        "El Inspector de Trabajo y Seguridad Social.",
+        "La mutua colaboradora."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 44.1 Ley 31/1995.",
+      "referencia": "art. 44.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T25-036",
+      "enunciado": "El empresario debe consultar a los trabajadores, con la debida antelación, la adopción de decisiones relativas a:",
+      "opciones": [
+        "El nombramiento del consejo de administración.",
+        "La política comercial de la empresa.",
+        "La designación de los trabajadores encargados de las medidas de emergencia."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 33.1.c) Ley 31/1995.",
+      "referencia": "art. 33.1 Ley 31/1995",
+      "dificultad": 2
+    }
+  ]
+}

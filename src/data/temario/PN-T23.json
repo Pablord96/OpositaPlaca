@@ -1,0 +1,600 @@
+{
+  "id": "PN-T23",
+  "cuerpo": "PN",
+  "numero": 23,
+  "bloque": 0,
+  "titulo": "Políticas de igualdad, protección y no discriminación en la AGE. La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Los Planes para la igualdad en la Administración General del Estado y en sus organismos públicos. Políticas contra la violencia de género. La Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género. Políticas de integración de las personas con discapacidad. La Ley 39/2006, de 14 de diciembre, de promoción de la autonomía personal y atención a las personas en situación de dependencia. Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+    },
+    {
+      "titulo": "Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "La LO 3/2007: objeto y conceptos básicos",
+      "puntos": [
+        "Tiene por objeto hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, eliminando la discriminación de la mujer, en desarrollo de los arts. 9.2 y 14 CE (art. 1).",
+        "Igualdad de trato: ausencia de toda discriminación, directa o indirecta, por razón de sexo, especialmente por maternidad, obligaciones familiares y estado civil (art. 3). Es un principio informador del ordenamiento jurídico (art. 4).",
+        "Discriminación directa: trato menos favorable por razón de sexo en situación comparable. Indirecta: una disposición, criterio o práctica aparentemente neutros que sitúan a personas de un sexo en desventaja particular, salvo justificación objetiva (art. 6). Toda orden de discriminar es discriminatoria.",
+        "Acoso sexual: comportamiento verbal o físico de naturaleza sexual que atenta contra la dignidad. Acoso por razón de sexo: comportamiento realizado en función del sexo de una persona con ese propósito o efecto. Ambos son siempre discriminatorios (art. 7).",
+        "El trato desfavorable por embarazo o maternidad es discriminación directa (art. 8). También lo son las represalias por reclamar la igualdad (art. 9).",
+        "Acciones positivas: medidas específicas en favor de las mujeres, razonables y proporcionadas, mientras subsista la desigualdad (art. 11).",
+        "Inversión de la carga de la prueba: en los procesos no penales, corresponde a la parte demandada probar la ausencia de discriminación (art. 13). En los litigios de acoso, solo está legitimada la persona acosada (art. 12.3)."
+      ]
+    },
+    {
+      "titulo": "Políticas públicas de igualdad",
+      "puntos": [
+        "Criterios generales de actuación de los poderes públicos (art. 14), entre ellos la participación equilibrada en candidaturas y toma de decisiones y la erradicación de la violencia de género.",
+        "Transversalidad: el principio de igualdad informa con carácter transversal la actuación de todos los poderes públicos (art. 15).",
+        "Presencia equilibrada en los nombramientos de cargos de responsabilidad (art. 16) y en la designación de órganos directivos de la AGE (art. 52)."
+      ]
+    },
+    {
+      "titulo": "La igualdad en la Administración General del Estado (arts. 51 a 64)",
+      "puntos": [
+        "Criterios de actuación: remover obstáculos en el acceso y la carrera, facilitar la conciliación, fomentar la formación en igualdad, promover la presencia equilibrada en los órganos de selección y proteger frente al acoso (art. 51).",
+        "Las convocatorias de pruebas selectivas deben acompañarse de un informe de impacto de género, salvo urgencia (art. 55).",
+        "En los concursos de provisión se computa como trabajo desarrollado el tiempo en excedencias, reducciones o permisos de conciliación (art. 57).",
+        "Si las vacaciones coinciden con una incapacidad temporal por embarazo, parto o lactancia, o con el permiso de maternidad, se disfrutan en otra fecha aunque haya terminado el año (art. 59).",
+        "Preferencia durante un año en cursos de formación para quienes se reincorporan de permisos o excedencias de cuidado; reserva de al menos el 40 % de plazas en cursos para puestos directivos a las empleadas que reúnan los requisitos (art. 60).",
+        "Todas las pruebas de acceso al empleo público de la AGE incluyen el estudio del principio de igualdad (art. 61). Protocolo frente al acoso negociado con la representación del personal (art. 62).",
+        "Plan de Igualdad en la AGE: lo aprueba el Gobierno al inicio de cada legislatura, se negocia con la representación del personal y su cumplimiento lo evalúa anualmente el Consejo de Ministros (art. 64).",
+        "Unidades de Igualdad en todos los Ministerios (art. 77) y Consejo de Participación de la Mujer como órgano de consulta (art. 78)."
+      ]
+    },
+    {
+      "titulo": "La LO 1/2004 contra la violencia de género",
+      "puntos": [
+        "Actúa contra la violencia que, como manifestación de la discriminación y de las relaciones de poder de los hombres sobre las mujeres, ejercen sobre ellas quienes sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia (art. 1.1).",
+        "Comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, amenazas, coacciones y privación arbitraria de libertad (art. 1.3), y también la ejercida sobre familiares o allegados menores para dañar a la mujer (violencia vicaria, art. 1.4).",
+        "Derechos de las víctimas: información (art. 18), atención social integral (art. 19), asistencia jurídica gratuita inmediata, incluso antes de denunciar (art. 20), derechos laborales y de Seguridad Social (art. 21) y ayudas sociales (art. 27).",
+        "Acreditación: sentencia condenatoria, orden de protección u otra medida cautelar, informe del Ministerio Fiscal o informe de los servicios sociales o especializados (art. 23).",
+        "Tutela institucional: Delegación del Gobierno contra la Violencia de Género (art. 29), Observatorio Estatal (art. 30) y unidades especializadas de las FCS para prevenir la violencia de género y controlar las medidas judiciales (art. 31).",
+        "Medidas judiciales de protección: orden de protección (art. 62), protección de la intimidad (art. 63), salida del domicilio, alejamiento y prohibición de comunicación (art. 64), suspensión de la patria potestad o custodia (art. 65), del régimen de visitas (art. 66) y del derecho a tener armas (art. 67). Se adoptan por auto motivado con intervención del Fiscal (art. 68)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T23-001",
+      "enunciado": "¿En desarrollo de qué artículos de la Constitución se dicta la LO 3/2007?",
+      "opciones": [
+        "Los artículos 9.2 y 14.",
+        "Los artículos 1.1 y 10.",
+        "Los artículos 23 y 35."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 1.1 LO 3/2007.",
+      "referencia": "art. 1.1 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-002",
+      "enunciado": "El principio de igualdad de trato entre mujeres y hombres supone la ausencia de discriminación por razón de sexo, especialmente la derivada de:",
+      "opciones": [
+        "La nacionalidad y la religión.",
+        "La maternidad, la asunción de obligaciones familiares y el estado civil.",
+        "La edad y la discapacidad."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 3 LO 3/2007.",
+      "referencia": "art. 3 LO 3/2007",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-003",
+      "enunciado": "La situación en que una práctica aparentemente neutra pone a personas de un sexo en desventaja particular respecto del otro es:",
+      "opciones": [
+        "Discriminación directa.",
+        "Acoso por razón de sexo.",
+        "Discriminación indirecta."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 6.2 LO 3/2007, salvo justificación objetiva por una finalidad legítima.",
+      "referencia": "art. 6.2 LO 3/2007",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-004",
+      "enunciado": "Según la LO 3/2007, la orden de discriminar por razón de sexo:",
+      "opciones": [
+        "Se considera en cualquier caso discriminatoria.",
+        "Solo es discriminatoria si se ejecuta.",
+        "Es una infracción leve sin efectos."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 6.3 LO 3/2007.",
+      "referencia": "art. 6.3 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-005",
+      "enunciado": "El comportamiento realizado en función del sexo de una persona con el propósito o efecto de atentar contra su dignidad y crear un entorno intimidatorio es:",
+      "opciones": [
+        "Acoso sexual.",
+        "Acoso por razón de sexo.",
+        "Discriminación indirecta."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 7.2 LO 3/2007. El acoso sexual exige un comportamiento de naturaleza sexual (art. 7.1).",
+      "referencia": "art. 7.2 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-006",
+      "enunciado": "Todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye:",
+      "opciones": [
+        "Discriminación indirecta.",
+        "Una acción positiva.",
+        "Discriminación directa por razón de sexo."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 8 LO 3/2007.",
+      "referencia": "art. 8 LO 3/2007",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-007",
+      "enunciado": "El trato adverso sufrido por una persona como consecuencia de haber presentado una queja para exigir la igualdad se considera:",
+      "opciones": [
+        "Discriminación por razón de sexo.",
+        "Una sanción disciplinaria legítima.",
+        "Acoso laboral sin más calificación."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 9 LO 3/2007 (indemnidad frente a represalias).",
+      "referencia": "art. 9 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-008",
+      "enunciado": "Las acciones positivas de los poderes públicos en favor de las mujeres deben ser:",
+      "opciones": [
+        "Permanentes e indefinidas.",
+        "Razonables y proporcionadas y aplicarse mientras subsistan las situaciones de desigualdad.",
+        "Aprobadas siempre por ley orgánica."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 11.1 LO 3/2007.",
+      "referencia": "art. 11.1 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-009",
+      "enunciado": "En los litigios sobre acoso sexual y acoso por razón de sexo, ¿quién está legitimado?",
+      "opciones": [
+        "Cualquier persona con interés legítimo.",
+        "Los sindicatos en todo caso.",
+        "Solo la persona acosada."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 12.3 LO 3/2007.",
+      "referencia": "art. 12.3 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-010",
+      "enunciado": "En un proceso civil por discriminación por razón de sexo, ¿a quién corresponde probar la ausencia de discriminación?",
+      "opciones": [
+        "A la parte demandada.",
+        "A la parte demandante.",
+        "Al Ministerio Fiscal."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 13.1 LO 3/2007 (inversión de la carga de la prueba).",
+      "referencia": "art. 13.1 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-011",
+      "enunciado": "La inversión de la carga de la prueba del art. 13 LO 3/2007, ¿se aplica en los procesos penales?",
+      "opciones": [
+        "Sí, en todos los procesos.",
+        "No.",
+        "Solo en delitos de acoso."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 13.2 LO 3/2007.",
+      "referencia": "art. 13.2 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-012",
+      "enunciado": "Que el principio de igualdad informe con carácter transversal la actuación de todos los poderes públicos se conoce como:",
+      "opciones": [
+        "Acción positiva.",
+        "Paridad.",
+        "Transversalidad."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 15 LO 3/2007.",
+      "referencia": "art. 15 LO 3/2007",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-013",
+      "enunciado": "Según el art. 55 LO 3/2007, las convocatorias de pruebas selectivas para el acceso al empleo público deben acompañarse de:",
+      "opciones": [
+        "Un informe de impacto de género, salvo en casos de urgencia.",
+        "Un plan de igualdad específico.",
+        "Un informe del Instituto de las Mujeres."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 55 LO 3/2007.",
+      "referencia": "art. 55 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-014",
+      "enunciado": "¿Qué establece el art. 51 LO 3/2007 respecto de los órganos de selección y valoración en las Administraciones públicas?",
+      "opciones": [
+        "Que estén formados solo por mujeres.",
+        "Promover la presencia equilibrada de mujeres y hombres.",
+        "Que los presida siempre una mujer."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 51.d) LO 3/2007.",
+      "referencia": "art. 51 LO 3/2007",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-015",
+      "enunciado": "En los concursos de provisión de puestos, el tiempo pasado en excedencias, reducciones de jornada o permisos de conciliación:",
+      "opciones": [
+        "No se computa.",
+        "Se computa solo la mitad.",
+        "Se computa a efectos de valoración del trabajo desarrollado y de los méritos."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 57 LO 3/2007.",
+      "referencia": "art. 57 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-016",
+      "enunciado": "Si el periodo de vacaciones de una empleada pública coincide con una incapacidad temporal derivada del embarazo:",
+      "opciones": [
+        "Tiene derecho a disfrutarlas en fecha distinta, aunque haya terminado el año natural.",
+        "Las pierde si termina el año natural.",
+        "Se le compensan económicamente."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 59 LO 3/2007.",
+      "referencia": "art. 59 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-017",
+      "enunciado": "En los cursos de formación para el acceso a puestos directivos de la AGE se reserva a las empleadas que reúnan los requisitos al menos:",
+      "opciones": [
+        "El 50 % de las plazas.",
+        "El 40 % de las plazas.",
+        "El 25 % de las plazas."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 60.2 LO 3/2007.",
+      "referencia": "art. 60.2 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-018",
+      "enunciado": "¿Durante cuánto tiempo tienen preferencia en los cursos de formación quienes se reincorporan desde el permiso de maternidad o paternidad?",
+      "opciones": [
+        "Seis meses.",
+        "Dos años.",
+        "Un año."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 60.1 LO 3/2007.",
+      "referencia": "art. 60.1 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-019",
+      "enunciado": "Según el art. 61 LO 3/2007, todas las pruebas de acceso al empleo público de la AGE contemplarán:",
+      "opciones": [
+        "El estudio y la aplicación del principio de igualdad entre mujeres y hombres.",
+        "Una entrevista sobre igualdad.",
+        "Un cupo de plazas para mujeres."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 61.1 LO 3/2007.",
+      "referencia": "art. 61.1 LO 3/2007",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-020",
+      "enunciado": "¿Cuál de estos principios debe incluir el protocolo frente al acoso de las Administraciones públicas?",
+      "opciones": [
+        "La publicación de la identidad del denunciado.",
+        "El tratamiento reservado de las denuncias.",
+        "La mediación obligatoria entre las partes."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 62.c) LO 3/2007.",
+      "referencia": "art. 62 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-021",
+      "enunciado": "¿Cuándo aprueba el Gobierno el Plan para la Igualdad en la Administración General del Estado?",
+      "opciones": [
+        "Cada año, con los presupuestos.",
+        "Cada cinco años.",
+        "Al inicio de cada legislatura."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 64 LO 3/2007.",
+      "referencia": "art. 64 LO 3/2007",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-022",
+      "enunciado": "¿Quién evalúa anualmente el cumplimiento del Plan de Igualdad de la AGE?",
+      "opciones": [
+        "El Consejo de Ministros.",
+        "Las Cortes Generales.",
+        "El Defensor del Pueblo."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 64 LO 3/2007.",
+      "referencia": "art. 64 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-023",
+      "enunciado": "El Plan de Igualdad de la AGE debe ser objeto de:",
+      "opciones": [
+        "Referéndum entre el personal.",
+        "Negociación, y en su caso acuerdo, con la representación legal de los empleados públicos.",
+        "Aprobación por el Congreso."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 64 LO 3/2007.",
+      "referencia": "art. 64 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-024",
+      "enunciado": "Según el art. 77 LO 3/2007, en todos los Ministerios se encomendará a uno de sus órganos directivos:",
+      "opciones": [
+        "La dirección del Observatorio contra la Violencia de Género.",
+        "La aprobación del Plan de Igualdad del Ministerio.",
+        "Las funciones de Unidad de Igualdad."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 77 LO 3/2007.",
+      "referencia": "art. 77 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-025",
+      "enunciado": "El Consejo de Participación de la Mujer es:",
+      "opciones": [
+        "Un órgano colegiado de consulta y asesoramiento.",
+        "Un órgano jurisdiccional.",
+        "Un organismo autónomo con potestad sancionadora."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 78.1 LO 3/2007.",
+      "referencia": "art. 78 LO 3/2007",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-026",
+      "enunciado": "Según el art. 1 LO 1/2004, la violencia de género es la que se ejerce sobre las mujeres por quienes:",
+      "opciones": [
+        "Convivan con ellas en el mismo domicilio, sea cual sea la relación.",
+        "Sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.",
+        "Sean familiares hasta el segundo grado."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 1.1 LO 1/2004.",
+      "referencia": "art. 1.1 LO 1/2004",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-027",
+      "enunciado": "La violencia de género de la LO 1/2004 comprende:",
+      "opciones": [
+        "Solo la violencia física.",
+        "Solo los actos que causen lesiones.",
+        "Todo acto de violencia física y psicológica, incluidas agresiones sexuales, amenazas, coacciones y privación arbitraria de libertad."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 1.3 LO 1/2004.",
+      "referencia": "art. 1.3 LO 1/2004",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-028",
+      "enunciado": "La violencia ejercida sobre los hijos menores de la mujer con el objetivo de causarle daño a ella:",
+      "opciones": [
+        "También es violencia de género según la LO 1/2004.",
+        "Es solo violencia doméstica.",
+        "No está contemplada en la ley."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 1.4 LO 1/2004.",
+      "referencia": "art. 1.4 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-029",
+      "enunciado": "¿Desde qué momento tienen derecho las víctimas de violencia de género a asesoramiento jurídico gratuito?",
+      "opciones": [
+        "Desde que se admite la denuncia.",
+        "Desde el momento inmediatamente previo a la interposición de la denuncia.",
+        "Desde que se dicta la orden de protección."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 20.1 LO 1/2004.",
+      "referencia": "art. 20.1 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-030",
+      "enunciado": "¿Cuál de los siguientes NO es un medio para acreditar la situación de violencia de género según el art. 23 LO 1/2004?",
+      "opciones": [
+        "Una orden de protección.",
+        "Un informe del Ministerio Fiscal.",
+        "Una declaración jurada de un vecino."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 23 LO 1/2004: sentencia, orden de protección u otra medida cautelar, informe fiscal o informe de servicios sociales o especializados.",
+      "referencia": "art. 23 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-031",
+      "enunciado": "La trabajadora víctima de violencia de género tiene derecho, entre otros, a:",
+      "opciones": [
+        "La reducción o reordenación de su tiempo de trabajo y a la movilidad geográfica.",
+        "Una pensión vitalicia.",
+        "La jubilación anticipada inmediata."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 21.1 LO 1/2004.",
+      "referencia": "art. 21.1 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-032",
+      "enunciado": "¿Qué órgano formula las políticas públicas del Gobierno en relación con la violencia de género y elabora la Macroencuesta?",
+      "opciones": [
+        "El Observatorio Estatal de Violencia sobre la Mujer.",
+        "La Delegación del Gobierno contra la Violencia de Género.",
+        "El Consejo General del Poder Judicial."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 29.1 LO 1/2004.",
+      "referencia": "art. 29.1 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-033",
+      "enunciado": "Según el art. 31 LO 1/2004, el Gobierno establecerá en las Fuerzas y Cuerpos de Seguridad del Estado:",
+      "opciones": [
+        "Juzgados especiales de guardia.",
+        "Un registro público de agresores.",
+        "Unidades especializadas en la prevención de la violencia de género y en el control de la ejecución de las medidas judiciales."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 31.1 LO 1/2004.",
+      "referencia": "art. 31.1 LO 1/2004",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T23-034",
+      "enunciado": "La actuación de las FCS en violencia de género debe tener en cuenta:",
+      "opciones": [
+        "El Protocolo de Actuación de las Fuerzas y Cuerpos de Seguridad y de Coordinación con los Órganos Judiciales.",
+        "Exclusivamente las instrucciones del Ministerio de Igualdad.",
+        "Las indicaciones de la víctima en cada caso."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 31.3 LO 1/2004.",
+      "referencia": "art. 31.3 LO 1/2004",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T23-035",
+      "enunciado": "Recibida una solicitud de orden de protección, el Juez de Violencia sobre la Mujer y, en su caso, el Juez de Guardia actúan conforme a:",
+      "opciones": [
+        "El artículo 17 de la Constitución.",
+        "El artículo 544 ter de la Ley de Enjuiciamiento Criminal.",
+        "El artículo 57 del Código Penal."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 62 LO 1/2004.",
+      "referencia": "art. 62 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-036",
+      "enunciado": "En los procedimientos de violencia de género, los jueces pueden acordar que las vistas:",
+      "opciones": [
+        "Se retransmitan para garantizar la publicidad.",
+        "Se celebren sin la presencia del Fiscal.",
+        "Se desarrollen a puerta cerrada y que las actuaciones sean reservadas."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 63.2 LO 1/2004.",
+      "referencia": "art. 63.2 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-037",
+      "enunciado": "La prohibición de aproximación a la víctima puede acordarse:",
+      "opciones": [
+        "Aunque la persona protegida haya abandonado previamente el lugar.",
+        "Solo si la víctima sigue en el domicilio.",
+        "Solo tras sentencia firme."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 64.4 LO 1/2004.",
+      "referencia": "art. 64.4 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-038",
+      "enunciado": "¿Qué debe hacer el juez si NO acuerda la suspensión del régimen de visitas del inculpado respecto de los menores?",
+      "opciones": [
+        "Nada, se mantiene el régimen anterior automáticamente.",
+        "Pronunciarse en todo caso sobre la forma en que se ejercerá ese régimen.",
+        "Remitir la decisión a los servicios sociales."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 66 LO 1/2004.",
+      "referencia": "art. 66 LO 1/2004",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T23-039",
+      "enunciado": "Las medidas restrictivas de derechos del capítulo de protección de la LO 1/2004 se adoptan:",
+      "opciones": [
+        "Mediante providencia del secretario judicial.",
+        "Por resolución de la Delegación del Gobierno.",
+        "Mediante auto motivado, con intervención del Ministerio Fiscal."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 68 LO 1/2004.",
+      "referencia": "art. 68 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-040",
+      "enunciado": "¿Pueden mantenerse las medidas de protección tras la sentencia definitiva?",
+      "opciones": [
+        "Sí, durante la tramitación de los recursos, si se hace constar en la sentencia.",
+        "No, se extinguen con la sentencia.",
+        "Solo si la víctima lo pide por escrito."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 69 LO 1/2004.",
+      "referencia": "art. 69 LO 1/2004",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T23-041",
+      "enunciado": "El juez puede acordar respecto del inculpado por violencia de género la suspensión del derecho a:",
+      "opciones": [
+        "Votar en las elecciones.",
+        "La tenencia, porte y uso de armas, con obligación de depositarlas.",
+        "Conducir vehículos en todo caso."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 67 LO 1/2004.",
+      "referencia": "art. 67 LO 1/2004",
+      "dificultad": 1
+    }
+  ]
+}

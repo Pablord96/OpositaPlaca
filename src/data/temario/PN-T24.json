@@ -1,0 +1,527 @@
+{
+  "id": "PN-T24",
+  "cuerpo": "PN",
+  "numero": 24,
+  "bloque": 0,
+  "titulo": "Introducción a la Prevención de Riesgos Laborales. Concepto general de trabajo. Concepto de salud y condiciones de trabajo. El trabajo y la salud. Concepto general de riesgos Laborales. Principios generales de la actividad preventiva. Conceptos de prevención y protección. Consecuencia de los riesgos. Daños a la salud.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+    },
+    {
+      "titulo": "Constitución de la Organización Mundial de la Salud (definición de salud)",
+      "url": "https://www.who.int/es/about/governance/constitution"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "Trabajo y salud",
+      "texto": "El trabajo es la actividad humana, física o intelectual, con la que la persona transforma su entorno para satisfacer sus necesidades. Además de ingresos y desarrollo personal, puede generar riesgos para la salud. La Constitución de la OMS define la salud como un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades. Trabajo y salud se influyen mutuamente: unas buenas condiciones de trabajo promueven la salud y unas malas la deterioran.",
+      "puntos": [
+        "La Ley 31/1995 tiene por objeto promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias para la prevención de riesgos derivados del trabajo (art. 2.1).",
+        "Condición de trabajo: cualquier característica del trabajo que pueda influir significativamente en la generación de riesgos. Incluye los locales, instalaciones y equipos, los agentes físicos, químicos y biológicos, los procedimientos para utilizarlos y la organización y ordenación del trabajo (art. 4.7.º)."
+      ]
+    },
+    {
+      "titulo": "Conceptos básicos de la Ley 31/1995 (art. 4)",
+      "puntos": [
+        "Prevención: conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa para evitar o disminuir los riesgos derivados del trabajo.",
+        "Riesgo laboral: posibilidad de que un trabajador sufra un determinado daño derivado del trabajo. Su gravedad se valora con la probabilidad de que se produzca el daño y su severidad.",
+        "Daños derivados del trabajo: enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+        "Riesgo grave e inminente: el que resulta probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud.",
+        "Procesos o equipos potencialmente peligrosos: los que, sin medidas preventivas específicas, originan riesgos.",
+        "Equipo de trabajo: cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo. Equipo de protección individual (EPI): equipo destinado a ser llevado o sujetado por el trabajador para protegerle de uno o varios riesgos."
+      ]
+    },
+    {
+      "titulo": "Prevención y protección",
+      "texto": "La prevención actúa sobre las causas para evitar que el daño llegue a producirse o para reducir su probabilidad (por ejemplo, eliminar un producto tóxico o rediseñar un proceso). La protección actúa cuando el riesgo no se ha podido eliminar y busca reducir las consecuencias del daño. Puede ser colectiva (barandillas, ventilación, resguardos) o individual (EPI). La ley exige anteponer la protección colectiva a la individual (art. 15.1.h)."
+    },
+    {
+      "titulo": "Principios de la acción preventiva (art. 15)",
+      "puntos": [
+        "Evitar los riesgos; evaluar los que no se puedan evitar; combatirlos en su origen.",
+        "Adaptar el trabajo a la persona, para atenuar el trabajo monótono y repetitivo; tener en cuenta la evolución de la técnica; sustituir lo peligroso por lo que entrañe poco o ningún peligro.",
+        "Planificar la prevención como un conjunto coherente; anteponer la protección colectiva a la individual y dar las debidas instrucciones a los trabajadores.",
+        "Las medidas deben prever las distracciones o imprudencias no temerarias del trabajador (art. 15.4)."
+      ]
+    },
+    {
+      "titulo": "Consecuencias de los riesgos y daños a la salud",
+      "texto": "Cuando un riesgo se materializa produce daños a la salud: lesiones por accidente, enfermedades relacionadas con el trabajo, fatiga, insatisfacción o estrés. Por eso la ley integra la evaluación de riesgos y la planificación preventiva en el plan de prevención (art. 16), impone la vigilancia periódica de la salud en función de los riesgos (art. 22) y protege de forma específica a los trabajadores especialmente sensibles (art. 25) y la maternidad (art. 26)."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T24-001",
+      "enunciado": "Según la Constitución de la OMS, la salud es:",
+      "opciones": [
+        "Un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades.",
+        "La ausencia de enfermedad diagnosticada.",
+        "La capacidad física para trabajar."
+      ],
+      "correcta": 0,
+      "explicacion": "Definición del preámbulo de la Constitución de la OMS.",
+      "referencia": "Constitución de la OMS",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-002",
+      "enunciado": "¿Cuál es el objeto de la Ley 31/1995 según su art. 2?",
+      "opciones": [
+        "Regular las prestaciones por accidente de trabajo.",
+        "Promover la seguridad y la salud de los trabajadores mediante medidas y actividades de prevención de los riesgos derivados del trabajo.",
+        "Fijar las sanciones a los trabajadores imprudentes."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 2.1 Ley 31/1995.",
+      "referencia": "art. 2.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-003",
+      "enunciado": "Según la Ley 31/1995, el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa para evitar o disminuir los riesgos derivados del trabajo es:",
+      "opciones": [
+        "La protección.",
+        "La vigilancia de la salud.",
+        "La prevención."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 4.1.º Ley 31/1995.",
+      "referencia": "art. 4.1.º Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-004",
+      "enunciado": "El riesgo laboral se define como:",
+      "opciones": [
+        "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+        "El daño ya producido en el trabajo.",
+        "Cualquier accidente que ocurra en la empresa."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 4.2.º Ley 31/1995.",
+      "referencia": "art. 4.2.º Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-005",
+      "enunciado": "Para calificar la gravedad de un riesgo se valoran conjuntamente:",
+      "opciones": [
+        "El coste económico y la duración de la baja.",
+        "La probabilidad de que se produzca el daño y su severidad.",
+        "El número de trabajadores y la antigüedad de la empresa."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 4.2.º Ley 31/1995.",
+      "referencia": "art. 4.2.º Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-006",
+      "enunciado": "Según la Ley 31/1995, son daños derivados del trabajo:",
+      "opciones": [
+        "Solo los accidentes con baja médica.",
+        "Solo las enfermedades profesionales reconocidas.",
+        "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 4.3.º Ley 31/1995.",
+      "referencia": "art. 4.3.º Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-007",
+      "enunciado": "El riesgo laboral grave e inminente es aquel que:",
+      "opciones": [
+        "Resulta probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud.",
+        "Ya ha causado un daño grave.",
+        "Afecta a más de diez trabajadores."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 4.4.º Ley 31/1995.",
+      "referencia": "art. 4.4.º Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-008",
+      "enunciado": "En la exposición a agentes que pueden causar daños graves, ¿existe riesgo grave e inminente aunque los daños no se manifiesten de forma inmediata?",
+      "opciones": [
+        "No, el daño debe ser inmediato.",
+        "Sí.",
+        "Solo si hay un accidente previo."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 4.4.º, segundo párrafo, Ley 31/1995.",
+      "referencia": "art. 4.4.º Ley 31/1995",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T24-009",
+      "enunciado": "Según la Ley 31/1995, ¿qué es un equipo de trabajo?",
+      "opciones": [
+        "Un grupo de trabajadores con las mismas funciones.",
+        "El conjunto de EPI de un puesto.",
+        "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 4.6.º Ley 31/1995.",
+      "referencia": "art. 4.6.º Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-010",
+      "enunciado": "Cualquier característica del trabajo que pueda influir significativamente en la generación de riesgos se denomina:",
+      "opciones": [
+        "Condición de trabajo.",
+        "Factor de riesgo intolerable.",
+        "Equipo de trabajo."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 4.7.º Ley 31/1995.",
+      "referencia": "art. 4.7.º Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-011",
+      "enunciado": "¿Forma parte de las condiciones de trabajo la organización y ordenación del trabajo?",
+      "opciones": [
+        "No, solo los elementos materiales.",
+        "Sí, cuando influye en la magnitud de los riesgos.",
+        "Solo en trabajos a turnos."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 4.7.º d) Ley 31/1995.",
+      "referencia": "art. 4.7.º Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-012",
+      "enunciado": "Un equipo destinado a ser llevado o sujetado por el trabajador para protegerle de uno o varios riesgos es:",
+      "opciones": [
+        "Un equipo de trabajo.",
+        "Una medida de protección colectiva.",
+        "Un equipo de protección individual."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 4.8.º Ley 31/1995.",
+      "referencia": "art. 4.8.º Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-013",
+      "enunciado": "Los procesos o equipos que, en ausencia de medidas preventivas específicas, originan riesgos se denominan:",
+      "opciones": [
+        "Potencialmente peligrosos.",
+        "Intrínsecamente prohibidos.",
+        "De riesgo grave e inminente."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 4.5.º Ley 31/1995.",
+      "referencia": "art. 4.5.º Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-014",
+      "enunciado": "¿Cuál es el primer principio de la acción preventiva del art. 15 de la Ley 31/1995?",
+      "opciones": [
+        "Evaluar todos los riesgos.",
+        "Evitar los riesgos.",
+        "Proporcionar EPI."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 15.1.a) Ley 31/1995.",
+      "referencia": "art. 15.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-015",
+      "enunciado": "Según el art. 15 de la Ley 31/1995, los riesgos que no se puedan evitar deben:",
+      "opciones": [
+        "Asumirse por el trabajador.",
+        "Asegurarse.",
+        "Evaluarse."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 15.1.b) Ley 31/1995.",
+      "referencia": "art. 15.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-016",
+      "enunciado": "¿Qué principio preventivo busca atenuar el trabajo monótono y repetitivo?",
+      "opciones": [
+        "Adaptar el trabajo a la persona.",
+        "Tener en cuenta la evolución de la técnica.",
+        "Combatir los riesgos en su origen."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 15.1.d) Ley 31/1995.",
+      "referencia": "art. 15.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-017",
+      "enunciado": "Entre protección colectiva e individual, la Ley 31/1995 establece que:",
+      "opciones": [
+        "Debe anteponerse la protección individual.",
+        "Debe anteponerse la protección colectiva a la individual.",
+        "Ambas tienen la misma prioridad siempre."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 15.1.h) Ley 31/1995.",
+      "referencia": "art. 15.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-018",
+      "enunciado": "Sustituir un producto peligroso por otro que entrañe poco o ningún peligro es:",
+      "opciones": [
+        "Una medida voluntaria sin base legal.",
+        "Una medida de protección individual.",
+        "Un principio de la acción preventiva."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 15.1.f) Ley 31/1995.",
+      "referencia": "art. 15.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-019",
+      "enunciado": "La efectividad de las medidas preventivas debe prever:",
+      "opciones": [
+        "Las distracciones o imprudencias no temerarias que pudiera cometer el trabajador.",
+        "Solo los actos dolosos del trabajador.",
+        "Las imprudencias temerarias del trabajador."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 15.4 Ley 31/1995.",
+      "referencia": "art. 15.4 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-020",
+      "enunciado": "¿Quién puede acceder a las zonas de riesgo grave y específico?",
+      "opciones": [
+        "Cualquier trabajador con EPI.",
+        "Solo los trabajadores que hayan recibido información suficiente y adecuada.",
+        "Solo los delegados de prevención."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 15.3 Ley 31/1995.",
+      "referencia": "art. 15.3 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-021",
+      "enunciado": "Una barandilla en un andamio es un ejemplo de:",
+      "opciones": [
+        "Protección individual.",
+        "Vigilancia de la salud.",
+        "Protección colectiva."
+      ],
+      "correcta": 2,
+      "explicacion": "La protección colectiva protege a varios trabajadores a la vez sin que tengan que llevarla encima; el EPI lo lleva el trabajador (art. 4.8.º Ley 31/1995).",
+      "referencia": "arts. 4.8.º y 15.1.h) Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-022",
+      "enunciado": "¿Qué diferencia la prevención de la protección?",
+      "opciones": [
+        "La prevención actúa para que el daño no llegue a producirse; la protección reduce sus consecuencias cuando el riesgo no se ha podido eliminar.",
+        "Son sinónimos en la Ley 31/1995.",
+        "La protección es siempre anterior a la prevención."
+      ],
+      "correcta": 0,
+      "explicacion": "La prevención se define en el art. 4.1.º Ley 31/1995 como evitar o disminuir los riesgos; la protección (colectiva o individual) actúa sobre los riesgos que no se han podido evitar.",
+      "referencia": "arts. 4 y 15 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-023",
+      "enunciado": "Según el art. 14 de la Ley 31/1995, el derecho de los trabajadores a una protección eficaz supone:",
+      "opciones": [
+        "Un deber exclusivo de la Inspección de Trabajo.",
+        "Un correlativo deber del empresario de protegerlos frente a los riesgos laborales.",
+        "Una obligación de los trabajadores de autoprotegerse sin ayuda."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 14.1 Ley 31/1995. Este deber también corresponde a las Administraciones públicas respecto de su personal.",
+      "referencia": "art. 14.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-024",
+      "enunciado": "¿Cuál de los siguientes forma parte del derecho a una protección eficaz según el art. 14?",
+      "opciones": [
+        "El cobro de un plus de peligrosidad.",
+        "La elección del horario de trabajo.",
+        "La paralización de la actividad en caso de riesgo grave e inminente."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 14.1 Ley 31/1995.",
+      "referencia": "art. 14.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-025",
+      "enunciado": "Los instrumentos esenciales para gestionar y aplicar el plan de prevención son:",
+      "opciones": [
+        "La evaluación de riesgos laborales y la planificación de la actividad preventiva.",
+        "El seguro de accidentes y el plan de emergencia.",
+        "El convenio colectivo y el calendario laboral."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 16.2 Ley 31/1995.",
+      "referencia": "art. 16.2 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-026",
+      "enunciado": "La vigilancia periódica del estado de salud de los trabajadores, como regla general:",
+      "opciones": [
+        "Es siempre obligatoria.",
+        "Solo puede llevarse a cabo con el consentimiento del trabajador.",
+        "La decide libremente el empresario."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 22.1 Ley 31/1995, con las excepciones previstas.",
+      "referencia": "art. 22.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-027",
+      "enunciado": "La formación de los trabajadores en prevención debe impartirse:",
+      "opciones": [
+        "Siempre fuera de la jornada.",
+        "Solo al incorporarse a la empresa.",
+        "Siempre que sea posible, dentro de la jornada de trabajo."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 19.2 Ley 31/1995; si se imparte fuera, se descuenta el tiempo de la jornada.",
+      "referencia": "art. 19.2 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-028",
+      "enunciado": "¿Cuándo debe recibir el trabajador formación en materia preventiva?",
+      "opciones": [
+        "Al ser contratado y cuando cambien sus funciones o se introduzcan nuevas tecnologías o equipos.",
+        "Solo una vez, al ser contratado.",
+        "Solo si ha sufrido un accidente."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 19.1 Ley 31/1995.",
+      "referencia": "art. 19.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-029",
+      "enunciado": "Ante un riesgo grave e inminente para su vida o su salud, el trabajador:",
+      "opciones": [
+        "Debe seguir trabajando hasta que llegue su superior.",
+        "Tiene derecho a interrumpir su actividad y abandonar el lugar de trabajo si es necesario.",
+        "Solo puede pararla con autorización escrita."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 21.2 Ley 31/1995.",
+      "referencia": "art. 21.2 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-030",
+      "enunciado": "Los trabajadores especialmente sensibles por sus características personales o estado biológico conocido:",
+      "opciones": [
+        "No pueden ser contratados.",
+        "Reciben la misma protección que el resto sin distinción.",
+        "Deben ser protegidos de forma específica, teniendo en cuenta esos aspectos en la evaluación de riesgos."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 25.1 Ley 31/1995.",
+      "referencia": "art. 25.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-031",
+      "enunciado": "Si la evaluación revela un riesgo para una trabajadora embarazada, la primera medida que debe adoptar el empresario es:",
+      "opciones": [
+        "Adaptar las condiciones o el tiempo de trabajo de la trabajadora.",
+        "Despedirla con indemnización.",
+        "Concederle vacaciones forzosas."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 26.1 Ley 31/1995; puede incluir no realizar trabajo nocturno o a turnos.",
+      "referencia": "art. 26.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-032",
+      "enunciado": "Según el art. 29 de la Ley 31/1995, cada trabajador debe velar:",
+      "opciones": [
+        "Solo por su propia seguridad.",
+        "Por su propia seguridad y salud y por la de las personas a las que pueda afectar su actividad.",
+        "Por la seguridad de toda la empresa, sustituyendo al empresario."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 29.1 Ley 31/1995.",
+      "referencia": "art. 29.1 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-033",
+      "enunciado": "El empresario debe analizar las posibles situaciones de emergencia y adoptar medidas en materia de:",
+      "opciones": [
+        "Solo lucha contra incendios.",
+        "Solo evacuación.",
+        "Primeros auxilios, lucha contra incendios y evacuación de los trabajadores."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 20 Ley 31/1995.",
+      "referencia": "art. 20 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-034",
+      "enunciado": "Según el art. 17 de la Ley 31/1995, el empresario debe proporcionar EPI adecuados y:",
+      "opciones": [
+        "Velar por su uso efectivo.",
+        "Cobrar su coste al trabajador.",
+        "Dejar su uso a la elección del trabajador."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 17.2 Ley 31/1995.",
+      "referencia": "art. 17.2 Ley 31/1995",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T24-035",
+      "enunciado": "Cuando un equipo de trabajo presente un riesgo específico, su utilización debe:",
+      "opciones": [
+        "Estar prohibida en todo caso.",
+        "Quedar reservada a los encargados de dicha utilización.",
+        "Permitirse a cualquier trabajador con experiencia."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 17.1.a) Ley 31/1995.",
+      "referencia": "art. 17.1 Ley 31/1995",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T24-036",
+      "enunciado": "La información sobre riesgos, en las empresas con representantes de los trabajadores, se facilita:",
+      "opciones": [
+        "Solo a los representantes.",
+        "Solo mediante carteles en el centro.",
+        "A través de los representantes, aunque los riesgos específicos del puesto se informan directamente a cada trabajador."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 18.1 Ley 31/1995.",
+      "referencia": "art. 18.1 Ley 31/1995",
+      "dificultad": 3
+    }
+  ]
+}

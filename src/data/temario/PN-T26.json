@@ -1,0 +1,597 @@
+{
+  "id": "PN-T26",
+  "cuerpo": "PN",
+  "numero": 26,
+  "bloque": 0,
+  "titulo": "La protección de datos de carácter personal: la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. Ley Orgánica 7/2021, de 26 de mayo, de protección de datos personales tratados para fines de prevención, detección, investigación y enjuiciamiento de infracciones penales y de ejecución de sanciones penales.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+    },
+    {
+      "titulo": "Ley Orgánica 7/2021, de 26 de mayo, de protección de datos personales tratados para fines de prevención, detección, investigación y enjuiciamiento de infracciones penales y de ejecución de sanciones penales",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8806"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "La LO 3/2018: objeto y ámbito",
+      "puntos": [
+        "Adapta el ordenamiento español al Reglamento (UE) 2016/679 (RGPD) y garantiza los derechos digitales. El derecho fundamental a la protección de datos está amparado por el art. 18.4 CE (art. 1).",
+        "Se aplica a los tratamientos total o parcialmente automatizados y a los no automatizados de datos contenidos o destinados a un fichero. No se aplica a los datos de personas fallecidas (salvo el art. 3) ni a las materias clasificadas (art. 2).",
+        "Los familiares y herederos del fallecido pueden pedir acceso, rectificación o supresión de sus datos, salvo que el fallecido lo hubiera prohibido expresamente o lo establezca una ley (art. 3)."
+      ]
+    },
+    {
+      "titulo": "Principios y consentimiento",
+      "puntos": [
+        "Los datos deben ser exactos y, si es necesario, actualizados (art. 4). Deber de confidencialidad de responsables, encargados y de cualquiera que intervenga en el tratamiento, que se mantiene aunque termine la relación (art. 5).",
+        "Consentimiento: manifestación de voluntad libre, específica, informada e inequívoca, mediante declaración o clara acción afirmativa (art. 6).",
+        "Los menores pueden consentir el tratamiento de sus datos a partir de los catorce años; por debajo, se requiere el consentimiento de los titulares de la patria potestad o tutela (art. 7).",
+        "El solo consentimiento no basta para tratar datos cuya finalidad principal sea identificar la ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico (art. 9)."
+      ]
+    },
+    {
+      "titulo": "Derechos de las personas",
+      "puntos": [
+        "Derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición, ejercitables directamente o por representante legal o voluntario (arts. 12 a 18).",
+        "En la rectificación hay que indicar qué datos se corrigen y aportar justificación si es preciso (art. 14).",
+        "Videovigilancia privada: solo puede captarse la vía pública en lo imprescindible; las imágenes se suprimen en un mes como máximo, salvo que acrediten actos contra personas o bienes, en cuyo caso se entregan a la autoridad en un máximo de 72 horas; el deber de informar se cumple con un cartel visible (art. 22)."
+      ]
+    },
+    {
+      "titulo": "Delegado de protección de datos y Agencia Española de Protección de Datos",
+      "puntos": [
+        "Obligación de designar delegado en los casos del RGPD y en las entidades del art. 34 (colegios profesionales, centros docentes, universidades, etc.). Antes de reclamar ante la AEPD el afectado puede dirigirse al delegado, que responde en dos meses (art. 37).",
+        "La AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia, que se relaciona con el Gobierno a través del Ministerio de Justicia (art. 44). La dirige su Presidencia (art. 48).",
+        "Infracciones: muy graves (prescriben a los tres años), graves (dos años) y leves (un año) (arts. 72 a 74). Las sanciones prescriben al año si son de hasta 40.000 euros, a los dos años entre 40.001 y 300.000 y a los tres si superan 300.000 (art. 78).",
+        "A las Administraciones públicas no se les imponen multas: la autoridad declara la infracción, ordena medidas y puede proponer actuaciones disciplinarias (art. 77)."
+      ]
+    },
+    {
+      "titulo": "Derechos digitales (Título X)",
+      "puntos": [
+        "Los derechos constitucionales son plenamente aplicables en Internet (art. 79). Neutralidad de la red (art. 80), acceso universal (art. 81) y seguridad digital (art. 82).",
+        "En el trabajo: intimidad frente a la videovigilancia y la geolocalización, con información previa a los trabajadores (arts. 89 y 90).",
+        "Protección de datos de menores en Internet (art. 92), derecho al olvido en buscadores (art. 93) y en redes sociales (art. 94), portabilidad en redes sociales (art. 95) y testamento digital (art. 96)."
+      ]
+    },
+    {
+      "titulo": "La LO 7/2021: datos tratados con fines penales",
+      "puntos": [
+        "Regula el tratamiento de datos por las autoridades competentes para prevenir, detectar, investigar y enjuiciar infracciones penales y ejecutar sanciones penales, incluida la protección frente a amenazas contra la seguridad pública (art. 1).",
+        "Autoridades competentes: Fuerzas y Cuerpos de Seguridad, Administraciones Penitenciarias, Vigilancia Aduanera, SEPBLAC, Comisión de Vigilancia de Actividades de Financiación del Terrorismo, y también jueces penales y Ministerio Fiscal (art. 4).",
+        "Principios del tratamiento: licitud y lealtad, fines determinados, datos adecuados, pertinentes y no excesivos, exactitud, limitación de conservación y seguridad (art. 6). Revisión de la necesidad de conservar los datos como máximo cada tres años (art. 8).",
+        "Distinción entre categorías de interesados (sospechosos, condenados, víctimas, terceros) (art. 9) y entre datos basados en hechos y en apreciaciones personales (art. 10).",
+        "Videocámaras de las FCS: no son intromisión ilegítima en el honor, la intimidad o la imagen (art. 15). Las fijas exigen valorar la proporcionalidad (art. 16). Las móviles graban imagen y sonido conjuntamente, ante un peligro o evento concreto, con autorización del Delegado o Subdelegado del Gobierno por un máximo de un mes prorrogable por otro (art. 17).",
+        "Las violaciones de seguridad se notifican a la autoridad de protección de datos en 72 horas (art. 38). Es obligatorio designar delegado de protección de datos (art. 40).",
+        "Multas a sujetos distintos de las Administraciones: muy graves de 360.001 a 1.000.000 euros, graves de 60.001 a 360.000 y leves de 6.000 a 60.000 (art. 62)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T26-001",
+      "enunciado": "¿A qué Reglamento europeo adapta el ordenamiento español la LO 3/2018?",
+      "opciones": [
+        "Al Reglamento (UE) 2016/679, general de protección de datos.",
+        "Al Reglamento (UE) 910/2014, de identificación electrónica.",
+        "Al Reglamento (UE) 2018/1725."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 1.a) LO 3/2018.",
+      "referencia": "art. 1 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-002",
+      "enunciado": "El derecho fundamental a la protección de datos personales está amparado por el artículo:",
+      "opciones": [
+        "20.1 de la Constitución.",
+        "18.4 de la Constitución.",
+        "105.b) de la Constitución."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 1.a) LO 3/2018.",
+      "referencia": "art. 1 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-003",
+      "enunciado": "¿Se aplica la LO 3/2018 a los tratamientos sometidos a la normativa sobre materias clasificadas?",
+      "opciones": [
+        "Sí, plenamente.",
+        "Solo en lo relativo a la seguridad de los datos.",
+        "No."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 2.2.c) LO 3/2018.",
+      "referencia": "art. 2.2 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-004",
+      "enunciado": "Los herederos de una persona fallecida pueden solicitar el acceso a sus datos personales salvo que:",
+      "opciones": [
+        "El fallecido lo hubiera prohibido expresamente o así lo establezca una ley.",
+        "Hayan pasado más de seis meses desde el fallecimiento.",
+        "El responsable del tratamiento se oponga."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 3.1 LO 3/2018; la prohibición no afecta a los datos patrimoniales.",
+      "referencia": "art. 3.1 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-005",
+      "enunciado": "El deber de confidencialidad de quienes intervienen en un tratamiento de datos:",
+      "opciones": [
+        "Termina al finalizar la relación laboral.",
+        "Se mantiene aun cuando haya finalizado su relación con el responsable o encargado.",
+        "Solo afecta al responsable del tratamiento."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 5.3 LO 3/2018.",
+      "referencia": "art. 5 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-006",
+      "enunciado": "Según la LO 3/2018, el consentimiento del afectado debe ser una manifestación de voluntad:",
+      "opciones": [
+        "Escrita y firmada ante notario.",
+        "Tácita, deducida de su silencio.",
+        "Libre, específica, informada e inequívoca."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 6.1 LO 3/2018, por remisión al art. 4.11 RGPD.",
+      "referencia": "art. 6.1 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-007",
+      "enunciado": "¿A partir de qué edad puede un menor consentir por sí mismo el tratamiento de sus datos personales?",
+      "opciones": [
+        "Mayor de catorce años.",
+        "Mayor de dieciséis años.",
+        "Mayor de doce años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 7.1 LO 3/2018.",
+      "referencia": "art. 7.1 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-008",
+      "enunciado": "¿Basta el solo consentimiento del afectado para tratar datos cuya finalidad principal sea identificar su religión u orientación sexual?",
+      "opciones": [
+        "Sí, si es expreso.",
+        "No.",
+        "Sí, si es mayor de edad."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 9.1 LO 3/2018, para evitar situaciones discriminatorias.",
+      "referencia": "art. 9.1 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-009",
+      "enunciado": "Los derechos de acceso, rectificación, supresión y oposición pueden ejercerse:",
+      "opciones": [
+        "Solo personalmente.",
+        "Solo a través de abogado.",
+        "Directamente o por medio de representante legal o voluntario."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 12.1 LO 3/2018.",
+      "referencia": "art. 12.1 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-010",
+      "enunciado": "Al ejercer el derecho de rectificación, el afectado debe:",
+      "opciones": [
+        "Indicar a qué datos se refiere y la corrección que ha de realizarse.",
+        "Abonar una tasa.",
+        "Acudir siempre en persona."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 14 LO 3/2018.",
+      "referencia": "art. 14 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-011",
+      "enunciado": "Según el art. 22 LO 3/2018, las imágenes de un sistema de videovigilancia privado deben suprimirse en el plazo máximo de:",
+      "opciones": [
+        "Quince días.",
+        "Un mes desde su captación.",
+        "Tres meses."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 22.3 LO 3/2018, salvo que deban conservarse para acreditar actos contra personas o bienes.",
+      "referencia": "art. 22.3 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-012",
+      "enunciado": "Si una grabación de videovigilancia acredita un delito, debe ponerse a disposición de la autoridad en un plazo máximo de:",
+      "opciones": [
+        "Veinticuatro horas.",
+        "Un mes.",
+        "Setenta y dos horas desde que se conozca su existencia."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 22.3 LO 3/2018.",
+      "referencia": "art. 22.3 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-013",
+      "enunciado": "¿Puede un sistema de videovigilancia captar imágenes del interior de un domicilio privado?",
+      "opciones": [
+        "No, en ningún caso.",
+        "Sí, con autorización del Delegado del Gobierno.",
+        "Sí, si se protege una infraestructura estratégica."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 22.2 LO 3/2018.",
+      "referencia": "art. 22.2 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-014",
+      "enunciado": "El deber de información en la videovigilancia se entiende cumplido mediante:",
+      "opciones": [
+        "Una comunicación por escrito a cada persona grabada.",
+        "Un dispositivo informativo en lugar suficientemente visible.",
+        "Un anuncio en el boletín oficial."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 22.4 LO 3/2018.",
+      "referencia": "art. 22.4 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-015",
+      "enunciado": "¿Cuál de las siguientes entidades debe designar en todo caso un delegado de protección de datos según el art. 34 LO 3/2018?",
+      "opciones": [
+        "Cualquier comercio minorista.",
+        "Las comunidades de propietarios.",
+        "Los centros docentes y las universidades."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 34.1.b) LO 3/2018.",
+      "referencia": "art. 34 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-016",
+      "enunciado": "Si el afectado se dirige al delegado de protección de datos antes de reclamar ante la AEPD, el delegado debe comunicarle su decisión en un plazo máximo de:",
+      "opciones": [
+        "Dos meses.",
+        "Un mes.",
+        "Diez días."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 37.1 LO 3/2018.",
+      "referencia": "art. 37.1 LO 3/2018",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T26-017",
+      "enunciado": "La Agencia Española de Protección de Datos es:",
+      "opciones": [
+        "Un organismo autónomo dependiente del Ministerio del Interior.",
+        "Una autoridad administrativa independiente de ámbito estatal.",
+        "Un órgano del Consejo General del Poder Judicial."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 44.1 LO 3/2018.",
+      "referencia": "art. 44.1 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-018",
+      "enunciado": "La AEPD se relaciona con el Gobierno a través del:",
+      "opciones": [
+        "Ministerio del Interior.",
+        "Ministerio de Hacienda.",
+        "Ministerio de Justicia."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 44.1 LO 3/2018.",
+      "referencia": "art. 44.1 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-019",
+      "enunciado": "¿En qué plazo prescriben las infracciones muy graves de la LO 3/2018?",
+      "opciones": [
+        "Tres años.",
+        "Dos años.",
+        "Cinco años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 72.1 LO 3/2018. Las graves a los dos años y las leves al año.",
+      "referencia": "art. 72 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-020",
+      "enunciado": "Una sanción de protección de datos de 30.000 euros prescribe:",
+      "opciones": [
+        "A los dos años.",
+        "En un año.",
+        "A los tres años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 78.1.a) LO 3/2018: hasta 40.000 euros, un año.",
+      "referencia": "art. 78 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-021",
+      "enunciado": "Si una Administración pública comete una infracción en materia de protección de datos, la autoridad competente:",
+      "opciones": [
+        "Le impone una multa del doble de la cuantía ordinaria.",
+        "No puede actuar contra ella.",
+        "Declara la infracción y establece medidas para que cese o se corrijan sus efectos, sin imponer multa."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 77.2 LO 3/2018.",
+      "referencia": "art. 77 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-022",
+      "enunciado": "¿Cuál de estos es un derecho digital reconocido en la LO 3/2018?",
+      "opciones": [
+        "El derecho a la neutralidad de Internet.",
+        "El derecho a un dispositivo electrónico gratuito.",
+        "El derecho al anonimato absoluto en la red."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 80 LO 3/2018.",
+      "referencia": "art. 80 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-023",
+      "enunciado": "El derecho a que los motores de búsqueda eliminen enlaces con información inexacta o no actualizada sobre una persona es:",
+      "opciones": [
+        "El derecho de portabilidad.",
+        "El derecho al olvido en búsquedas de Internet.",
+        "El derecho a la desconexión digital."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 93 LO 3/2018.",
+      "referencia": "art. 93 LO 3/2018",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-024",
+      "enunciado": "¿Pueden los empleadores tratar datos de geolocalización de sus trabajadores para funciones de control?",
+      "opciones": [
+        "No, en ningún caso.",
+        "Sí, sin necesidad de informarles.",
+        "Sí, informándoles previamente de forma expresa, clara e inequívoca."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 90 LO 3/2018.",
+      "referencia": "art. 90 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-025",
+      "enunciado": "¿Qué regula el art. 96 LO 3/2018?",
+      "opciones": [
+        "El derecho al testamento digital.",
+        "El derecho a la educación digital.",
+        "La seguridad digital."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 96 LO 3/2018.",
+      "referencia": "art. 96 LO 3/2018",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-026",
+      "enunciado": "La LO 7/2021 regula el tratamiento de datos personales por las autoridades competentes con fines de:",
+      "opciones": [
+        "Recaudación tributaria.",
+        "Prevención, detección, investigación y enjuiciamiento de infracciones penales y ejecución de sanciones penales.",
+        "Gestión de personal de las Administraciones públicas."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 1 LO 7/2021.",
+      "referencia": "art. 1 LO 7/2021",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-027",
+      "enunciado": "¿Cuál de las siguientes NO es autoridad competente según el art. 4 LO 7/2021?",
+      "opciones": [
+        "Las Fuerzas y Cuerpos de Seguridad.",
+        "Las Administraciones Penitenciarias.",
+        "La Agencia Española de Protección de Datos."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 4 LO 7/2021. La AEPD es autoridad de control (art. 48), no autoridad competente.",
+      "referencia": "art. 4 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-028",
+      "enunciado": "Según la LO 7/2021, ¿tienen la consideración de autoridades competentes los jueces del orden penal y el Ministerio Fiscal?",
+      "opciones": [
+        "Sí.",
+        "No, solo las autoridades administrativas.",
+        "Solo el Ministerio Fiscal."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 4.2 LO 7/2021.",
+      "referencia": "art. 4.2 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-029",
+      "enunciado": "Según el art. 6 LO 7/2021, los datos personales serán:",
+      "opciones": [
+        "Conservados indefinidamente.",
+        "Adecuados, pertinentes y no excesivos en relación con los fines.",
+        "Públicos para facilitar la colaboración ciudadana."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 6.1.c) LO 7/2021.",
+      "referencia": "art. 6 LO 7/2021",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T26-030",
+      "enunciado": "¿Cada cuánto tiempo, como máximo, debe revisarse la necesidad de conservar los datos de cada actividad de tratamiento?",
+      "opciones": [
+        "Cada año.",
+        "Cada cinco años.",
+        "Cada tres años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 8.2 LO 7/2021.",
+      "referencia": "art. 8.2 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-031",
+      "enunciado": "¿Cuál de estas categorías de interesados distingue el art. 9 LO 7/2021?",
+      "opciones": [
+        "Víctimas o afectados por una infracción penal.",
+        "Contribuyentes morosos.",
+        "Funcionarios en servicio activo."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 9 LO 7/2021: sospechosos, condenados, víctimas y terceros.",
+      "referencia": "art. 9 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-032",
+      "enunciado": "El art. 10 LO 7/2021 obliga, en la medida de lo posible, a distinguir entre datos:",
+      "opciones": [
+        "Públicos y privados.",
+        "Basados en hechos y basados en apreciaciones personales.",
+        "Nacionales y extranjeros."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 10.1 LO 7/2021.",
+      "referencia": "art. 10 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-033",
+      "enunciado": "La captación de imágenes por las Fuerzas y Cuerpos de Seguridad conforme a la LO 7/2021:",
+      "opciones": [
+        "Requiere siempre autorización judicial previa.",
+        "Solo puede hacerse con cámaras fijas.",
+        "No se considera intromisión ilegítima en el derecho al honor, la intimidad y la propia imagen."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 15.1 LO 7/2021.",
+      "referencia": "art. 15.1 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-034",
+      "enunciado": "Al instalar videocámaras fijas en vías públicas, el responsable debe valorar el principio de proporcionalidad en su doble versión de:",
+      "opciones": [
+        "Idoneidad e intervención mínima.",
+        "Necesidad y urgencia.",
+        "Publicidad y transparencia."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 16.1 LO 7/2021.",
+      "referencia": "art. 16.1 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-035",
+      "enunciado": "En los dispositivos móviles de grabación de las FCS, la toma de imagen y sonido:",
+      "opciones": [
+        "Puede ser solo de sonido.",
+        "Ha de ser conjunta y queda supeditada a un peligro o evento concreto.",
+        "Puede realizarse de forma permanente."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 17.1 LO 7/2021.",
+      "referencia": "art. 17.1 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-036",
+      "enunciado": "¿Quién autoriza el uso de dispositivos móviles de grabación por las Fuerzas y Cuerpos de Seguridad del Estado?",
+      "opciones": [
+        "El juez de instrucción.",
+        "La Agencia Española de Protección de Datos.",
+        "La persona titular de la Delegación o Subdelegación del Gobierno."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 17.1 LO 7/2021.",
+      "referencia": "art. 17.1 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-037",
+      "enunciado": "La autorización para usar dispositivos móviles de grabación se concede por un periodo máximo de:",
+      "opciones": [
+        "Un mes, prorrogable por otro.",
+        "Seis meses.",
+        "Un año, sin prórroga."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 17.2 LO 7/2021; nunca con carácter indefinido.",
+      "referencia": "art. 17.2 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-038",
+      "enunciado": "Una violación de la seguridad de los datos debe notificarse a la autoridad de protección de datos en el plazo de:",
+      "opciones": [
+        "Un mes.",
+        "Setenta y dos horas desde que se tenga constancia de ella.",
+        "Veinticuatro horas."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 38.1 LO 7/2021.",
+      "referencia": "art. 38.1 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-039",
+      "enunciado": "Según la LO 7/2021, ¿están obligados los responsables del tratamiento a designar un delegado de protección de datos?",
+      "opciones": [
+        "Solo si tratan datos de más de mil personas.",
+        "No, es voluntario.",
+        "Sí, en todo caso, salvo los órganos jurisdiccionales y el Fiscal en funciones jurisdiccionales."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 40.1 LO 7/2021.",
+      "referencia": "art. 40.1 LO 7/2021",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T26-040",
+      "enunciado": "En la LO 7/2021, las infracciones muy graves cometidas por sujetos distintos de las Administraciones públicas se sancionan con multa de:",
+      "opciones": [
+        "360.001 a 1.000.000 euros.",
+        "60.001 a 360.000 euros.",
+        "6.000 a 60.000 euros."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 62.2.a) LO 7/2021.",
+      "referencia": "art. 62.2 LO 7/2021",
+      "dificultad": 3
+    }
+  ]
+}
