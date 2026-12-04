@@ -1,0 +1,1342 @@
+{
+ "id": "GC-T13",
+ "cuerpo": "GC",
+ "numero": 13,
+ "bloque": 0,
+ "titulo": "Seguridad pública y seguridad privada",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+  },
+  {
+   "titulo": "Ley 5/2014, de 4 de abril, de Seguridad Privada (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "LO 4/2015: disposiciones generales (capítulo I)",
+   "texto": "La LO 4/2015 regula la protección de la seguridad ciudadana, cuya salvaguarda como bien jurídico de carácter colectivo es competencia exclusiva del Estado (arts. 1 y 2).",
+   "puntos": [
+    "Autoridades competentes en la AGE: Ministro del Interior, Secretario de Estado de Seguridad, titulares de órganos directivos del Ministerio con competencias en la materia, Delegados del Gobierno, Subdelegados y Directores Insulares (art. 5).",
+    "Las FCS pueden recabar la colaboración de los particulares si no implica riesgo personal; las empresas y el personal de seguridad privada, despachos de detectives y otros tienen un especial deber de auxilio (art. 7)."
+   ]
+  },
+  {
+   "titulo": "Documentación e identificación (capítulo II)",
+   "puntos": [
+    "El DNI es el único documento con valor suficiente por sí solo para acreditar la identidad y los datos personales del titular; nunca recoge datos sobre raza, religión, ideología u otros sensibles (art. 8).",
+    "Obligatorio desde los catorce años; su titular debe custodiarlo y comunicar la pérdida o sustracción lo antes posible (art. 9).",
+    "Los extranjeros solo pueden ser privados de su documentación en el curso de investigaciones judiciales (art. 13)."
+   ]
+  },
+  {
+   "titulo": "Actuaciones para el mantenimiento de la seguridad (capítulo III)",
+   "puntos": [
+    "Entrada en domicilio solo con consentimiento, resolución judicial o flagrante delito; es causa legítima evitar daños inminentes y graves en catástrofe, calamidad, ruina inminente u otros casos de extrema y urgente necesidad (art. 15).",
+    "Identificación cuando haya indicios de participación en una infracción o sea razonable para prevenir un delito; traslado a dependencias por un máximo de seis horas, con volante al salir; libro-registro cuyos asientos se cancelan a los tres años, con extracto mensual al Fiscal (art. 16).",
+    "Restricciones y controles para prevenir delitos de especial gravedad o alarma social (art. 17); ocupación temporal de armas (art. 18); registro corporal externo por agente del mismo sexo y, si deja partes del cuerpo a la vista, en lugar reservado (art. 20).",
+    "Medidas extraordinarias en emergencia (art. 21). La disolución de reuniones es el último recurso y exige aviso previo, que puede omitirse ante una alteración con armas, explosivos u objetos contundentes o peligrosos (art. 23)."
+   ]
+  },
+  {
+   "titulo": "Potestades especiales y régimen sancionador (capítulos IV y V)",
+   "puntos": [
+    "Actividades con obligaciones de registro documental como hospedaje, transporte de personas, alquiler o desguace de vehículos, compraventa de joyas y metales o comercio de chatarra (art. 25).",
+    "Exentos los menores de catorce años (art. 30). Sancionan el Ministro del Interior (muy graves), el Secretario de Estado de Seguridad y los Delegados del Gobierno (graves y leves), entre otros (art. 32).",
+    "Multas: leves 100 a 600 euros; graves 601 a 30.000 (grado mínimo 601 a 10.400); muy graves 30.001 a 600.000 (art. 39). Prescripción de infracciones: seis meses, un año y dos años (art. 38); de sanciones: un año, dos y tres años (art. 40).",
+    "Caducidad del procedimiento al año de su incoación (art. 50). Las denuncias de los agentes son base suficiente para resolver salvo prueba en contrario (art. 52). Procedimiento abreviado para graves y leves: pago en quince días con reducción del 50 % (art. 54)."
+   ]
+  },
+  {
+   "titulo": "Ley 5/2014 de Seguridad Privada: disposiciones generales y coordinación",
+   "puntos": [
+    "La seguridad privada es complementaria y subordinada a la seguridad pública (art. 1). Actividades: vigilancia, protección de personas, depósito y transporte, instalación y mantenimiento, centrales de alarmas, investigación privada (esta solo en despachos de detectives y sobre delitos perseguibles a instancia de parte) (art. 5). La autoprotección queda fuera (art. 7).",
+    "Servicios solo con contrato escrito comunicado al Ministerio del Interior (art. 9). Registro Nacional de Seguridad Privada del Ministerio del Interior con inscripción de oficio (art. 11).",
+    "Deber de comunicar a las FCS cualquier hecho delictivo (art. 14). Comisiones mixtas como órganos consultivos y de colaboración (art. 16)."
+   ]
+  },
+  {
+   "titulo": "Ley 5/2014: empresas, despachos y personal",
+   "puntos": [
+    "Las empresas de seguridad no pueden hacer investigación privada (art. 17). Autorización indefinida; declaración responsable para instalación y mantenimiento (art. 18). Despachos de detectives abiertos por detectives habilitados, con contrato escrito por cada servicio (arts. 24 y 25).",
+    "Personal: vigilantes (y de explosivos), escoltas, guardas rurales (y guardapescas marítimos y de caza), jefes y directores de seguridad, detectives y operadores de seguridad (art. 26). Tarjeta de identidad profesional (art. 27); la Dirección General de la Guardia Civil habilita a los guardas rurales y sus especialidades (art. 27.3).",
+    "Requisitos: nacionalidad de la UE o del EEE (o de un tercer Estado con convenio), mayoría de edad, aptitud, formación, carecer de antecedentes penales por delitos dolosos y no haber sido sancionado por infracción grave o muy grave de seguridad privada en los dos o cuatro años anteriores, respectivamente, entre otros (art. 28). Las agresiones y desobediencias al personal identificado que actúa en cooperación y bajo el mando de las FCS se consideran cometidas contra agentes de la autoridad (art. 31).",
+    "Vigilantes: no retienen documentación, ponen al detenido inmediatamente a disposición de las FCS y se dedican en exclusiva (art. 32). Detectives: denuncian los delitos perseguibles de oficio y nunca investigan la vida íntima en domicilios o lugares reservados; un único informe por servicio (arts. 37, 48 y 49)."
+   ]
+  },
+  {
+   "titulo": "Ley 5/2014: servicios, medidas y control",
+   "puntos": [
+    "Medios homologados por el Ministerio del Interior; las armas de fuego no forman parte de los medios de defensa reglamentarios ordinarios (art. 39). Se prestan con armas los servicios de transporte de fondos, entre otros (art. 40).",
+    "La vigilancia en polígonos o urbanizaciones requiere autorización previa; la persecución en flagrante delito no (art. 41). Videovigilancia por vigilantes o guardas rurales (art. 42); centrales de alarmas con operadores de seguridad (art. 47).",
+    "Medidas de seguridad física, electrónica, informática, organizativa y personal (art. 52)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T13-001",
+   "enunciado": "Según la LO 4/2015, la salvaguarda de la seguridad ciudadana, como bien jurídico de carácter colectivo, es función:",
+   "opciones": [
+    "De las Comunidades Autónomas.",
+    "Del Estado.",
+    "De los Ayuntamientos.",
+    "De la Unión Europea."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 1.1 dispone que su salvaguarda es función del Estado, con sujeción a la Constitución y a las leyes.",
+   "referencia": "art. 1.1 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-002",
+   "enunciado": "¿Cuál de las siguientes NO es autoridad competente en materia de seguridad ciudadana en la Administración General del Estado según el artículo 5.2?",
+   "opciones": [
+    "El Director General de Tráfico.",
+    "El Secretario de Estado de Seguridad.",
+    "Los Subdelegados del Gobierno en las provincias.",
+    "Los Delegados del Gobierno en las Comunidades Autónomas."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 5.2 enumera al Ministro del Interior, al Secretario de Estado de Seguridad, a los órganos directivos del Ministerio con esa condición, a los Delegados del Gobierno y a los Subdelegados y Directores Insulares.",
+   "referencia": "art. 5.2 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-003",
+   "enunciado": "Las FCS pueden recabar la ayuda y colaboración de los particulares según el artículo 7.2:",
+   "opciones": [
+    "Solo con autorización judicial previa.",
+    "Únicamente en estado de alarma.",
+    "Solo si son funcionarios públicos.",
+    "Siempre que ello no implique riesgo personal para los mismos."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 7.2 lo permite especialmente en casos de grave calamidad o catástrofe, siempre sin riesgo personal para ellos, y con indemnización de los daños.",
+   "referencia": "art. 7.2 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-004",
+   "enunciado": "¿Quiénes tienen un especial deber de auxiliar a las FCS según el artículo 7.3?",
+   "opciones": [
+    "Los medios de comunicación.",
+    "Los colegios profesionales.",
+    "Las empresas de seguridad privada, los despachos de detectives y el personal de seguridad privada.",
+    "Las asociaciones de vecinos."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 7.3 impone ese especial deber de auxilio, colaboración y seguimiento de instrucciones.",
+   "referencia": "art. 7.3 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-005",
+   "enunciado": "Según la LO 4/2015, el Documento Nacional de Identidad es:",
+   "opciones": [
+    "Un documento privado de uso voluntario.",
+    "El único documento con suficiente valor por sí solo para acreditar la identidad y los datos personales de su titular.",
+    "Uno de varios documentos con idéntico valor que el pasaporte a todos los efectos.",
+    "Un documento que solo acredita la nacionalidad."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 8.1 lo define como documento público y oficial y el único con suficiente valor por sí solo para acreditar la identidad.",
+   "referencia": "art. 8.1 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-006",
+   "enunciado": "¿A partir de qué edad es obligatorio el DNI?",
+   "opciones": [
+    "A partir de los catorce años.",
+    "A partir de los dieciocho años.",
+    "A partir de los doce años.",
+    "A partir de los dieciséis años."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 9.1 establece que es obligatorio a partir de los catorce años.",
+   "referencia": "art. 9.1 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-007",
+   "enunciado": "¿Cuál de estos datos NO puede figurar en ningún caso en el DNI según el artículo 8.2?",
+   "opciones": [
+    "La fotografía del titular.",
+    "La firma del titular.",
+    "El nombre y apellidos del titular.",
+    "La religión o las creencias."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 8.2 exige fotografía y firma y prohíbe datos relativos a raza, etnia, religión, creencias, opinión, ideología, discapacidad, orientación o identidad sexual o afiliación política o sindical.",
+   "referencia": "art. 8.2 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-008",
+   "enunciado": "En caso de sustracción o extravío del DNI, su titular debe:",
+   "opciones": [
+    "Comunicarlo en el plazo de un mes al Registro Civil.",
+    "Solicitar un pasaporte provisional.",
+    "Dar cuenta tan pronto como sea posible a la comisaría o puesto de las FCS más próximo.",
+    "Esperar a su renovación ordinaria."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 9.2 obliga a dar cuenta tan pronto como sea posible a la comisaría de Policía o puesto de las FCS más próximo.",
+   "referencia": "art. 9.2 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-009",
+   "enunciado": "Los extranjeros solo pueden ser privados de su documentación de origen:",
+   "opciones": [
+    "Cuando se encuentren en situación irregular.",
+    "En el curso de investigaciones judiciales de carácter penal.",
+    "Por orden del Delegado del Gobierno.",
+    "Cuando lo pida su empleador."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 13.2 lo limita a investigaciones judiciales de carácter penal.",
+   "referencia": "art. 13.2 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-010",
+   "enunciado": "¿Cuál de estas es una causa legítima suficiente para entrar en un domicilio según el artículo 15.2?",
+   "opciones": [
+    "Evitar daños inminentes y graves a personas y cosas en supuestos de catástrofe, calamidad o ruina inminente.",
+    "Sospechar que en el domicilio hay objetos robados.",
+    "La negativa del titular a identificarse.",
+    "La mera conveniencia de la investigación policial."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 15.2 considera causa legítima la necesidad de evitar daños inminentes y graves en supuestos de catástrofe, calamidad, ruina inminente u otros de extrema y urgente necesidad.",
+   "referencia": "art. 15.2 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-011",
+   "enunciado": "Para entrar en edificios ocupados por organismos oficiales o entidades públicas:",
+   "opciones": [
+    "Es necesaria siempre una orden judicial.",
+    "Se requiere autorización del Ministro del Interior.",
+    "Se requiere autorización del alcalde.",
+    "No es preciso el consentimiento de la autoridad o funcionario que los tenga a su cargo."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 15.3 lo dispone expresamente.",
+   "referencia": "art. 15.3 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-012",
+   "enunciado": "¿En qué supuestos pueden los agentes requerir la identificación de una persona según el artículo 16.1?",
+   "opciones": [
+    "En cualquier caso y sin necesidad de motivo.",
+    "Solo cuando la persona esté detenida.",
+    "Cuando haya indicios de que ha podido participar en una infracción o sea razonablemente necesario para prevenir un delito.",
+    "Cuando la persona se niegue a saludar a los agentes."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 16.1 recoge esos dos supuestos.",
+   "referencia": "art. 16.1 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-013",
+   "enunciado": "¿Cuál es el tiempo máximo que puede permanecer en dependencias policiales una persona trasladada solo para identificarla?",
+   "opciones": [
+    "Veinticuatro horas.",
+    "Seis horas.",
+    "Setenta y dos horas.",
+    "Doce horas."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 16.2 limita la permanencia al tiempo estrictamente necesario, que en ningún caso puede superar las seis horas.",
+   "referencia": "art. 16.2 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-014",
+   "enunciado": "¿Qué documento debe entregarse a la salida a la persona trasladada a dependencias policiales para su identificación?",
+   "opciones": [
+    "Un volante acreditativo del tiempo de permanencia, la causa y la identidad de los agentes actuantes.",
+    "Una copia del atestado instruido.",
+    "Una citación para comparecer ante el juez.",
+    "Un certificado de antecedentes penales."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 16.4 obliga a expedir ese volante acreditativo.",
+   "referencia": "art. 16.4 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-015",
+   "enunciado": "Los asientos del libro-registro de identificaciones se cancelan de oficio a los:",
+   "opciones": [
+    "Seis meses.",
+    "Cinco años.",
+    "Un año.",
+    "Tres años."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 16.3 dispone que los asientos se cancelarán de oficio a los tres años.",
+   "referencia": "art. 16.3 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-016",
+   "enunciado": "¿Con qué periodicidad se remite al Ministerio Fiscal el extracto de las diligencias de identificación?",
+   "opciones": [
+    "Trimestralmente.",
+    "Anualmente.",
+    "Mensualmente.",
+    "Semanalmente."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 16.3 dispone que el órgano competente lo remitirá mensualmente al Ministerio Fiscal.",
+   "referencia": "art. 16.3 LO 4/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T13-017",
+   "enunciado": "¿Para qué pueden establecerse controles en vías, lugares o establecimientos públicos según el artículo 17.2?",
+   "opciones": [
+    "Para cualquier infracción administrativa leve.",
+    "Para prevenir delitos de especial gravedad o generadores de alarma social y detener a sus autores.",
+    "Solo para controles de alcoholemia.",
+    "Para recaudar tasas municipales."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 17.2 los prevé para delitos de especial gravedad o que generen alarma social, cuando sea indispensable identificar, registrar vehículos o controlar efectos personales.",
+   "referencia": "art. 17.2 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-018",
+   "enunciado": "¿Pueden los agentes ocupar temporalmente un arma que se porte con licencia?",
+   "opciones": [
+    "Sí, si se estima necesario para prevenir un delito o hay peligro para personas o bienes.",
+    "No, nunca si el titular tiene licencia en vigor.",
+    "Solo con autorización judicial.",
+    "Solo si el titular está detenido."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 18.2 permite la ocupación temporal de objetos o medios de agresión, incluso armas con licencia, en esos supuestos.",
+   "referencia": "art. 18.2 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-019",
+   "enunciado": "Salvo urgencia por riesgo grave e inminente, el registro corporal externo debe realizarlo:",
+   "opciones": [
+    "Dos agentes, uno de cada sexo.",
+    "Un agente de cualquier sexo con presencia de testigo.",
+    "Cualquier agente, con independencia del sexo y sin testigos.",
+    "Un agente del mismo sexo que la persona registrada."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 20.2.a) exige que lo realice un agente del mismo sexo.",
+   "referencia": "art. 20.2.a) LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-020",
+   "enunciado": "Si el registro corporal externo exige dejar a la vista partes del cuerpo normalmente cubiertas, debe hacerse:",
+   "opciones": [
+    "Siempre en presencia de un letrado.",
+    "Solo en un centro sanitario.",
+    "En un lugar reservado y fuera de la vista de terceros, dejando constancia escrita.",
+    "En la vía pública, para mayor transparencia."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 20.2.b) lo exige, con constancia escrita de la diligencia, sus causas y la identidad del agente.",
+   "referencia": "art. 20.2.b) LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-021",
+   "enunciado": "¿Puede practicarse un registro corporal externo contra la voluntad del afectado?",
+   "opciones": [
+    "No, requiere siempre su consentimiento.",
+    "Sí, con las medidas de compulsión indispensables y conforme a idoneidad, necesidad y proporcionalidad.",
+    "Solo si lo autoriza el Ministerio Fiscal.",
+    "Solo si lo autoriza un juez."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 20.4 lo permite en esos términos.",
+   "referencia": "art. 20.4 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-022",
+   "enunciado": "Las medidas de seguridad extraordinarias del artículo 21, como el desalojo de locales, pueden adoptarlas los agentes:",
+   "opciones": [
+    "Si la urgencia lo hace imprescindible, incluso mediante órdenes verbales.",
+    "Nunca, porque solo pueden acordarlas los jueces.",
+    "Solo por escrito y con autorización del Delegado del Gobierno.",
+    "Solo a propuesta de una asociación vecinal."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 21 permite que los agentes las adopten si la urgencia lo hiciera imprescindible, incluso con órdenes verbales.",
+   "referencia": "art. 21 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-023",
+   "enunciado": "Según el artículo 23.2, la disolución de reuniones y manifestaciones:",
+   "opciones": [
+    "Debe acordarse siempre que no estén comunicadas.",
+    "Requiere previa resolución judicial.",
+    "Se acuerda por cualquier agente a su criterio.",
+    "Constituirá el último recurso."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 23.2 exige medidas graduales y proporcionadas y establece que la disolución será el último recurso.",
+   "referencia": "art. 23.2 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-024",
+   "enunciado": "¿En qué caso pueden las FCS disolver una manifestación sin previo aviso?",
+   "opciones": [
+    "Cuando no se haya comunicado previamente.",
+    "Cuando lo solicite cualquier vecino afectado.",
+    "Cuando se produzca una alteración de la seguridad ciudadana con armas, artefactos explosivos u objetos contundentes o peligrosos.",
+    "Cuando la manifestación supere las cien personas."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 23.3 permite disolver sin previo aviso en ese caso.",
+   "referencia": "art. 23.3 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-025",
+   "enunciado": "¿Cuál de estas actividades está sujeta a obligaciones de registro documental según el artículo 25?",
+   "opciones": [
+    "La venta de alimentos.",
+    "El hospedaje.",
+    "La enseñanza reglada.",
+    "La agricultura."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 25.1 cita, entre otras, hospedaje, transporte de personas, objetos usados, alquiler o desguace de vehículos y compraventa de joyas y metales.",
+   "referencia": "art. 25.1 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-026",
+   "enunciado": "¿Quiénes están exentos de responsabilidad por las infracciones de la LO 4/2015?",
+   "opciones": [
+    "Los menores de catorce años.",
+    "Los menores de dieciocho años.",
+    "Los menores de dieciséis años.",
+    "Los mayores de setenta años."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 30.2 exime a los menores de catorce años; la autoridad lo comunicará al Ministerio Fiscal.",
+   "referencia": "art. 30.2 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-027",
+   "enunciado": "¿Quién es competente en la Administración General del Estado para sancionar las infracciones muy graves en grado máximo?",
+   "opciones": [
+    "El Secretario de Estado de Seguridad.",
+    "El Delegado del Gobierno.",
+    "El Director General de la Policía.",
+    "El Ministro del Interior."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 32.1.a) atribuye al Ministro del Interior las muy graves en grado máximo.",
+   "referencia": "art. 32.1.a) LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-028",
+   "enunciado": "¿Quién sanciona las infracciones graves y leves en el ámbito de la Administración General del Estado?",
+   "opciones": [
+    "Los Subdelegados del Gobierno.",
+    "El Secretario de Estado de Seguridad.",
+    "Los Delegados del Gobierno en las Comunidades Autónomas y en Ceuta y Melilla.",
+    "Los alcaldes."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 32.1.c) atribuye a los Delegados del Gobierno las graves y leves.",
+   "referencia": "art. 32.1.c) LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-029",
+   "enunciado": "La negativa a identificarse a requerimiento de la autoridad o sus agentes es una infracción:",
+   "opciones": [
+    "Leve.",
+    "Grave.",
+    "Muy grave.",
+    "No es infracción."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 36.6 la tipifica como grave, junto con la desobediencia o resistencia no constitutiva de delito.",
+   "referencia": "art. 36.6 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-030",
+   "enunciado": "Las faltas de respeto y consideración a un miembro de las FCS en el ejercicio de sus funciones, si no son delito, constituyen una infracción:",
+   "opciones": [
+    "Leve.",
+    "Grave.",
+    "Muy grave.",
+    "No es infracción."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 37.4 las tipifica como infracción leve.",
+   "referencia": "art. 37.4 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-031",
+   "enunciado": "La perturbación grave de la seguridad ciudadana en manifestaciones frente a las sedes del Congreso o del Senado, aunque no estén reunidos, es una infracción:",
+   "opciones": [
+    "Leve.",
+    "Muy grave.",
+    "No es infracción.",
+    "Grave."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 36.2 la tipifica como grave cuando no constituya infracción penal.",
+   "referencia": "art. 36.2 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-032",
+   "enunciado": "¿Cuál es la cuantía de la multa por una infracción leve?",
+   "opciones": [
+    "De 601 a 30.000 euros.",
+    "De 30 a 300 euros.",
+    "De 100 a 600 euros.",
+    "De 1.000 a 5.000 euros."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 39.1 sanciona las leves con multa de 100 a 600 euros.",
+   "referencia": "art. 39.1 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-033",
+   "enunciado": "Las infracciones muy graves se sancionan con multa de:",
+   "opciones": [
+    "601 a 30.000 euros.",
+    "30.001 a 600.000 euros.",
+    "60.001 a 1.000.000 de euros.",
+    "100 a 600 euros."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 39.1 lo fija así.",
+   "referencia": "art. 39.1 LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-034",
+   "enunciado": "El grado mínimo de la multa por infracciones graves comprende:",
+   "opciones": [
+    "De 601 a 10.400 euros.",
+    "De 601 a 20.200 euros.",
+    "De 10.401 a 20.200 euros.",
+    "De 20.201 a 30.000 euros."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 39.1.b) fija el grado mínimo de 601 a 10.400, el medio de 10.401 a 20.200 y el máximo de 20.201 a 30.000 euros.",
+   "referencia": "art. 39.1.b) LO 4/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T13-035",
+   "enunciado": "¿En qué plazo prescriben las infracciones graves?",
+   "opciones": [
+    "A los seis meses.",
+    "A los dos años.",
+    "A los tres años.",
+    "Al año."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 38.1 fija seis meses para las leves, un año para las graves y dos años para las muy graves.",
+   "referencia": "art. 38.1 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-036",
+   "enunciado": "¿En qué plazo prescriben las sanciones impuestas por infracciones muy graves?",
+   "opciones": [
+    "A los dos años.",
+    "A los cinco años.",
+    "A los tres años.",
+    "Al año."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 40.1 fija tres años para las muy graves, dos para las graves y uno para las leves.",
+   "referencia": "art. 40.1 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-037",
+   "enunciado": "¿Cuándo caduca el procedimiento sancionador de la LO 4/2015?",
+   "opciones": [
+    "A los seis meses de su incoación.",
+    "Transcurrido un año desde su incoación sin que se haya notificado la resolución.",
+    "A los tres meses sin actuaciones.",
+    "A los dos años."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 50.1 fija la caducidad en un año desde la incoación sin notificar la resolución.",
+   "referencia": "art. 50.1 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-038",
+   "enunciado": "Según el artículo 52, las denuncias de los agentes que presenciaron los hechos:",
+   "opciones": [
+    "Constituyen base suficiente para resolver, salvo prueba en contrario y previa ratificación si los hechos son negados.",
+    "Tienen presunción absoluta de veracidad.",
+    "Carecen de valor si el denunciado las niega.",
+    "Solo sirven para iniciar el procedimiento, sin valor probatorio."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 52 les da valor probatorio con esos límites.",
+   "referencia": "art. 52 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-039",
+   "enunciado": "En el procedimiento abreviado, el pago voluntario de la multa dentro de plazo supone una reducción del:",
+   "opciones": [
+    "25 por ciento.",
+    "30 por ciento.",
+    "10 por ciento.",
+    "50 por ciento."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 54.3.a) establece una reducción del 50 por ciento.",
+   "referencia": "art. 54.3.a) LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-040",
+   "enunciado": "¿De cuánto tiempo dispone el interesado para el pago voluntario con reducción en el procedimiento abreviado?",
+   "opciones": [
+    "Diez días.",
+    "Un mes.",
+    "Quince días.",
+    "Tres días."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 54.1 concede quince días desde la notificación del acuerdo de incoación.",
+   "referencia": "art. 54.1 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-041",
+   "enunciado": "¿Se aplica el procedimiento sancionador abreviado a las infracciones muy graves?",
+   "opciones": [
+    "Sí, en las mismas condiciones que a las graves.",
+    "No, solo a las graves y leves.",
+    "Solo a las muy graves en grado mínimo.",
+    "Solo a las leves."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 54.2 excluye las infracciones muy graves.",
+   "referencia": "art. 54.2 LO 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-042",
+   "enunciado": "Según la Ley 5/2014, las actividades de seguridad privada tienen, respecto de la seguridad pública, la consideración de:",
+   "opciones": [
+    "Complementarias y subordinadas.",
+    "Independientes y paralelas.",
+    "Sustitutivas en caso de necesidad.",
+    "Prioritarias respecto de la seguridad pública."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1.",
+   "referencia": "art. 1.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-043",
+   "enunciado": "Es uno de los fines de la seguridad privada según el art. 4 de la Ley 5/2014:",
+   "opciones": [
+    "Sustituir a las Fuerzas y Cuerpos de Seguridad en la vía pública.",
+    "Investigar los delitos perseguibles de oficio.",
+    "Sancionar las infracciones administrativas.",
+    "Complementar el monopolio de la seguridad que corresponde al Estado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.c).",
+   "referencia": "art. 4 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-044",
+   "enunciado": "¿Sobre qué delitos puede versar la investigación privada como actividad de seguridad privada?",
+   "opciones": [
+    "Sobre cualquier delito.",
+    "Sobre delitos perseguibles de oficio, con permiso del juez.",
+    "Sobre delitos solo perseguibles a instancia de parte.",
+    "Solo sobre delitos de terrorismo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.1.h).",
+   "referencia": "art. 5.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-045",
+   "enunciado": "La actividad de investigación privada la prestan, con carácter exclusivo y excluyente:",
+   "opciones": [
+    "Las empresas de seguridad privada.",
+    "Los despachos de detectives.",
+    "Los jefes de seguridad.",
+    "Los vigilantes de seguridad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.2.",
+   "referencia": "art. 5.2 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-046",
+   "enunciado": "Las entidades que quieran constituir una central receptora de alarmas de uso propio necesitan:",
+   "opciones": [
+    "Autorización previa del Ministerio del Interior o del órgano autonómico competente.",
+    "Solo comunicarlo al Ayuntamiento.",
+    "Ningún trámite.",
+    "Licencia municipal de actividad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 5.3.",
+   "referencia": "art. 5.3 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-047",
+   "enunciado": "La fabricación y venta de productos de seguridad y de cerrajería de seguridad, según la Ley 5/2014:",
+   "opciones": [
+    "Es una actividad reservada a las empresas de seguridad.",
+    "Exige habilitación como vigilante de seguridad.",
+    "Requiere autorización del Ministerio del Interior en todo caso.",
+    "Queda fuera de su ámbito de aplicación."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 6.1.a): actividades compatibles fuera del ámbito de la ley.",
+   "referencia": "art. 6.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-048",
+   "enunciado": "Las cautelas que una persona adopta por sí y para sí para proteger su entorno, sin contraprestación, se denominan en la Ley 5/2014:",
+   "opciones": [
+    "Seguridad privada propia, sujeta a autorización.",
+    "Actividad compatible sujeta a declaración responsable.",
+    "Autoprotección, y no están sujetas a la ley.",
+    "Seguridad pública delegada."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7.1.",
+   "referencia": "art. 7.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-049",
+   "enunciado": "¿Puede prestarse un servicio de seguridad privada sin contrato previo?",
+   "opciones": [
+    "Sí, si es urgente.",
+    "No, ningún servicio puede prestarse sin haber sido previamente contratado y, en su caso, autorizado.",
+    "Sí, si se comunica después al Ministerio del Interior.",
+    "Sí, si el cliente es una Administración."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 9.1.",
+   "referencia": "art. 9.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-050",
+   "enunciado": "Los contratos de servicios de seguridad privada deben formalizarse:",
+   "opciones": [
+    "Por escrito y comunicarse al Ministerio del Interior o al órgano autonómico antes de iniciarse.",
+    "Verbalmente o por escrito, sin comunicación.",
+    "Por escrito y comunicarse al terminar el servicio.",
+    "Por escrito, sin necesidad de comunicación."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 9.2.",
+   "referencia": "art. 9.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-051",
+   "enunciado": "¿De qué ministerio depende el Registro Nacional de Seguridad Privada?",
+   "opciones": [
+    "Del Ministerio de Trabajo.",
+    "Del Ministerio de Justicia.",
+    "Del Ministerio de Defensa.",
+    "Del Ministerio del Interior."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 11.1.",
+   "referencia": "art. 11.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-052",
+   "enunciado": "La inscripción del personal y de las empresas de seguridad privada en el Registro Nacional se hace:",
+   "opciones": [
+    "A instancia del interesado, con tasa.",
+    "Solo si lo pide el cliente.",
+    "De oficio, una vez concedida la autorización o habilitación.",
+    "Por sorteo entre las solicitudes."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 11.1.",
+   "referencia": "art. 11.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-053",
+   "enunciado": "La habilitación e inhabilitación del personal de seguridad privada corresponde a:",
+   "opciones": [
+    "Las comunidades autónomas.",
+    "La Administración General del Estado, a través del Ministerio del Interior.",
+    "Los ayuntamientos.",
+    "La Unión Europea."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 12.1.c).",
+   "referencia": "art. 12.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-054",
+   "enunciado": "Las comunidades autónomas competentes autorizan las empresas de seguridad cuando:",
+   "opciones": [
+    "Tienen su domicilio en la comunidad y su ámbito de actuación se limita a su territorio.",
+    "Tienen más de cien trabajadores.",
+    "Lo solicita la propia empresa.",
+    "Prestan servicios en tres provincias."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 13.1.a).",
+   "referencia": "art. 13.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-055",
+   "enunciado": "Las empresas de seguridad, los despachos y el personal de seguridad privada deben comunicar a las Fuerzas y Cuerpos de Seguridad:",
+   "opciones": [
+    "Solo los delitos graves.",
+    "Solo lo que les pida el cliente.",
+    "Únicamente las faltas leves.",
+    "Todo hecho delictivo del que tengan conocimiento en el ejercicio de su actividad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 14.2.",
+   "referencia": "art. 14.2 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-056",
+   "enunciado": "Las comisiones mixtas de seguridad privada tienen el carácter de:",
+   "opciones": [
+    "Órganos sancionadores.",
+    "Órganos de inspección.",
+    "Órganos consultivos y de colaboración entre las administraciones y el sector.",
+    "Órganos jurisdiccionales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 16.2.",
+   "referencia": "art. 16.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-057",
+   "enunciado": "¿Qué actividad del art. 5.1 no pueden prestar las empresas de seguridad privada?",
+   "opciones": [
+    "El transporte de fondos.",
+    "La investigación privada.",
+    "La explotación de centrales de alarmas.",
+    "La protección de personas determinadas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.1: todas salvo la del párrafo h).",
+   "referencia": "art. 17.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-058",
+   "enunciado": "La autorización administrativa de una empresa de seguridad se sustituye por una declaración responsable cuando se dedica exclusivamente a:",
+   "opciones": [
+    "La instalación y mantenimiento de sistemas de seguridad conectados a centrales.",
+    "La vigilancia de eventos.",
+    "El transporte de explosivos.",
+    "La vigilancia con armas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 18.2, en relación con el art. 5.1.f).",
+   "referencia": "art. 18.2 Ley 5/2014",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T13-059",
+   "enunciado": "¿Qué validez tiene la autorización o la declaración responsable de una empresa de seguridad?",
+   "opciones": [
+    "Cinco años.",
+    "Diez años, renovables.",
+    "Un año.",
+    "Indefinida."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 18.3.",
+   "referencia": "art. 18.3 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-060",
+   "enunciado": "Los representantes legales de las empresas de seguridad privada deben:",
+   "opciones": [
+    "Ser de nacionalidad española.",
+    "Estar habilitados como directores de seguridad.",
+    "Carecer de antecedentes penales por delitos dolosos.",
+    "Residir en la misma provincia que la sede."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 22.2.b).",
+   "referencia": "art. 22.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-061",
+   "enunciado": "¿Quién puede abrir un despacho de detectives privados?",
+   "opciones": [
+    "Cualquier empresa de seguridad privada.",
+    "Personas físicas habilitadas como detectives o personas jurídicas constituidas exclusivamente por detectives habilitados.",
+    "Cualquier abogado colegiado.",
+    "Cualquier sociedad mercantil."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 24.1.",
+   "referencia": "art. 24.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-062",
+   "enunciado": "Los despachos de detectives deben formalizar por escrito un contrato:",
+   "opciones": [
+    "Por cada servicio de investigación que se les encargue.",
+    "Anual con cada cliente.",
+    "Solo en los servicios de más de un mes.",
+    "Solo cuando lo exija el cliente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 25.1.a).",
+   "referencia": "art. 25.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-063",
+   "enunciado": "¿Cuál de estas figuras forma parte del personal de seguridad privada según el art. 26?",
+   "opciones": [
+    "El instalador de cerraduras.",
+    "El conserje de una comunidad de vecinos.",
+    "El recepcionista de un hotel.",
+    "El director de seguridad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 26.1.",
+   "referencia": "art. 26.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-064",
+   "enunciado": "Para habilitarse como vigilante de explosivos es necesario haber obtenido antes la habilitación como:",
+   "opciones": [
+    "Escolta privado.",
+    "Jefe de seguridad.",
+    "Vigilante de seguridad.",
+    "Guarda rural."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 26.2.",
+   "referencia": "art. 26.2 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-065",
+   "enunciado": "Para habilitarse como guardapesca marítimo es necesario haber obtenido antes la habilitación como:",
+   "opciones": [
+    "Vigilante de seguridad.",
+    "Guarda rural.",
+    "Vigilante de explosivos.",
+    "Escolta privado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 26.2.",
+   "referencia": "art. 26.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-066",
+   "enunciado": "¿A qué órgano corresponde la habilitación de los guardas rurales y sus especialidades?",
+   "opciones": [
+    "A la Dirección General de la Guardia Civil.",
+    "A la Dirección General de la Policía.",
+    "A las comunidades autónomas.",
+    "A los ayuntamientos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 27.3.",
+   "referencia": "art. 27.3 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-067",
+   "enunciado": "¿Qué documento acredita al personal de seguridad privada en el ejercicio de sus funciones?",
+   "opciones": [
+    "El DNI con anotación profesional.",
+    "El contrato de trabajo.",
+    "El carné de conducir.",
+    "La tarjeta de identidad profesional."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 27.2.",
+   "referencia": "art. 27.2 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-068",
+   "enunciado": "Para habilitarse como personal de seguridad privada no se puede haber sido sancionado por infracción muy grave en materia de seguridad privada en los:",
+   "opciones": [
+    "Dos años anteriores.",
+    "Diez años anteriores.",
+    "Cuatro años anteriores.",
+    "Un año anterior."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 28.1.f): dos años para las graves y cuatro para las muy graves.",
+   "referencia": "art. 28.1 Ley 5/2014",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T13-069",
+   "enunciado": "Es requisito general para obtener la habilitación de personal de seguridad privada:",
+   "opciones": [
+    "Tener al menos veintiún años.",
+    "Ser mayor de edad.",
+    "Tener nacionalidad española.",
+    "Tener al menos veinticinco años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 28.1.b).",
+   "referencia": "art. 28.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-070",
+   "enunciado": "¿Cuál de estos es un principio básico de actuación del personal de seguridad privada según el art. 30?",
+   "opciones": [
+    "La reserva profesional sobre los hechos que conozca en sus funciones.",
+    "La publicidad de sus actuaciones.",
+    "La autonomía respecto de las Fuerzas y Cuerpos de Seguridad.",
+    "La obediencia exclusiva al cliente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 30.g).",
+   "referencia": "art. 30 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-071",
+   "enunciado": "Las agresiones al personal de seguridad privada se consideran agresiones a agentes de la autoridad cuando el personal:",
+   "opciones": [
+    "Viste uniforme, en cualquier caso.",
+    "Presta servicio en un edificio público.",
+    "Actúa fuera de su horario de servicio.",
+    "Está debidamente identificado y actúa en cooperación y bajo el mando de las Fuerzas y Cuerpos de Seguridad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 31.",
+   "referencia": "art. 31 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-072",
+   "enunciado": "En los controles de acceso a un inmueble, los vigilantes de seguridad:",
+   "opciones": [
+    "Pueden retener la documentación hasta la salida.",
+    "No pueden pedir la identificación.",
+    "No pueden retener la documentación personal, pero sí impedir el acceso.",
+    "Pueden registrar los bolsos sin causa en la vía pública."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 32.1.b).",
+   "referencia": "art. 32.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-073",
+   "enunciado": "Un vigilante detiene a un delincuente en relación con el objeto de su protección. ¿Qué debe hacer?",
+   "opciones": [
+    "Interrogarlo antes de entregarlo.",
+    "Ponerlo inmediatamente a disposición de las Fuerzas y Cuerpos de Seguridad, sin interrogarlo.",
+    "Retenerlo hasta que llegue el cliente.",
+    "Trasladarlo a la sede de la empresa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 32.1.d). No se considera interrogatorio anotar sus datos personales para comunicarlos.",
+   "referencia": "art. 32.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-074",
+   "enunciado": "Los vigilantes de seguridad pueden simultanear sus funciones con otras tareas:",
+   "opciones": [
+    "No, se dedican exclusivamente a las funciones de seguridad propias.",
+    "Sí, si lo autoriza la empresa.",
+    "Sí, las de mantenimiento del edificio.",
+    "Sí, las de recepcionista."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 32.2.",
+   "referencia": "art. 32.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-075",
+   "enunciado": "¿Cuándo pueden los escoltas privados realizar detenciones?",
+   "opciones": [
+    "Siempre que lo pida la persona protegida.",
+    "Nunca, en ningún caso.",
+    "Cuando lo considere oportuno el jefe de seguridad.",
+    "Solo si resulta imprescindible por una agresión o intento manifiesto de agresión a la persona protegida o a ellos mismos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 33.2.",
+   "referencia": "art. 33.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-076",
+   "enunciado": "Los guardas rurales ejercen sus funciones de vigilancia y protección en:",
+   "opciones": [
+    "Centros comerciales urbanos.",
+    "Aeropuertos.",
+    "Fincas rústicas y las instalaciones que se encuentren en ellas.",
+    "Puertos comerciales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 34.1.",
+   "referencia": "art. 34.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-077",
+   "enunciado": "El análisis de situaciones de riesgo y la organización del personal de seguridad dentro de la empresa de seguridad corresponde al:",
+   "opciones": [
+    "Escolta privado.",
+    "Jefe de seguridad.",
+    "Operador de seguridad.",
+    "Guarda rural."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 35.1.",
+   "referencia": "art. 35.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-078",
+   "enunciado": "Si un detective privado conoce un delito perseguible de oficio, debe:",
+   "opciones": [
+    "Denunciarlo inmediatamente ante la autoridad competente.",
+    "Investigarlo y entregar el informe a su cliente.",
+    "Guardar reserva profesional.",
+    "Comunicarlo solo al cliente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 37.4.",
+   "referencia": "art. 37.4 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-079",
+   "enunciado": "¿Con qué funciones es incompatible la de detective privado?",
+   "opciones": [
+    "Solo con las de vigilante de explosivos.",
+    "Solo con las de funcionario de la Administración del Estado.",
+    "Solo con las de profesor.",
+    "Con las del resto del personal de seguridad privada y con las de empleado público."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 37.3.",
+   "referencia": "art. 37.3 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-080",
+   "enunciado": "¿Quién homologa los medios que usan las empresas de seguridad en la prestación de sus servicios?",
+   "opciones": [
+    "El Ministerio de Industria.",
+    "La Dirección General de Tráfico.",
+    "El Ministerio del Interior.",
+    "El Ministerio de Hacienda."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 39.1.",
+   "referencia": "art. 39.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-081",
+   "enunciado": "¿Incluyen armas de fuego los medios de defensa reglamentarios del personal de seguridad privada uniformado?",
+   "opciones": [
+    "Sí, siempre.",
+    "No.",
+    "Sí, en servicios nocturnos.",
+    "Solo en servicios de escolta."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 39.2. Los servicios con armas de fuego se regulan aparte en el art. 40.",
+   "referencia": "art. 39.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-082",
+   "enunciado": "Se prestan con armas de fuego, según la Ley 5/2014, los servicios de vigilancia y protección:",
+   "opciones": [
+    "Del transporte de dinero, valores y objetos valiosos.",
+    "De centros comerciales.",
+    "De urbanizaciones.",
+    "De oficinas bancarias en horario diurno."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 40.1.a).",
+   "referencia": "art. 40.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-083",
+   "enunciado": "¿Necesita autorización previa la vigilancia en un polígono industrial delimitado, incluidas sus vías de uso común?",
+   "opciones": [
+    "No, nunca.",
+    "Solo si se presta con armas.",
+    "Solo si hay más de diez naves.",
+    "Sí, requiere autorización previa del órgano competente."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 41.2.a).",
+   "referencia": "art. 41.2 Ley 5/2014",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T13-084",
+   "enunciado": "La persecución de quien es sorprendido en flagrante delito en relación con lo vigilado permite a los vigilantes actuar fuera del inmueble:",
+   "opciones": [
+    "Solo con autorización del Ministerio del Interior.",
+    "Solo si les acompaña la policía.",
+    "Sin necesidad de autorización previa.",
+    "Solo con orden judicial."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 41.1.f).",
+   "referencia": "art. 41.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-085",
+   "enunciado": "La videovigilancia cuyo fin es prevenir infracciones e impedir accesos no autorizados la prestan necesariamente:",
+   "opciones": [
+    "Operadores de seguridad.",
+    "Vigilantes de seguridad o, en su caso, guardas rurales.",
+    "Técnicos de mantenimiento.",
+    "Detectives privados."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 42.1.",
+   "referencia": "art. 42.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-086",
+   "enunciado": "La recepción y verificación no personal de señales de alarma y su transmisión a las FCS corresponde a los:",
+   "opciones": [
+    "Operadores de seguridad.",
+    "Escoltas privados.",
+    "Detectives privados.",
+    "Vigilantes de explosivos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 47.1.",
+   "referencia": "art. 47.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-087",
+   "enunciado": "¿Puede un detective privado investigar la vida íntima de una persona que transcurre en su domicilio?",
+   "opciones": [
+    "Sí, con encargo de un familiar.",
+    "Sí, si acredita interés legítimo.",
+    "Sí, si el cliente es su cónyuge.",
+    "No, en ningún caso."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 48.3.",
+   "referencia": "art. 48.3 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-088",
+   "enunciado": "¿Cuántos informes de investigación deben elaborarse por cada servicio contratado a un detective?",
+   "opciones": [
+    "Uno por cada día de investigación.",
+    "Uno provisional y otro definitivo.",
+    "Uno único.",
+    "Uno por cada agente que intervenga."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 49.1.",
+   "referencia": "art. 49.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T13-089",
+   "enunciado": "Las medidas de seguridad cuya función es impedir o dificultar el acceso mediante barreras son las de seguridad:",
+   "opciones": [
+    "Organizativa.",
+    "Física.",
+    "Electrónica.",
+    "Informática."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 52.1.a).",
+   "referencia": "art. 52.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T13-090",
+   "enunciado": "Las medidas que protegen la integridad, confidencialidad y disponibilidad de los sistemas de información son de seguridad:",
+   "opciones": [
+    "Informática.",
+    "Física.",
+    "Personal.",
+    "Organizativa."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 52.1.c).",
+   "referencia": "art. 52.1 Ley 5/2014",
+   "dificultad": 1
+  }
+ ]
+}

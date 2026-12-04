@@ -3,6 +3,12 @@
  * no lo edites a mano. Cada tema se valida con validarTema en npm test.
  */
 import type { Tema } from '@/domain/temario';
+import GC_T02 from './GC-T02.json';
+import GC_T03 from './GC-T03.json';
+import GC_T11 from './GC-T11.json';
+import GC_T12 from './GC-T12.json';
+import GC_T13 from './GC-T13.json';
+import GC_T21 from './GC-T21.json';
 import PN_T01 from './PN-T01.json';
 import PN_T02 from './PN-T02.json';
 import PN_T03 from './PN-T03.json';
@@ -30,6 +36,12 @@ import PN_T26 from './PN-T26.json';
 import PN_T43 from './PN-T43.json';
 
 export const TEMARIO: Tema[] = [
+  GC_T02 as Tema,
+  GC_T03 as Tema,
+  GC_T11 as Tema,
+  GC_T12 as Tema,
+  GC_T13 as Tema,
+  GC_T21 as Tema,
   PN_T01 as Tema,
   PN_T02 as Tema,
   PN_T03 as Tema,

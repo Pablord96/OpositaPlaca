@@ -1,0 +1,913 @@
+{
+ "id": "GC-T03",
+ "cuerpo": "GC",
+ "numero": 3,
+ "bloque": 0,
+ "titulo": "Prevención de riesgos laborales",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Objeto, ámbito y definiciones (Capítulo I, arts. 1 a 4)",
+   "texto": "La Ley 31/1995 promueve la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias para prevenir los riesgos derivados del trabajo (art. 2). Se aplica a las relaciones laborales y también al personal funcionario y estatutario, con sus peculiaridades (art. 3.1).",
+   "puntos": [
+    "No se aplica a actividades cuyas particularidades lo impidan en policía, seguridad y resguardo aduanero, servicios operativos de protección civil y peritaje forense en casos de grave riesgo, catástrofe y calamidad pública, Fuerzas Armadas y actividades militares de la Guardia Civil, aunque inspira su normativa específica (art. 3.2).",
+    "Definiciones (art. 4): prevención; riesgo laboral (posibilidad de sufrir un daño, cuya gravedad se valora por probabilidad y severidad); daños derivados del trabajo; riesgo grave e inminente; procesos potencialmente peligrosos; equipo de trabajo; condición de trabajo; y equipo de protección individual."
+   ]
+  },
+  {
+   "titulo": "Política preventiva (Capítulo II, arts. 5 a 13)",
+   "puntos": [
+    "Objetivo: mejorar las condiciones de trabajo para elevar la protección de la seguridad y salud (art. 5).",
+    "El Gobierno dicta las normas reglamentarias previa consulta a sindicatos y empresarios más representativos (art. 6). Las Administraciones laborales promueven, asesoran, vigilan y sancionan (art. 7).",
+    "El Instituto Nacional de Seguridad e Higiene en el Trabajo es el órgano científico técnico de la AGE (art. 8). La Inspección de Trabajo vigila el cumplimiento (art. 9)."
+   ]
+  },
+  {
+   "titulo": "Derechos y obligaciones (Capítulo III, arts. 14 a 29)",
+   "puntos": [
+    "Derecho a una protección eficaz y correlativo deber del empresario (art. 14). Principios de la acción preventiva: evitar riesgos, evaluar los inevitables, combatirlos en su origen, adaptar el trabajo a la persona, sustituir lo peligroso, planificar y anteponer la protección colectiva a la individual (art. 15).",
+    "Plan de prevención, evaluación de riesgos y planificación (art. 16); equipos y EPI (art. 17); información, consulta y participación (art. 18); formación dentro de la jornada (art. 19); emergencias (art. 20); riesgo grave e inminente: derecho a interrumpir la actividad (art. 21); vigilancia de la salud voluntaria como regla general (art. 22).",
+    "Documentación (art. 23), coordinación de empresas (art. 24), trabajadores especialmente sensibles (art. 25) y protección de la maternidad (art. 26).",
+    "Obligaciones de los trabajadores (art. 29): velar por su seguridad y la de los demás, usar bien los equipos y EPI, no inutilizar los dispositivos de seguridad e informar de los riesgos."
+   ]
+  },
+  {
+   "titulo": "Consulta y participación (Capítulo V, arts. 33 a 40)",
+   "puntos": [
+    "En empresas de seis o más trabajadores la participación se canaliza por sus representantes (art. 34). Delegados de Prevención: designados por y entre los representantes del personal, según una escala; hasta treinta trabajadores lo es el Delegado de Personal (art. 35).",
+    "Comité de Seguridad y Salud: órgano paritario y colegiado en empresas de cincuenta o más trabajadores, que se reúne trimestralmente (art. 38)."
+   ]
+  },
+  {
+   "titulo": "Fabricantes y responsabilidades (Capítulos VI y VII, arts. 41 a 45)",
+   "puntos": [
+    "Fabricantes, importadores y suministradores deben garantizar que sus productos no sean fuente de peligro y envasar y etiquetar los químicos identificando contenido y riesgos (art. 41).",
+    "El incumplimiento empresarial genera responsabilidades administrativas y, en su caso, penales y civiles, compatibles con indemnizaciones y recargos (art. 42).",
+    "La Inspección requiere la subsanación por escrito (art. 43) y puede paralizar los trabajos ante riesgo grave e inminente (art. 44). En las Administraciones, las infracciones se corrigen imponiendo medidas correctoras (art. 45.1)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T03-001",
+   "enunciado": "¿Cuál es el objeto de la Ley 31/1995 según su art. 2?",
+   "opciones": [
+    "Regular las prestaciones por accidente de trabajo.",
+    "Promover la seguridad y la salud de los trabajadores mediante medidas y actividades de prevención de los riesgos derivados del trabajo.",
+    "Fijar las sanciones a los trabajadores imprudentes.",
+    "Regular el régimen disciplinario de los funcionarios."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.1 Ley 31/1995.",
+   "referencia": "art. 2.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-002",
+   "enunciado": "Según la Ley 31/1995, el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa para evitar o disminuir los riesgos derivados del trabajo es:",
+   "opciones": [
+    "La prevención.",
+    "La protección.",
+    "La vigilancia de la salud.",
+    "La evaluación económica."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.1.º Ley 31/1995.",
+   "referencia": "art. 4.1.º Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-003",
+   "enunciado": "El riesgo laboral se define como:",
+   "opciones": [
+    "El daño ya producido en el trabajo.",
+    "Cualquier accidente que ocurra en la empresa.",
+    "Un accidente de tráfico in itinere en todo caso.",
+    "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.2.º Ley 31/1995.",
+   "referencia": "art. 4.2.º Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-004",
+   "enunciado": "Para calificar la gravedad de un riesgo se valoran conjuntamente:",
+   "opciones": [
+    "El coste económico y la duración de la baja.",
+    "El número de trabajadores y la antigüedad de la empresa.",
+    "La probabilidad de que se produzca el daño y su severidad.",
+    "La edad del trabajador y su categoría."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.2.º Ley 31/1995.",
+   "referencia": "art. 4.2.º Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-005",
+   "enunciado": "Según la Ley 31/1995, son daños derivados del trabajo:",
+   "opciones": [
+    "Solo los accidentes con baja médica.",
+    "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+    "Solo las enfermedades profesionales reconocidas.",
+    "Solo los daños materiales en los equipos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.3.º Ley 31/1995.",
+   "referencia": "art. 4.3.º Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-006",
+   "enunciado": "El riesgo laboral grave e inminente es aquel que:",
+   "opciones": [
+    "Resulta probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud.",
+    "Ya ha causado un daño grave.",
+    "Afecta a más de diez trabajadores.",
+    "Ha sido denunciado por un sindicato."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.4.º Ley 31/1995.",
+   "referencia": "art. 4.4.º Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-007",
+   "enunciado": "Según la Ley 31/1995, ¿qué es un equipo de trabajo?",
+   "opciones": [
+    "Un grupo de trabajadores con las mismas funciones.",
+    "El conjunto de EPI de un puesto.",
+    "El horario de trabajo.",
+    "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.6.º Ley 31/1995.",
+   "referencia": "art. 4.6.º Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-008",
+   "enunciado": "Cualquier característica del trabajo que pueda influir significativamente en la generación de riesgos se denomina:",
+   "opciones": [
+    "Factor de riesgo intolerable.",
+    "Equipo de trabajo.",
+    "Condición de trabajo.",
+    "Daño derivado del trabajo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.7.º Ley 31/1995.",
+   "referencia": "art. 4.7.º Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-009",
+   "enunciado": "Un equipo destinado a ser llevado o sujetado por el trabajador para protegerle de uno o varios riesgos es:",
+   "opciones": [
+    "Un equipo de trabajo.",
+    "Un equipo de protección individual.",
+    "Una medida de protección colectiva.",
+    "Una señal de seguridad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.8.º Ley 31/1995.",
+   "referencia": "art. 4.8.º Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-010",
+   "enunciado": "Los procesos o equipos que, en ausencia de medidas preventivas específicas, originan riesgos se denominan:",
+   "opciones": [
+    "Potencialmente peligrosos.",
+    "Intrínsecamente prohibidos.",
+    "De riesgo grave e inminente.",
+    "Exentos de evaluación."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.5.º Ley 31/1995.",
+   "referencia": "art. 4.5.º Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-011",
+   "enunciado": "¿Cuál es el primer principio de la acción preventiva del art. 15 de la Ley 31/1995?",
+   "opciones": [
+    "Evaluar todos los riesgos.",
+    "Proporcionar EPI.",
+    "Informar a la mutua.",
+    "Evitar los riesgos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 15.1.a) Ley 31/1995.",
+   "referencia": "art. 15.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-012",
+   "enunciado": "Según el art. 15 de la Ley 31/1995, los riesgos que no se puedan evitar deben:",
+   "opciones": [
+    "Asumirse por el trabajador.",
+    "Asegurarse.",
+    "Evaluarse.",
+    "Ignorarse si son leves."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15.1.b) Ley 31/1995.",
+   "referencia": "art. 15.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-013",
+   "enunciado": "¿Qué principio preventivo busca atenuar el trabajo monótono y repetitivo?",
+   "opciones": [
+    "Tener en cuenta la evolución de la técnica.",
+    "Adaptar el trabajo a la persona.",
+    "Combatir los riesgos en su origen.",
+    "Planificar la prevención."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15.1.d) Ley 31/1995.",
+   "referencia": "art. 15.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-014",
+   "enunciado": "Entre protección colectiva e individual, la Ley 31/1995 establece que:",
+   "opciones": [
+    "Debe anteponerse la protección colectiva a la individual.",
+    "Debe anteponerse la protección individual.",
+    "Ambas tienen la misma prioridad siempre.",
+    "La protección individual sustituye siempre a la colectiva."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 15.1.h) Ley 31/1995.",
+   "referencia": "art. 15.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-015",
+   "enunciado": "La efectividad de las medidas preventivas debe prever:",
+   "opciones": [
+    "Solo los actos dolosos del trabajador.",
+    "Las imprudencias temerarias del trabajador.",
+    "Las órdenes del empresario exclusivamente.",
+    "Las distracciones o imprudencias no temerarias que pudiera cometer el trabajador."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 15.4 Ley 31/1995.",
+   "referencia": "art. 15.4 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-016",
+   "enunciado": "¿Quién puede acceder a las zonas de riesgo grave y específico?",
+   "opciones": [
+    "Cualquier trabajador con EPI.",
+    "Solo los delegados de prevención.",
+    "Solo los trabajadores que hayan recibido información suficiente y adecuada.",
+    "Cualquier trabajador que lo solicite."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15.3 Ley 31/1995.",
+   "referencia": "art. 15.3 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-017",
+   "enunciado": "Una barandilla en un andamio es un ejemplo de:",
+   "opciones": [
+    "Protección individual.",
+    "Protección colectiva.",
+    "Vigilancia de la salud.",
+    "Equipo de trabajo."
+   ],
+   "correcta": 1,
+   "explicacion": "La protección colectiva protege a varios trabajadores a la vez sin que tengan que llevarla encima; el EPI lo lleva el trabajador (art. 4.8.º Ley 31/1995).",
+   "referencia": "arts. 4.8.º y 15.1.h) Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-018",
+   "enunciado": "Según el art. 14 de la Ley 31/1995, el derecho de los trabajadores a una protección eficaz supone:",
+   "opciones": [
+    "Un correlativo deber del empresario de protegerlos frente a los riesgos laborales.",
+    "Un deber exclusivo de la Inspección de Trabajo.",
+    "Una obligación de los trabajadores de autoprotegerse sin ayuda.",
+    "Una facultad discrecional del empresario."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.1 Ley 31/1995. Este deber también corresponde a las Administraciones públicas respecto de su personal.",
+   "referencia": "art. 14.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-019",
+   "enunciado": "¿Cuál de los siguientes forma parte del derecho a una protección eficaz según el art. 14?",
+   "opciones": [
+    "El cobro de un plus de peligrosidad.",
+    "La elección del horario de trabajo.",
+    "La reducción de jornada a voluntad.",
+    "La paralización de la actividad en caso de riesgo grave e inminente."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 14.1 Ley 31/1995.",
+   "referencia": "art. 14.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-020",
+   "enunciado": "Los instrumentos esenciales para gestionar y aplicar el plan de prevención son:",
+   "opciones": [
+    "El seguro de accidentes y el plan de emergencia.",
+    "El convenio colectivo y el calendario laboral.",
+    "La evaluación de riesgos laborales y la planificación de la actividad preventiva.",
+    "El registro de jornada y las nóminas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 16.2 Ley 31/1995.",
+   "referencia": "art. 16.2 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-021",
+   "enunciado": "La vigilancia periódica del estado de salud de los trabajadores, como regla general:",
+   "opciones": [
+    "Es siempre obligatoria.",
+    "Solo puede llevarse a cabo con el consentimiento del trabajador.",
+    "La decide libremente el empresario.",
+    "Solo puede hacerla la Inspección de Trabajo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 22.1 Ley 31/1995, con las excepciones previstas.",
+   "referencia": "art. 22.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-022",
+   "enunciado": "La formación de los trabajadores en prevención debe impartirse:",
+   "opciones": [
+    "Siempre que sea posible, dentro de la jornada de trabajo.",
+    "Siempre fuera de la jornada.",
+    "Solo al incorporarse a la empresa.",
+    "Siempre a cargo del trabajador."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 19.2 Ley 31/1995; si se imparte fuera, se descuenta el tiempo de la jornada.",
+   "referencia": "art. 19.2 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-023",
+   "enunciado": "¿Cuándo debe recibir el trabajador formación en materia preventiva?",
+   "opciones": [
+    "Solo una vez, al ser contratado.",
+    "Solo si ha sufrido un accidente.",
+    "Cada cinco años.",
+    "Al ser contratado y cuando cambien sus funciones o se introduzcan nuevas tecnologías o equipos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 19.1 Ley 31/1995.",
+   "referencia": "art. 19.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-024",
+   "enunciado": "Ante un riesgo grave e inminente para su vida o su salud, el trabajador:",
+   "opciones": [
+    "Debe seguir trabajando hasta que llegue su superior.",
+    "Solo puede pararla con autorización escrita.",
+    "Tiene derecho a interrumpir su actividad y abandonar el lugar de trabajo si es necesario.",
+    "Debe pedir permiso al comité de empresa."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 21.2 Ley 31/1995.",
+   "referencia": "art. 21.2 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-025",
+   "enunciado": "Los trabajadores especialmente sensibles por sus características personales o estado biológico conocido:",
+   "opciones": [
+    "No pueden ser contratados.",
+    "Deben ser protegidos de forma específica, teniendo en cuenta esos aspectos en la evaluación de riesgos.",
+    "Reciben la misma protección que el resto sin distinción.",
+    "Deben pagar un seguro adicional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 25.1 Ley 31/1995.",
+   "referencia": "art. 25.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-026",
+   "enunciado": "Si la evaluación revela un riesgo para una trabajadora embarazada, la primera medida que debe adoptar el empresario es:",
+   "opciones": [
+    "Adaptar las condiciones o el tiempo de trabajo de la trabajadora.",
+    "Despedirla con indemnización.",
+    "Concederle vacaciones forzosas.",
+    "Reducirle el salario."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 26.1 Ley 31/1995; puede incluir no realizar trabajo nocturno o a turnos.",
+   "referencia": "art. 26.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-027",
+   "enunciado": "Según el art. 29 de la Ley 31/1995, cada trabajador debe velar:",
+   "opciones": [
+    "Solo por su propia seguridad.",
+    "Por la seguridad de toda la empresa, sustituyendo al empresario.",
+    "Por la de los clientes únicamente.",
+    "Por su propia seguridad y salud y por la de las personas a las que pueda afectar su actividad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 29.1 Ley 31/1995.",
+   "referencia": "art. 29.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-028",
+   "enunciado": "El empresario debe analizar las posibles situaciones de emergencia y adoptar medidas en materia de:",
+   "opciones": [
+    "Solo lucha contra incendios.",
+    "Solo evacuación.",
+    "Primeros auxilios, lucha contra incendios y evacuación de los trabajadores.",
+    "Solo primeros auxilios."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 20 Ley 31/1995.",
+   "referencia": "art. 20 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-029",
+   "enunciado": "Según el art. 17 de la Ley 31/1995, el empresario debe proporcionar EPI adecuados y:",
+   "opciones": [
+    "Cobrar su coste al trabajador.",
+    "Velar por su uso efectivo.",
+    "Dejar su uso a la elección del trabajador.",
+    "Exigir que el trabajador lo compre."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.2 Ley 31/1995.",
+   "referencia": "art. 17.2 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-030",
+   "enunciado": "La información sobre riesgos, en las empresas con representantes de los trabajadores, se facilita:",
+   "opciones": [
+    "A través de los representantes, aunque los riesgos específicos del puesto se informan directamente a cada trabajador.",
+    "Solo a los representantes.",
+    "Solo mediante carteles en el centro.",
+    "Solo verbalmente al encargado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 18.1 Ley 31/1995.",
+   "referencia": "art. 18.1 Ley 31/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T03-031",
+   "enunciado": "¿Se aplica la Ley 31/1995 al personal funcionario de las Administraciones públicas?",
+   "opciones": [
+    "No, solo a los trabajadores con contrato laboral.",
+    "Solo a los funcionarios de la Administración local.",
+    "Solo a los funcionarios docentes.",
+    "Sí, con las peculiaridades previstas en la ley o en sus normas de desarrollo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 3.1 Ley 31/1995.",
+   "referencia": "art. 3.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-032",
+   "enunciado": "La Ley 31/1995 no se aplica en las actividades cuyas particularidades lo impidan en las funciones públicas de:",
+   "opciones": [
+    "Sanidad y educación.",
+    "Hacienda y Seguridad Social.",
+    "Policía, seguridad y resguardo aduanero.",
+    "Construcción y minería."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.2 Ley 31/1995; la ley inspira la normativa específica de esas actividades.",
+   "referencia": "art. 3.2 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-033",
+   "enunciado": "En las actividades excluidas por el art. 3.2, la Ley 31/1995:",
+   "opciones": [
+    "No tiene ningún efecto.",
+    "Inspira la normativa específica que regule la seguridad y salud de esos trabajadores.",
+    "Se aplica de forma supletoria en todo caso.",
+    "Se aplica íntegramente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3.2, último párrafo, Ley 31/1995.",
+   "referencia": "art. 3.2 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-034",
+   "enunciado": "¿Qué actividades de la Guardia Civil quedan excluidas de la Ley 31/1995 según su art. 3.2?",
+   "opciones": [
+    "Las actividades militares de la Guardia Civil.",
+    "Cualquier actividad de la Guardia Civil, sin distinción.",
+    "Las actividades administrativas de la Guardia Civil.",
+    "Solo las actividades de tráfico."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.2 Ley 31/1995.",
+   "referencia": "art. 3.2 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-035",
+   "enunciado": "¿Forma parte de la normativa de prevención un convenio colectivo con medidas preventivas?",
+   "opciones": [
+    "No, solo las leyes y reglamentos.",
+    "Solo si lo homologa la Inspección de Trabajo.",
+    "Solo si lo publica el BOE.",
+    "Sí, la normativa incluye normas legales o convencionales con prescripciones preventivas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1 Ley 31/1995.",
+   "referencia": "art. 1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-036",
+   "enunciado": "El deber de protección de los trabajadores frente a los riesgos laborales, respecto del personal a su servicio, corresponde también:",
+   "opciones": [
+    "Solo a la Inspección de Trabajo.",
+    "A las mutuas exclusivamente.",
+    "A las Administraciones públicas.",
+    "A los sindicatos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14.1 Ley 31/1995.",
+   "referencia": "art. 14.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-037",
+   "enunciado": "¿Cuál de las siguientes es una obligación del trabajador según el art. 29 de la Ley 31/1995?",
+   "opciones": [
+    "Elaborar el plan de prevención.",
+    "No poner fuera de funcionamiento los dispositivos de seguridad existentes.",
+    "Contratar el servicio de prevención ajeno.",
+    "Fijar la cuantía de las sanciones."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 29.2.3.º Ley 31/1995.",
+   "referencia": "art. 29.2 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-038",
+   "enunciado": "El trabajador debe informar de inmediato a su superior y a los encargados de prevención de:",
+   "opciones": [
+    "Cualquier situación que, a su juicio, entrañe un riesgo para la seguridad y la salud.",
+    "Solo los accidentes con baja.",
+    "Las faltas de puntualidad de sus compañeros.",
+    "Solo las averías de su vehículo particular."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 29.2.4.º Ley 31/1995.",
+   "referencia": "art. 29.2 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-039",
+   "enunciado": "¿Qué documentación debe elaborar y conservar el empresario a disposición de la autoridad laboral?",
+   "opciones": [
+    "Solo el registro de jornada.",
+    "Solo los partes de accidente.",
+    "Solo el libro de visitas.",
+    "El plan de prevención, la evaluación de riesgos, la planificación preventiva y los controles de salud, entre otros."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 23.1 Ley 31/1995.",
+   "referencia": "art. 23.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-040",
+   "enunciado": "Cuando en un mismo centro de trabajo trabajan empleados de dos o más empresas, estas deben:",
+   "opciones": [
+    "Actuar cada una de forma independiente.",
+    "Dejar la prevención en manos de la empresa más grande.",
+    "Cooperar en la aplicación de la normativa de prevención y establecer los medios de coordinación necesarios.",
+    "Contratar un único seguro común."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 24.1 Ley 31/1995.",
+   "referencia": "art. 24.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-041",
+   "enunciado": "¿En qué empresas se canaliza la participación de los trabajadores en prevención a través de sus representantes?",
+   "opciones": [
+    "En las de más de cincuenta trabajadores.",
+    "En las que cuenten con seis o más trabajadores.",
+    "En todas, sin excepción.",
+    "En las de veinte o más trabajadores."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 34.1 Ley 31/1995.",
+   "referencia": "art. 34.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-042",
+   "enunciado": "Los Delegados de Prevención son designados:",
+   "opciones": [
+    "Por y entre los representantes del personal.",
+    "Por el empresario.",
+    "Por la Inspección de Trabajo.",
+    "Por sorteo entre la plantilla."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 35.2 Ley 31/1995.",
+   "referencia": "art. 35.2 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-043",
+   "enunciado": "En una empresa de 80 trabajadores, ¿cuántos Delegados de Prevención corresponden?",
+   "opciones": [
+    "Uno.",
+    "Tres.",
+    "Cuatro.",
+    "Dos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 35.2 Ley 31/1995: de 50 a 100 trabajadores, 2 Delegados de Prevención.",
+   "referencia": "art. 35.2 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-044",
+   "enunciado": "En las empresas de hasta treinta trabajadores, el Delegado de Prevención es:",
+   "opciones": [
+    "El propio empresario.",
+    "Un técnico externo.",
+    "El Delegado de Personal.",
+    "El encargado de turno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 35.2 Ley 31/1995.",
+   "referencia": "art. 35.2 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-045",
+   "enunciado": "¿Cuál es el número máximo de Delegados de Prevención según la escala del art. 35?",
+   "opciones": [
+    "Diez, a partir de 5.000 trabajadores.",
+    "Ocho, a partir de 4.001 trabajadores.",
+    "Seis, a partir de 2.001 trabajadores.",
+    "Doce, a partir de 10.000 trabajadores."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 35.2 Ley 31/1995.",
+   "referencia": "art. 35.2 Ley 31/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T03-046",
+   "enunciado": "¿Cuál de estas es una competencia de los Delegados de Prevención?",
+   "opciones": [
+    "Ejercer una labor de vigilancia y control sobre el cumplimiento de la normativa de prevención.",
+    "Imponer sanciones al empresario.",
+    "Ordenar la paralización de la empresa por sí solos en cualquier caso.",
+    "Aprobar el presupuesto de la empresa."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 36.1.d) Ley 31/1995.",
+   "referencia": "art. 36.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-047",
+   "enunciado": "El tiempo dedicado por los Delegados de Prevención a las reuniones del Comité de Seguridad y Salud:",
+   "opciones": [
+    "Se descuenta de su crédito horario.",
+    "No se retribuye.",
+    "Se considera permiso no retribuido.",
+    "Se considera tiempo de trabajo efectivo, sin imputación al crédito horario."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 37.1 Ley 31/1995.",
+   "referencia": "art. 37.1 Ley 31/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T03-048",
+   "enunciado": "El Comité de Seguridad y Salud es:",
+   "opciones": [
+    "Un órgano unipersonal designado por el empresario.",
+    "Un órgano de la Inspección de Trabajo.",
+    "El órgano paritario y colegiado de participación destinado a la consulta regular y periódica en materia de prevención.",
+    "Un órgano consultivo del Ministerio de Trabajo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 38.1 Ley 31/1995.",
+   "referencia": "art. 38.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-049",
+   "enunciado": "¿A partir de cuántos trabajadores debe constituirse un Comité de Seguridad y Salud?",
+   "opciones": [
+    "30 o más trabajadores.",
+    "50 o más trabajadores.",
+    "100 o más trabajadores.",
+    "10 o más trabajadores."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 38.2 Ley 31/1995.",
+   "referencia": "art. 38.2 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-050",
+   "enunciado": "¿Con qué periodicidad se reúne el Comité de Seguridad y Salud?",
+   "opciones": [
+    "Trimestralmente y siempre que lo solicite alguna de las representaciones.",
+    "Mensualmente.",
+    "Una vez al año.",
+    "Semestralmente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 38.3 Ley 31/1995.",
+   "referencia": "art. 38.3 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-051",
+   "enunciado": "Los Delegados Sindicales que no forman parte del Comité de Seguridad y Salud participan en sus reuniones:",
+   "opciones": [
+    "Con voz y voto.",
+    "No pueden asistir.",
+    "Con voto de calidad.",
+    "Con voz pero sin voto."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 38.2 Ley 31/1995.",
+   "referencia": "art. 38.2 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-052",
+   "enunciado": "En las empresas sin Comité de Seguridad y Salud por no alcanzar el mínimo de trabajadores, sus competencias las ejercen:",
+   "opciones": [
+    "El empresario.",
+    "El servicio de prevención ajeno.",
+    "Los Delegados de Prevención.",
+    "El comité de empresa provincial."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 36.1, último párrafo, Ley 31/1995.",
+   "referencia": "art. 36.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-053",
+   "enunciado": "¿Quién puede ordenar la paralización inmediata de trabajos cuando aprecie riesgo grave e inminente por incumplir la normativa?",
+   "opciones": [
+    "El Delegado de Personal.",
+    "El Inspector de Trabajo y Seguridad Social.",
+    "La mutua colaboradora.",
+    "El jefe de seguridad de la empresa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 44.1 Ley 31/1995.",
+   "referencia": "art. 44.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-054",
+   "enunciado": "El empresario debe consultar a los trabajadores, con la debida antelación, la adopción de decisiones relativas a:",
+   "opciones": [
+    "La designación de los trabajadores encargados de las medidas de emergencia.",
+    "El nombramiento del consejo de administración.",
+    "La política comercial de la empresa.",
+    "Las vacaciones del personal directivo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 33.1.c) Ley 31/1995.",
+   "referencia": "art. 33.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-055",
+   "enunciado": "Según el art. 5 de la Ley 31/1995, la política en materia de prevención tiene por objeto:",
+   "opciones": [
+    "Reducir las cotizaciones sociales.",
+    "Sancionar a los trabajadores imprudentes.",
+    "Fijar los salarios mínimos por sector.",
+    "Promover la mejora de las condiciones de trabajo para elevar el nivel de protección de la seguridad y la salud de los trabajadores."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 5.1 Ley 31/1995.",
+   "referencia": "art. 5.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-056",
+   "enunciado": "¿Qué órgano es el científico técnico especializado de la Administración General del Estado en seguridad y salud en el trabajo según el art. 8 de la Ley 31/1995?",
+   "opciones": [
+    "La Inspección de Trabajo y Seguridad Social.",
+    "El Instituto Nacional de la Seguridad Social.",
+    "El Instituto Nacional de Seguridad e Higiene en el Trabajo.",
+    "La Comisión Nacional de Seguridad y Salud en el Trabajo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 8.1 Ley 31/1995.",
+   "referencia": "art. 8.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-057",
+   "enunciado": "Los fabricantes, importadores y suministradores de maquinaria y equipos de trabajo están obligados, según el art. 41 de la Ley 31/1995, a:",
+   "opciones": [
+    "Formar personalmente a cada trabajador que los use.",
+    "Asegurar que no constituyan una fuente de peligro si se usan en las condiciones y para los fines que recomiendan.",
+    "Asumir la vigilancia de la salud de los usuarios.",
+    "Elaborar el plan de prevención del comprador."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 41.1 Ley 31/1995.",
+   "referencia": "art. 41.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-058",
+   "enunciado": "Los productos químicos de utilización en el trabajo deben envasarse y etiquetarse de forma que:",
+   "opciones": [
+    "Se identifique claramente su contenido y sus riesgos.",
+    "Se indique solo su precio.",
+    "Solo los entienda el personal técnico.",
+    "Se oculte la composición por secreto industrial."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 41.1, párrafo segundo, Ley 31/1995.",
+   "referencia": "art. 41.1 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-059",
+   "enunciado": "El incumplimiento por los empresarios de sus obligaciones preventivas puede dar lugar, según el art. 42 de la Ley 31/1995, a responsabilidades:",
+   "opciones": [
+    "Solo administrativas.",
+    "Solo penales.",
+    "Solo disciplinarias.",
+    "Administrativas y, en su caso, penales y civiles."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 42.1 Ley 31/1995.",
+   "referencia": "art. 42.1 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T03-060",
+   "enunciado": "Las responsabilidades administrativas en prevención de riesgos son, respecto de las indemnizaciones por daños y del recargo de prestaciones:",
+   "opciones": [
+    "Incompatibles.",
+    "Excluyentes entre sí.",
+    "Compatibles.",
+    "Sustitutivas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 42.3 Ley 31/1995.",
+   "referencia": "art. 42.3 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T03-061",
+   "enunciado": "Si el Inspector de Trabajo comprueba una infracción preventiva sin riesgo grave e inminente, como regla general:",
+   "opciones": [
+    "Cierra la empresa de inmediato.",
+    "Requiere por escrito al empresario para que subsane las deficiencias en un plazo.",
+    "Detiene al empresario.",
+    "Archiva el asunto sin más."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 43 Ley 31/1995.",
+   "referencia": "art. 43 Ley 31/1995",
+   "dificultad": 2
+  }
+ ]
+}

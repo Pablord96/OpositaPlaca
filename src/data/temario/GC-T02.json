@@ -1,0 +1,613 @@
+{
+ "id": "GC-T02",
+ "cuerpo": "GC",
+ "numero": 2,
+ "bloque": 0,
+ "titulo": "Igualdad efectiva de mujeres y hombres",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Objeto y principios (Título I, arts. 1 a 13)",
+   "texto": "La LO 3/2007 desarrolla los arts. 9.2 y 14 de la Constitución para hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres. Se aplica a toda persona, física o jurídica, que se encuentre o actúe en España (art. 2). La igualdad es un principio informador del ordenamiento (art. 4).",
+   "puntos": [
+    "Igualdad de trato (art. 3): ausencia de toda discriminación, directa o indirecta, por razón de sexo, especialmente por maternidad, obligaciones familiares y estado civil.",
+    "Discriminación directa: trato menos favorable por razón de sexo. Discriminación indirecta: una práctica aparentemente neutra que pone en desventaja a las personas de un sexo (art. 6). La orden de discriminar es siempre discriminatoria.",
+    "Acoso sexual y acoso por razón de sexo (art. 7). El trato desfavorable por embarazo o maternidad es discriminación directa (art. 8). Las represalias por reclamar también son discriminación (art. 9).",
+    "Los actos discriminatorios son nulos y dan lugar a indemnización (art. 10). Se admiten acciones positivas razonables y proporcionadas (art. 11). En procesos no penales por discriminación, la carga de la prueba se invierte (art. 13). En acoso solo está legitimada la persona acosada (art. 12.3)."
+   ]
+  },
+  {
+   "titulo": "Políticas públicas (Título II)",
+   "puntos": [
+    "Transversalidad: el principio de igualdad informa la actuación de todos los poderes públicos (art. 15).",
+    "Presencia equilibrada en los nombramientos de cargos de responsabilidad (art. 16) y variable de sexo en todas las estadísticas (art. 20)."
+   ]
+  },
+  {
+   "titulo": "Medios de comunicación (Título III)",
+   "puntos": [
+    "Los medios públicos transmiten una imagen igualitaria, plural y no estereotipada (art. 36). RTVE y la Agencia EFE usan un lenguaje no sexista y colaboran en campañas contra la violencia sobre las mujeres (arts. 37 y 38).",
+    "La publicidad discriminatoria es publicidad ilícita (art. 41)."
+   ]
+  },
+  {
+   "titulo": "Trabajo en igualdad (Título IV)",
+   "puntos": [
+    "Las empresas deben adoptar medidas para evitar la discriminación, negociadas con los representantes de los trabajadores (art. 45.1).",
+    "Las de cincuenta o más trabajadores deben elaborar y aplicar un plan de igualdad (art. 45.2), que parte de un diagnóstico de situación y fija objetivos, estrategias y sistemas de seguimiento (art. 46).",
+    "Las empresas deben prevenir el acoso sexual y por razón de sexo, también en el ámbito digital (art. 48). Existe un distintivo de igualdad para empresas destacadas (art. 50)."
+   ]
+  },
+  {
+   "titulo": "Empleo público (Título V)",
+   "puntos": [
+    "Presencia equilibrada en los órganos de selección (art. 51) e informe de impacto de género en las convocatorias (art. 55).",
+    "El tiempo en excedencias y reducciones de jornada por cuidado se computa en los concursos (art. 57). Las vacaciones coincidentes con incapacidad temporal por embarazo o parto se disfrutan en otra fecha (art. 59).",
+    "Reserva del 40 % de plazas en cursos de formación para puestos directivos y preferencia durante un año tras reincorporarse de permisos o excedencias (art. 60). Protocolo frente al acoso (art. 62) y Plan para la Igualdad en la AGE al inicio de cada legislatura (art. 64)."
+   ]
+  },
+  {
+   "titulo": "Bienes y servicios, responsabilidad social y organización (Títulos VI a VIII)",
+   "puntos": [
+    "Quien ofrece bienes o servicios al público debe respetar la igualdad de trato (art. 69). No se puede indagar sobre el embarazo salvo por salud (art. 70). El sexo no puede generar diferencias en primas de seguros (art. 71).",
+    "Las acciones de responsabilidad social en igualdad son voluntarias (art. 73). Las grandes sociedades procurarán una presencia equilibrada en sus consejos de administración (art. 75).",
+    "Organización: Comisión Interministerial de Igualdad (art. 76), Unidades de Igualdad en todos los Ministerios (art. 77) y Consejo de Participación de la Mujer, órgano colegiado de consulta (art. 78)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T02-001",
+   "enunciado": "¿En desarrollo de qué artículos de la Constitución se dicta la LO 3/2007?",
+   "opciones": [
+    "Los artículos 1.1 y 10.",
+    "Los artículos 9.2 y 14.",
+    "Los artículos 23 y 35.",
+    "Los artículos 103 y 106."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.1 LO 3/2007.",
+   "referencia": "art. 1.1 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-002",
+   "enunciado": "El principio de igualdad de trato entre mujeres y hombres supone la ausencia de discriminación por razón de sexo, especialmente la derivada de:",
+   "opciones": [
+    "La maternidad, la asunción de obligaciones familiares y el estado civil.",
+    "La nacionalidad y la religión.",
+    "La edad y la discapacidad.",
+    "La ideología política."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3 LO 3/2007.",
+   "referencia": "art. 3 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-003",
+   "enunciado": "La situación en que una práctica aparentemente neutra pone a personas de un sexo en desventaja particular respecto del otro es:",
+   "opciones": [
+    "Discriminación directa.",
+    "Acoso por razón de sexo.",
+    "Discriminación positiva.",
+    "Discriminación indirecta."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 6.2 LO 3/2007, salvo justificación objetiva por una finalidad legítima.",
+   "referencia": "art. 6.2 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-004",
+   "enunciado": "Según la LO 3/2007, la orden de discriminar por razón de sexo:",
+   "opciones": [
+    "Solo es discriminatoria si se ejecuta.",
+    "Es una infracción leve sin efectos.",
+    "Se considera en cualquier caso discriminatoria.",
+    "Solo lo es si la recibe un funcionario."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 6.3 LO 3/2007.",
+   "referencia": "art. 6.3 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-005",
+   "enunciado": "El comportamiento realizado en función del sexo de una persona con el propósito o efecto de atentar contra su dignidad y crear un entorno intimidatorio es:",
+   "opciones": [
+    "Acoso sexual.",
+    "Acoso por razón de sexo.",
+    "Discriminación indirecta.",
+    "Acoso laboral."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 7.2 LO 3/2007. El acoso sexual exige un comportamiento de naturaleza sexual (art. 7.1).",
+   "referencia": "art. 7.2 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-006",
+   "enunciado": "Todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye:",
+   "opciones": [
+    "Discriminación directa por razón de sexo.",
+    "Discriminación indirecta.",
+    "Una acción positiva.",
+    "Una conducta neutra."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 8 LO 3/2007.",
+   "referencia": "art. 8 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-007",
+   "enunciado": "El trato adverso sufrido por una persona como consecuencia de haber presentado una queja para exigir la igualdad se considera:",
+   "opciones": [
+    "Una sanción disciplinaria legítima.",
+    "Acoso laboral sin más calificación.",
+    "Una falta leve de convivencia.",
+    "Discriminación por razón de sexo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 9 LO 3/2007 (indemnidad frente a represalias).",
+   "referencia": "art. 9 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-008",
+   "enunciado": "Las acciones positivas de los poderes públicos en favor de las mujeres deben ser:",
+   "opciones": [
+    "Permanentes e indefinidas.",
+    "Aprobadas siempre por ley orgánica.",
+    "Razonables y proporcionadas y aplicarse mientras subsistan las situaciones de desigualdad.",
+    "Exclusivas del sector público."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 11.1 LO 3/2007.",
+   "referencia": "art. 11.1 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-009",
+   "enunciado": "En los litigios sobre acoso sexual y acoso por razón de sexo, ¿quién está legitimado?",
+   "opciones": [
+    "Cualquier persona con interés legítimo.",
+    "Solo la persona acosada.",
+    "Los sindicatos en todo caso.",
+    "El Ministerio Fiscal de oficio."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 12.3 LO 3/2007.",
+   "referencia": "art. 12.3 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-010",
+   "enunciado": "En un proceso civil por discriminación por razón de sexo, ¿a quién corresponde probar la ausencia de discriminación?",
+   "opciones": [
+    "A la parte demandada.",
+    "A la parte demandante.",
+    "Al Ministerio Fiscal.",
+    "Al órgano judicial de oficio."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 13.1 LO 3/2007 (inversión de la carga de la prueba).",
+   "referencia": "art. 13.1 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-011",
+   "enunciado": "La inversión de la carga de la prueba del art. 13 LO 3/2007, ¿se aplica en los procesos penales?",
+   "opciones": [
+    "Sí, en todos los procesos.",
+    "Solo en delitos de acoso.",
+    "Solo en los juicios rápidos.",
+    "No."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 13.2 LO 3/2007.",
+   "referencia": "art. 13.2 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-012",
+   "enunciado": "Que el principio de igualdad informe con carácter transversal la actuación de todos los poderes públicos se conoce como:",
+   "opciones": [
+    "Acción positiva.",
+    "Paridad.",
+    "Transversalidad.",
+    "Subsidiariedad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15 LO 3/2007.",
+   "referencia": "art. 15 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-013",
+   "enunciado": "Según el art. 55 LO 3/2007, las convocatorias de pruebas selectivas para el acceso al empleo público deben acompañarse de:",
+   "opciones": [
+    "Un plan de igualdad específico.",
+    "Un informe de impacto de género, salvo en casos de urgencia.",
+    "Un informe del Instituto de las Mujeres.",
+    "Un dictamen del Consejo de Estado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 55 LO 3/2007.",
+   "referencia": "art. 55 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-014",
+   "enunciado": "¿Qué establece el art. 51 LO 3/2007 respecto de los órganos de selección y valoración en las Administraciones públicas?",
+   "opciones": [
+    "Promover la presencia equilibrada de mujeres y hombres.",
+    "Que estén formados solo por mujeres.",
+    "Que los presida siempre una mujer.",
+    "Que haya siempre mayoría de hombres."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 51.d) LO 3/2007.",
+   "referencia": "art. 51 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-015",
+   "enunciado": "En los concursos de provisión de puestos, el tiempo pasado en excedencias, reducciones de jornada o permisos de conciliación:",
+   "opciones": [
+    "No se computa.",
+    "Se computa solo la mitad.",
+    "Se computa solo si lo autoriza el superior.",
+    "Se computa a efectos de valoración del trabajo desarrollado y de los méritos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 57 LO 3/2007.",
+   "referencia": "art. 57 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-016",
+   "enunciado": "Si el periodo de vacaciones de una empleada pública coincide con una incapacidad temporal derivada del embarazo:",
+   "opciones": [
+    "Las pierde si termina el año natural.",
+    "Se le compensan económicamente.",
+    "Tiene derecho a disfrutarlas en fecha distinta, aunque haya terminado el año natural.",
+    "Debe renunciar a ellas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 59 LO 3/2007.",
+   "referencia": "art. 59 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-017",
+   "enunciado": "En los cursos de formación para el acceso a puestos directivos de la AGE se reserva a las empleadas que reúnan los requisitos al menos:",
+   "opciones": [
+    "El 50 % de las plazas.",
+    "El 40 % de las plazas.",
+    "El 25 % de las plazas.",
+    "El 10 % de las plazas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 60.2 LO 3/2007.",
+   "referencia": "art. 60.2 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-018",
+   "enunciado": "¿Durante cuánto tiempo tienen preferencia en los cursos de formación quienes se reincorporan desde el permiso de maternidad o paternidad?",
+   "opciones": [
+    "Un año.",
+    "Seis meses.",
+    "Dos años.",
+    "Tres años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 60.1 LO 3/2007.",
+   "referencia": "art. 60.1 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-019",
+   "enunciado": "Según el art. 61 LO 3/2007, todas las pruebas de acceso al empleo público de la AGE contemplarán:",
+   "opciones": [
+    "Una entrevista sobre igualdad.",
+    "Un cupo de plazas para mujeres.",
+    "Una prueba física específica.",
+    "El estudio y la aplicación del principio de igualdad entre mujeres y hombres."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 61.1 LO 3/2007.",
+   "referencia": "art. 61.1 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-020",
+   "enunciado": "¿Cuál de estos principios debe incluir el protocolo frente al acoso de las Administraciones públicas?",
+   "opciones": [
+    "La publicación de la identidad del denunciado.",
+    "La mediación obligatoria entre las partes.",
+    "El tratamiento reservado de las denuncias.",
+    "La sanción inmediata sin expediente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 62.c) LO 3/2007.",
+   "referencia": "art. 62 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-021",
+   "enunciado": "¿Cuándo aprueba el Gobierno el Plan para la Igualdad en la Administración General del Estado?",
+   "opciones": [
+    "Cada año, con los presupuestos.",
+    "Al inicio de cada legislatura.",
+    "Cada cinco años.",
+    "Cada diez años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 64 LO 3/2007.",
+   "referencia": "art. 64 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-022",
+   "enunciado": "¿Quién evalúa anualmente el cumplimiento del Plan de Igualdad de la AGE?",
+   "opciones": [
+    "El Consejo de Ministros.",
+    "Las Cortes Generales.",
+    "El Defensor del Pueblo.",
+    "El Tribunal de Cuentas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 64 LO 3/2007.",
+   "referencia": "art. 64 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-023",
+   "enunciado": "El Plan de Igualdad de la AGE debe ser objeto de:",
+   "opciones": [
+    "Referéndum entre el personal.",
+    "Aprobación por el Congreso.",
+    "Informe vinculante del Consejo de Estado.",
+    "Negociación, y en su caso acuerdo, con la representación legal de los empleados públicos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 64 LO 3/2007.",
+   "referencia": "art. 64 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-024",
+   "enunciado": "Según el art. 77 LO 3/2007, en todos los Ministerios se encomendará a uno de sus órganos directivos:",
+   "opciones": [
+    "La dirección del Observatorio contra la Violencia de Género.",
+    "La aprobación del Plan de Igualdad del Ministerio.",
+    "Las funciones de Unidad de Igualdad.",
+    "La resolución de los recursos de alzada."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 77 LO 3/2007.",
+   "referencia": "art. 77 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-025",
+   "enunciado": "El Consejo de Participación de la Mujer es:",
+   "opciones": [
+    "Un órgano jurisdiccional.",
+    "Un órgano colegiado de consulta y asesoramiento.",
+    "Un organismo autónomo con potestad sancionadora.",
+    "Un órgano de la Administración de Justicia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 78.1 LO 3/2007.",
+   "referencia": "art. 78 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-026",
+   "enunciado": "Según el art. 2 de la LO 3/2007, sus obligaciones se aplican:",
+   "opciones": [
+    "A toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que sea su nacionalidad.",
+    "Solo a los españoles.",
+    "Solo a las Administraciones Públicas.",
+    "Solo a las empresas de más de cincuenta trabajadores."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.2 LO 3/2007.",
+   "referencia": "art. 2.2 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-027",
+   "enunciado": "La igualdad de trato y de oportunidades entre mujeres y hombres es, según el art. 4 de la LO 3/2007:",
+   "opciones": [
+    "Una mera recomendación.",
+    "Un derecho solo aplicable al empleo público.",
+    "Una norma de rango reglamentario.",
+    "Un principio informador del ordenamiento jurídico."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4 LO 3/2007.",
+   "referencia": "art. 4 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-028",
+   "enunciado": "Los actos y cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo se consideran:",
+   "opciones": [
+    "Anulables a instancia de parte.",
+    "Válidos, pero sancionables.",
+    "Nulos y sin efecto.",
+    "Válidos si los firma la persona afectada."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 10 LO 3/2007.",
+   "referencia": "art. 10 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-029",
+   "enunciado": "Según el art. 20 de la LO 3/2007, los poderes públicos deben incluir sistemáticamente en sus estadísticas y encuestas:",
+   "opciones": [
+    "La variable de nacionalidad.",
+    "La variable de sexo.",
+    "La variable de estado civil.",
+    "La variable de religión."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 20.a) LO 3/2007.",
+   "referencia": "art. 20 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-030",
+   "enunciado": "Según el art. 37 de la LO 3/2007, la Corporación RTVE perseguirá en su programación, entre otros objetivos:",
+   "opciones": [
+    "Utilizar el lenguaje en forma no sexista.",
+    "Reservar a mujeres la mitad del tiempo de emisión.",
+    "Emitir solo programas producidos por mujeres.",
+    "Suprimir la publicidad comercial."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 37.1.b) LO 3/2007.",
+   "referencia": "art. 37.1 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-031",
+   "enunciado": "La publicidad que comporte una conducta discriminatoria según la LO 3/2007 se considera:",
+   "opciones": [
+    "Publicidad engañosa en todo caso.",
+    "Publicidad comparativa.",
+    "Una infracción penal.",
+    "Publicidad ilícita."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 41 LO 3/2007.",
+   "referencia": "art. 41 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-032",
+   "enunciado": "¿Qué empresas deben elaborar y aplicar un plan de igualdad según el art. 45 de la LO 3/2007?",
+   "opciones": [
+    "Las de doscientos cincuenta o más trabajadores.",
+    "Todas, sin excepción.",
+    "Las de cincuenta o más trabajadores.",
+    "Solo las empresas públicas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 45.2 LO 3/2007.",
+   "referencia": "art. 45.2 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-033",
+   "enunciado": "Los planes de igualdad de las empresas son un conjunto ordenado de medidas adoptadas:",
+   "opciones": [
+    "Antes de constituir la empresa.",
+    "Después de realizar un diagnóstico de situación.",
+    "Solo tras una sanción de la Inspección de Trabajo.",
+    "Por decisión unilateral de la plantilla."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 46.1 LO 3/2007.",
+   "referencia": "art. 46.1 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-034",
+   "enunciado": "Según el art. 48 de la LO 3/2007, las empresas deben promover condiciones de trabajo que eviten especialmente:",
+   "opciones": [
+    "El acoso sexual y el acoso por razón de sexo, incluidos los cometidos en el ámbito digital.",
+    "Las horas extraordinarias.",
+    "Los traslados de centro de trabajo.",
+    "La afiliación sindical."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 48.1 LO 3/2007.",
+   "referencia": "art. 48.1 LO 3/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T02-035",
+   "enunciado": "En el acceso a bienes y servicios, ¿puede un contratante indagar sobre la situación de embarazo de una mujer?",
+   "opciones": [
+    "Sí, siempre.",
+    "Sí, si el contrato dura más de un año.",
+    "Solo si es un contrato de seguro.",
+    "No, salvo por razones de protección de su salud."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 70 LO 3/2007.",
+   "referencia": "art. 70 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-036",
+   "enunciado": "Según el art. 71 de la LO 3/2007, en los contratos de seguros considerar el sexo como factor de cálculo de primas y prestaciones:",
+   "opciones": [
+    "Está permitido siempre.",
+    "Solo está permitido en seguros de vida.",
+    "Está prohibido si genera diferencias en las primas y prestaciones.",
+    "Es obligatorio."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 71.1 LO 3/2007.",
+   "referencia": "art. 71.1 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-037",
+   "enunciado": "Las acciones de responsabilidad social de las empresas en materia de igualdad son, según el art. 73 de la LO 3/2007:",
+   "opciones": [
+    "Obligatorias para cualquier empresa.",
+    "Voluntarias.",
+    "Obligatorias para las empresas cotizadas.",
+    "Impuestas por convenio colectivo en todo caso."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 73 LO 3/2007.",
+   "referencia": "art. 73 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-038",
+   "enunciado": "¿Qué órgano colegiado coordina las políticas de igualdad de los departamentos ministeriales según el art. 76 de la LO 3/2007?",
+   "opciones": [
+    "La Comisión Interministerial de Igualdad entre mujeres y hombres.",
+    "El Consejo de Participación de la Mujer.",
+    "El Instituto de las Mujeres.",
+    "La Comisión General de Secretarios de Estado y Subsecretarios."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 76 LO 3/2007.",
+   "referencia": "art. 76 LO 3/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T02-039",
+   "enunciado": "Los Poderes Públicos, en los nombramientos de cargos de responsabilidad, procurarán atender al principio de:",
+   "opciones": [
+    "Antigüedad.",
+    "Paridad absoluta del 50 %.",
+    "Preferencia de las mujeres en todo caso.",
+    "Presencia equilibrada de mujeres y hombres."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 16 LO 3/2007.",
+   "referencia": "art. 16 LO 3/2007",
+   "dificultad": 1
+  }
+ ]
+}
