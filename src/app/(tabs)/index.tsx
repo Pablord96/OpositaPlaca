@@ -6,13 +6,12 @@ import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
 import { Barra, Boton, Etiqueta, Fila, Nota, Subtitulo, Tarjeta, Texto } from '@/components/ui';
 import { resumenFisico } from '@/domain/baremos';
+import { DIAS_SEMANA, diaSemana, planSemanal } from '@/domain/calendario';
 import { diasHasta, formatoFechaCorta, formatoNumero, hoy } from '@/domain/fechas';
 import { notaEstimada, notaReferencia, porcentaje } from '@/domain/nota';
 import { pendientes } from '@/domain/repaso';
 import { useTema } from '@/hooks/use-tema';
 import { useAppStore, useCuerpoActual } from '@/store/app-store';
-
-const DIAS = ['L', 'M', 'X', 'J', 'V', 'S', 'D'];
 
 export default function Inicio() {
   const t = useTema();
@@ -24,16 +23,8 @@ export default function Inicio() {
   const dias = estado.fechaExamen ? diasHasta(estado.fechaExamen) : null;
   const repasoHoy = pendientes(estado.repaso, hoy()).hoy.length;
   const fisico = resumenFisico(cuerpo, perfil, estado.marcas);
-  const diaSemana = (new Date().getDay() + 6) % 7;
-  const plan = [
-    'Test jurídicas 40′',
-    'Carrera continua',
-    'Simulacro',
-    'Repaso de fallos',
-    'Fuerza y circuito',
-    cuerpo === 'GC' ? 'Ortografía y simulacro' : 'Simulacro completo',
-    'Descanso',
-  ];
+  const hoyDia = diaSemana(hoy());
+  const plan = planSemanal(cuerpo);
 
   const hueco = estimada == null ? null : ref.valor - estimada;
   const nombreRef = ref.esCorte ? 'la nota de corte' : 'la referencia';
@@ -82,7 +73,7 @@ export default function Inicio() {
       ) : null}
 
       <View style={{ flexDirection: 'row', gap: 12, marginTop: 8 }}>
-        <Boton titulo="Simulacro" style={{ flex: 1 }} onPress={() => router.push({ pathname: '/test', params: { modo: 'simulacro' } })} />
+        <Boton titulo="Simulacro" style={{ flex: 1 }} onPress={() => router.navigate('/estudiar')} />
         <Boton titulo={`Repaso (${repasoHoy})`} variante="secundario" style={{ flex: 1 }} onPress={() => router.navigate('/repaso')} />
       </View>
 
@@ -117,16 +108,16 @@ export default function Inicio() {
 
       <Subtitulo>Plan de la semana</Subtitulo>
       <View style={{ flexDirection: 'row', gap: 4 }}>
-        {DIAS.map((d, i) => (
+        {DIAS_SEMANA.map((d, i) => (
           <View
             key={d}
-            style={{ flex: 1, backgroundColor: i === diaSemana ? t.cabecera : t.tarjeta, borderRadius: 10, padding: 6, minHeight: 92 }}>
-            <Text style={{ fontWeight: '800', color: i === diaSemana ? '#fff' : t.texto }}>{d}</Text>
-            <Text style={{ fontSize: 11, color: i === diaSemana ? '#fff' : t.suave }}>{plan[i]}</Text>
+            style={{ flex: 1, backgroundColor: i === hoyDia ? t.cabecera : t.tarjeta, borderRadius: 10, padding: 6, minHeight: 92 }}>
+            <Text style={{ fontWeight: '800', color: i === hoyDia ? '#fff' : t.texto }}>{d}</Text>
+            <Text style={{ fontSize: 11, color: i === hoyDia ? '#fff' : t.suave }}>{plan[i]}</Text>
           </View>
         ))}
       </View>
-      <Nota>Plantilla semanal fija, como en el MVP.</Nota>
+      <Boton titulo="Ver calendario completo" variante="secundario" style={{ marginTop: 12 }} onPress={() => router.push('/calendario')} />
     </Pantalla>
   );
 }

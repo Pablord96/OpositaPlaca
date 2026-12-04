@@ -67,6 +67,17 @@ supabase/migrations/  Esquema de la base de datos con RLS
 docs/PLAN.md      Plan de trabajo hasta la publicación
 ```
 
+## Exámenes oficiales
+
+Las preguntas y los simulacros salen de los exámenes oficiales. Cada examen es un JSON en `src/data/examenes/` con el formato de `src/domain/examenes.ts` (año, convocatoria, cuerpo, preguntas, reservas, anuladas y respuesta de la plantilla definitiva). Para cargarlos:
+
+```bash
+node scripts/cargar-examenes.mjs <carpeta-con-los-json>
+npm test   # valida cada examen
+```
+
+Mientras un cuerpo no tenga exámenes cargados, la práctica usa el banco de ejemplo y la app lo indica.
+
 ## Publicación
 
 1. `npx eas-cli@latest init` para crear el proyecto en EAS (añade `extra.eas.projectId` a `app.json`).

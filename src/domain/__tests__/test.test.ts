@@ -12,7 +12,7 @@ describe('aItem', () => {
 
 describe('recontar', () => {
   it('cuenta aciertos, errores, blancos y dudosas', () => {
-    const items = [0, 1, 2].map((i) => ({ id: `p${i}`, enunciado: '', opciones: ['a', 'b', 'c'], correcta: 0, explicacion: '', bloque: 0 }));
+    const items = [0, 1, 2].map((i) => ({ id: `p${i}`, enunciado: '', opciones: ['a', 'b', 'c'], correcta: 0, explicacion: '', bloque: 0, origen: null }));
     const r = recontar(items, { p0: 0, p1: 2 }, { p0: true, p1: true });
     expect(r).toEqual({ aciertos: 1, errores: 1, blancos: 1, dudosasBien: 1, dudosasMal: 1 });
   });

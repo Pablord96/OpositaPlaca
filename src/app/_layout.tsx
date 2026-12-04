@@ -43,6 +43,7 @@ export default function RootLayout() {
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen name="test" options={{ headerShown: false, presentation: 'fullScreenModal', gestureEnabled: false }} />
           <Stack.Screen name="suscripcion" options={{ title: 'Suscripción', presentation: 'modal' }} />
+          <Stack.Screen name="calendario" options={{ title: 'Calendario' }} />
         </Stack.Protected>
       </Stack>
     </ThemeProvider>

@@ -4,7 +4,8 @@ import { Alert, Pressable, ScrollView, Text, View, type ScrollViewInstance } fro
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Boton, Fila, Nota, Subtitulo, Tarjeta, Texto } from '@/components/ui';
-import { buscarPregunta, ortografia, preguntasDe, preguntasDeBloque } from '@/data/banco';
+import { buscarExamen, buscarPregunta, ortografia, preguntasDe, preguntasDeBloque, preguntasDeExamen } from '@/data/banco';
+import { tituloExamen, type ExamenOficial } from '@/domain/examenes';
 import { formatoNumero, hoy, mmss } from '@/domain/fechas';
 import { calcularNota, estrategiaPenalizacion, notaReferencia, redondear2 } from '@/domain/nota';
 import { pendientes } from '@/domain/repaso';
@@ -17,20 +18,36 @@ import { useAppStore } from '@/store/app-store';
 
 const LETRAS = 'abcd';
 
-function prepararItems(cuerpo: CuerpoId, modo: ModoTest, bloque: number, limite: number): { items: ItemTest[]; titulo: string; segundos: number } {
+const PREGUNTAS_TEST_ALEATORIO = 20;
+
+interface TestPreparado {
+  items: ItemTest[];
+  titulo: string;
+  segundos: number;
+  examen: ExamenOficial | null;
+}
+
+function prepararItems(cuerpo: CuerpoId, modo: ModoTest, opciones: { bloque: number; examen?: string; limite: number }): TestPreparado {
   const r = REGLAS[cuerpo];
   if (modo === 'simulacro') {
-    const banco = preguntasDe(cuerpo);
-    const n = Math.min(r.simulacro.preguntas, banco.length);
-    // Si el banco es más pequeño que el examen real, el tiempo se ajusta en proporción.
-    const segundos = Math.round((r.simulacro.minutos * 60 * n) / r.simulacro.preguntas);
-    return { items: barajar(banco).slice(0, n).map((p) => aItem(p)), titulo: `Simulacro ${r.nombre}`, segundos };
+    // Simulacro real: un examen oficial completo, en su orden, con su tiempo.
+    const examen = opciones.examen ? buscarExamen(opciones.examen) : undefined;
+    if (!examen || examen.cuerpo !== cuerpo) return { items: [], titulo: 'Simulacro', segundos: 0, examen: null };
+    return {
+      items: preguntasDeExamen(examen).map((p) => aItem(p, false)),
+      titulo: `Simulacro ${tituloExamen(examen)}`,
+      segundos: examen.minutos * 60,
+      examen,
+    };
   }
   let lista: ItemTest[];
   let titulo: string;
   if (modo === 'bloque') {
-    lista = barajar(preguntasDeBloque(cuerpo, bloque)).map((p) => aItem(p));
-    titulo = r.bloques[bloque] ?? 'Test';
+    lista = barajar(preguntasDeBloque(cuerpo, opciones.bloque)).map((p) => aItem(p));
+    titulo = r.bloques[opciones.bloque] ?? 'Test';
+  } else if (modo === 'aleatorio') {
+    lista = barajar(preguntasDe(cuerpo)).slice(0, PREGUNTAS_TEST_ALEATORIO).map((p) => aItem(p));
+    titulo = 'Preguntas de exámenes oficiales';
   } else if (modo === 'ortografia') {
     lista = barajar(ortografia()).map((p) => aItem(p, false));
     titulo = 'Ortografía y gramática';
@@ -42,14 +59,14 @@ function prepararItems(cuerpo: CuerpoId, modo: ModoTest, bloque: number, limite:
     });
     titulo = 'Repaso de fallos';
   }
-  return { items: lista.slice(0, limite), titulo, segundos: 0 };
+  return { items: lista.slice(0, opciones.limite), titulo, segundos: 0, examen: null };
 }
 
 export default function Test() {
   const t = useTema();
   const insets = useSafeAreaInsets();
-  const params = useLocalSearchParams<{ modo?: string; bloque?: string }>();
-  const modo: ModoTest = (['simulacro', 'bloque', 'ortografia', 'repaso'] as const).find((m) => m === params.modo) ?? 'bloque';
+  const params = useLocalSearchParams<{ modo?: string; bloque?: string; examen?: string }>();
+  const modo: ModoTest = (['simulacro', 'bloque', 'aleatorio', 'ortografia', 'repaso'] as const).find((m) => m === params.modo) ?? 'bloque';
   const cuerpo = useAppStore((s) => s.cuerpoActual);
   const registrarRespuestas = useAppStore((s) => s.registrarRespuestas);
   const guardarSimulacro = useAppStore((s) => s.guardarSimulacro);
@@ -59,8 +76,12 @@ export default function Test() {
   const esSimulacro = modo === 'simulacro';
 
   // El test se prepara una sola vez, al abrir la pantalla.
-  const [{ items, titulo, segundos }] = useState(() =>
-    prepararItems(cuerpo, modo, Number(params.bloque ?? 0), esSimulacro ? Infinity : acceso.preguntasRestantes),
+  const [{ items, titulo, segundos, examen }] = useState(() =>
+    prepararItems(cuerpo, modo, {
+      bloque: Number(params.bloque ?? 0),
+      examen: params.examen,
+      limite: esSimulacro ? Infinity : acceso.preguntasRestantes,
+    }),
   );
   const [indice, setIndice] = useState(0);
   const [respuestas, setRespuestas] = useState<Record<string, number>>({});
@@ -83,6 +104,7 @@ export default function Test() {
     if (esSimulacro) {
       guardarSimulacro(cuerpo, {
         fecha: hoy(),
+        examen: examen?.id,
         nota: redondear2(calcularNota(cuerpo, rc.aciertos, rc.errores, items.length)),
         aciertos: rc.aciertos,
         errores: rc.errores,
@@ -167,6 +189,7 @@ export default function Test() {
       <ScrollView ref={scroll} contentContainerStyle={{ padding: ESPACIO.l, paddingBottom: insets.bottom + 120 }}>
         <Nota>
           {indice + 1} de {items.length}
+          {it.origen && !esSimulacro ? ` · Examen oficial ${it.origen}` : ''}
           {modo === 'ortografia' ? ` · Errores ${erroresOrto}${reglas.ortografiaElimina ? `/${reglas.ortografiaElimina}` : ''}` : ''}
         </Nota>
         <Text style={{ fontSize: 19, lineHeight: 27, fontWeight: '600', color: t.texto, marginVertical: ESPACIO.m }}>{it.enunciado}</Text>
