@@ -1,0 +1,612 @@
+{
+ "id": "PN-T15",
+ "cuerpo": "PN",
+ "numero": 15,
+ "bloque": 0,
+ "titulo": "Medidas para la Protección de Infraestructuras Críticas. El Catálogo Nacional de Infraestructuras Críticas. El Sistema de Protección de Infraestructuras Críticas. Ciberseguridad.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley 8/2011, de 28 de abril, por la que se establecen medidas para la protección de las infraestructuras críticas (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7630"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Objeto y ámbito de la Ley 8/2011 (arts. 1 y 3)",
+   "texto": "La Ley 8/2011 crea las estrategias y estructuras para dirigir y coordinar a las Administraciones Públicas en la protección de las infraestructuras críticas, una vez identificadas y designadas, y mejorar la prevención, preparación y respuesta del Estado frente a atentados terroristas y otras amenazas. También regula las obligaciones especiales de las Administraciones y de los operadores de esas infraestructuras. Incorpora la Directiva 2008/114/CE y se dicta al amparo de la competencia estatal en seguridad pública del art. 149.1.29.ª CE.",
+   "puntos": [
+    "Se aplica a las infraestructuras críticas situadas en territorio nacional y vinculadas a los sectores estratégicos del anexo (art. 3.1).",
+    "Quedan fuera las infraestructuras dependientes del Ministerio de Defensa y de las Fuerzas y Cuerpos de Seguridad, que se rigen por su propia normativa (art. 3.2).",
+    "Se aplica sin perjuicio de las funciones del Centro Nacional de Inteligencia, de la normativa nuclear y del Programa Nacional de Seguridad de la Aviación Civil (art. 3.3)."
+   ]
+  },
+  {
+   "titulo": "Conceptos clave (art. 2)",
+   "puntos": [
+    "Servicio esencial: el necesario para mantener las funciones sociales básicas, la salud, la seguridad, el bienestar social y económico de los ciudadanos o el funcionamiento de las Instituciones y Administraciones.",
+    "Sector estratégico: cada área de actividad que presta un servicio esencial o garantiza la autoridad del Estado o la seguridad del país. Los sectores están en el anexo de la ley.",
+    "Infraestructuras estratégicas: instalaciones, redes, sistemas y equipos físicos y de tecnología de la información sobre los que descansan los servicios esenciales.",
+    "Infraestructuras críticas: las estratégicas cuyo funcionamiento es indispensable y no permite soluciones alternativas, de modo que su perturbación o destrucción tendría un grave impacto sobre los servicios esenciales.",
+    "Infraestructuras críticas europeas: las situadas en un Estado de la UE cuya perturbación afectaría gravemente al menos a dos Estados miembros.",
+    "Zona crítica: zona geográfica continua con varias infraestructuras críticas de operadores diferentes e interdependientes, declarada así por la autoridad competente.",
+    "Criterios horizontales de criticidad: número de personas afectadas, impacto económico, impacto medioambiental e impacto público y social."
+   ]
+  },
+  {
+   "titulo": "Sectores estratégicos (anexo)",
+   "texto": "El anexo recoge doce sectores: Administración, Espacio, Industria nuclear, Industria química, Instalaciones de investigación, Agua, Energía, Salud, Tecnologías de la Información y las Comunicaciones (TIC), Transporte, Alimentación y Sistema financiero y tributario. Para cada uno se designa al menos un ministerio u organismo del Sistema (art. 8.1). El Gobierno puede modificar el anexo por real decreto."
+  },
+  {
+   "titulo": "El Catálogo Nacional de Infraestructuras Estratégicas (arts. 4 y 7)",
+   "puntos": [
+    "El Ministerio del Interior, a través de la Secretaría de Estado de Seguridad, es el responsable del Catálogo, que contiene la información y valoración de todas las infraestructuras estratégicas, incluidas las críticas y las críticas europeas (art. 4.1). El temario lo llama Catálogo Nacional de Infraestructuras Críticas.",
+    "Clasificar una infraestructura como estratégica, crítica o crítica europea e incluirla en el Catálogo corresponde al Ministerio del Interior, a través de la Secretaría de Estado de Seguridad, teniendo en cuenta, en su caso, las propuestas de las comunidades autónomas con competencias de seguridad (art. 4.2).",
+    "El CNPIC hace las altas, bajas y modificaciones en el Catálogo y determina la criticidad de las infraestructuras estratégicas (art. 7.3)."
+   ]
+  },
+  {
+   "titulo": "El Sistema de Protección de Infraestructuras Críticas (arts. 5 a 12)",
+   "puntos": [
+    "El Sistema lo forman instituciones, órganos y empresas públicas y privadas con responsabilidades en los servicios esenciales o en la seguridad ciudadana (art. 5.1).",
+    "Agentes del Sistema (art. 5.2): la Secretaría de Estado de Seguridad; el CNPIC; los ministerios y organismos del anexo; las comunidades autónomas y ciudades autónomas; las Delegaciones del Gobierno; las corporaciones locales, a través de la asociación de entidades locales de mayor implantación; la Comisión Nacional para la Protección de las Infraestructuras Críticas; el Grupo de Trabajo Interdepartamental; y los operadores críticos públicos y privados.",
+    "La Secretaría de Estado de Seguridad es el órgano superior del Ministerio del Interior responsable del Sistema (art. 6).",
+    "El Centro Nacional para la Protección de las Infraestructuras Críticas (CNPIC) impulsa, coordina y supervisa las actividades de la Secretaría de Estado de Seguridad en esta materia y depende orgánicamente de ella (art. 7).",
+    "Los Delegados del Gobierno, bajo la autoridad del Secretario de Estado de Seguridad, intervienen a través de las FCS en los Planes de Protección Específicos y de Apoyo Operativo y pueden proponer la declaración de una zona como crítica (art. 9).",
+    "Las comunidades autónomas con competencias de seguridad participan en la declaración de zonas críticas, en la aprobación del Plan de Apoyo Operativo y en el Grupo de Trabajo, y son miembros de la Comisión Nacional (art. 10).",
+    "La Comisión Nacional, órgano colegiado adscrito a la Secretaría de Estado de Seguridad, aprueba los Planes Estratégicos Sectoriales y designa a los operadores críticos a propuesta del Grupo de Trabajo (art. 11). El Grupo de Trabajo Interdepartamental elabora esos planes y propone a los operadores críticos (art. 12)."
+   ]
+  },
+  {
+   "titulo": "Operadores críticos (arts. 13, 16, 17 y 18)",
+   "puntos": [
+    "Para ser designado operador crítico, al menos una de sus infraestructuras debe ser crítica (art. 13.2). Su interlocutor directo con el Ministerio del Interior es el CNPIC (art. 13.4).",
+    "Obligaciones (art. 13.1): asesorar al CNPIC en la valoración de sus infraestructuras y actualizar los datos cada año, colaborar en los Planes Estratégicos Sectoriales, elaborar el Plan de Seguridad del Operador y un Plan de Protección Específico por cada infraestructura crítica, designar un Responsable de Seguridad y Enlace y un Delegado de Seguridad por cada infraestructura crítica, facilitar inspecciones y constituir un Área de Seguridad del Operador.",
+    "El Responsable de Seguridad y Enlace se comunica al Ministerio del Interior y debe tener la habilitación de Director de Seguridad o equivalente (art. 16).",
+    "La existencia del Delegado de Seguridad de cada infraestructura crítica se comunica a la Delegación del Gobierno o al órgano autonómico competente (art. 17).",
+    "El operador crítico garantiza la seguridad de los datos clasificados de sus infraestructuras (art. 18)."
+   ]
+  },
+  {
+   "titulo": "Instrumentos de planificación (art. 14)",
+   "puntos": [
+    "Plan Nacional de Protección de las Infraestructuras Críticas: lo elabora el Ministerio del Interior, a través de la Secretaría de Estado de Seguridad. Es el documento estructural para proteger las infraestructuras críticas en la lucha contra el terrorismo.",
+    "Planes Estratégicos Sectoriales: los elabora el Grupo de Trabajo y los aprueba la Comisión, con criterios por sectores.",
+    "Planes de Seguridad del Operador y Planes de Protección Específicos: los elaboran los operadores críticos para sus infraestructuras críticas o críticas europeas.",
+    "Planes de Apoyo Operativo: los elabora el cuerpo policial estatal o autonómico competente en la demarcación para cada infraestructura crítica con Plan de Protección Específico, con medidas complementarias de vigilancia, prevención, protección o reacción.",
+    "Los planes tienen la clasificación de seguridad que les corresponda, que consta en su aprobación (disposición adicional segunda)."
+   ]
+  },
+  {
+   "titulo": "Ciberseguridad en la Ley 8/2011",
+   "puntos": [
+    "La ley protege las infraestructuras críticas frente a ataques deliberados de todo tipo, tanto físicos como cibernéticos (preámbulo). Por eso las infraestructuras estratégicas incluyen los sistemas y equipos de tecnología de la información (art. 2.d) y las TIC son un sector estratégico (anexo).",
+    "La Secretaría de Estado de Seguridad organiza los sistemas para actualizar y difundir la información del Catálogo. Las Administraciones garantizan la confidencialidad de los datos y planes, y los sistemas, comunicaciones e información deben garantizar confidencialidad, integridad y disponibilidad según su clasificación (art. 15).",
+    "La normativa específica de seguridad de redes y sistemas de información (Real Decreto-ley 12/2018 y su desarrollo) no está incluida todavía en este banco de preguntas."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T15-001",
+   "enunciado": "La Ley 8/2011 pretende mejorar la prevención, preparación y respuesta del Estado frente a:",
+   "opciones": [
+    "Atentados terroristas u otras amenazas que afecten a infraestructuras críticas.",
+    "Catástrofes naturales exclusivamente.",
+    "Fraudes fiscales en sectores estratégicos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1.",
+   "referencia": "art. 1.1 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-002",
+   "enunciado": "¿Qué directiva europea incorpora la Ley 8/2011?",
+   "opciones": [
+    "La Directiva 2016/680/UE.",
+    "La Directiva 2008/114/CE.",
+    "La Directiva 2013/40/UE."
+   ],
+   "correcta": 1,
+   "explicacion": "Disposición final tercera.",
+   "referencia": "disp. final 3.ª Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-003",
+   "enunciado": "¿Al amparo de qué competencia estatal se dicta la Ley 8/2011?",
+   "opciones": [
+    "Defensa y Fuerzas Armadas, art. 149.1.4.ª CE.",
+    "Bases del régimen jurídico de las Administraciones Públicas, art. 149.1.18.ª CE.",
+    "Seguridad pública, art. 149.1.29.ª CE."
+   ],
+   "correcta": 2,
+   "explicacion": "Disposición final primera.",
+   "referencia": "disp. final 1.ª Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-004",
+   "enunciado": "¿Qué es un servicio esencial según la Ley 8/2011?",
+   "opciones": [
+    "El necesario para mantener las funciones sociales básicas, la salud, la seguridad y el bienestar de los ciudadanos o el funcionamiento de las Instituciones.",
+    "Cualquier servicio prestado por una empresa pública.",
+    "El servicio que presta el CNPIC."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.a).",
+   "referencia": "art. 2 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-005",
+   "enunciado": "Las infraestructuras estratégicas cuyo funcionamiento es indispensable y no permite soluciones alternativas son las:",
+   "opciones": [
+    "Infraestructuras esenciales.",
+    "Infraestructuras críticas.",
+    "Zonas críticas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.e).",
+   "referencia": "art. 2 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-006",
+   "enunciado": "Una infraestructura crítica es europea cuando su perturbación o destrucción afectaría gravemente:",
+   "opciones": [
+    "Al menos a tres Estados miembros.",
+    "A toda la Unión Europea.",
+    "Al menos a dos Estados miembros."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.f).",
+   "referencia": "art. 2 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-007",
+   "enunciado": "¿Cómo se denomina la zona geográfica continua con varias infraestructuras críticas de operadores diferentes e interdependientes, declarada así por la autoridad?",
+   "opciones": [
+    "Zona crítica.",
+    "Sector estratégico.",
+    "Área de Seguridad del Operador."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.g).",
+   "referencia": "art. 2 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-008",
+   "enunciado": "¿Cuál de estos es un criterio horizontal de criticidad según la Ley 8/2011?",
+   "opciones": [
+    "La antigüedad de la infraestructura.",
+    "El impacto medioambiental.",
+    "El número de trabajadores del operador."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.h): personas afectadas, impacto económico, medioambiental y público y social.",
+   "referencia": "art. 2 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-009",
+   "enunciado": "Las instalaciones, redes, sistemas y equipos físicos y de tecnología de la información sobre los que descansan los servicios esenciales son las:",
+   "opciones": [
+    "Infraestructuras críticas europeas.",
+    "Zonas críticas.",
+    "Infraestructuras estratégicas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.d).",
+   "referencia": "art. 2 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-010",
+   "enunciado": "¿Qué infraestructuras quedan excluidas de la aplicación de la Ley 8/2011?",
+   "opciones": [
+    "Las dependientes del Ministerio de Defensa y de las Fuerzas y Cuerpos de Seguridad.",
+    "Las del sector energético.",
+    "Las de titularidad privada."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.2.",
+   "referencia": "art. 3.2 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-011",
+   "enunciado": "¿Quién es el responsable del Catálogo Nacional de Infraestructuras Estratégicas?",
+   "opciones": [
+    "El Ministerio de Defensa.",
+    "El Ministerio del Interior, a través de la Secretaría de Estado de Seguridad.",
+    "El Centro Nacional de Inteligencia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.1.",
+   "referencia": "art. 4.1 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-012",
+   "enunciado": "La competencia para clasificar una infraestructura como crítica e incluirla en el Catálogo corresponde a:",
+   "opciones": [
+    "El operador titular de la infraestructura.",
+    "Las Delegaciones del Gobierno.",
+    "El Ministerio del Interior, a través de la Secretaría de Estado de Seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.2.",
+   "referencia": "art. 4.2 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-013",
+   "enunciado": "¿Qué órgano realiza las altas, bajas y modificaciones de infraestructuras en el Catálogo y determina su criticidad?",
+   "opciones": [
+    "El CNPIC.",
+    "La Comisión Nacional para la Protección de las Infraestructuras Críticas.",
+    "El Grupo de Trabajo Interdepartamental."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 7.3.",
+   "referencia": "art. 7.3 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-014",
+   "enunciado": "¿Cuál de estos es agente del Sistema de Protección de Infraestructuras Críticas según el art. 5?",
+   "opciones": [
+    "Las empresas de seguridad privada en general.",
+    "Los operadores críticos del sector público y privado.",
+    "Los partidos políticos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.2.i).",
+   "referencia": "art. 5.2 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-015",
+   "enunciado": "Las corporaciones locales participan en el Sistema de Protección de Infraestructuras Críticas:",
+   "opciones": [
+    "Cada ayuntamiento por separado.",
+    "A través de las diputaciones provinciales exclusivamente.",
+    "A través de la asociación de entidades locales de mayor implantación a nivel nacional."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.2.f).",
+   "referencia": "art. 5.2 Ley 8/2011",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T15-016",
+   "enunciado": "¿Qué órgano superior del Ministerio del Interior es el responsable del Sistema de Protección de las infraestructuras críticas?",
+   "opciones": [
+    "La Secretaría de Estado de Seguridad.",
+    "La Dirección General de la Policía.",
+    "La Subsecretaría del Interior."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.",
+   "referencia": "art. 6 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-017",
+   "enunciado": "¿Qué significan las siglas CNPIC?",
+   "opciones": [
+    "Comisión Nacional de Prevención de Incidentes Cibernéticos.",
+    "Centro Nacional para la Protección de las Infraestructuras Críticas.",
+    "Consejo Nacional de Protección de Instalaciones Civiles."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 7.1.",
+   "referencia": "art. 7.1 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-018",
+   "enunciado": "¿De quién depende orgánicamente el CNPIC?",
+   "opciones": [
+    "Del Centro Nacional de Inteligencia.",
+    "De la Presidencia del Gobierno.",
+    "De la Secretaría de Estado de Seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7.2.",
+   "referencia": "art. 7.2 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-019",
+   "enunciado": "Por cada sector estratégico se designa, al menos:",
+   "opciones": [
+    "Un ministerio, organismo, entidad u órgano de la Administración General del Estado integrado en el Sistema.",
+    "Un operador crítico privado.",
+    "Una comunidad autónoma."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 8.1.",
+   "referencia": "art. 8.1 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-020",
+   "enunciado": "¿Cuál de estos es un sector estratégico del anexo de la Ley 8/2011?",
+   "opciones": [
+    "Turismo.",
+    "Sistema financiero y tributario.",
+    "Deporte."
+   ],
+   "correcta": 1,
+   "explicacion": "Anexo de la Ley 8/2011.",
+   "referencia": "anexo Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-021",
+   "enunciado": "¿Cuál de estos no figura como sector estratégico en el anexo de la Ley 8/2011?",
+   "opciones": [
+    "Alimentación.",
+    "Espacio.",
+    "Educación."
+   ],
+   "correcta": 2,
+   "explicacion": "El anexo recoge Administración, Espacio, Industria nuclear, Industria química, Instalaciones de investigación, Agua, Energía, Salud, TIC, Transporte, Alimentación y Sistema financiero y tributario.",
+   "referencia": "anexo Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-022",
+   "enunciado": "¿Cuántos sectores estratégicos recoge el anexo de la Ley 8/2011?",
+   "opciones": [
+    "Doce.",
+    "Nueve.",
+    "Quince."
+   ],
+   "correcta": 0,
+   "explicacion": "Anexo de la Ley 8/2011.",
+   "referencia": "anexo Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-023",
+   "enunciado": "¿Cómo puede modificarse el anexo de sectores estratégicos de la Ley 8/2011?",
+   "opciones": [
+    "Solo por ley orgánica.",
+    "Por real decreto del Gobierno.",
+    "Por orden del Secretario de Estado de Seguridad."
+   ],
+   "correcta": 1,
+   "explicacion": "Disposición final cuarta.2.",
+   "referencia": "disp. final 4.ª Ley 8/2011",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T15-024",
+   "enunciado": "Los Delegados del Gobierno ejercen sus facultades sobre las infraestructuras críticas de su demarcación bajo la autoridad de:",
+   "opciones": [
+    "El Director del CNPIC.",
+    "El Presidente de la comunidad autónoma.",
+    "El Secretario de Estado de Seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.1.",
+   "referencia": "art. 9.1 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-025",
+   "enunciado": "¿Quién puede proponer a la Secretaría de Estado de Seguridad la declaración de una zona como crítica?",
+   "opciones": [
+    "Los Delegados del Gobierno.",
+    "Los operadores críticos.",
+    "Los ayuntamientos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 9.2.",
+   "referencia": "art. 9.2 Ley 8/2011",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T15-026",
+   "enunciado": "¿Qué órgano aprueba los Planes Estratégicos Sectoriales y designa a los operadores críticos?",
+   "opciones": [
+    "El CNPIC.",
+    "La Comisión Nacional para la Protección de las Infraestructuras Críticas.",
+    "El Consejo de Ministros."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 11.2.",
+   "referencia": "art. 11.2 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-027",
+   "enunciado": "La Comisión Nacional para la Protección de las Infraestructuras Críticas es un órgano colegiado adscrito a:",
+   "opciones": [
+    "El Ministerio de Defensa.",
+    "La Presidencia del Gobierno.",
+    "La Secretaría de Estado de Seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 11.1.",
+   "referencia": "art. 11.1 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-028",
+   "enunciado": "¿A quién corresponde elaborar los Planes Estratégicos Sectoriales y proponer la designación de operadores críticos?",
+   "opciones": [
+    "Al Grupo de Trabajo Interdepartamental para la Protección de las Infraestructuras Críticas.",
+    "A los operadores críticos.",
+    "A las Delegaciones del Gobierno."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 12.2 y art. 14.3.",
+   "referencia": "art. 12.2 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-029",
+   "enunciado": "¿Qué requisito es necesario para designar a un operador como crítico?",
+   "opciones": [
+    "Que sea de titularidad pública.",
+    "Que al menos una de las infraestructuras que gestiona sea crítica.",
+    "Que tenga sede en Madrid."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 13.2.",
+   "referencia": "art. 13.2 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-030",
+   "enunciado": "¿Con qué periodicidad deben los operadores críticos actualizar los datos de sus infraestructuras aportados al Catálogo?",
+   "opciones": [
+    "Cada cinco años.",
+    "Solo cuando cambien de titular.",
+    "Anual y, en todo caso, a requerimiento del Ministerio del Interior."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 13.1.a).",
+   "referencia": "art. 13.1 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-031",
+   "enunciado": "Los operadores críticos deben elaborar un Plan de Protección Específico:",
+   "opciones": [
+    "Por cada una de sus infraestructuras consideradas críticas.",
+    "Uno solo para todas sus infraestructuras.",
+    "Solo para las infraestructuras críticas europeas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 13.1.d).",
+   "referencia": "art. 13.1 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-032",
+   "enunciado": "¿Cuál es el punto directo de interlocución de los operadores críticos con el Ministerio del Interior?",
+   "opciones": [
+    "La Delegación del Gobierno.",
+    "El CNPIC.",
+    "La Comisión Nacional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 13.4.",
+   "referencia": "art. 13.4 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-033",
+   "enunciado": "¿Qué documento elabora el Ministerio del Interior como documento estructural para proteger las infraestructuras críticas en la lucha contra el terrorismo?",
+   "opciones": [
+    "El Plan de Seguridad del Operador.",
+    "El Plan de Apoyo Operativo.",
+    "El Plan Nacional de Protección de las Infraestructuras Críticas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14.2.",
+   "referencia": "art. 14.2 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-034",
+   "enunciado": "¿Quién elabora los Planes de Apoyo Operativo?",
+   "opciones": [
+    "El cuerpo policial estatal o, en su caso, autonómico competente en la demarcación.",
+    "Los operadores críticos.",
+    "El Grupo de Trabajo Interdepartamental."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.5.",
+   "referencia": "art. 14.5 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-035",
+   "enunciado": "¿Quién elabora los Planes de Seguridad del Operador?",
+   "opciones": [
+    "El CNPIC.",
+    "Los operadores críticos.",
+    "La Comisión Nacional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 14.4.",
+   "referencia": "art. 14.4 Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-036",
+   "enunciado": "Los sistemas, comunicaciones e información sobre protección de infraestructuras críticas deben garantizar, según su clasificación:",
+   "opciones": [
+    "Publicidad, transparencia y rapidez.",
+    "Solo la disponibilidad.",
+    "Confidencialidad, integridad y disponibilidad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15.3.",
+   "referencia": "art. 15.3 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-037",
+   "enunciado": "El Responsable de Seguridad y Enlace de un operador crítico debe contar con la habilitación de:",
+   "opciones": [
+    "Director de Seguridad, o equivalente según su normativa específica.",
+    "Vigilante de seguridad.",
+    "Detective privado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 16.2.",
+   "referencia": "art. 16.2 Ley 8/2011",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T15-038",
+   "enunciado": "¿A quién comunican los operadores la existencia del Delegado de Seguridad de cada infraestructura crítica?",
+   "opciones": [
+    "Al Registro Nacional de Seguridad Privada.",
+    "A la Delegación del Gobierno o al órgano autonómico competente donde esté la infraestructura.",
+    "Al Ayuntamiento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.1.",
+   "referencia": "art. 17.1 Ley 8/2011",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T15-039",
+   "enunciado": "Según el preámbulo de la Ley 8/2011, la protección de las infraestructuras críticas se dirige contra ataques deliberados:",
+   "opciones": [
+    "Solo físicos.",
+    "Solo cibernéticos.",
+    "Tanto físicos como cibernéticos."
+   ],
+   "correcta": 2,
+   "explicacion": "Preámbulo de la Ley 8/2011.",
+   "referencia": "preámbulo Ley 8/2011",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T15-040",
+   "enunciado": "Las referencias de la Ley 8/2011 a las Fuerzas y Cuerpos de Seguridad incluyen:",
+   "opciones": [
+    "A los cuerpos policiales autonómicos con competencias de protección de personas y bienes y orden público.",
+    "Solo a la Policía Nacional.",
+    "Solo a la Guardia Civil y a la Policía Nacional."
+   ],
+   "correcta": 0,
+   "explicacion": "Disposición adicional tercera.",
+   "referencia": "disp. adic. 3.ª Ley 8/2011",
+   "dificultad": 2
+  }
+ ]
+}

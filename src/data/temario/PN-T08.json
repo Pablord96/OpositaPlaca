@@ -1,0 +1,768 @@
+{
+ "id": "PN-T08",
+ "cuerpo": "PN",
+ "numero": 8,
+ "bloque": 0,
+ "titulo": "La Dirección General de la Policía. Estructura orgánica y funciones de los servicios centrales y territoriales de la Policía Nacional. La Policía Nacional: funciones, escalas y categorías; sistemas de acceso; régimen disciplinario y situaciones administrativas.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 9/2015, de 28 de julio, de Régimen de Personal de la Policía Nacional (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8468"
+  },
+  {
+   "titulo": "Ley Orgánica 4/2010, de 20 de mayo, del Régimen disciplinario del Cuerpo Nacional de Policía (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-8116"
+  },
+  {
+   "titulo": "Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Naturaleza, dependencia y mando (art. 2 LO 9/2015)",
+   "texto": "La Policía Nacional es un instituto armado de naturaleza civil, con estructura jerarquizada, cuya misión es proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana en todo el territorio nacional. Sus funcionarios se denominan genéricamente Policías Nacionales.",
+   "puntos": [
+    "El mando superior lo ejerce el Ministro del Interior, a través del Secretario de Estado de Seguridad. El mando directo lo ejerce el Director General de la Policía, bajo la autoridad del Secretario de Estado de Seguridad (art. 2.4).",
+    "Su régimen de personal es el de la LO 9/2015; la legislación de los funcionarios civiles de la Administración General del Estado es derecho supletorio (art. 3.1).",
+    "La estructura orgánica detallada de los servicios centrales y territoriales de la Dirección General de la Policía se fija por real decreto de estructura del Ministerio del Interior y sus órdenes de desarrollo. Ese real decreto no está todavía en este banco de preguntas, que se centra en las leyes orgánicas."
+   ]
+  },
+  {
+   "titulo": "Funciones de la Policía Nacional (arts. 11 y 12 LO 2/1986)",
+   "puntos": [
+    "Funciones comunes a las FCSE (art. 11.1): velar por el cumplimiento de las leyes; auxiliar y proteger a personas y bienes; vigilar edificios públicos; proteger a altas personalidades; mantener y restablecer el orden y la seguridad ciudadana; prevenir delitos; investigarlos; captar y analizar datos de interés para la seguridad; y colaborar con protección civil.",
+    "Ámbito territorial (art. 11.2): la Policía Nacional actúa en las capitales de provincia y en los términos municipales y núcleos urbanos que determine el Gobierno; la Guardia Civil, en el resto del territorio y el mar territorial. La Policía Nacional puede investigar y coordinar datos en todo el territorio nacional (art. 11.3).",
+    "Competencias exclusivas de la Policía Nacional (art. 12.1.A): DNI y pasaportes; control de entrada y salida del territorio de españoles y extranjeros; extranjería, refugio y asilo, extradición, expulsión, emigración e inmigración; juego; delitos relacionados con la droga; colaboración con policías de otros países; y control de la seguridad privada."
+   ]
+  },
+  {
+   "titulo": "Escalas y categorías (arts. 17 y 18 LO 9/2015)",
+   "puntos": [
+    "Escala Superior: Comisario Principal y Comisario. Grupo A, subgrupo A1. Le corresponde la dirección de los servicios policiales.",
+    "Escala Ejecutiva: Inspector Jefe e Inspector. Grupo A, subgrupo A1. Le corresponde el mando de los servicios.",
+    "Escala de Subinspección: Subinspector. Grupo A, subgrupo A2. Le corresponde la supervisión de los servicios.",
+    "Escala Básica: Oficial de Policía y Policía. Grupo C, subgrupo C1. Le corresponde la ejecución material de las funciones.",
+    "Hay además plazas de facultativos (A1) y técnicos (A2) para apoyo a la función policial, que no pueden pasar a segunda actividad (arts. 17.4 y 66.2).",
+    "Especialidades (art. 20): dirección y coordinación, información, policía judicial, seguridad ciudadana, extranjería y fronteras, policía científica, documentación, cooperación internacional y gestión y apoyo.",
+    "El carné profesional y la placa emblema son los distintivos de identificación (art. 23.2). Con carácter general se actúa de uniforme (art. 23.1)."
+   ]
+  },
+  {
+   "titulo": "Sistemas de acceso y promoción (arts. 25 a 28 y 40 a 43 LO 9/2015)",
+   "puntos": [
+    "El ingreso se rige por igualdad, mérito y capacidad y se hace por oposición libre a las categorías de Inspector y de Policía (art. 25.1).",
+    "Requisitos (art. 26.1): nacionalidad española; dieciocho años cumplidos y no exceder la edad de jubilación; no haber sido condenado por delito doloso ni separado del servicio ni inhabilitado; no estar incluido en las exclusiones médicas; y comprometerse a portar armas y, en su caso, utilizarlas.",
+    "Titulación (art. 26.2): Grado universitario para Inspector; Bachiller o equivalente para Policía.",
+    "El Director General de la Policía convoca los procesos selectivos y designa los tribunales, que tienen un número impar de miembros funcionarios de carrera y los preside un Policía Nacional en activo de categoría igual o superior a la que se aspira (art. 28).",
+    "Los alumnos que ingresan por turno libre son funcionarios en prácticas: Policías alumnos durante el curso y Policías en prácticas en el módulo de prácticas (art. 37.1).",
+    "Promoción interna (art. 41): a Oficial de Policía, Subinspector, Inspector, Inspector Jefe, Comisario y Comisario Principal se accede por concurso-oposición y por antigüedad selectiva. Para el concurso-oposición hacen falta al menos dos años de servicios efectivos en la categoría (art. 42.1).",
+    "Provisión de puestos (art. 47): concurso general de méritos (procedimiento normal y forma de obtener el primer destino), concurso específico de méritos y libre designación."
+   ]
+  },
+  {
+   "titulo": "Situaciones administrativas (arts. 52 a 76 LO 9/2015)",
+   "puntos": [
+    "Situaciones (art. 52): servicio activo, servicios especiales, servicio en otras administraciones públicas, excedencia, suspensión de funciones y segunda actividad.",
+    "Servicios especiales (art. 55): por ejemplo, al ser nombrado miembro del Gobierno o alto cargo, o al ser adscrito al Tribunal Constitucional o al Defensor del Pueblo.",
+    "Excedencias (art. 57): voluntaria por interés particular (exige cinco años previos de servicio y un año mínimo de permanencia), voluntaria por agrupación familiar, por cuidado de familiares (hasta tres años por cada hijo o familiar), por razón de violencia de género (sin tiempo mínimo de servicios ni de permanencia, con reserva del puesto los seis primeros meses) y por prestación de servicio en el sector público.",
+    "Suspensión firme (art. 64): por sentencia firme o sanción disciplinaria firme; si supera seis meses, se pierde el puesto. Suspensión provisional (art. 65): por expediente por falta grave o muy grave o por procedimiento penal; si es solo disciplinaria, máximo tres meses por falta grave y seis por muy grave.",
+    "Segunda actividad (arts. 66 a 69): por insuficiencia psicofísica, a petición propia al cumplir la edad de cada escala (Superior 64, Ejecutiva 62, Subinspección 60, Básica 58) o tras veinticinco años de servicios efectivos. No conlleva destino y se queda a disposición del Ministro del Interior. Se cobran las retribuciones básicas y el 80 % de las complementarias generales (art. 73).",
+    "Pérdida de la condición (art. 5): jubilación, renuncia, pérdida de la nacionalidad española, separación del servicio firme e inhabilitación firme. La jubilación forzosa se declara a los sesenta y cinco años."
+   ]
+  },
+  {
+   "titulo": "Régimen disciplinario (LO 4/2010)",
+   "puntos": [
+    "Se aplica a los policías en servicio activo y en segunda actividad con destino. Los de segunda actividad sin destino se rigen por el régimen general de la función pública (art. 2.1).",
+    "Deben comunicar por escrito a su superior los hechos que consideren faltas graves o muy graves (art. 4). Quien induce responde como autor; quien encubre una falta grave o muy grave y el superior que la tolera incurren en falta de grado inferior (art. 5).",
+    "Faltas muy graves (art. 7), por ejemplo: incumplir el deber de fidelidad a la Constitución, tratos inhumanos o degradantes a detenidos, insubordinación, abandono de servicio, participar en huelgas, consumir alcohol o drogas en servicio o negarse a las pruebas, discriminación y acoso.",
+    "Faltas graves (art. 8), por ejemplo: grave desconsideración, desobediencia a órdenes legítimas, no prestar servicio alegando supuesta enfermedad o exhibir armas sin causa. Faltas leves (art. 9), por ejemplo: retraso o negligencia, incorrección con los ciudadanos o faltas repetidas de puntualidad.",
+    "Sanciones (art. 10): por muy graves, separación del servicio, suspensión de funciones de tres meses y un día a seis años o traslado forzoso; por graves, suspensión de cinco días a tres meses; por leves, suspensión de uno a cuatro días o apercibimiento.",
+    "Competencia (art. 13): la separación del servicio la impone el Ministro del Interior; la suspensión de más de tres años y el traslado forzoso, el Secretario de Estado de Seguridad.",
+    "Prescripción (arts. 15 y 16): faltas y sanciones muy graves a los tres años, graves a los dos años y leves al mes.",
+    "El procedimiento se inicia siempre de oficio. El instructor debe tener categoría igual o superior a la del expedientado y, si es igual, un número anterior en el escalafón (arts. 19 y 20)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T08-001",
+   "enunciado": "Según la LO 9/2015, la Policía Nacional es:",
+   "opciones": [
+    "Un instituto armado de naturaleza civil, con estructura jerarquizada.",
+    "Un instituto armado de naturaleza militar.",
+    "Un cuerpo civil no armado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.1 LO 9/2015.",
+   "referencia": "art. 2.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-002",
+   "enunciado": "¿Quién ejerce el mando superior de la Policía Nacional?",
+   "opciones": [
+    "El Director General de la Policía.",
+    "El Ministro del Interior, a través del Secretario de Estado de Seguridad.",
+    "El Presidente del Gobierno."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.4 LO 9/2015.",
+   "referencia": "art. 2.4 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-003",
+   "enunciado": "El mando directo de la Policía Nacional corresponde a:",
+   "opciones": [
+    "El Director Adjunto Operativo en solitario.",
+    "El Ministro del Interior directamente.",
+    "El Director General de la Policía, bajo la autoridad del Secretario de Estado de Seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.4 LO 9/2015.",
+   "referencia": "art. 2.4 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-004",
+   "enunciado": "¿Qué legislación es supletoria del régimen estatutario de los Policías Nacionales?",
+   "opciones": [
+    "La de los funcionarios civiles de la Administración General del Estado.",
+    "La legislación militar.",
+    "El Estatuto de los Trabajadores."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.1 LO 9/2015.",
+   "referencia": "art. 3.1 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-005",
+   "enunciado": "La expedición del DNI y de los pasaportes corresponde, según la LO 2/1986, a:",
+   "opciones": [
+    "La Guardia Civil.",
+    "El Cuerpo Nacional de Policía.",
+    "Los Ayuntamientos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 12.1.A.a) LO 2/1986.",
+   "referencia": "art. 12.1 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-006",
+   "enunciado": "¿Cuál de estas competencias es exclusiva de la Policía Nacional según el art. 12 de la LO 2/1986?",
+   "opciones": [
+    "La vigilancia del tráfico interurbano.",
+    "El resguardo fiscal del Estado.",
+    "El control de las entidades y servicios privados de seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 12.1.A.g) LO 2/1986.",
+   "referencia": "art. 12.1 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-007",
+   "enunciado": "La investigación y persecución de los delitos relacionados con la droga corresponde, según el art. 12 de la LO 2/1986, a:",
+   "opciones": [
+    "El Cuerpo Nacional de Policía.",
+    "La Guardia Civil.",
+    "Las Policías Locales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 12.1.A.e) LO 2/1986.",
+   "referencia": "art. 12.1 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-008",
+   "enunciado": "¿En qué ámbito territorial ejerce el Cuerpo Nacional de Policía las funciones comunes de las FCSE?",
+   "opciones": [
+    "En todo el territorio nacional y el mar territorial.",
+    "En las capitales de provincia y en los términos municipales y núcleos urbanos que el Gobierno determine.",
+    "Solo en las ciudades de más de 50.000 habitantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 11.2.a) LO 2/1986.",
+   "referencia": "art. 11.2 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-009",
+   "enunciado": "¿Qué categorías integran la Escala Superior de la Policía Nacional?",
+   "opciones": [
+    "Inspector Jefe e Inspector.",
+    "Comisario y Subinspector.",
+    "Comisario Principal y Comisario."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 17.1.a) LO 9/2015.",
+   "referencia": "art. 17.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-010",
+   "enunciado": "¿Qué categorías integran la Escala Básica?",
+   "opciones": [
+    "Oficial de Policía y Policía.",
+    "Subinspector y Policía.",
+    "Policía y Policía en prácticas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 17.1.d) LO 9/2015.",
+   "referencia": "art. 17.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-011",
+   "enunciado": "La Escala de Subinspección se clasifica en el:",
+   "opciones": [
+    "Grupo A, subgrupo A1.",
+    "Grupo A, subgrupo A2.",
+    "Grupo C, subgrupo C1."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.3.b) LO 9/2015.",
+   "referencia": "art. 17.3 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-012",
+   "enunciado": "La Escala Básica se clasifica en el:",
+   "opciones": [
+    "Grupo C, subgrupo C2.",
+    "Grupo B.",
+    "Grupo C, subgrupo C1."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 17.3.c) LO 9/2015.",
+   "referencia": "art. 17.3 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-013",
+   "enunciado": "¿Qué función corresponde a la Escala Ejecutiva?",
+   "opciones": [
+    "El mando de los servicios policiales.",
+    "La dirección de los servicios policiales.",
+    "La supervisión de los servicios policiales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 18.1.b) LO 9/2015.",
+   "referencia": "art. 18.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-014",
+   "enunciado": "¿Qué función corresponde a la Escala Básica?",
+   "opciones": [
+    "La supervisión de los servicios policiales.",
+    "La ejecución material de las funciones encomendadas a la Policía Nacional.",
+    "La planificación estratégica del Cuerpo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 18.1.d) LO 9/2015.",
+   "referencia": "art. 18.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-015",
+   "enunciado": "¿Cuál de estas es un área de especialidad de la Policía Nacional según el art. 20 de la LO 9/2015?",
+   "opciones": [
+    "Tráfico interurbano.",
+    "Resguardo fiscal.",
+    "Policía Científica."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 20.1 LO 9/2015.",
+   "referencia": "art. 20.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-016",
+   "enunciado": "¿Cuáles son los distintivos de identificación de los Policías Nacionales?",
+   "opciones": [
+    "El carné profesional y la placa emblema.",
+    "El uniforme y el arma reglamentaria.",
+    "El DNI y la tarjeta de identidad profesional."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 23.2 LO 9/2015.",
+   "referencia": "art. 23.2 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-017",
+   "enunciado": "¿Por qué procedimiento se ingresa en la Policía Nacional en las categorías de Inspector y Policía?",
+   "opciones": [
+    "Por concurso de méritos.",
+    "Por oposición libre.",
+    "Por libre designación."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 25.1 LO 9/2015.",
+   "referencia": "art. 25.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-018",
+   "enunciado": "¿Qué edad mínima exige la LO 9/2015 para participar en los procesos selectivos de ingreso?",
+   "opciones": [
+    "Dieciséis años cumplidos.",
+    "Veinte años cumplidos.",
+    "Dieciocho años cumplidos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 26.1.b) LO 9/2015.",
+   "referencia": "art. 26.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-019",
+   "enunciado": "¿Qué titulación se exige para acceder a la categoría de Policía?",
+   "opciones": [
+    "Título de bachiller o equivalente.",
+    "Graduado en ESO.",
+    "Grado universitario."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 26.2.b) LO 9/2015.",
+   "referencia": "art. 26.2 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-020",
+   "enunciado": "Es requisito para participar en el proceso selectivo de ingreso en la Policía Nacional:",
+   "opciones": [
+    "Tener el permiso de conducir de la clase C.",
+    "Comprometerse a portar armas y, en su caso, llegar a utilizarlas.",
+    "Haber cumplido el servicio militar."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 26.1.e) LO 9/2015.",
+   "referencia": "art. 26.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-021",
+   "enunciado": "¿Quién convoca los procesos selectivos de ingreso en la Policía Nacional y designa los tribunales?",
+   "opciones": [
+    "El Secretario de Estado de Seguridad.",
+    "El Ministro del Interior.",
+    "El Director General de la Policía."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 28.1 LO 9/2015.",
+   "referencia": "art. 28.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-022",
+   "enunciado": "Los tribunales de los procesos selectivos de la Policía Nacional están constituidos por:",
+   "opciones": [
+    "Un número impar de miembros, funcionarios de carrera.",
+    "Un número par de miembros, incluidos representantes sindicales.",
+    "Tres miembros como máximo, todos Comisarios."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 28.2 LO 9/2015.",
+   "referencia": "art. 28.2 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-023",
+   "enunciado": "Durante el curso de formación, los aspirantes a la Escala Básica por turno libre se denominan:",
+   "opciones": [
+    "Policías en prácticas.",
+    "Policías alumnos.",
+    "Policías aspirantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 37.1 LO 9/2015. En el módulo de prácticas se denominan Policías en prácticas.",
+   "referencia": "art. 37.1 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-024",
+   "enunciado": "¿Por qué modalidades se accede por promoción interna a la categoría de Oficial de Policía?",
+   "opciones": [
+    "Oposición libre y concurso.",
+    "Libre designación y antigüedad.",
+    "Concurso-oposición y antigüedad selectiva."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 41.1 LO 9/2015.",
+   "referencia": "art. 41.1 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-025",
+   "enunciado": "Para concurrir al ascenso por concurso-oposición, los aspirantes deben tener al menos:",
+   "opciones": [
+    "Dos años de servicios efectivos en la categoría que ostenten.",
+    "Cinco años de servicios efectivos.",
+    "Un año de servicios efectivos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 42.1 LO 9/2015.",
+   "referencia": "art. 42.1 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-026",
+   "enunciado": "¿Cuál es el procedimiento normal de provisión de puestos de trabajo y la forma de obtener destino al ingresar?",
+   "opciones": [
+    "La libre designación.",
+    "El concurso general de méritos.",
+    "El concurso específico de méritos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 47.3 LO 9/2015.",
+   "referencia": "art. 47.3 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-027",
+   "enunciado": "¿Cuál de estas no es una situación administrativa de los Policías Nacionales según el art. 52 de la LO 9/2015?",
+   "opciones": [
+    "Segunda actividad.",
+    "Suspensión de funciones.",
+    "Reserva activa."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 52 LO 9/2015. La reserva es una situación propia de la Guardia Civil, no de la Policía Nacional.",
+   "referencia": "art. 52 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-028",
+   "enunciado": "Para obtener la excedencia voluntaria por interés particular hay que haber prestado servicios durante un mínimo de:",
+   "opciones": [
+    "Cinco años inmediatamente anteriores a la petición.",
+    "Tres años.",
+    "Diez años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 58.1 LO 9/2015.",
+   "referencia": "art. 58.1 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-029",
+   "enunciado": "La excedencia por cuidado de cada hijo tiene una duración no superior a:",
+   "opciones": [
+    "Dos años.",
+    "Tres años.",
+    "Cinco años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 60.1 LO 9/2015.",
+   "referencia": "art. 60.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-030",
+   "enunciado": "Durante los seis primeros meses de excedencia por razón de violencia de género, la funcionaria tiene derecho a:",
+   "opciones": [
+    "Percibir el 80 % de sus retribuciones.",
+    "Ascender automáticamente.",
+    "La reserva del puesto de trabajo que desempeñaba."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 61.2 LO 9/2015.",
+   "referencia": "art. 61.2 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-031",
+   "enunciado": "La suspensión firme de funciones determina la pérdida del puesto de trabajo cuando supera:",
+   "opciones": [
+    "Seis meses.",
+    "Tres meses.",
+    "Un año."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 64.1 LO 9/2015.",
+   "referencia": "art. 64.1 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-032",
+   "enunciado": "En un expediente disciplinario por falta muy grave sin procedimiento penal, la suspensión provisional no puede exceder de:",
+   "opciones": [
+    "Tres meses.",
+    "Seis meses, salvo paralización imputable al interesado.",
+    "Un año."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 65.2 LO 9/2015. Para faltas graves, tres meses.",
+   "referencia": "art. 65.2 LO 9/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T08-033",
+   "enunciado": "¿A qué edad puede pasar a segunda actividad, a petición propia, un funcionario de la Escala Básica?",
+   "opciones": [
+    "A los 60 años.",
+    "A los 55 años.",
+    "A los 58 años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 69.1.d) LO 9/2015.",
+   "referencia": "art. 69.1 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-034",
+   "enunciado": "¿A qué edad puede pasar a segunda actividad, a petición propia, un funcionario de la Escala Ejecutiva?",
+   "opciones": [
+    "A los 62 años.",
+    "A los 64 años.",
+    "A los 60 años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 69.1.b) LO 9/2015.",
+   "referencia": "art. 69.1 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-035",
+   "enunciado": "¿Cuántos años efectivos de servicio permiten pasar a segunda actividad a petición propia, con independencia de la edad?",
+   "opciones": [
+    "Veinte años.",
+    "Veinticinco años.",
+    "Treinta años."
+   ],
+   "correcta": 1,
+   "explicacion": "Arts. 67.c) y 69.2 LO 9/2015.",
+   "referencia": "art. 69.2 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-036",
+   "enunciado": "La situación de segunda actividad:",
+   "opciones": [
+    "Conlleva siempre un destino en oficinas.",
+    "Supone la pérdida de la categoría.",
+    "No conlleva en ningún caso la ocupación de destino."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 66.3 LO 9/2015.",
+   "referencia": "art. 66.3 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-037",
+   "enunciado": "En segunda actividad, además de las retribuciones básicas, se percibe un complemento igual al:",
+   "opciones": [
+    "80 % de las retribuciones complementarias de carácter general de la categoría.",
+    "50 % de las retribuciones complementarias.",
+    "100 % de las retribuciones complementarias."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 73.1 LO 9/2015.",
+   "referencia": "art. 73.1 LO 9/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-038",
+   "enunciado": "¿A qué edad se declara de oficio la jubilación forzosa de los Policías Nacionales?",
+   "opciones": [
+    "A los sesenta años.",
+    "A los sesenta y cinco años.",
+    "A los setenta años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.2.b) LO 9/2015.",
+   "referencia": "art. 5.2 LO 9/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-039",
+   "enunciado": "Los Policías Nacionales en segunda actividad sin ocupar destino están sometidos al régimen disciplinario:",
+   "opciones": [
+    "De la LO 4/2010 en su integridad.",
+    "Militar.",
+    "General de la función pública."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.1 LO 4/2010 y art. 76 LO 9/2015.",
+   "referencia": "art. 2.1 LO 4/2010",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-040",
+   "enunciado": "Según la LO 4/2010, ¿qué responsabilidad tiene quien encubre una falta grave?",
+   "opciones": [
+    "Incurre en una falta de grado inferior.",
+    "La misma que el autor.",
+    "Ninguna."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 5 LO 4/2010.",
+   "referencia": "art. 5 LO 4/2010",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-041",
+   "enunciado": "¿En qué responsabilidad incurre quien induce a otro a cometer una falta disciplinaria?",
+   "opciones": [
+    "En una falta de grado inferior.",
+    "En la misma que el autor.",
+    "En ninguna si no participa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5 LO 4/2010.",
+   "referencia": "art. 5 LO 4/2010",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-042",
+   "enunciado": "La participación en huelgas es, para un Policía Nacional, una falta:",
+   "opciones": [
+    "Grave.",
+    "Leve.",
+    "Muy grave."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7.j) LO 4/2010.",
+   "referencia": "art. 7 LO 4/2010",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-043",
+   "enunciado": "La negativa injustificada a someterse a una prueba de alcoholemia legítimamente ordenada es una falta:",
+   "opciones": [
+    "Muy grave.",
+    "Grave.",
+    "Leve."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 7.m) LO 4/2010.",
+   "referencia": "art. 7 LO 4/2010",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-044",
+   "enunciado": "No prestar servicio alegando una supuesta enfermedad es una falta:",
+   "opciones": [
+    "Leve.",
+    "Grave.",
+    "Muy grave."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 8.f) LO 4/2010.",
+   "referencia": "art. 8 LO 4/2010",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-045",
+   "enunciado": "La incorrección con los ciudadanos que no merezca calificación más grave es una falta:",
+   "opciones": [
+    "Grave.",
+    "Muy grave.",
+    "Leve."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.b) LO 4/2010.",
+   "referencia": "art. 9 LO 4/2010",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-046",
+   "enunciado": "¿Qué sanción puede imponerse por la comisión de una falta grave?",
+   "opciones": [
+    "Suspensión de funciones de cinco días a tres meses.",
+    "Separación del servicio.",
+    "Apercibimiento."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 10.2 LO 4/2010.",
+   "referencia": "art. 10.2 LO 4/2010",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-047",
+   "enunciado": "¿Cuál de estas es una sanción por falta leve?",
+   "opciones": [
+    "El traslado forzoso.",
+    "El apercibimiento.",
+    "La suspensión de funciones de cinco días."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 10.3 LO 4/2010: suspensión de uno a cuatro días o apercibimiento.",
+   "referencia": "art. 10.3 LO 4/2010",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-048",
+   "enunciado": "¿Quién es competente para imponer la sanción de separación del servicio a un Policía Nacional?",
+   "opciones": [
+    "El Director General de la Policía.",
+    "El Secretario de Estado de Seguridad.",
+    "El Ministro del Interior."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 13.a) LO 4/2010.",
+   "referencia": "art. 13 LO 4/2010",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-049",
+   "enunciado": "¿Cuándo prescriben las faltas leves según la LO 4/2010?",
+   "opciones": [
+    "Al mes.",
+    "A los seis meses.",
+    "Al año."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 15.1 LO 4/2010.",
+   "referencia": "art. 15.1 LO 4/2010",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-050",
+   "enunciado": "¿Cuándo prescriben las faltas muy graves según la LO 4/2010?",
+   "opciones": [
+    "A los dos años.",
+    "A los tres años.",
+    "A los seis años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15.1 LO 4/2010.",
+   "referencia": "art. 15.1 LO 4/2010",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T08-051",
+   "enunciado": "El instructor de un procedimiento disciplinario debe tener, respecto del expedientado:",
+   "opciones": [
+    "Categoría inferior.",
+    "Cualquier categoría, si es de otra plantilla.",
+    "Igual o superior categoría y, si es igual, un número anterior en el escalafón."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 20.2 LO 4/2010.",
+   "referencia": "art. 20.2 LO 4/2010",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T08-052",
+   "enunciado": "El procedimiento disciplinario de la LO 4/2010 se inicia:",
+   "opciones": [
+    "Siempre de oficio.",
+    "Siempre a instancia del perjudicado.",
+    "Solo por denuncia de un ciudadano."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 19.1 LO 4/2010.",
+   "referencia": "art. 19.1 LO 4/2010",
+   "dificultad": 2
+  }
+ ]
+}

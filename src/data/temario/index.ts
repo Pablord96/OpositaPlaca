@@ -5,10 +5,16 @@
 import type { Tema } from '@/domain/temario';
 import PN_T02 from './PN-T02.json';
 import PN_T03 from './PN-T03.json';
+import PN_T05 from './PN-T05.json';
+import PN_T06 from './PN-T06.json';
+import PN_T08 from './PN-T08.json';
 import PN_T09 from './PN-T09.json';
 import PN_T10 from './PN-T10.json';
 import PN_T11 from './PN-T11.json';
+import PN_T12 from './PN-T12.json';
+import PN_T13 from './PN-T13.json';
 import PN_T14 from './PN-T14.json';
+import PN_T15 from './PN-T15.json';
 import PN_T16 from './PN-T16.json';
 import PN_T17 from './PN-T17.json';
 import PN_T18 from './PN-T18.json';
@@ -23,10 +29,16 @@ import PN_T26 from './PN-T26.json';
 export const TEMARIO: Tema[] = [
   PN_T02 as Tema,
   PN_T03 as Tema,
+  PN_T05 as Tema,
+  PN_T06 as Tema,
+  PN_T08 as Tema,
   PN_T09 as Tema,
   PN_T10 as Tema,
   PN_T11 as Tema,
+  PN_T12 as Tema,
+  PN_T13 as Tema,
   PN_T14 as Tema,
+  PN_T15 as Tema,
   PN_T16 as Tema,
   PN_T17 as Tema,
   PN_T18 as Tema,

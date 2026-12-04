@@ -1,0 +1,729 @@
+{
+ "id": "PN-T13",
+ "cuerpo": "PN",
+ "numero": 13,
+ "bloque": 0,
+ "titulo": "Disposiciones generales en materia de seguridad privada en España. Coordinación. Empresas de seguridad privada y despachos de detectives privados. Personal de seguridad privada. Servicios y medidas de seguridad.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley 5/2014, de 4 de abril, de Seguridad Privada (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Objeto, fines y actividades (arts. 1 a 7)",
+   "texto": "La Ley 5/2014 regula las actividades y servicios de seguridad privada que prestan personas privadas para proteger personas y bienes, y las investigaciones privadas. Todas estas actividades son complementarias y subordinadas respecto de la seguridad pública (art. 1.1).",
+   "puntos": [
+    "Fines (art. 4): satisfacer las necesidades legítimas de seguridad o información de los usuarios, contribuir a la seguridad pública y complementar el monopolio de la seguridad que corresponde al Estado.",
+    "Actividades de seguridad privada (art. 5.1): vigilancia y protección de bienes, lugares y eventos; protección de personas determinadas; depósito y custodia de dinero y objetos valiosos; depósito de explosivos y armas; transporte de esos objetos; instalación y mantenimiento de sistemas conectados a centrales; explotación de centrales de alarmas; e investigación privada sobre personas, hechos o delitos solo perseguibles a instancia de parte.",
+    "Las actividades a) a g) solo pueden prestarlas empresas de seguridad privada. La investigación privada corresponde, con carácter exclusivo y excluyente, a los despachos de detectives (art. 5.2).",
+    "Quedan fuera de la ley actividades compatibles como la fabricación o venta de productos de seguridad o la instalación de equipos no conectados a centrales (art. 6), y la autoprotección que uno hace por sí y para sí sin contraprestación (art. 7)."
+   ]
+  },
+  {
+   "titulo": "Principios, contratación y prohibiciones (arts. 8 a 11)",
+   "puntos": [
+    "Los servicios se prestan con respeto a la Constitución y a la ley. Los prestadores colaboran en todo momento con las Fuerzas y Cuerpos de Seguridad y siguen sus instrucciones (art. 8).",
+    "Ningún servicio puede prestarse sin contrato previo y, en su caso, autorización. Los contratos se formalizan por escrito y se comunican al Ministerio del Interior o al órgano autonómico antes de empezar (art. 9).",
+    "Prohibiciones (art. 10): prestar o anunciar servicios sin autorización o declaración responsable, ejercer funciones sin habilitación, usar medios no homologados o que atenten contra el honor o la intimidad, entre otras.",
+    "Registro Nacional de Seguridad Privada del Ministerio del Interior (art. 11): inscribe de oficio al personal, las empresas, los despachos, los centros de formación y las centrales de alarma de uso propio, así como sanciones y contratos."
+   ]
+  },
+  {
+   "titulo": "Competencias y coordinación (arts. 12 a 16)",
+   "puntos": [
+    "La Administración General del Estado actúa a través del Ministerio del Interior y de las Delegaciones y Subdelegaciones del Gobierno: autoriza, inspecciona y sanciona empresas y despachos cuando no corresponde a las comunidades autónomas, y habilita al personal (art. 12).",
+    "Las comunidades autónomas con competencia en protección de personas y bienes y en orden público ejecutan la legislación estatal sobre empresas con domicilio y ámbito de actuación limitados a su territorio (art. 13).",
+    "Colaboración profesional (art. 14): empresas, despachos y personal deben comunicar cuanto antes a las Fuerzas y Cuerpos de Seguridad la información relevante para la seguridad ciudadana y todo hecho delictivo que conozcan.",
+    "Las FCS pueden acceder a sistemas de las empresas para comprobar información en tiempo real cuando sea necesario para prevenir un peligro real o reprimir infracciones penales. La comunicación de buena fe de información a las FCS no vulnera la confidencialidad (art. 15).",
+    "Coordinación (art. 16): el Ministerio del Interior o el órgano autonómico adoptan medidas de coordinación, y se crean comisiones mixtas de seguridad privada, nacionales, autonómicas o provinciales, como órganos consultivos."
+   ]
+  },
+  {
+   "titulo": "Empresas de seguridad y despachos de detectives (arts. 17 a 25)",
+   "puntos": [
+    "Las empresas de seguridad pueden prestar todas las actividades del art. 5.1 salvo la investigación privada. Pueden ser sociedades o empresarios individuales (art. 17).",
+    "Necesitan autorización administrativa, que se sustituye por declaración responsable si solo se dedican a la instalación y mantenimiento de sistemas. La validez de la autorización o de la declaración es indefinida (art. 18).",
+    "Requisitos (art. 19): estar constituidas e inscritas, con objeto exclusivo de seguridad privada, y tener nacionalidad de un Estado de la UE o del Espacio Económico Europeo, entre otros. Se inscriben de oficio en el registro (art. 20).",
+    "Sus representantes legales deben residir en la UE o en el EEE y carecer de antecedentes penales por delitos dolosos (art. 22). Las empresas de seguridad son un sector con regulación específica en derecho de establecimiento (art. 23).",
+    "Los despachos de detectives pueden abrirlos personas físicas habilitadas como detectives o personas jurídicas formadas solo por detectives habilitados, y únicamente hacen investigación privada (art. 24). Deben formalizar por escrito un contrato por cada servicio y llevar un libro-registro (art. 25)."
+   ]
+  },
+  {
+   "titulo": "Personal de seguridad privada (arts. 26 a 37)",
+   "puntos": [
+    "Integran el personal de seguridad privada (art. 26.1): vigilantes de seguridad y su especialidad de vigilantes de explosivos; escoltas privados; guardas rurales y sus especialidades de guardas de caza y guardapescas marítimos; jefes de seguridad; directores de seguridad; y detectives privados.",
+    "Para ser vigilante de explosivos hay que estar antes habilitado como vigilante de seguridad, y para guarda de caza o guardapesca marítimo, como guarda rural (art. 26.2).",
+    "La habilitación la concede la Dirección General de la Policía, salvo la de los guardas rurales y sus especialidades, que corresponde a la Dirección General de la Guardia Civil. Se expide una tarjeta de identidad profesional, documento público de acreditación (art. 27).",
+    "Requisitos (art. 28): nacionalidad UE o EEE (o de un país con convenio), mayoría de edad, aptitud física y psicológica, formación, no tener antecedentes penales por delitos dolosos, no haber sido sancionado en los dos o cuatro años anteriores por infracción grave o muy grave, y no haber sido separado de las FCS o de las Fuerzas Armadas en los dos años anteriores.",
+    "Principios de actuación (art. 30): legalidad, integridad, dignidad, corrección en el trato, congruencia, proporcionalidad, reserva profesional y colaboración con las FCS.",
+    "Las agresiones y desobediencias al personal de seguridad privada identificado que actúa en cooperación y bajo el mando de las FCS se consideran cometidas contra agentes de la autoridad (art. 31).",
+    "Vigilantes (art. 32): vigilan y protegen, hacen controles de identidad y de objetos en el acceso o interior de los inmuebles sin poder retener la documentación, y detienen y ponen de inmediato a disposición de las FCS a los delincuentes, sin interrogarlos. Se dedican exclusivamente a funciones de seguridad.",
+    "Escoltas (art. 33): acompañan y protegen a personas determinadas. No pueden identificar ni detener salvo agresión o intento manifiesto de agresión.",
+    "Guardas rurales (art. 34): vigilancia en fincas rústicas y sus instalaciones. Jefes de seguridad (art. 35) dirigen el personal y los servicios dentro de la empresa de seguridad; directores de seguridad (art. 36) organizan la seguridad de la empresa o entidad donde trabajan.",
+    "Detectives (art. 37): hacen las investigaciones privadas, elaboran informes y los ratifican ante autoridades judiciales o policiales. Su función es incompatible con la del resto del personal de seguridad y con la de empleado público. No pueden investigar delitos perseguibles de oficio y deben denunciarlos de inmediato."
+   ]
+  },
+  {
+   "titulo": "Servicios de seguridad privada (arts. 38 a 50)",
+   "puntos": [
+    "Los medios de las empresas deben estar homologados por el Ministerio del Interior. Vehículos, uniformes y distintivos no pueden confundirse con los de las FCS ni con los de las Fuerzas Armadas (art. 39.1).",
+    "Vigilantes de seguridad y de explosivos y guardas rurales prestan servicio uniformados, con distintivo y con los medios de defensa reglamentarios, que no incluyen armas de fuego (art. 39.2).",
+    "Se prestan con armas de fuego, entre otros, los servicios de protección del transporte de dinero y valores, de fábricas y depósitos de armas y explosivos, y de buques bajo bandera española en aguas de grave riesgo (art. 40).",
+    "La vigilancia se presta, en general, en el interior de los inmuebles. Puede prestarse fuera sin autorización previa en casos como la reposición de fondos en cajeros, las rondas o la persecución de quien es sorprendido en flagrante delito. Necesitan autorización previa la vigilancia en polígonos y urbanizaciones delimitados, complejos comerciales y eventos (art. 41).",
+    "Videovigilancia para prevenir infracciones: la prestan necesariamente vigilantes de seguridad o guardas rurales (art. 42). La protección personal por escoltas exige autorización previa del Ministerio del Interior o del órgano autonómico (art. 43).",
+    "Gestión de alarmas: los operadores de seguridad reciben, verifican de forma no personal y transmiten las señales a las FCS. La respuesta ante alarmas la prestan vigilantes o guardas rurales (art. 47).",
+    "Investigación privada (art. 48): por cuenta de terceros con interés legítimo acreditado. Nunca puede investigarse la vida íntima que transcurra en domicilios u otros lugares reservados. Un único informe por servicio (art. 49) y deber de reserva profesional (art. 50)."
+   ]
+  },
+  {
+   "titulo": "Medidas de seguridad (arts. 51 y 52)",
+   "puntos": [
+    "Cualquier persona física o jurídica puede dotarse de medidas de seguridad privada. Por reglamento se fijan los establecimientos y eventos obligados a adoptarlas (art. 51).",
+    "Tipos de medidas (art. 52): de seguridad física (barreras), electrónica (detección y alarma), informática (integridad, confidencialidad y disponibilidad de los sistemas) y organizativa (departamentos y planes de seguridad), además de las personales."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T13-001",
+   "enunciado": "Según la Ley 5/2014, las actividades de seguridad privada tienen, respecto de la seguridad pública, la consideración de:",
+   "opciones": [
+    "Complementarias y subordinadas.",
+    "Independientes y paralelas.",
+    "Sustitutivas en caso de necesidad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1.",
+   "referencia": "art. 1.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-002",
+   "enunciado": "Es uno de los fines de la seguridad privada según el art. 4 de la Ley 5/2014:",
+   "opciones": [
+    "Sustituir a las Fuerzas y Cuerpos de Seguridad en la vía pública.",
+    "Complementar el monopolio de la seguridad que corresponde al Estado.",
+    "Investigar los delitos perseguibles de oficio."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.c).",
+   "referencia": "art. 4 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-003",
+   "enunciado": "¿Sobre qué delitos puede versar la investigación privada como actividad de seguridad privada?",
+   "opciones": [
+    "Sobre cualquier delito.",
+    "Sobre delitos perseguibles de oficio, con permiso del juez.",
+    "Sobre delitos solo perseguibles a instancia de parte."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.1.h).",
+   "referencia": "art. 5.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-004",
+   "enunciado": "La actividad de investigación privada la prestan, con carácter exclusivo y excluyente:",
+   "opciones": [
+    "Los despachos de detectives.",
+    "Las empresas de seguridad privada.",
+    "Los jefes de seguridad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 5.2.",
+   "referencia": "art. 5.2 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-005",
+   "enunciado": "Las entidades que quieran constituir una central receptora de alarmas de uso propio necesitan:",
+   "opciones": [
+    "Solo comunicarlo al Ayuntamiento.",
+    "Autorización previa del Ministerio del Interior o del órgano autonómico competente.",
+    "Ningún trámite."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.3.",
+   "referencia": "art. 5.3 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-006",
+   "enunciado": "La fabricación y venta de productos de seguridad y de cerrajería de seguridad, según la Ley 5/2014:",
+   "opciones": [
+    "Es una actividad reservada a las empresas de seguridad.",
+    "Exige habilitación como vigilante de seguridad.",
+    "Queda fuera de su ámbito de aplicación."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 6.1.a): actividades compatibles fuera del ámbito de la ley.",
+   "referencia": "art. 6.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-007",
+   "enunciado": "Las cautelas que una persona adopta por sí y para sí para proteger su entorno, sin contraprestación, se denominan en la Ley 5/2014:",
+   "opciones": [
+    "Autoprotección, y no están sujetas a la ley.",
+    "Seguridad privada propia, sujeta a autorización.",
+    "Actividad compatible sujeta a declaración responsable."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 7.1.",
+   "referencia": "art. 7.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-008",
+   "enunciado": "¿Puede prestarse un servicio de seguridad privada sin contrato previo?",
+   "opciones": [
+    "Sí, si es urgente.",
+    "No, ningún servicio puede prestarse sin haber sido previamente contratado y, en su caso, autorizado.",
+    "Sí, si se comunica después al Ministerio del Interior."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 9.1.",
+   "referencia": "art. 9.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-009",
+   "enunciado": "Los contratos de servicios de seguridad privada deben formalizarse:",
+   "opciones": [
+    "Verbalmente o por escrito, sin comunicación.",
+    "Por escrito y comunicarse al terminar el servicio.",
+    "Por escrito y comunicarse al Ministerio del Interior o al órgano autonómico antes de iniciarse."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.2.",
+   "referencia": "art. 9.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-010",
+   "enunciado": "¿De qué ministerio depende el Registro Nacional de Seguridad Privada?",
+   "opciones": [
+    "Del Ministerio del Interior.",
+    "Del Ministerio de Trabajo.",
+    "Del Ministerio de Justicia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 11.1.",
+   "referencia": "art. 11.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-011",
+   "enunciado": "La inscripción del personal y de las empresas de seguridad privada en el Registro Nacional se hace:",
+   "opciones": [
+    "A instancia del interesado, con tasa.",
+    "De oficio, una vez concedida la autorización o habilitación.",
+    "Solo si lo pide el cliente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 11.1.",
+   "referencia": "art. 11.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-012",
+   "enunciado": "La habilitación e inhabilitación del personal de seguridad privada corresponde a:",
+   "opciones": [
+    "Las comunidades autónomas.",
+    "Los ayuntamientos.",
+    "La Administración General del Estado, a través del Ministerio del Interior."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 12.1.c).",
+   "referencia": "art. 12.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-013",
+   "enunciado": "Las comunidades autónomas competentes autorizan las empresas de seguridad cuando:",
+   "opciones": [
+    "Tienen su domicilio en la comunidad y su ámbito de actuación se limita a su territorio.",
+    "Tienen más de cien trabajadores.",
+    "Lo solicita la propia empresa."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 13.1.a).",
+   "referencia": "art. 13.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-014",
+   "enunciado": "Las empresas de seguridad, los despachos y el personal de seguridad privada deben comunicar a las Fuerzas y Cuerpos de Seguridad:",
+   "opciones": [
+    "Solo los delitos graves.",
+    "Todo hecho delictivo del que tengan conocimiento en el ejercicio de su actividad.",
+    "Solo lo que les pida el cliente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 14.2.",
+   "referencia": "art. 14.2 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-015",
+   "enunciado": "Las comisiones mixtas de seguridad privada tienen el carácter de:",
+   "opciones": [
+    "Órganos sancionadores.",
+    "Órganos de inspección.",
+    "Órganos consultivos y de colaboración entre las administraciones y el sector."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 16.2.",
+   "referencia": "art. 16.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-016",
+   "enunciado": "¿Qué actividad del art. 5.1 no pueden prestar las empresas de seguridad privada?",
+   "opciones": [
+    "La investigación privada.",
+    "El transporte de fondos.",
+    "La explotación de centrales de alarmas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 17.1: todas salvo la del párrafo h).",
+   "referencia": "art. 17.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-017",
+   "enunciado": "La autorización administrativa de una empresa de seguridad se sustituye por una declaración responsable cuando se dedica exclusivamente a:",
+   "opciones": [
+    "La vigilancia de eventos.",
+    "La instalación y mantenimiento de sistemas de seguridad conectados a centrales.",
+    "El transporte de explosivos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 18.2, en relación con el art. 5.1.f).",
+   "referencia": "art. 18.2 Ley 5/2014",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T13-018",
+   "enunciado": "¿Qué validez tiene la autorización o la declaración responsable de una empresa de seguridad?",
+   "opciones": [
+    "Cinco años.",
+    "Diez años, renovables.",
+    "Indefinida."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 18.3.",
+   "referencia": "art. 18.3 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-019",
+   "enunciado": "Los representantes legales de las empresas de seguridad privada deben:",
+   "opciones": [
+    "Carecer de antecedentes penales por delitos dolosos.",
+    "Ser de nacionalidad española.",
+    "Estar habilitados como directores de seguridad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 22.2.b).",
+   "referencia": "art. 22.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-020",
+   "enunciado": "¿Quién puede abrir un despacho de detectives privados?",
+   "opciones": [
+    "Cualquier empresa de seguridad privada.",
+    "Personas físicas habilitadas como detectives o personas jurídicas constituidas exclusivamente por detectives habilitados.",
+    "Cualquier abogado colegiado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 24.1.",
+   "referencia": "art. 24.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-021",
+   "enunciado": "Los despachos de detectives deben formalizar por escrito un contrato:",
+   "opciones": [
+    "Anual con cada cliente.",
+    "Solo en los servicios de más de un mes.",
+    "Por cada servicio de investigación que se les encargue."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 25.1.a).",
+   "referencia": "art. 25.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-022",
+   "enunciado": "¿Cuál de estas figuras forma parte del personal de seguridad privada según el art. 26?",
+   "opciones": [
+    "El director de seguridad.",
+    "El instalador de cerraduras.",
+    "El conserje de una comunidad de vecinos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 26.1.",
+   "referencia": "art. 26.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-023",
+   "enunciado": "Para habilitarse como vigilante de explosivos es necesario haber obtenido antes la habilitación como:",
+   "opciones": [
+    "Escolta privado.",
+    "Vigilante de seguridad.",
+    "Jefe de seguridad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 26.2.",
+   "referencia": "art. 26.2 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-024",
+   "enunciado": "Para habilitarse como guardapesca marítimo es necesario haber obtenido antes la habilitación como:",
+   "opciones": [
+    "Vigilante de seguridad.",
+    "Vigilante de explosivos.",
+    "Guarda rural."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 26.2.",
+   "referencia": "art. 26.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-025",
+   "enunciado": "¿A qué órgano corresponde la habilitación de los guardas rurales y sus especialidades?",
+   "opciones": [
+    "A la Dirección General de la Guardia Civil.",
+    "A la Dirección General de la Policía.",
+    "A las comunidades autónomas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 27.3.",
+   "referencia": "art. 27.3 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-026",
+   "enunciado": "¿Qué documento acredita al personal de seguridad privada en el ejercicio de sus funciones?",
+   "opciones": [
+    "El DNI con anotación profesional.",
+    "La tarjeta de identidad profesional.",
+    "El contrato de trabajo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 27.2.",
+   "referencia": "art. 27.2 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-027",
+   "enunciado": "Para habilitarse como personal de seguridad privada no se puede haber sido sancionado por infracción muy grave en materia de seguridad privada en los:",
+   "opciones": [
+    "Dos años anteriores.",
+    "Diez años anteriores.",
+    "Cuatro años anteriores."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 28.1.f): dos años para las graves y cuatro para las muy graves.",
+   "referencia": "art. 28.1 Ley 5/2014",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T13-028",
+   "enunciado": "Es requisito general para obtener la habilitación de personal de seguridad privada:",
+   "opciones": [
+    "Ser mayor de edad.",
+    "Tener al menos veintiún años.",
+    "Tener nacionalidad española."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 28.1.b).",
+   "referencia": "art. 28.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-029",
+   "enunciado": "¿Cuál de estos es un principio básico de actuación del personal de seguridad privada según el art. 30?",
+   "opciones": [
+    "La publicidad de sus actuaciones.",
+    "La reserva profesional sobre los hechos que conozca en sus funciones.",
+    "La autonomía respecto de las Fuerzas y Cuerpos de Seguridad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 30.g).",
+   "referencia": "art. 30 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-030",
+   "enunciado": "Las agresiones al personal de seguridad privada se consideran agresiones a agentes de la autoridad cuando el personal:",
+   "opciones": [
+    "Viste uniforme, en cualquier caso.",
+    "Presta servicio en un edificio público.",
+    "Está debidamente identificado y actúa en cooperación y bajo el mando de las Fuerzas y Cuerpos de Seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 31.",
+   "referencia": "art. 31 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-031",
+   "enunciado": "En los controles de acceso a un inmueble, los vigilantes de seguridad:",
+   "opciones": [
+    "No pueden retener la documentación personal, pero sí impedir el acceso.",
+    "Pueden retener la documentación hasta la salida.",
+    "No pueden pedir la identificación."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 32.1.b).",
+   "referencia": "art. 32.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-032",
+   "enunciado": "Un vigilante detiene a un delincuente en relación con el objeto de su protección. ¿Qué debe hacer?",
+   "opciones": [
+    "Interrogarlo antes de entregarlo.",
+    "Ponerlo inmediatamente a disposición de las Fuerzas y Cuerpos de Seguridad, sin interrogarlo.",
+    "Retenerlo hasta que llegue el cliente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 32.1.d). No se considera interrogatorio anotar sus datos personales para comunicarlos.",
+   "referencia": "art. 32.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-033",
+   "enunciado": "Los vigilantes de seguridad pueden simultanear sus funciones con otras tareas:",
+   "opciones": [
+    "Sí, si lo autoriza la empresa.",
+    "Sí, las de mantenimiento del edificio.",
+    "No, se dedican exclusivamente a las funciones de seguridad propias."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 32.2.",
+   "referencia": "art. 32.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-034",
+   "enunciado": "¿Cuándo pueden los escoltas privados realizar detenciones?",
+   "opciones": [
+    "Solo si resulta imprescindible por una agresión o intento manifiesto de agresión a la persona protegida o a ellos mismos.",
+    "Siempre que lo pida la persona protegida.",
+    "Nunca, en ningún caso."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 33.2.",
+   "referencia": "art. 33.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-035",
+   "enunciado": "Los guardas rurales ejercen sus funciones de vigilancia y protección en:",
+   "opciones": [
+    "Centros comerciales urbanos.",
+    "Fincas rústicas y las instalaciones que se encuentren en ellas.",
+    "Aeropuertos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 34.1.",
+   "referencia": "art. 34.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-036",
+   "enunciado": "El análisis de situaciones de riesgo y la organización del personal de seguridad dentro de la empresa de seguridad corresponde al:",
+   "opciones": [
+    "Escolta privado.",
+    "Operador de seguridad.",
+    "Jefe de seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 35.1.",
+   "referencia": "art. 35.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-037",
+   "enunciado": "Si un detective privado conoce un delito perseguible de oficio, debe:",
+   "opciones": [
+    "Denunciarlo inmediatamente ante la autoridad competente.",
+    "Investigarlo y entregar el informe a su cliente.",
+    "Guardar reserva profesional."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 37.4.",
+   "referencia": "art. 37.4 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-038",
+   "enunciado": "¿Con qué funciones es incompatible la de detective privado?",
+   "opciones": [
+    "Solo con las de vigilante de explosivos.",
+    "Con las del resto del personal de seguridad privada y con las de empleado público.",
+    "Solo con las de funcionario de la Administración del Estado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 37.3.",
+   "referencia": "art. 37.3 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-039",
+   "enunciado": "¿Quién homologa los medios que usan las empresas de seguridad en la prestación de sus servicios?",
+   "opciones": [
+    "El Ministerio de Industria.",
+    "La Dirección General de Tráfico.",
+    "El Ministerio del Interior."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 39.1.",
+   "referencia": "art. 39.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-040",
+   "enunciado": "¿Incluyen armas de fuego los medios de defensa reglamentarios del personal de seguridad privada uniformado?",
+   "opciones": [
+    "No.",
+    "Sí, siempre.",
+    "Sí, en servicios nocturnos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 39.2. Los servicios con armas de fuego se regulan aparte en el art. 40.",
+   "referencia": "art. 39.2 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-041",
+   "enunciado": "Se prestan con armas de fuego, según la Ley 5/2014, los servicios de vigilancia y protección:",
+   "opciones": [
+    "De centros comerciales.",
+    "Del transporte de dinero, valores y objetos valiosos.",
+    "De urbanizaciones."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 40.1.a).",
+   "referencia": "art. 40.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-042",
+   "enunciado": "¿Necesita autorización previa la vigilancia en un polígono industrial delimitado, incluidas sus vías de uso común?",
+   "opciones": [
+    "No, nunca.",
+    "Solo si se presta con armas.",
+    "Sí, requiere autorización previa del órgano competente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 41.2.a).",
+   "referencia": "art. 41.2 Ley 5/2014",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T13-043",
+   "enunciado": "La persecución de quien es sorprendido en flagrante delito en relación con lo vigilado permite a los vigilantes actuar fuera del inmueble:",
+   "opciones": [
+    "Sin necesidad de autorización previa.",
+    "Solo con autorización del Ministerio del Interior.",
+    "Solo si les acompaña la policía."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 41.1.f).",
+   "referencia": "art. 41.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-044",
+   "enunciado": "La videovigilancia cuyo fin es prevenir infracciones e impedir accesos no autorizados la prestan necesariamente:",
+   "opciones": [
+    "Operadores de seguridad.",
+    "Vigilantes de seguridad o, en su caso, guardas rurales.",
+    "Técnicos de mantenimiento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 42.1.",
+   "referencia": "art. 42.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-045",
+   "enunciado": "La recepción y verificación no personal de señales de alarma y su transmisión a las FCS corresponde a los:",
+   "opciones": [
+    "Escoltas privados.",
+    "Detectives privados.",
+    "Operadores de seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 47.1.",
+   "referencia": "art. 47.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-046",
+   "enunciado": "¿Puede un detective privado investigar la vida íntima de una persona que transcurre en su domicilio?",
+   "opciones": [
+    "No, en ningún caso.",
+    "Sí, con encargo de un familiar.",
+    "Sí, si acredita interés legítimo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 48.3.",
+   "referencia": "art. 48.3 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-047",
+   "enunciado": "¿Cuántos informes de investigación deben elaborarse por cada servicio contratado a un detective?",
+   "opciones": [
+    "Uno por cada día de investigación.",
+    "Uno único.",
+    "Uno provisional y otro definitivo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 49.1.",
+   "referencia": "art. 49.1 Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T13-048",
+   "enunciado": "Las medidas de seguridad cuya función es impedir o dificultar el acceso mediante barreras son las de seguridad:",
+   "opciones": [
+    "Organizativa.",
+    "Electrónica.",
+    "Física."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 52.1.a).",
+   "referencia": "art. 52.1 Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T13-049",
+   "enunciado": "Las medidas que protegen la integridad, confidencialidad y disponibilidad de los sistemas de información son de seguridad:",
+   "opciones": [
+    "Informática.",
+    "Física.",
+    "Personal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 52.1.c).",
+   "referencia": "art. 52.1 Ley 5/2014",
+   "dificultad": 1
+  }
+ ]
+}

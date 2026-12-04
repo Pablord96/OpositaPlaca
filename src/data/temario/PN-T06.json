@@ -1,0 +1,679 @@
+{
+ "id": "PN-T06",
+ "cuerpo": "PN",
+ "numero": 6,
+ "bloque": 0,
+ "titulo": "Los funcionarios públicos: concepto y clases. Adquisición y pérdida de la condición de funcionario.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+  },
+  {
+   "titulo": "Constitución Española (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Marco: el Estatuto Básico del Empleado Público",
+   "texto": "El art. 103.3 de la Constitución remite a la ley el estatuto de los funcionarios, el acceso según mérito y capacidad, la sindicación, las incompatibilidades y las garantías de imparcialidad. Esa ley básica es hoy el texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP), aprobado por el Real Decreto Legislativo 5/2015. Establece las bases del régimen de los funcionarios y las normas aplicables al personal laboral de las Administraciones (art. 1).",
+   "puntos": [
+    "Se aplica a la Administración General del Estado, a las comunidades autónomas y a Ceuta y Melilla, a las entidades locales, a los organismos públicos vinculados y a las Universidades Públicas (art. 2.1).",
+    "Al personal con legislación específica propia, como las Fuerzas y Cuerpos de Seguridad, las Fuerzas Armadas, jueces y fiscales o el CNI, solo se le aplica directamente cuando su legislación lo disponga (art. 4). Por eso la Policía Nacional se rige por su propia ley de personal, la LO 9/2015, y el TREBEP le llega de forma supletoria (art. 2.5).",
+    "Las Policías Locales se rigen también por el TREBEP y por la legislación autonómica, salvo lo que establece para ellas la LO 2/1986 (art. 3.2)."
+   ]
+  },
+  {
+   "titulo": "Concepto y clases de empleados públicos (arts. 8 a 13)",
+   "texto": "Son empleados públicos quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales (art. 8.1). Se clasifican en funcionarios de carrera, funcionarios interinos, personal laboral (fijo, por tiempo indefinido o temporal) y personal eventual (art. 8.2).",
+   "puntos": [
+    "Funcionarios de carrera (art. 9): vinculados por nombramiento legal mediante una relación estatutaria de Derecho Administrativo, para servicios profesionales retribuidos de carácter permanente. Las funciones que implican participar en potestades públicas o salvaguardar los intereses generales corresponden exclusivamente a funcionarios.",
+    "Funcionarios interinos (art. 10): nombrados temporalmente, por necesidad y urgencia justificadas, para plazas vacantes (máximo tres años), sustituciones transitorias, programas temporales (máximo tres años, ampliables doce meses) o exceso de tareas (máximo nueve meses en un periodo de dieciocho). El nombramiento nunca da la condición de funcionario de carrera.",
+    "Personal laboral (art. 11): presta servicios retribuidos por contrato de trabajo formalizado por escrito.",
+    "Personal eventual (art. 12): nombrado sin carácter permanente para funciones de confianza o asesoramiento especial. Nombramiento y cese libres; cesa siempre cuando cesa la autoridad a la que asesora. Esa condición no es mérito para el acceso a la función pública.",
+    "Personal directivo profesional (art. 13): se designa por mérito, capacidad e idoneidad, con publicidad y concurrencia, y se evalúa por resultados. Sus condiciones de empleo no son materia de negociación colectiva."
+   ]
+  },
+  {
+   "titulo": "Grupos de clasificación (art. 76)",
+   "puntos": [
+    "Grupo A, con los Subgrupos A1 y A2: título universitario de Grado.",
+    "Grupo B: título de Técnico Superior.",
+    "Grupo C: Subgrupo C1, título de Bachiller o Técnico; Subgrupo C2, título de Graduado en ESO.",
+    "El personal laboral se clasifica según la legislación laboral (art. 77)."
+   ]
+  },
+  {
+   "titulo": "Acceso al empleo público (arts. 55 a 61)",
+   "puntos": [
+    "Principios constitucionales: igualdad, mérito y capacidad. Además: publicidad de convocatorias y bases, transparencia, imparcialidad y profesionalidad de los órganos de selección, independencia y discrecionalidad técnica, adecuación de las pruebas a las funciones y agilidad (art. 55).",
+    "Requisitos generales (art. 56): nacionalidad española (salvo el art. 57), capacidad funcional, tener dieciséis años cumplidos y no exceder la edad de jubilación forzosa, no haber sido separado por expediente disciplinario ni estar inhabilitado, y tener la titulación exigida. Solo por ley puede fijarse otra edad máxima.",
+    "Los nacionales de la UE pueden acceder como funcionarios en igualdad con los españoles, salvo a empleos que impliquen ejercicio del poder público o salvaguarda de los intereses del Estado (art. 57.1). Los extranjeros con residencia legal pueden acceder como personal laboral (art. 57.4).",
+    "Personas con discapacidad (art. 59): reserva de al menos el 7 % de las vacantes de las ofertas de empleo público, y de ese cupo, al menos un 2 % de las plazas para personas con discapacidad intelectual.",
+    "Órganos de selección (art. 60): colegiados, imparciales y profesionales, tendiendo a la paridad. No pueden formar parte el personal de elección o designación política, los interinos ni el personal eventual. Se pertenece siempre a título individual.",
+    "Sistemas selectivos (art. 61): procesos abiertos y de libre concurrencia. La valoración de méritos solo puede tener una puntuación proporcionada que nunca determine por sí sola el resultado. Pueden incluirse cursos, prácticas, pruebas psicotécnicas, entrevistas y reconocimientos médicos. Los sistemas para funcionarios de carrera son oposición y concurso-oposición y, excepcionalmente por ley, concurso de valoración de méritos."
+   ]
+  },
+  {
+   "titulo": "Adquisición de la condición de funcionario de carrera (art. 62)",
+   "puntos": [
+    "Se adquiere cumpliendo sucesivamente: superación del proceso selectivo; nombramiento por el órgano competente, publicado en el diario oficial; acto de acatamiento de la Constitución y, en su caso, del Estatuto de Autonomía y del resto del ordenamiento; y toma de posesión en plazo.",
+    "Quien, superado el proceso, no acredite los requisitos de la convocatoria no puede ser nombrado y quedan sin efecto sus actuaciones (art. 62.2)."
+   ]
+  },
+  {
+   "titulo": "Pérdida y rehabilitación de la condición de funcionario (arts. 63 a 68)",
+   "puntos": [
+    "Causas de pérdida (art. 63): renuncia, pérdida de la nacionalidad, jubilación total, sanción disciplinaria firme de separación del servicio y pena principal o accesoria firme de inhabilitación absoluta o especial para cargo público.",
+    "Renuncia (art. 64): por escrito y aceptada expresamente por la Administración. No se acepta si el funcionario está sujeto a expediente disciplinario o tiene auto de procesamiento o de apertura de juicio oral. Renunciar no impide volver a ingresar por un nuevo proceso selectivo.",
+    "La pérdida de la nacionalidad tenida en cuenta para el nombramiento hace perder la condición, salvo que se adquiera a la vez la de otro Estado de la UE o asimilado (art. 65).",
+    "La inhabilitación absoluta hace perder la condición respecto de todos los empleos; la especial, solo respecto de los especificados en la sentencia (art. 66).",
+    "Jubilación (art. 67): voluntaria, forzosa o por incapacidad permanente. La forzosa se declara de oficio a los sesenta y cinco años, con posible prolongación hasta los setenta, salvo normas estatales específicas.",
+    "Rehabilitación (art. 68): se concede a petición del interesado cuando desaparece la causa en casos de pérdida de nacionalidad o jubilación por incapacidad permanente. Tras una inhabilitación, puede concederse con carácter excepcional; si no se resuelve en plazo, se entiende desestimada."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T06-001",
+   "enunciado": "¿Qué artículo de la Constitución remite a la ley el estatuto de los funcionarios públicos y el acceso según mérito y capacidad?",
+   "opciones": [
+    "El artículo 103.3.",
+    "El artículo 23.1.",
+    "El artículo 149.1.1.ª"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 103.3 CE.",
+   "referencia": "art. 103.3 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-002",
+   "enunciado": "¿Qué norma aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+   "opciones": [
+    "La Ley 7/2007.",
+    "El Real Decreto Legislativo 5/2015.",
+    "La Ley 30/1984."
+   ],
+   "correcta": 1,
+   "explicacion": "RDL 5/2015, de 30 de octubre.",
+   "referencia": "RDL 5/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-003",
+   "enunciado": "¿Cuál de estas Administraciones está incluida en el ámbito de aplicación del TREBEP según su art. 2?",
+   "opciones": [
+    "Las Cortes Generales.",
+    "El Banco de España.",
+    "Las Universidades Públicas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.1.e).",
+   "referencia": "art. 2.1 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-004",
+   "enunciado": "Respecto del personal de las Fuerzas y Cuerpos de Seguridad, el TREBEP:",
+   "opciones": [
+    "Solo se aplica directamente cuando así lo disponga su legislación específica.",
+    "Se aplica íntegramente y de forma directa.",
+    "No se aplica en ningún caso."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.e).",
+   "referencia": "art. 4 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-005",
+   "enunciado": "Las Policías Locales se rigen por el TREBEP y por la legislación autonómica, salvo en lo establecido para ellas en:",
+   "opciones": [
+    "La Ley 40/2015.",
+    "La Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad.",
+    "La Ley Orgánica 4/2015."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3.2.",
+   "referencia": "art. 3.2 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-006",
+   "enunciado": "Para el personal de las Administraciones no incluido en su ámbito de aplicación, el TREBEP tiene carácter:",
+   "opciones": [
+    "Prevalente.",
+    "Excluyente.",
+    "Supletorio."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.5.",
+   "referencia": "art. 2.5 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-007",
+   "enunciado": "Según el TREBEP, son empleados públicos:",
+   "opciones": [
+    "Quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales.",
+    "Solo los funcionarios de carrera.",
+    "Quienes trabajan en empresas privadas concesionarias."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 8.1.",
+   "referencia": "art. 8.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-008",
+   "enunciado": "¿Cuál de estas es una clase de empleado público según el art. 8 del TREBEP?",
+   "opciones": [
+    "Personal autónomo colaborador.",
+    "Personal eventual.",
+    "Personal becario."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 8.2: funcionarios de carrera, interinos, personal laboral y personal eventual.",
+   "referencia": "art. 8.2 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-009",
+   "enunciado": "Los funcionarios de carrera están vinculados a la Administración por una relación:",
+   "opciones": [
+    "Laboral regulada por el Estatuto de los Trabajadores.",
+    "Mercantil.",
+    "Estatutaria regulada por el Derecho Administrativo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.1.",
+   "referencia": "art. 9.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-010",
+   "enunciado": "Las funciones que implican participación en el ejercicio de las potestades públicas corresponden exclusivamente a:",
+   "opciones": [
+    "Los funcionarios públicos.",
+    "El personal laboral fijo.",
+    "El personal eventual."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 9.2.",
+   "referencia": "art. 9.2 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-011",
+   "enunciado": "Un funcionario interino puede ser nombrado para cubrir una plaza vacante por un máximo de:",
+   "opciones": [
+    "Cinco años.",
+    "Tres años.",
+    "Un año."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 10.1.a).",
+   "referencia": "art. 10.1 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-012",
+   "enunciado": "Por exceso o acumulación de tareas, puede nombrarse un funcionario interino por un plazo máximo de:",
+   "opciones": [
+    "Seis meses dentro de un periodo de doce meses.",
+    "Doce meses dentro de un periodo de veinticuatro meses.",
+    "Nueve meses dentro de un periodo de dieciocho meses."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 10.1.d).",
+   "referencia": "art. 10.1 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-013",
+   "enunciado": "El nombramiento como funcionario interino, ¿da lugar a la condición de funcionario de carrera?",
+   "opciones": [
+    "No, en ningún caso.",
+    "Sí, tras tres años de servicio.",
+    "Sí, si supera una evaluación del desempeño."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 10.2.",
+   "referencia": "art. 10.2 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-014",
+   "enunciado": "El personal laboral presta servicios en virtud de:",
+   "opciones": [
+    "Nombramiento publicado en el diario oficial.",
+    "Contrato de trabajo formalizado por escrito.",
+    "Designación política."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 11.1.",
+   "referencia": "art. 11.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-015",
+   "enunciado": "El personal que, con carácter no permanente, solo realiza funciones de confianza o asesoramiento especial es el:",
+   "opciones": [
+    "Personal interino.",
+    "Personal directivo profesional.",
+    "Personal eventual."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 12.1.",
+   "referencia": "art. 12.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-016",
+   "enunciado": "El personal eventual cesa, en todo caso:",
+   "opciones": [
+    "Cuando cesa la autoridad a la que presta la función de confianza o asesoramiento.",
+    "A los cuatro años de su nombramiento.",
+    "Al cumplir sesenta años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 12.3.",
+   "referencia": "art. 12.3 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-017",
+   "enunciado": "¿Puede la condición de personal eventual constituir mérito para el acceso a la función pública?",
+   "opciones": [
+    "Sí, siempre.",
+    "No.",
+    "Sí, en los concursos-oposición."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 12.4.",
+   "referencia": "art. 12.4 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-018",
+   "enunciado": "Las condiciones de empleo del personal directivo profesional:",
+   "opciones": [
+    "Se negocian en la Mesa General de Negociación.",
+    "Se fijan en convenio colectivo.",
+    "No son materia de negociación colectiva."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 13.4.",
+   "referencia": "art. 13.4 TREBEP",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T06-019",
+   "enunciado": "¿Qué título se exige para acceder a los cuerpos del Subgrupo C1?",
+   "opciones": [
+    "Bachiller o Técnico.",
+    "Graduado en ESO.",
+    "Técnico Superior."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 76.",
+   "referencia": "art. 76 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-020",
+   "enunciado": "¿Qué título se exige para acceder al Grupo B?",
+   "opciones": [
+    "Grado universitario.",
+    "Técnico Superior.",
+    "Bachiller."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 76.",
+   "referencia": "art. 76 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-021",
+   "enunciado": "Para acceder al Subgrupo C2 se exige el título de:",
+   "opciones": [
+    "Bachiller.",
+    "Técnico.",
+    "Graduado en Educación Secundaria Obligatoria."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 76.",
+   "referencia": "art. 76 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-022",
+   "enunciado": "¿En cuántos subgrupos se divide el Grupo A?",
+   "opciones": [
+    "En dos, A1 y A2.",
+    "En tres, A1, A2 y A3.",
+    "No tiene subgrupos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 76.",
+   "referencia": "art. 76 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-023",
+   "enunciado": "¿Cuáles son los principios constitucionales de acceso al empleo público según el art. 55 del TREBEP?",
+   "opciones": [
+    "Publicidad, celeridad y eficacia.",
+    "Igualdad, mérito y capacidad.",
+    "Antigüedad, mérito y jerarquía."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 55.1.",
+   "referencia": "art. 55.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-024",
+   "enunciado": "¿Cuál de estos es un principio de selección del art. 55.2 del TREBEP?",
+   "opciones": [
+    "Preferencia de los aspirantes de la propia comunidad autónoma.",
+    "Valoración prioritaria de la experiencia previa.",
+    "Independencia y discrecionalidad técnica en la actuación de los órganos de selección."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 55.2.d).",
+   "referencia": "art. 55.2 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-025",
+   "enunciado": "¿Qué edad mínima exige el TREBEP como requisito general para participar en los procesos selectivos?",
+   "opciones": [
+    "Dieciséis años cumplidos.",
+    "Dieciocho años cumplidos.",
+    "Veintiún años cumplidos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 56.1.c).",
+   "referencia": "art. 56.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-026",
+   "enunciado": "Según el TREBEP, una edad máxima de acceso distinta de la de jubilación forzosa solo puede establecerse:",
+   "opciones": [
+    "Por la convocatoria.",
+    "Por ley.",
+    "Por orden ministerial."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 56.1.c).",
+   "referencia": "art. 56.1 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-027",
+   "enunciado": "Los nacionales de los Estados de la UE pueden acceder como funcionarios en igualdad con los españoles, excepto a los empleos que:",
+   "opciones": [
+    "Sean del Grupo A.",
+    "Estén en comunidades con lengua cooficial.",
+    "Impliquen participación en el ejercicio del poder público o la salvaguardia de los intereses del Estado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 57.1.",
+   "referencia": "art. 57.1 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-028",
+   "enunciado": "Los extranjeros con residencia legal en España pueden acceder a las Administraciones Públicas:",
+   "opciones": [
+    "Como personal laboral, en igualdad de condiciones que los españoles.",
+    "Como funcionarios de carrera.",
+    "No pueden acceder."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 57.4.",
+   "referencia": "art. 57.4 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-029",
+   "enunciado": "En las ofertas de empleo público se reserva para personas con discapacidad un cupo de vacantes no inferior al:",
+   "opciones": [
+    "Cinco por ciento.",
+    "Siete por ciento.",
+    "Dos por ciento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 59.1.",
+   "referencia": "art. 59.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-030",
+   "enunciado": "Dentro de la reserva para personas con discapacidad, ¿qué porcentaje mínimo de las plazas ofertadas se destina a personas con discapacidad intelectual?",
+   "opciones": [
+    "El uno por ciento.",
+    "El cinco por ciento.",
+    "El dos por ciento."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 59.1.",
+   "referencia": "art. 59.1 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-031",
+   "enunciado": "¿Quién no puede formar parte de los órganos de selección?",
+   "opciones": [
+    "Los funcionarios interinos.",
+    "Los funcionarios de carrera.",
+    "El personal de los Institutos de Administración Pública."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 60.2: tampoco el personal de elección o designación política ni el eventual.",
+   "referencia": "art. 60.2 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-032",
+   "enunciado": "La pertenencia a los órganos de selección es siempre:",
+   "opciones": [
+    "En representación de los sindicatos.",
+    "A título individual.",
+    "En representación de la Administración convocante."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 60.3.",
+   "referencia": "art. 60.3 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-033",
+   "enunciado": "En un proceso con pruebas de capacidad y valoración de méritos, la valoración de méritos:",
+   "opciones": [
+    "Puede determinar por sí sola el resultado.",
+    "Debe valer al menos la mitad de la nota.",
+    "Tiene una puntuación proporcionada que nunca determina por sí sola el resultado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 61.3.",
+   "referencia": "art. 61.3 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-034",
+   "enunciado": "¿Qué sistemas selectivos son los ordinarios para los funcionarios de carrera?",
+   "opciones": [
+    "Oposición y concurso-oposición.",
+    "Concurso y libre designación.",
+    "Entrevista y concurso."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 61.6 TREBEP. El concurso de valoración de méritos solo cabe con carácter excepcional y por ley.",
+   "referencia": "art. 61.6 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-035",
+   "enunciado": "¿Cuál es el primer requisito, en el orden legal, para adquirir la condición de funcionario de carrera?",
+   "opciones": [
+    "Tomar posesión.",
+    "Superar el proceso selectivo.",
+    "Acatar la Constitución."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 62.1.a).",
+   "referencia": "art. 62.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-036",
+   "enunciado": "Para adquirir la condición de funcionario de carrera, el nombramiento debe:",
+   "opciones": [
+    "Notificarse solo al interesado.",
+    "Inscribirse en el Registro Civil.",
+    "Publicarse en el diario oficial correspondiente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 62.1.b).",
+   "referencia": "art. 62.1 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-037",
+   "enunciado": "¿Cuál es el último requisito para adquirir la condición de funcionario de carrera?",
+   "opciones": [
+    "La toma de posesión dentro del plazo establecido.",
+    "El nombramiento.",
+    "El acto de acatamiento de la Constitución."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 62.1.d).",
+   "referencia": "art. 62.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-038",
+   "enunciado": "¿Cuál de estas es causa de pérdida de la condición de funcionario de carrera?",
+   "opciones": [
+    "La suspensión provisional de funciones.",
+    "La sanción disciplinaria firme de separación del servicio.",
+    "El pase a la situación de excedencia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 63.d).",
+   "referencia": "art. 63 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-039",
+   "enunciado": "La renuncia a la condición de funcionario debe:",
+   "opciones": [
+    "Manifestarse verbalmente ante el superior.",
+    "Publicarse en el BOE por el propio funcionario.",
+    "Manifestarse por escrito y ser aceptada expresamente por la Administración."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 64.1.",
+   "referencia": "art. 64.1 TREBEP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T06-040",
+   "enunciado": "No puede aceptarse la renuncia de un funcionario cuando:",
+   "opciones": [
+    "Esté sujeto a expediente disciplinario.",
+    "Tenga más de sesenta años.",
+    "Esté en excedencia voluntaria."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 64.2.",
+   "referencia": "art. 64.2 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-041",
+   "enunciado": "Quien renuncia a la condición de funcionario:",
+   "opciones": [
+    "Queda inhabilitado para volver a ingresar.",
+    "Puede volver a ingresar en la Administración mediante un nuevo proceso selectivo.",
+    "Solo puede volver tras diez años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 64.3.",
+   "referencia": "art. 64.3 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-042",
+   "enunciado": "La pena firme de inhabilitación especial para cargo público produce la pérdida de la condición de funcionario:",
+   "opciones": [
+    "Respecto de todos los empleos o cargos.",
+    "Solo de forma temporal.",
+    "Respecto de los empleos o cargos especificados en la sentencia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 66.",
+   "referencia": "art. 66 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-043",
+   "enunciado": "La pena firme de inhabilitación absoluta produce la pérdida de la condición de funcionario:",
+   "opciones": [
+    "Respecto de todos los empleos o cargos que tuviere.",
+    "Solo respecto del cargo que ocupaba al delinquir.",
+    "Durante un máximo de seis años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 66.",
+   "referencia": "art. 66 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-044",
+   "enunciado": "Según el art. 67 del TREBEP, la jubilación forzosa se declara de oficio al cumplir:",
+   "opciones": [
+    "Sesenta años, sin prolongación.",
+    "Sesenta y cinco años, con posible prolongación hasta los setenta.",
+    "Setenta años, en todo caso."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 67.3, salvo normas estatales específicas de jubilación.",
+   "referencia": "art. 67.3 TREBEP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T06-045",
+   "enunciado": "Un funcionario perdió su condición por pérdida de la nacionalidad. Si desaparece esa causa y pide la rehabilitación:",
+   "opciones": [
+    "Solo se le concederá con carácter excepcional.",
+    "No puede rehabilitarse.",
+    "Se le concederá."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 68.1.",
+   "referencia": "art. 68.1 TREBEP",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T06-046",
+   "enunciado": "Si no se resuelve en plazo la solicitud de rehabilitación de quien perdió la condición por inhabilitación, se entiende:",
+   "opciones": [
+    "Desestimada.",
+    "Estimada.",
+    "Caducada sin efectos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 68.2.",
+   "referencia": "art. 68.2 TREBEP",
+   "dificultad": 3
+  }
+ ]
+}
