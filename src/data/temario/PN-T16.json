@@ -1,0 +1,750 @@
+{
+  "id": "PN-T16",
+  "cuerpo": "PN",
+  "numero": 16,
+  "bloque": 0,
+  "titulo": "Derecho Penal Parte General: concepto. Principios informadores del Derecho Penal. La infracción penal. Concepto material de delito. Grados de ejecución del delito. Personas físicas y jurídicas criminalmente responsables. Las consecuencias jurídicas de la infracción penal. Vigencia temporal y espacial de la Ley Penal. La edad penal y sus efectos. Circunstancias modificativas de la responsabilidad criminal.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"
+    },
+    {
+      "titulo": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial (texto consolidado), art. 23",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "Concepto y principios informadores",
+      "texto": "El Derecho Penal es el conjunto de normas que definen los delitos y les asocian penas o medidas de seguridad. Sus principios básicos están en el Título Preliminar del Código Penal y en la Constitución (art. 25 CE).",
+      "puntos": [
+        "Legalidad: no se castiga ninguna acción u omisión que no esté prevista como delito por ley anterior a su perpetración (art. 1.1), ni con pena no prevista por ley anterior (art. 2.1).",
+        "Irretroactividad, salvo de la ley penal más favorable al reo, incluso con sentencia firme; en caso de duda se oye al reo (art. 2.2). Las leyes temporales se aplican a los hechos cometidos durante su vigencia.",
+        "Prohibición de analogía: las leyes penales no se aplican a casos distintos de los comprendidos expresamente en ellas (art. 4.1).",
+        "Garantía jurisdiccional y de ejecución: solo se ejecuta pena o medida en virtud de sentencia firme de juez competente y en la forma prescrita por la ley (art. 3).",
+        "Culpabilidad: no hay pena sin dolo o imprudencia (art. 5). Las medidas de seguridad se fundan en la peligrosidad criminal exteriorizada en un delito y no pueden ser más gravosas que la pena aplicable (art. 6)."
+      ]
+    },
+    {
+      "titulo": "La infracción penal",
+      "puntos": [
+        "Son delitos las acciones y omisiones dolosas o imprudentes penadas por la ley (art. 10). La imprudencia solo se castiga cuando la ley lo dispone expresamente (art. 12).",
+        "Comisión por omisión: cuando hay una obligación legal o contractual de actuar, o el omitente creó la ocasión de riesgo (art. 11).",
+        "Clasificación: delitos graves, menos graves y leves según la pena (art. 13).",
+        "Error: el invencible sobre el hecho excluye la responsabilidad; si es vencible se castiga como imprudente. El error invencible sobre la ilicitud excluye la responsabilidad; si es vencible, pena inferior en uno o dos grados (art. 14).",
+        "Concurso de normas: especialidad, subsidiariedad, consunción y, en defecto de ellas, alternatividad (pena más grave) (art. 8)."
+      ]
+    },
+    {
+      "titulo": "Grados de ejecución y actos preparatorios",
+      "puntos": [
+        "Son punibles el delito consumado y la tentativa (art. 15). Hay tentativa cuando se da principio a la ejecución por hechos exteriores y el resultado no se produce por causas ajenas a la voluntad del autor (art. 16.1).",
+        "Desistimiento voluntario: exime de responsabilidad por el delito intentado, sin perjuicio de los actos ya ejecutados que sean delito (art. 16.2 y 3).",
+        "La tentativa se castiga con la pena inferior en uno o dos grados (art. 62).",
+        "Conspiración, proposición y provocación solo se castigan en los casos previstos por la ley (arts. 17 y 18). La apología solo es delictiva como forma de provocación."
+      ]
+    },
+    {
+      "titulo": "Personas criminalmente responsables",
+      "puntos": [
+        "Son responsables los autores y los cómplices (art. 27).",
+        "Autores: quienes realizan el hecho por sí solos, conjuntamente o por medio de otro; también los inductores y los cooperadores necesarios (art. 28).",
+        "Cómplices: cooperan con actos anteriores o simultáneos no comprendidos en el art. 28 (art. 29); se les impone la pena inferior en grado (art. 63).",
+        "Delitos cometidos por medios de difusión mecánicos: responsabilidad escalonada, excluyente y subsidiaria (art. 30).",
+        "Personas jurídicas: responden en los supuestos previstos en el Código por delitos de sus representantes o de quienes están sometidos a su autoridad cuando se incumplieron gravemente los deberes de control (art. 31 bis). Todas sus penas son graves (art. 33.7)."
+      ]
+    },
+    {
+      "titulo": "Consecuencias jurídicas del delito",
+      "puntos": [
+        "Penas privativas de libertad, privativas de otros derechos y multa (art. 32). Se clasifican en graves, menos graves y leves (art. 33).",
+        "Privativas de libertad: prisión permanente revisable, prisión, localización permanente y responsabilidad personal subsidiaria por impago de multa (art. 35). La prisión dura de tres meses a veinte años, salvo excepciones (art. 36.2). La localización permanente, hasta seis meses (art. 37.1).",
+        "Multa por días-multa: de diez días a dos años y cuota diaria de 2 a 400 euros (para personas jurídicas, hasta cinco años y cuota de 30 a 5.000 euros) (art. 50).",
+        "No son penas la detención y prisión preventiva ni las sanciones gubernativas o disciplinarias (art. 34).",
+        "Medidas de seguridad privativas (internamiento psiquiátrico, de deshabituación o educativo especial) y no privativas (art. 96).",
+        "Responsabilidad civil: todo responsable criminal lo es también civilmente si hay daños o perjuicios (art. 116)."
+      ]
+    },
+    {
+      "titulo": "Vigencia temporal y espacial",
+      "puntos": [
+        "El delito se considera cometido en el momento en que el sujeto ejecuta la acción u omite el acto debido (art. 7).",
+        "Principio de territorialidad: la jurisdicción española conoce de los delitos cometidos en territorio español o a bordo de buques o aeronaves españoles (art. 23.1 LOPJ).",
+        "Principio de personalidad: delitos de españoles fuera de España si el hecho es punible allí, hay querella del agraviado o del Fiscal y no ha sido juzgado en el extranjero (art. 23.2 LOPJ).",
+        "Principio real o de protección: ciertos delitos contra intereses del Estado, cometidos por españoles o extranjeros fuera de España (art. 23.3 LOPJ)."
+      ]
+    },
+    {
+      "titulo": "Edad penal y circunstancias modificativas",
+      "puntos": [
+        "Los menores de dieciocho años no son responsables con arreglo al Código Penal, sino según la ley de responsabilidad penal del menor (art. 19).",
+        "Eximentes (art. 20): anomalía o alteración psíquica, intoxicación plena o síndrome de abstinencia, alteraciones de la percepción, legítima defensa, estado de necesidad, miedo insuperable y cumplimiento de un deber o ejercicio legítimo de un derecho, oficio o cargo.",
+        "Atenuantes (art. 21): eximente incompleta, grave adicción, arrebato u obcecación, confesión antes de conocer el procedimiento, reparación del daño antes del juicio oral, dilaciones indebidas y analógica.",
+        "Agravantes (art. 22): alevosía, disfraz o abuso de superioridad, precio, motivos discriminatorios, ensañamiento, abuso de confianza, prevalerse del carácter público y reincidencia.",
+        "Circunstancia mixta de parentesco: puede atenuar o agravar (art. 23)."
+      ]
+    },
+    {
+      "titulo": "Extinción de la responsabilidad criminal",
+      "puntos": [
+        "Causas: muerte del reo, cumplimiento de la condena, remisión definitiva, amnistía o indulto, perdón del ofendido cuando la ley lo prevé, prescripción del delito y de la pena (art. 130).",
+        "Los delitos prescriben a los 20, 15, 10 o 5 años según la pena máxima; los leves y los de injurias y calumnias, al año. No prescriben lesa humanidad, genocidio, delitos contra personas protegidas en conflicto armado (salvo art. 614) ni terrorismo con resultado de muerte (art. 131)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T16-001",
+      "enunciado": "Según el Código Penal, ¿puede castigarse una acción que no estaba prevista como delito cuando se cometió?",
+      "opciones": [
+        "No, en ningún caso.",
+        "Sí, si la ley posterior así lo establece expresamente.",
+        "Sí, cuando el juez la considere especialmente grave."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 1.1 CP prohíbe castigar acciones u omisiones no previstas como delito por ley anterior a su perpetración (principio de legalidad).",
+      "referencia": "art. 1.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-002",
+      "enunciado": "Una ley penal posterior que favorece al reo:",
+      "opciones": [
+        "Solo se aplica a los hechos aún no juzgados.",
+        "Tiene efecto retroactivo, aunque haya recaído sentencia firme y el sujeto esté cumpliendo condena.",
+        "No se aplica nunca a hechos anteriores a su entrada en vigor."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 2.2 CP establece la retroactividad de la ley penal favorable incluso con sentencia firme.",
+      "referencia": "art. 2.2 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-003",
+      "enunciado": "En caso de duda sobre cuál es la ley penal más favorable:",
+      "opciones": [
+        "Decide el Ministerio Fiscal.",
+        "Se aplica siempre la ley vigente en el momento del juicio.",
+        "Será oído el reo."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 2.2 CP dispone que, en caso de duda, será oído el reo.",
+      "referencia": "art. 2.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-004",
+      "enunciado": "Los hechos cometidos bajo la vigencia de una ley temporal:",
+      "opciones": [
+        "Se juzgan conforme a ella, salvo que se disponga expresamente lo contrario.",
+        "Se juzgan conforme a la ley vigente en el momento del juicio.",
+        "Quedan impunes al expirar la ley temporal."
+      ],
+      "correcta": 0,
+      "explicacion": "Así lo establece el último inciso del art. 2.2 CP.",
+      "referencia": "art. 2.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-005",
+      "enunciado": "Si un juez conoce una conducta no penada por la ley que estima digna de represión, debe:",
+      "opciones": [
+        "Castigarla aplicando por analogía el delito más parecido.",
+        "Abstenerse de todo procedimiento y exponer al Gobierno las razones para que sea objeto de sanción penal.",
+        "Remitir el caso al Tribunal Constitucional."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 4.2 CP lo prevé así, en coherencia con la prohibición de analogía del art. 4.1.",
+      "referencia": "art. 4.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-006",
+      "enunciado": "¿Qué principio recoge el artículo 5 del Código Penal al decir que no hay pena sin dolo o imprudencia?",
+      "opciones": [
+        "El principio de legalidad.",
+        "El principio de intervención mínima.",
+        "El principio de culpabilidad."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 5 CP exige dolo o imprudencia para imponer una pena, lo que excluye la responsabilidad objetiva.",
+      "referencia": "art. 5 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-007",
+      "enunciado": "Las medidas de seguridad se fundamentan en:",
+      "opciones": [
+        "La peligrosidad criminal del sujeto, exteriorizada en la comisión de un hecho previsto como delito.",
+        "La culpabilidad del sujeto.",
+        "La gravedad del daño causado a la víctima."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 6.1 CP.",
+      "referencia": "art. 6.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-008",
+      "enunciado": "A efectos de determinar la ley penal aplicable en el tiempo, el delito se considera cometido:",
+      "opciones": [
+        "En el momento en que se produce el resultado.",
+        "En el momento en que el sujeto ejecuta la acción u omite el acto que estaba obligado a realizar.",
+        "En el momento en que se descubre el hecho."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 7 CP.",
+      "referencia": "art. 7 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-009",
+      "enunciado": "Según el Código Penal, son delitos:",
+      "opciones": [
+        "Solo las acciones dolosas penadas por la ley.",
+        "Las conductas contrarias a la moral social.",
+        "Las acciones y omisiones dolosas o imprudentes penadas por la ley."
+      ],
+      "correcta": 2,
+      "explicacion": "Definición del art. 10 CP.",
+      "referencia": "art. 10 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-010",
+      "enunciado": "Las acciones u omisiones imprudentes se castigan:",
+      "opciones": [
+        "Solo cuando expresamente lo disponga la ley.",
+        "Siempre, con la pena inferior en grado a la del delito doloso.",
+        "Solo cuando causen la muerte de una persona."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 12 CP (sistema de incriminación cerrada de la imprudencia).",
+      "referencia": "art. 12 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-011",
+      "enunciado": "Para equiparar la omisión a la acción en los delitos de resultado, el art. 11 exige, entre otros supuestos:",
+      "opciones": [
+        "Que el resultado sea mortal.",
+        "Una específica obligación legal o contractual de actuar.",
+        "Que el omitente sea funcionario público."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 11 CP equipara omisión y acción cuando existe obligación legal o contractual de actuar o el omitente creó la ocasión de riesgo.",
+      "referencia": "art. 11 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-012",
+      "enunciado": "Si la pena de un delito, por su extensión, puede ser a la vez grave y menos grave, el delito se considera:",
+      "opciones": [
+        "Menos grave.",
+        "Grave o menos grave, a elección del tribunal.",
+        "Grave."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 13.4 CP resuelve que se considera en todo caso grave.",
+      "referencia": "art. 13.4 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-013",
+      "enunciado": "Si la pena, por su extensión, puede considerarse leve y menos grave, el delito será:",
+      "opciones": [
+        "Leve.",
+        "Menos grave.",
+        "Grave."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 13.4, segundo párrafo, CP.",
+      "referencia": "art. 13.4 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-014",
+      "enunciado": "El error vencible sobre un hecho constitutivo de la infracción penal determina que:",
+      "opciones": [
+        "Se excluya totalmente la responsabilidad criminal.",
+        "La infracción se castigue, en su caso, como imprudente.",
+        "Se imponga la pena inferior en uno o dos grados."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 14.1 CP. El error invencible excluye la responsabilidad.",
+      "referencia": "art. 14.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-015",
+      "enunciado": "El error vencible sobre la ilicitud del hecho:",
+      "opciones": [
+        "Excluye la responsabilidad criminal.",
+        "Convierte el delito en imprudente.",
+        "Se castiga con la pena inferior en uno o dos grados."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 14.3 CP.",
+      "referencia": "art. 14.3 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T16-016",
+      "enunciado": "¿Qué formas de ejecución del delito son punibles según el art. 15 CP?",
+      "opciones": [
+        "El delito consumado y la tentativa.",
+        "Solo el delito consumado.",
+        "El consumado, la tentativa y la frustración."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 15 CP. El Código de 1995 no recoge la frustración como categoría separada.",
+      "referencia": "art. 15 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-017",
+      "enunciado": "Hay tentativa cuando:",
+      "opciones": [
+        "El autor decide cometer el delito y lo comunica a otros.",
+        "Se da principio a la ejecución por hechos exteriores y el resultado no se produce por causas independientes de la voluntad del autor.",
+        "El autor abandona voluntariamente la ejecución."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 16.1 CP.",
+      "referencia": "art. 16.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-018",
+      "enunciado": "Quien evita voluntariamente la consumación del delito, desistiendo de la ejecución iniciada:",
+      "opciones": [
+        "Responde por tentativa con la pena inferior en un grado.",
+        "Responde siempre como si el delito se hubiera consumado.",
+        "Queda exento de responsabilidad por el delito intentado, sin perjuicio de responder por los actos ya ejecutados que sean delito."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 16.2 CP (desistimiento voluntario).",
+      "referencia": "art. 16.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-019",
+      "enunciado": "¿Con qué pena se castiga a los autores de tentativa?",
+      "opciones": [
+        "Con la pena inferior en uno o dos grados a la del delito consumado.",
+        "Con la misma pena que el delito consumado.",
+        "Con la pena inferior en tres grados."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 62 CP, atendiendo al peligro del intento y al grado de ejecución.",
+      "referencia": "art. 62 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-020",
+      "enunciado": "Cuando dos o más personas se conciertan para la ejecución de un delito y resuelven ejecutarlo, existe:",
+      "opciones": [
+        "Proposición.",
+        "Conspiración.",
+        "Provocación."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 17.1 CP.",
+      "referencia": "art. 17.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-021",
+      "enunciado": "La proposición existe cuando:",
+      "opciones": [
+        "Varias personas se conciertan y resuelven ejecutar un delito.",
+        "Se incita públicamente a cometer un delito.",
+        "El que ha resuelto cometer un delito invita a otra u otras personas a participar en él."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 17.2 CP.",
+      "referencia": "art. 17.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-022",
+      "enunciado": "Si a la provocación le sigue la perpetración del delito, se castiga como:",
+      "opciones": [
+        "Inducción.",
+        "Complicidad.",
+        "Conspiración."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 18.2 CP.",
+      "referencia": "art. 18.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-023",
+      "enunciado": "La apología del delito:",
+      "opciones": [
+        "Es siempre delito autónomo.",
+        "Solo es delictiva como forma de provocación y si constituye una incitación directa a cometer un delito.",
+        "Nunca es delictiva por amparo de la libertad de expresión."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 18.1 CP.",
+      "referencia": "art. 18.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-024",
+      "enunciado": "¿Quiénes son responsables criminalmente de los delitos según el art. 27 CP?",
+      "opciones": [
+        "Los autores, los cómplices y los encubridores.",
+        "Solo los autores materiales.",
+        "Los autores y los cómplices."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 27 CP. El encubrimiento es hoy un delito autónomo.",
+      "referencia": "art. 27 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-025",
+      "enunciado": "Quien coopera a la ejecución del delito con un acto sin el cual no se habría efectuado es considerado:",
+      "opciones": [
+        "Autor.",
+        "Cómplice.",
+        "Encubridor."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 28.b) CP: cooperador necesario, considerado autor.",
+      "referencia": "art. 28 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-026",
+      "enunciado": "Los cómplices de un delito consumado o intentado son castigados con:",
+      "opciones": [
+        "La misma pena que los autores.",
+        "La pena inferior en grado a la fijada para los autores.",
+        "La pena inferior en dos grados."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 63 CP.",
+      "referencia": "art. 63 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-027",
+      "enunciado": "En los delitos cometidos mediante medios o soportes de difusión mecánicos, ¿responden los cómplices?",
+      "opciones": [
+        "Sí, con la pena inferior en grado.",
+        "Sí, solidariamente con los autores.",
+        "No."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 30.1 CP.",
+      "referencia": "art. 30.1 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T16-028",
+      "enunciado": "¿Qué carácter tienen todas las penas aplicables a las personas jurídicas?",
+      "opciones": [
+        "Graves.",
+        "Menos graves.",
+        "Depende de la pena concreta."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 33.7 CP.",
+      "referencia": "art. 33.7 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-029",
+      "enunciado": "¿Cuál de las siguientes es una pena privativa de libertad?",
+      "opciones": [
+        "La privación del derecho a conducir.",
+        "La localización permanente.",
+        "Los trabajos en beneficio de la comunidad."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 35 CP: prisión permanente revisable, prisión, localización permanente y responsabilidad personal subsidiaria por impago de multa.",
+      "referencia": "art. 35 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-030",
+      "enunciado": "Con carácter general, la pena de prisión tiene una duración:",
+      "opciones": [
+        "De seis meses a veinte años.",
+        "De tres meses a treinta años.",
+        "De tres meses a veinte años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 36.2 CP, salvo lo que excepcionalmente dispongan otros preceptos.",
+      "referencia": "art. 36.2 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-031",
+      "enunciado": "¿Cuál es la duración máxima de la localización permanente?",
+      "opciones": [
+        "Seis meses.",
+        "Tres meses.",
+        "Un año."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 37.1 CP.",
+      "referencia": "art. 37.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-032",
+      "enunciado": "La prisión de tres meses hasta cinco años es una pena:",
+      "opciones": [
+        "Grave.",
+        "Menos grave.",
+        "Leve."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 33.3.a) CP. La prisión superior a cinco años es grave.",
+      "referencia": "art. 33.3 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-033",
+      "enunciado": "En el sistema de días-multa, la cuota diaria para personas físicas oscila entre:",
+      "opciones": [
+        "30 y 5.000 euros.",
+        "6 y 300 euros.",
+        "2 y 400 euros."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 50.4 CP. Para personas jurídicas, de 30 a 5.000 euros.",
+      "referencia": "art. 50.4 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-034",
+      "enunciado": "Según el art. 34 CP, NO se reputa pena:",
+      "opciones": [
+        "La prisión preventiva.",
+        "La localización permanente.",
+        "La multa por días-multa."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 34 CP: tampoco las sanciones gubernativas o disciplinarias.",
+      "referencia": "art. 34 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-035",
+      "enunciado": "¿Cuál de las siguientes es una medida de seguridad privativa de libertad?",
+      "opciones": [
+        "La libertad vigilada.",
+        "El internamiento en centro de deshabituación.",
+        "La custodia familiar."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 96.2 CP.",
+      "referencia": "art. 96.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-036",
+      "enunciado": "Según la LOPJ, la jurisdicción española conoce de los delitos cometidos a bordo de buques o aeronaves españoles en virtud del principio de:",
+      "opciones": [
+        "Personalidad.",
+        "Justicia universal.",
+        "Territorialidad."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 23.1 LOPJ los equipara al territorio español.",
+      "referencia": "art. 23.1 LOPJ",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-037",
+      "enunciado": "Según el art. 19 CP, los menores de dieciocho años que cometan un hecho delictivo:",
+      "opciones": [
+        "Podrán ser responsables con arreglo a la ley que regule la responsabilidad penal del menor.",
+        "Son plenamente irresponsables.",
+        "Responden con arreglo al Código Penal con la pena atenuada."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 19 CP.",
+      "referencia": "art. 19 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-038",
+      "enunciado": "¿Cuál de los siguientes NO es requisito de la legítima defensa?",
+      "opciones": [
+        "Necesidad racional del medio empleado.",
+        "Que el mal causado no sea mayor que el que se trate de evitar.",
+        "Falta de provocación suficiente por parte del defensor."
+      ],
+      "correcta": 1,
+      "explicacion": "Ese requisito es del estado de necesidad (art. 20.5.º). La legítima defensa exige agresión ilegítima, necesidad racional del medio y falta de provocación (art. 20.4.º).",
+      "referencia": "art. 20.4.º y 5.º CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-039",
+      "enunciado": "En defensa de la morada, se reputa agresión ilegítima:",
+      "opciones": [
+        "Cualquier ruido sospechoso en el exterior.",
+        "Solo el ataque armado a sus moradores.",
+        "La entrada indebida en ella o en sus dependencias."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 20.4.º, primero, CP.",
+      "referencia": "art. 20.4.º CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-040",
+      "enunciado": "El trastorno mental transitorio NO exime de pena cuando:",
+      "opciones": [
+        "Fue provocado por el sujeto con el propósito de cometer el delito.",
+        "Dura menos de veinticuatro horas.",
+        "El delito es menos grave."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 20.1.º, segundo párrafo, CP.",
+      "referencia": "art. 20.1.º CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-041",
+      "enunciado": "Actuar el agente de policía en cumplimiento de un deber o en el ejercicio legítimo de su cargo es:",
+      "opciones": [
+        "Una atenuante.",
+        "Una eximente.",
+        "Una circunstancia mixta."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 20.7.º CP.",
+      "referencia": "art. 20.7.º CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-042",
+      "enunciado": "Para que la reparación del daño sea atenuante debe producirse:",
+      "opciones": [
+        "Antes de que se inicie el procedimiento judicial.",
+        "Antes de que la sentencia sea firme.",
+        "En cualquier momento del procedimiento y antes de la celebración del juicio oral."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 21.5.ª CP.",
+      "referencia": "art. 21.5.ª CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-043",
+      "enunciado": "La confesión es atenuante si el culpable confiesa la infracción a las autoridades:",
+      "opciones": [
+        "Antes de conocer que el procedimiento judicial se dirige contra él.",
+        "En cualquier momento antes del juicio oral.",
+        "Solo si lo hace ante el juez."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 21.4.ª CP.",
+      "referencia": "art. 21.4.ª CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-044",
+      "enunciado": "Hay alevosía cuando el culpable comete un delito contra las personas:",
+      "opciones": [
+        "Aumentando deliberadamente el sufrimiento de la víctima.",
+        "Empleando medios, modos o formas que aseguren la ejecución sin el riesgo que pudiera proceder de la defensa del ofendido.",
+        "Mediante precio, recompensa o promesa."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 22.1.ª CP. El aumento del sufrimiento es el ensañamiento (22.5.ª).",
+      "referencia": "art. 22.1.ª CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-045",
+      "enunciado": "A efectos de reincidencia, ¿se computan los antecedentes penales cancelados?",
+      "opciones": [
+        "Sí, durante diez años.",
+        "Sí, si el delito es del mismo título.",
+        "No."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 22.8.ª CP.",
+      "referencia": "art. 22.8.ª CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-046",
+      "enunciado": "El parentesco (art. 23 CP) es una circunstancia que:",
+      "opciones": [
+        "Puede atenuar o agravar la responsabilidad según la naturaleza, motivos y efectos del delito.",
+        "Siempre agrava.",
+        "Siempre atenúa."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 23 CP: circunstancia mixta.",
+      "referencia": "art. 23 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-047",
+      "enunciado": "A efectos penales, ¿tienen la consideración de autoridad los funcionarios del Ministerio Fiscal?",
+      "opciones": [
+        "No, son funcionarios públicos.",
+        "Sí, expresamente.",
+        "Solo el Fiscal General del Estado."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 24.1 CP.",
+      "referencia": "art. 24.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-048",
+      "enunciado": "¿Cuál de las siguientes NO es causa de extinción de la responsabilidad criminal según el art. 130 CP?",
+      "opciones": [
+        "La muerte del reo.",
+        "La prescripción del delito.",
+        "La rehabilitación del condenado por buena conducta."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 130.1 CP enumera muerte, cumplimiento, remisión definitiva, amnistía o indulto, perdón del ofendido en ciertos casos y prescripción del delito y de la pena.",
+      "referencia": "art. 130.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T16-049",
+      "enunciado": "¿En qué plazo prescriben los delitos leves?",
+      "opciones": [
+        "Al año.",
+        "A los seis meses.",
+        "A los cinco años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 131.1 CP (también las injurias y calumnias).",
+      "referencia": "art. 131.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T16-050",
+      "enunciado": "¿Prescriben los delitos de terrorismo que hayan causado la muerte de una persona?",
+      "opciones": [
+        "Sí, a los veinte años.",
+        "No, en ningún caso.",
+        "Sí, a los treinta años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 131.3 CP.",
+      "referencia": "art. 131.3 CP",
+      "dificultad": 2
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "id": "PN-T21",
+  "cuerpo": "PN",
+  "numero": 21,
+  "bloque": 0,
+  "titulo": "Noción de Derecho Procesal Penal. Concepto de jurisdicción y de competencia. Los órganos de la jurisdicción penal. Concepto de denuncia y la obligación de denunciar. La detención: concepto y duración. La obligación de detener. Los derechos del detenido. El procedimiento de habeas corpus. Procedimiento integral de la detención policial. El Ministerio Fiscal: funciones. La Policía Judicial.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Real Decreto de 14 de septiembre de 1882, Ley de Enjuiciamiento Criminal (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036"
+    },
+    {
+      "titulo": "Ley Orgánica 6/1984, de 24 de mayo, reguladora del procedimiento de Habeas Corpus",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-11620"
+    },
+    {
+      "titulo": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666"
+    },
+    {
+      "titulo": "Constitución Española (arts. 17, 124 y 126)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "Derecho Procesal Penal, jurisdicción y competencia",
+      "texto": "El Derecho Procesal Penal regula el proceso a través del cual los jueces y tribunales investigan los delitos, enjuician a sus presuntos autores e imponen las penas. Ninguna pena puede imponerse sino conforme a la ley y en virtud de sentencia de juez competente (art. 1 LECrim). La jurisdicción es la potestad de juzgar y hacer ejecutar lo juzgado (art. 117.3 CE); la competencia es el reparto de esa potestad entre los distintos órganos.",
+      "puntos": [
+        "El orden jurisdiccional penal conoce de las causas y juicios criminales, salvo los que correspondan a la jurisdicción militar (art. 9.3 LOPJ).",
+        "Tras la reforma de la organización judicial, la instrucción corresponde a la Sección de Instrucción del Tribunal de Instancia del partido donde se cometió el delito, a las secciones de violencia sobre la mujer o sobre la infancia, o al Juez Central de Instrucción para los delitos que determine la ley (art. 14.2 LECrim).",
+        "La Sección de lo Penal enjuicia los delitos con pena privativa de libertad no superior a cinco años o multa de cualquier cuantía (art. 14.3 LECrim); los delitos más graves corresponden a la Audiencia Provincial.",
+        "La acción penal es pública y todos los ciudadanos españoles pueden ejercitarla (acción popular) (arts. 101 y 270 LECrim)."
+      ]
+    },
+    {
+      "titulo": "La denuncia y la obligación de denunciar (arts. 259 a 269 LECrim)",
+      "puntos": [
+        "Quien presencie un delito público debe ponerlo inmediatamente en conocimiento del juez o fiscal más próximo (art. 259). No están obligados los impúberes ni quienes no gocen del pleno uso de su razón (art. 260).",
+        "Tampoco están obligados el cónyuge o pareja del delincuente y sus ascendientes, descendientes y colaterales hasta el segundo grado, salvo en determinados delitos graves contra menores o personas con discapacidad (art. 261).",
+        "Quienes conozcan un delito por razón de su cargo, profesión u oficio deben denunciarlo inmediatamente (art. 262).",
+        "La denuncia puede hacerse por escrito o de palabra, personalmente o por mandatario con poder especial (art. 265). El denunciante no está obligado a probar los hechos ni a formalizar querella (art. 264).",
+        "No pueden denunciarse por vía telemática los hechos con violencia o intimidación, con autor conocido, con testigos, los flagrantes, los violentos o sexuales, ni si el denunciante es menor (art. 266).",
+        "La denuncia verbal se recoge en acta firmada por el denunciante y el funcionario (art. 267); al denunciante se le da resguardo si lo pide (art. 268)."
+      ]
+    },
+    {
+      "titulo": "La detención: concepto, duración y obligación de detener",
+      "puntos": [
+        "La detención es una medida cautelar personal y provisional de privación de libertad. Nadie puede ser detenido sino en los casos y en la forma que las leyes prescriban (art. 489 LECrim).",
+        "Cualquier persona puede detener al que intente cometer un delito en el momento de ir a cometerlo, al delincuente in fraganti, a los fugados y al procesado o condenado en rebeldía (art. 490).",
+        "La autoridad o agente de Policía Judicial tiene obligación de detener en los casos del art. 490 y en los del art. 492, incluido quien no esté procesado si hay motivos racionalmente bastantes para creer en la existencia del delito y en su participación (art. 492.4.º).",
+        "No se puede detener por delitos leves, salvo que el presunto reo no tenga domicilio conocido ni dé fianza bastante (art. 495).",
+        "Duración: el tiempo estrictamente necesario y, como máximo, setenta y dos horas hasta la libertad o la puesta a disposición judicial (art. 17.2 CE y art. 520.1 LECrim). En terrorismo y bandas armadas cabe prórroga de hasta otras cuarenta y ocho horas autorizada por el juez (art. 520 bis)."
+      ]
+    },
+    {
+      "titulo": "Derechos del detenido y procedimiento de la detención policial (art. 520 LECrim)",
+      "puntos": [
+        "La detención se practica en la forma que menos perjudique al detenido en su persona, reputación y patrimonio; en el atestado constan el lugar y la hora de la detención y de la puesta a disposición judicial o en libertad (art. 520.1).",
+        "Información por escrito, en lenguaje sencillo, en una lengua que comprenda y de forma inmediata, de los hechos, de las razones de la detención y de sus derechos (art. 520.2).",
+        "Derechos: guardar silencio, no declarar contra sí mismo, designar abogado, acceder a los elementos esenciales para impugnar la detención, comunicar la detención a un familiar o persona que desee, llamada telefónica en presencia policial, asistencia consular, intérprete gratuito, reconocimiento médico forense y asistencia jurídica gratuita.",
+        "Extranjeros: se comunica la detención al cónsul (art. 520.3). Menores: a disposición de la Sección de Menores de la Fiscalía y aviso a quienes ejerzan la patria potestad (art. 520.4).",
+        "El abogado designado o de oficio debe acudir en el plazo máximo de tres horas desde que recibe el encargo (art. 520.5)."
+      ]
+    },
+    {
+      "titulo": "El procedimiento de habeas corpus (LO 6/1984)",
+      "puntos": [
+        "Permite obtener la inmediata puesta a disposición judicial de cualquier persona detenida ilegalmente (art. 1). Se consideran ilegalmente detenidos quienes lo son sin supuesto legal o sin las formalidades, los ilícitamente internados, quienes superan el plazo legal y aquellos a los que no se respetan sus derechos.",
+        "Competente: el Juez de Instrucción del lugar donde se encuentre el detenido; si no consta, el del lugar de la detención, y en su defecto el de las últimas noticias. En casos del art. 55.2 CE, el Juez Central de Instrucción (art. 2).",
+        "Legitimados: el privado de libertad y sus familiares, el Ministerio Fiscal, el Defensor del Pueblo y el abogado defensor; también el juez de oficio (art. 3).",
+        "Se inicia por escrito o comparecencia, sin necesidad de abogado ni procurador (art. 4). Los agentes custodios deben comunicar inmediatamente al juez la solicitud (art. 5).",
+        "El juez decide por auto la incoación o la denegación, sin recurso (art. 6); oye a las partes y resuelve en veinticuatro horas desde el auto de incoación (art. 7). Puede archivar o acordar la libertad, el cambio de custodia o la puesta inmediata a disposición judicial (art. 8)."
+      ]
+    },
+    {
+      "titulo": "El Ministerio Fiscal y la Policía Judicial",
+      "puntos": [
+        "El Ministerio Fiscal promueve la acción de la justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público, vela por la independencia de los tribunales y procura la satisfacción del interés social (art. 124.1 CE). Actúa según los principios de unidad de actuación y dependencia jerárquica, con sujeción a los de legalidad e imparcialidad (art. 124.2 CE). El Fiscal General lo nombra el Rey a propuesta del Gobierno, oído el CGPJ (art. 124.4 CE).",
+        "La Policía Judicial depende de jueces, tribunales y Ministerio Fiscal en la averiguación del delito y el descubrimiento y aseguramiento del delincuente (art. 126 CE). Esta función compete a todos los miembros de las FCS cuando sean requeridos (art. 547 LOPJ).",
+        "Las unidades de Policía Judicial dependen funcionalmente de las autoridades judiciales y fiscales (art. 548 LOPJ); sus funciones están en el art. 549 LOPJ y sus miembros no pueden ser apartados de una investigación encomendada sin autorización del juez o fiscal (art. 550 LOPJ).",
+        "Obligaciones de la Policía Judicial: averiguar los delitos, practicar las diligencias para comprobarlos y descubrir a los delincuentes y recoger los efectos e instrumentos del delito (art. 282 LECrim). Si no hay autor conocido, conserva el atestado salvo excepciones (art. 284.2 LECrim)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T21-001",
+      "enunciado": "Según el art. 1 LECrim, no se impondrá pena alguna sino:",
+      "opciones": [
+        "En virtud de sentencia dictada por juez competente.",
+        "En virtud de resolución del Ministerio Fiscal.",
+        "En virtud de atestado policial firme."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 1 LECrim.",
+      "referencia": "art. 1 LECrim",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-002",
+      "enunciado": "¿Qué orden jurisdiccional conoce de las causas y juicios criminales, salvo los atribuidos a la jurisdicción militar?",
+      "opciones": [
+        "El orden contencioso-administrativo.",
+        "El orden penal.",
+        "El orden civil."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 9.3 LOPJ.",
+      "referencia": "art. 9.3 LOPJ",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-003",
+      "enunciado": "La instrucción de las causas corresponde, con carácter general, a:",
+      "opciones": [
+        "La Audiencia Provincial.",
+        "La Sección de lo Penal del lugar de residencia del investigado.",
+        "La Sección de Instrucción del Tribunal de Instancia del partido en que se cometió el delito."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 14.2 LECrim.",
+      "referencia": "art. 14.2 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-004",
+      "enunciado": "La Sección de lo Penal del Tribunal de Instancia enjuicia los delitos castigados con pena privativa de libertad:",
+      "opciones": [
+        "No superior a cinco años.",
+        "No superior a nueve años.",
+        "Superior a cinco años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 14.3 LECrim.",
+      "referencia": "art. 14.3 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-005",
+      "enunciado": "Según la LECrim, la acción penal es:",
+      "opciones": [
+        "Exclusiva del Ministerio Fiscal.",
+        "Pública: todos los ciudadanos españoles pueden ejercitarla con arreglo a la ley.",
+        "Exclusiva del ofendido por el delito."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 101 LECrim.",
+      "referencia": "art. 101 LECrim",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-006",
+      "enunciado": "Quien presencia la perpetración de un delito público está obligado a:",
+      "opciones": [
+        "Detener en todo caso al autor.",
+        "Formalizar una querella en el plazo de diez días.",
+        "Ponerlo inmediatamente en conocimiento del juez o funcionario fiscal más próximo."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 259 LECrim.",
+      "referencia": "art. 259 LECrim",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-007",
+      "enunciado": "¿Quiénes NO están obligados a denunciar según el art. 260 LECrim?",
+      "opciones": [
+        "Los impúberes y quienes no gocen del pleno uso de su razón.",
+        "Los extranjeros.",
+        "Los funcionarios públicos."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 260 LECrim.",
+      "referencia": "art. 260 LECrim",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-008",
+      "enunciado": "El hermano del autor de un hurto, ¿está obligado a denunciarlo?",
+      "opciones": [
+        "Sí, siempre.",
+        "No, los colaterales hasta el segundo grado están dispensados.",
+        "Solo si el hurto supera 400 euros."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 261.2.º LECrim; la dispensa no rige en ciertos delitos graves contra menores o personas con discapacidad.",
+      "referencia": "art. 261 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-009",
+      "enunciado": "Quienes por razón de su cargo, profesión u oficio tengan noticia de un delito público:",
+      "opciones": [
+        "Solo deben denunciarlo si son funcionarios.",
+        "Pueden elegir no hacerlo por secreto profesional en todo caso.",
+        "Están obligados a denunciarlo inmediatamente."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 262 LECrim.",
+      "referencia": "art. 262 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-010",
+      "enunciado": "El denunciante, ¿está obligado a probar los hechos denunciados?",
+      "opciones": [
+        "No, ni a probarlos ni a formalizar querella.",
+        "Sí, debe aportar pruebas.",
+        "Solo si el delito es grave."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 264 LECrim.",
+      "referencia": "art. 264 LECrim",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-011",
+      "enunciado": "¿Cómo puede presentarse una denuncia según el art. 265 LECrim?",
+      "opciones": [
+        "Solo por escrito y con firma de abogado.",
+        "Por escrito o de palabra, personalmente o por medio de mandatario con poder especial.",
+        "Solo de palabra ante la policía."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 265.1 LECrim.",
+      "referencia": "art. 265.1 LECrim",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-012",
+      "enunciado": "¿Cuál de los siguientes hechos NO puede denunciarse por vía telemática?",
+      "opciones": [
+        "Un hurto sin autor conocido ni testigos.",
+        "La pérdida de un documento.",
+        "Un hecho cometido con violencia o intimidación."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 266 LECrim.",
+      "referencia": "art. 266 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-013",
+      "enunciado": "Cuando la denuncia es verbal:",
+      "opciones": [
+        "Se extiende un acta que firman el denunciante y quien la recibe.",
+        "No tiene validez hasta que se presente por escrito.",
+        "Basta con una anotación en el libro de servicio."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 267 LECrim.",
+      "referencia": "art. 267 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-014",
+      "enunciado": "Según el art. 489 LECrim, ningún español ni extranjero podrá ser detenido:",
+      "opciones": [
+        "Sin orden judicial escrita en todo caso.",
+        "Sino en los casos y en la forma que las leyes prescriban.",
+        "Por más de veinticuatro horas."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 489 LECrim.",
+      "referencia": "art. 489 LECrim",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-015",
+      "enunciado": "¿Puede un particular detener al delincuente in fraganti?",
+      "opciones": [
+        "No, solo los agentes de la autoridad.",
+        "Solo si es vigilante de seguridad.",
+        "Sí, cualquier persona puede detenerlo."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 490.2.º LECrim.",
+      "referencia": "art. 490 LECrim",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-016",
+      "enunciado": "El particular que detiene a otro debe justificar, si el detenido lo exige:",
+      "opciones": [
+        "Que obró con motivos racionalmente suficientes para creer que estaba en alguno de los casos del art. 490.",
+        "Que tiene licencia de armas.",
+        "Que ha presentado denuncia previa."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 491 LECrim.",
+      "referencia": "art. 491 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-017",
+      "enunciado": "Para detener a una persona aún no procesada, el art. 492.4.º exige que el agente tenga motivos racionalmente bastantes para creer:",
+      "opciones": [
+        "Que la persona es extranjera.",
+        "En la existencia de un hecho con caracteres de delito y en la participación de esa persona.",
+        "Que la persona tiene antecedentes policiales."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 492.4.º LECrim.",
+      "referencia": "art. 492 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-018",
+      "enunciado": "¿Se puede detener por la presunta comisión de un delito leve?",
+      "opciones": [
+        "Sí, siempre.",
+        "No, en ningún caso.",
+        "No, salvo que el presunto reo no tenga domicilio conocido ni dé fianza bastante."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 495 LECrim.",
+      "referencia": "art. 495 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-019",
+      "enunciado": "El particular o agente que detiene a una persona debe ponerla en libertad o entregarla al juez más próximo, según el art. 496 LECrim, dentro de:",
+      "opciones": [
+        "Las veinticuatro horas siguientes.",
+        "Las setenta y dos horas siguientes.",
+        "Las cuarenta y ocho horas siguientes."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 496 LECrim. El límite constitucional máximo de la detención preventiva es de 72 horas (art. 17.2 CE).",
+      "referencia": "art. 496 LECrim",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T21-020",
+      "enunciado": "¿Cuál es el plazo máximo de la detención preventiva según la Constitución?",
+      "opciones": [
+        "Cuarenta y ocho horas.",
+        "Setenta y dos horas.",
+        "Veinticuatro horas."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 17.2 CE y art. 520.1 LECrim.",
+      "referencia": "art. 17.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-021",
+      "enunciado": "El juez debe elevar la detención a prisión o dejarla sin efecto, según el art. 497 LECrim, en el término de:",
+      "opciones": [
+        "Veinticuatro horas desde la detención.",
+        "Cinco días.",
+        "Setenta y dos horas desde que el detenido le fue entregado."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 497 LECrim.",
+      "referencia": "art. 497 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-022",
+      "enunciado": "En los delitos del art. 384 bis LECrim (bandas armadas y terrorismo), la detención puede prorrogarse:",
+      "opciones": [
+        "Hasta otras cuarenta y ocho horas, si lo autoriza el juez.",
+        "Hasta otras setenta y dos horas, por decisión policial.",
+        "No puede prorrogarse."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 520 bis.1 LECrim: la prórroga se solicita en las primeras 48 horas y el juez resuelve en 24.",
+      "referencia": "art. 520 bis LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-023",
+      "enunciado": "¿Qué debe reflejarse en el atestado según el art. 520.1 LECrim?",
+      "opciones": [
+        "La opinión del agente sobre la culpabilidad.",
+        "El lugar y la hora de la detención y de la puesta a disposición judicial o en libertad.",
+        "Los antecedentes penales del detenido."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 520.1 LECrim.",
+      "referencia": "art. 520.1 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-024",
+      "enunciado": "La información de derechos al detenido debe darse:",
+      "opciones": [
+        "Verbalmente, en castellano, antes de pasar a disposición judicial.",
+        "Solo cuando llegue su abogado.",
+        "Por escrito, en lenguaje sencillo y accesible, en una lengua que comprenda y de forma inmediata."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 520.2 LECrim.",
+      "referencia": "art. 520.2 LECrim",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-025",
+      "enunciado": "¿Cuál de los siguientes NO es un derecho del detenido según el art. 520.2 LECrim?",
+      "opciones": [
+        "Elegir el centro de custodia donde permanecerá.",
+        "Ser asistido gratuitamente por un intérprete.",
+        "Ser reconocido por el médico forense."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 520.2 LECrim no recoge ese derecho.",
+      "referencia": "art. 520.2 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-026",
+      "enunciado": "La comunicación telefónica del detenido con un tercero de su elección se celebra:",
+      "opciones": [
+        "En privado, sin presencia policial.",
+        "En presencia de un funcionario de policía o del que designen el juez o el fiscal.",
+        "Solo con autorización judicial previa."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 520.2.f) LECrim.",
+      "referencia": "art. 520.2 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-027",
+      "enunciado": "Si el detenido es menor de edad:",
+      "opciones": [
+        "Se le pone en libertad inmediatamente.",
+        "Se le traslada a un centro penitenciario de jóvenes.",
+        "Se pone a disposición de la Sección de Menores de la Fiscalía y se avisa a quienes ejerzan la patria potestad, tutela o guarda."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 520.4 LECrim.",
+      "referencia": "art. 520.4 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-028",
+      "enunciado": "¿Puede el agente recomendar al detenido un abogado concreto?",
+      "opciones": [
+        "No, solo debe informarle de su derecho a designarlo.",
+        "Sí, si el detenido lo solicita.",
+        "Sí, entre los del turno de oficio."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 520.5 LECrim.",
+      "referencia": "art. 520.5 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-029",
+      "enunciado": "El abogado designado debe acudir al centro de detención en un plazo máximo de:",
+      "opciones": [
+        "Ocho horas.",
+        "Tres horas desde la recepción del encargo.",
+        "Una hora."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 520.5 LECrim.",
+      "referencia": "art. 520.5 LECrim",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-030",
+      "enunciado": "La finalidad del procedimiento de habeas corpus es:",
+      "opciones": [
+        "Revisar la sentencia condenatoria firme.",
+        "Obtener la libertad provisional bajo fianza.",
+        "Obtener la inmediata puesta a disposición judicial de cualquier persona detenida ilegalmente."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 1 LO 6/1984 y art. 17.4 CE.",
+      "referencia": "art. 1 LO 6/1984",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-031",
+      "enunciado": "¿Cuál de las siguientes personas se considera ilegalmente detenida a efectos del habeas corpus?",
+      "opciones": [
+        "La que no es puesta en libertad ni entregada al juez tras transcurrir el plazo legal.",
+        "La que está cumpliendo una condena firme.",
+        "La que está en prisión provisional acordada por el juez."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 1.c) LO 6/1984.",
+      "referencia": "art. 1 LO 6/1984",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-032",
+      "enunciado": "Es competente para conocer la solicitud de habeas corpus, en primer lugar:",
+      "opciones": [
+        "El Juez del domicilio del detenido.",
+        "El Juez de Instrucción del lugar en que se encuentre la persona privada de libertad.",
+        "La Audiencia Provincial."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 2 LO 6/1984.",
+      "referencia": "art. 2 LO 6/1984",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-033",
+      "enunciado": "¿Quién NO está legitimado para instar el habeas corpus según el art. 3 LO 6/1984?",
+      "opciones": [
+        "El Defensor del Pueblo.",
+        "El Ministerio Fiscal.",
+        "Cualquier ciudadano sin relación con el detenido."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 3 LO 6/1984; también puede iniciarlo de oficio el juez.",
+      "referencia": "art. 3 LO 6/1984",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-034",
+      "enunciado": "Para solicitar el habeas corpus, ¿es preceptiva la intervención de abogado y procurador?",
+      "opciones": [
+        "No.",
+        "Sí, de ambos.",
+        "Solo de abogado."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 4 LO 6/1984.",
+      "referencia": "art. 4 LO 6/1984",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-035",
+      "enunciado": "Si un detenido bajo custodia policial solicita el habeas corpus, el agente debe:",
+      "opciones": [
+        "Valorar si procede y, en su caso, tramitarlo.",
+        "Ponerlo inmediatamente en conocimiento del juez competente.",
+        "Esperar a la llegada del abogado."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 5 LO 6/1984; si no lo hace, será apercibido por el juez sin perjuicio de otras responsabilidades.",
+      "referencia": "art. 5 LO 6/1984",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-036",
+      "enunciado": "Contra el auto que acuerda la incoación o deniega la solicitud de habeas corpus:",
+      "opciones": [
+        "Cabe recurso de apelación.",
+        "Cabe recurso de reforma en tres días.",
+        "No cabe recurso alguno."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 6 LO 6/1984.",
+      "referencia": "art. 6 LO 6/1984",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-037",
+      "enunciado": "¿En qué plazo debe el juez practicar las actuaciones y resolver el habeas corpus?",
+      "opciones": [
+        "Veinticuatro horas desde el auto de incoación.",
+        "Setenta y dos horas.",
+        "Cuarenta y ocho horas desde la solicitud."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 7 LO 6/1984.",
+      "referencia": "art. 7 LO 6/1984",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-038",
+      "enunciado": "Si el juez aprecia la detención ilegal en el habeas corpus puede acordar, entre otras medidas:",
+      "opciones": [
+        "La condena de los agentes en el mismo auto.",
+        "Que la privación de libertad continúe en un establecimiento distinto o bajo otra custodia.",
+        "La imposición de una multa al detenido."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 8.2.b) LO 6/1984.",
+      "referencia": "art. 8 LO 6/1984",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T21-039",
+      "enunciado": "Según el art. 124 CE, el Ministerio Fiscal actúa conforme a los principios de:",
+      "opciones": [
+        "Independencia judicial e inamovilidad.",
+        "Oportunidad y jerarquía administrativa.",
+        "Unidad de actuación y dependencia jerárquica, con sujeción a los de legalidad e imparcialidad."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 124.2 CE.",
+      "referencia": "art. 124.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-040",
+      "enunciado": "El Fiscal General del Estado es nombrado por:",
+      "opciones": [
+        "El Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial.",
+        "El Congreso de los Diputados.",
+        "El Consejo General del Poder Judicial."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 124.4 CE.",
+      "referencia": "art. 124.4 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-041",
+      "enunciado": "Según el art. 126 CE, la Policía Judicial depende de:",
+      "opciones": [
+        "El Ministerio de Justicia.",
+        "Los jueces, los tribunales y el Ministerio Fiscal en sus funciones de averiguación del delito y aseguramiento del delincuente.",
+        "Exclusivamente del Ministerio Fiscal."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 126 CE.",
+      "referencia": "art. 126 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T21-042",
+      "enunciado": "Según el art. 547 LOPJ, la función de Policía Judicial compete, cuando sean requeridos:",
+      "opciones": [
+        "Solo al Cuerpo Nacional de Policía.",
+        "Solo a las unidades adscritas a juzgados.",
+        "A todos los miembros de las Fuerzas y Cuerpos de Seguridad, estatales, autonómicos o locales."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 547 LOPJ.",
+      "referencia": "art. 547 LOPJ",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-043",
+      "enunciado": "Los funcionarios de Policía Judicial a quienes se ha encomendado una investigación concreta:",
+      "opciones": [
+        "No pueden ser apartados hasta que finalice, salvo decisión o autorización del juez o fiscal competente.",
+        "Pueden ser removidos libremente por sus mandos.",
+        "Solo pueden ser apartados por el Ministro del Interior."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 550.2 LOPJ.",
+      "referencia": "art. 550.2 LOPJ",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T21-044",
+      "enunciado": "Cuando no existe autor conocido del delito, la Policía Judicial, como regla general:",
+      "opciones": [
+        "Archiva definitivamente el atestado.",
+        "Conserva el atestado a disposición del Ministerio Fiscal y de la autoridad judicial, sin enviarlo.",
+        "Lo remite siempre al juzgado en 24 horas."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 284.2 LECrim, salvo delitos contra la vida, integridad, libertad sexual o corrupción, entre otras excepciones.",
+      "referencia": "art. 284.2 LECrim",
+      "dificultad": 2
+    }
+  ]
+}

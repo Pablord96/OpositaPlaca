@@ -1,0 +1,591 @@
+{
+  "id": "PN-T03",
+  "cuerpo": "PN",
+  "numero": 3,
+  "bloque": 0,
+  "titulo": "La Constitución Española (II): De la Corona. De las Cortes Generales. Del Gobierno y la Administración. De las relaciones entre el Gobierno y las Cortes Generales. Del Poder Judicial. De la organización territorial del Estado. Del Tribunal Constitucional. De la reforma constitucional.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Constitución Española (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "De la Corona (Título II, arts. 56 a 65)",
+      "puntos": [
+        "El Rey es el Jefe del Estado, símbolo de su unidad y permanencia, arbitra y modera el funcionamiento de las instituciones; es inviolable y no está sujeto a responsabilidad (art. 56).",
+        "Sus actos se refrendan por el Presidente del Gobierno o los Ministros competentes; la propuesta y nombramiento del Presidente del Gobierno y la disolución del art. 99 los refrenda el Presidente del Congreso. Responden quienes refrendan (art. 64).",
+        "Sucesión por primogenitura y representación; el heredero es Príncipe de Asturias (art. 57). Regencia por minoría de edad o inhabilitación reconocida por las Cortes (art. 59).",
+        "Funciones del art. 62: sancionar y promulgar las leyes, convocar y disolver las Cortes, convocar referéndum, proponer y nombrar al Presidente del Gobierno, expedir decretos, mando supremo de las Fuerzas Armadas, derecho de gracia, etc."
+      ]
+    },
+    {
+      "titulo": "De las Cortes Generales (Título III, arts. 66 a 96)",
+      "puntos": [
+        "Representan al pueblo español; las forman el Congreso y el Senado; ejercen la potestad legislativa, aprueban los Presupuestos y controlan al Gobierno; son inviolables (art. 66).",
+        "Congreso: entre 300 y 400 diputados, circunscripción provincial, Ceuta y Melilla con un diputado cada una, representación proporcional, mandato de cuatro años (art. 68).",
+        "Senado: Cámara de representación territorial; cuatro senadores por provincia, dos por Ceuta y dos por Melilla, más los designados por las Comunidades Autónomas (art. 69).",
+        "Diputados y senadores tienen inviolabilidad por sus opiniones e inmunidad: solo pueden ser detenidos en flagrante delito y necesitan suplicatorio para ser inculpados o procesados; les juzga la Sala de lo Penal del Tribunal Supremo (art. 71).",
+        "Diputación Permanente de al menos 21 miembros en cada Cámara (art. 78).",
+        "Leyes orgánicas: derechos fundamentales, Estatutos de Autonomía, régimen electoral y demás previstas; requieren mayoría absoluta del Congreso en votación final (art. 81).",
+        "Decretos-leyes: extraordinaria y urgente necesidad; no pueden afectar a las instituciones básicas, a los derechos del Título I, al régimen autonómico ni al Derecho electoral; el Congreso debe convalidarlos o derogarlos en 30 días (art. 86).",
+        "Iniciativa popular: al menos 500.000 firmas, excluida en materias de ley orgánica, tributarias, internacionales y de prerrogativa de gracia (art. 87.3). Veto o enmiendas del Senado en dos meses (art. 90)."
+      ]
+    },
+    {
+      "titulo": "Del Gobierno y de sus relaciones con las Cortes (Títulos IV y V)",
+      "puntos": [
+        "El Gobierno se compone del Presidente, Vicepresidentes en su caso, Ministros y demás miembros que establezca la ley (art. 98).",
+        "Investidura: mayoría absoluta en primera votación o simple 48 horas después; si en dos meses desde la primera votación nadie la obtiene, el Rey disuelve ambas Cámaras (art. 99).",
+        "El Gobierno cesa tras elecciones, por pérdida de confianza o por dimisión o fallecimiento de su Presidente, y sigue en funciones hasta que tome posesión el nuevo (art. 101).",
+        "La responsabilidad criminal del Gobierno se exige ante la Sala de lo Penal del Tribunal Supremo (art. 102).",
+        "Cuestión de confianza: la plantea el Presidente, previa deliberación del Consejo de Ministros; basta la mayoría simple (art. 112).",
+        "Moción de censura: propuesta por al menos la décima parte de los diputados, con candidato; se aprueba por mayoría absoluta y no se vota hasta pasados cinco días (art. 113).",
+        "Disolución anticipada a propuesta del Presidente; no cabe con una moción de censura en trámite ni antes de un año desde la anterior, salvo el art. 99.5 (art. 115)."
+      ]
+    },
+    {
+      "titulo": "Del Poder Judicial (Título VI)",
+      "puntos": [
+        "La justicia emana del pueblo y se administra en nombre del Rey por jueces y magistrados independientes, inamovibles, responsables y sometidos solo a la ley (art. 117).",
+        "Consejo General del Poder Judicial: el Presidente del Tribunal Supremo y veinte miembros nombrados por cinco años (art. 122.3).",
+        "Ministerio Fiscal: unidad de actuación y dependencia jerárquica, con sujeción a la legalidad e imparcialidad; el Fiscal General lo nombra el Rey a propuesta del Gobierno, oído el CGPJ (art. 124).",
+        "La policía judicial depende de Jueces, Tribunales y Ministerio Fiscal en la averiguación del delito y el descubrimiento y aseguramiento del delincuente (art. 126)."
+      ]
+    },
+    {
+      "titulo": "Organización territorial, Tribunal Constitucional y reforma (Títulos VIII, IX y X)",
+      "puntos": [
+        "El Estado se organiza en municipios, provincias y Comunidades Autónomas, con autonomía para gestionar sus intereses (art. 137).",
+        "Tribunal Constitucional: 12 miembros nombrados por el Rey (cuatro a propuesta del Congreso, cuatro del Senado, dos del Gobierno y dos del CGPJ), por nueve años, renovándose por terceras partes cada tres (art. 159). Su Presidente se nombra por tres años (art. 160).",
+        "Reforma ordinaria: tres quintos de cada Cámara; referéndum si lo pide una décima parte de los miembros de cualquier Cámara en 15 días (art. 167).",
+        "Reforma agravada (revisión total o del Título Preliminar, Sección 1.ª del Capítulo II del Título I o Título II): dos tercios de cada Cámara, disolución, ratificación por las nuevas Cámaras y referéndum obligatorio (art. 168)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T03-001",
+      "enunciado": "Según el artículo 56, el Rey es:",
+      "opciones": [
+        "El Jefe del Estado, símbolo de su unidad y permanencia.",
+        "El Jefe del Gobierno y de la Administración.",
+        "El titular de la potestad legislativa."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 56.1 lo define como Jefe del Estado, símbolo de su unidad y permanencia.",
+      "referencia": "art. 56.1 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-002",
+      "enunciado": "¿Quién refrenda la propuesta y el nombramiento del Presidente del Gobierno?",
+      "opciones": [
+        "El Presidente del Gobierno saliente.",
+        "El Presidente del Congreso.",
+        "El Ministro de la Presidencia."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 64.1 atribuye ese refrendo al Presidente del Congreso.",
+      "referencia": "art. 64.1 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-003",
+      "enunciado": "¿Quién responde de los actos del Rey?",
+      "opciones": [
+        "El propio Rey ante el Tribunal Supremo.",
+        "El Consejo de Estado.",
+        "Las personas que los refrenden."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 64.2 dispone que de los actos del Rey serán responsables las personas que los refrenden.",
+      "referencia": "art. 64.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-004",
+      "enunciado": "¿Qué título tiene el heredero de la Corona?",
+      "opciones": [
+        "Príncipe de Asturias.",
+        "Infante de España.",
+        "Duque de Madrid."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 57.2 otorga al heredero la dignidad de Príncipe de Asturias.",
+      "referencia": "art. 57.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-005",
+      "enunciado": "Si el Rey es menor de edad, ¿quién ejerce la Regencia en primer lugar?",
+      "opciones": [
+        "El Presidente del Gobierno.",
+        "El padre o la madre del Rey.",
+        "Quien designen las Cortes Generales."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 59.1 atribuye la Regencia al padre o la madre del Rey y, en su defecto, al pariente mayor de edad más próximo a suceder.",
+      "referencia": "art. 59.1 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-006",
+      "enunciado": "¿Cuál de estas funciones corresponde al Rey según el artículo 62?",
+      "opciones": [
+        "Aprobar los Presupuestos Generales del Estado.",
+        "Dirigir la política interior y exterior.",
+        "Sancionar y promulgar las leyes."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 62.a) atribuye al Rey sancionar y promulgar las leyes. Aprobar los Presupuestos corresponde a las Cortes y dirigir la política, al Gobierno.",
+      "referencia": "art. 62.a) CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-007",
+      "enunciado": "¿Qué órganos forman las Cortes Generales?",
+      "opciones": [
+        "El Congreso de los Diputados y el Senado.",
+        "El Congreso, el Senado y el Consejo de Estado.",
+        "El Congreso y las Asambleas autonómicas."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 66.1 dispone que están formadas por el Congreso de los Diputados y el Senado.",
+      "referencia": "art. 66.1 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-008",
+      "enunciado": "¿Entre cuántos diputados puede tener el Congreso según la Constitución?",
+      "opciones": [
+        "Entre 250 y 350.",
+        "Entre 300 y 400.",
+        "Exactamente 350."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 68.1 fija un mínimo de 300 y un máximo de 400 diputados. El número de 350 lo fija la ley electoral, no la Constitución.",
+      "referencia": "art. 68.1 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-009",
+      "enunciado": "¿Cuál es la circunscripción electoral para el Congreso de los Diputados?",
+      "opciones": [
+        "La Comunidad Autónoma.",
+        "El municipio.",
+        "La provincia."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 68.2 establece que la circunscripción electoral es la provincia.",
+      "referencia": "art. 68.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-010",
+      "enunciado": "¿Cuántos senadores se eligen en cada provincia peninsular?",
+      "opciones": [
+        "Cuatro.",
+        "Tres.",
+        "Dos."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 69.2 dispone que en cada provincia se elegirán cuatro senadores.",
+      "referencia": "art. 69.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-011",
+      "enunciado": "¿Cuántos senadores elige cada una de las ciudades de Ceuta y Melilla?",
+      "opciones": [
+        "Uno.",
+        "Dos.",
+        "Cuatro."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 69.4 dispone que Ceuta y Melilla elegirán cada una dos senadores.",
+      "referencia": "art. 69.4 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-012",
+      "enunciado": "Según el artículo 71, los diputados y senadores durante su mandato:",
+      "opciones": [
+        "No pueden ser detenidos en ningún caso.",
+        "Pueden ser detenidos por cualquier delito sin limitación.",
+        "Solo pueden ser detenidos en caso de flagrante delito."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 71.2 les reconoce inmunidad: solo pueden ser detenidos en flagrante delito y no pueden ser inculpados ni procesados sin autorización de su Cámara.",
+      "referencia": "art. 71.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-013",
+      "enunciado": "¿Qué órgano es competente en las causas contra diputados y senadores?",
+      "opciones": [
+        "La Sala de lo Penal del Tribunal Supremo.",
+        "El Tribunal Constitucional.",
+        "La Audiencia Nacional."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 71.3 lo atribuye a la Sala de lo Penal del Tribunal Supremo.",
+      "referencia": "art. 71.3 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-014",
+      "enunciado": "¿Cuál es el número mínimo de miembros de cada Diputación Permanente?",
+      "opciones": [
+        "Quince.",
+        "Veintiuno.",
+        "Treinta."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 78.1 fija un mínimo de veintiún miembros.",
+      "referencia": "art. 78.1 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-015",
+      "enunciado": "¿Qué mayoría exige la aprobación de una ley orgánica?",
+      "opciones": [
+        "Mayoría de tres quintos de cada Cámara.",
+        "Mayoría simple del Congreso y del Senado.",
+        "Mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 81.2 exige mayoría absoluta del Congreso en votación final sobre el conjunto.",
+      "referencia": "art. 81.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-016",
+      "enunciado": "¿En qué plazo debe el Congreso pronunciarse sobre la convalidación o derogación de un Decreto-ley?",
+      "opciones": [
+        "En los treinta días siguientes a su promulgación.",
+        "En los quince días siguientes a su publicación.",
+        "En los dos meses siguientes a su aprobación."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 86.2 fija el plazo de treinta días siguientes a su promulgación.",
+      "referencia": "art. 86.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-017",
+      "enunciado": "¿Cuál de estas materias NO puede regularse por Decreto-ley?",
+      "opciones": [
+        "Medidas económicas urgentes ante una crisis.",
+        "Los derechos, deberes y libertades de los ciudadanos del Título I.",
+        "Ayudas extraordinarias tras una catástrofe."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 86.1 excluye del Decreto-ley las instituciones básicas del Estado, los derechos del Título I, el régimen autonómico y el Derecho electoral general.",
+      "referencia": "art. 86.1 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-018",
+      "enunciado": "¿Cuántas firmas acreditadas exige, como mínimo, la iniciativa legislativa popular?",
+      "opciones": [
+        "100.000.",
+        "1.000.000.",
+        "500.000."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 87.3 exige no menos de 500.000 firmas acreditadas.",
+      "referencia": "art. 87.3 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-019",
+      "enunciado": "¿De qué plazo dispone el Senado para oponer su veto o introducir enmiendas a un proyecto de ley ordinario?",
+      "opciones": [
+        "Dos meses desde la recepción del texto.",
+        "Un mes desde la recepción del texto.",
+        "Veinte días naturales."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 90.2 concede al Senado dos meses; el plazo se reduce a veinte días naturales en los proyectos declarados urgentes (art. 90.3).",
+      "referencia": "art. 90.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-020",
+      "enunciado": "¿Quién convoca el referéndum consultivo del artículo 92?",
+      "opciones": [
+        "El Presidente del Gobierno, con autorización del Senado.",
+        "El Rey, a propuesta del Presidente del Gobierno, previamente autorizada por el Congreso.",
+        "El Congreso de los Diputados por mayoría absoluta."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 92.2 lo dispone así.",
+      "referencia": "art. 92.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-021",
+      "enunciado": "En la investidura del Presidente del Gobierno, si no se alcanza la mayoría absoluta en la primera votación:",
+      "opciones": [
+        "Se disuelven inmediatamente las Cortes.",
+        "Decide el Senado por mayoría absoluta.",
+        "Se vota de nuevo 48 horas después y basta la mayoría simple."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 99.3 prevé una nueva votación cuarenta y ocho horas después en la que basta la mayoría simple.",
+      "referencia": "art. 99.3 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-022",
+      "enunciado": "Si transcurridos dos meses desde la primera votación de investidura ningún candidato obtiene la confianza del Congreso:",
+      "opciones": [
+        "El Rey disuelve ambas Cámaras y convoca nuevas elecciones.",
+        "Se nombra Presidente al candidato más votado.",
+        "El Gobierno en funciones continúa indefinidamente."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 99.5 obliga al Rey a disolver ambas Cámaras y convocar elecciones con el refrendo del Presidente del Congreso.",
+      "referencia": "art. 99.5 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-023",
+      "enunciado": "¿Cuál de estos supuestos NO es causa de cese del Gobierno según el artículo 101?",
+      "opciones": [
+        "La celebración de elecciones generales.",
+        "La dimisión de un Ministro.",
+        "El fallecimiento del Presidente del Gobierno."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 101.1 prevé el cese tras elecciones generales, por pérdida de la confianza parlamentaria o por dimisión o fallecimiento de su Presidente.",
+      "referencia": "art. 101.1 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-024",
+      "enunciado": "La responsabilidad criminal del Presidente y los miembros del Gobierno es exigible ante:",
+      "opciones": [
+        "El Tribunal Constitucional.",
+        "La Sala de lo Penal de la Audiencia Nacional.",
+        "La Sala de lo Penal del Tribunal Supremo."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 102.1 la atribuye a la Sala de lo Penal del Tribunal Supremo.",
+      "referencia": "art. 102.1 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-025",
+      "enunciado": "¿Qué mayoría se exige para entender otorgada la confianza en una cuestión de confianza?",
+      "opciones": [
+        "La mayoría simple de los diputados.",
+        "La mayoría absoluta del Congreso.",
+        "La mayoría de tres quintos."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 112 dispone que se entiende otorgada cuando vote a favor la mayoría simple.",
+      "referencia": "art. 112 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-026",
+      "enunciado": "La moción de censura debe ser propuesta, al menos, por:",
+      "opciones": [
+        "La cuarta parte de los diputados, sin necesidad de candidato.",
+        "La décima parte de los diputados, e incluir un candidato a la Presidencia del Gobierno.",
+        "Dos grupos parlamentarios."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 113.2 exige la décima parte de los diputados y la inclusión de un candidato.",
+      "referencia": "art. 113.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-027",
+      "enunciado": "¿Cuánto tiempo debe transcurrir desde la presentación de una moción de censura hasta su votación?",
+      "opciones": [
+        "Dos días.",
+        "Diez días.",
+        "Cinco días."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 113.3 impide votarla hasta que transcurran cinco días; en los dos primeros pueden presentarse mociones alternativas.",
+      "referencia": "art. 113.3 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-028",
+      "enunciado": "¿Cuándo NO puede presentarse la propuesta de disolución de las Cortes?",
+      "opciones": [
+        "Cuando esté en trámite una moción de censura.",
+        "Durante el periodo de sesiones.",
+        "En el primer año de legislatura, en ningún caso."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 115.2 lo prohíbe con una moción de censura en trámite. El art. 115.3 impide una nueva disolución antes de un año desde la anterior, salvo el caso del art. 99.5.",
+      "referencia": "art. 115.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-029",
+      "enunciado": "Según el artículo 117, la justicia emana:",
+      "opciones": [
+        "Del Rey, y se administra en nombre del pueblo.",
+        "Del pueblo, y se administra en nombre del Rey.",
+        "Del Consejo General del Poder Judicial."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 117.1 dispone que la justicia emana del pueblo y se administra en nombre del Rey por jueces y magistrados.",
+      "referencia": "art. 117.1 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-030",
+      "enunciado": "¿Cuántos miembros, además de su Presidente, integran el Consejo General del Poder Judicial y por cuánto tiempo?",
+      "opciones": [
+        "Doce miembros por nueve años.",
+        "Veinte miembros por cuatro años.",
+        "Veinte miembros por cinco años."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 122.3 lo integra con el Presidente del Tribunal Supremo y veinte miembros nombrados por el Rey por cinco años.",
+      "referencia": "art. 122.3 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-031",
+      "enunciado": "¿Quién nombra al Fiscal General del Estado?",
+      "opciones": [
+        "El Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial.",
+        "El Congreso por mayoría de tres quintos.",
+        "El Consejo General del Poder Judicial."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 124.4 lo dispone así.",
+      "referencia": "art. 124.4 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-032",
+      "enunciado": "¿Conforme a qué principios ejerce sus funciones el Ministerio Fiscal?",
+      "opciones": [
+        "Independencia e inamovilidad, como los jueces.",
+        "Unidad de actuación y dependencia jerárquica, con sujeción a la legalidad e imparcialidad.",
+        "Oportunidad y discrecionalidad."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 124.2 recoge esos principios.",
+      "referencia": "art. 124.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-033",
+      "enunciado": "Según el artículo 126, la policía judicial depende de:",
+      "opciones": [
+        "El Ministerio de Justicia en todas sus funciones.",
+        "El Consejo General del Poder Judicial.",
+        "Los Jueces, los Tribunales y el Ministerio Fiscal en la averiguación del delito y el descubrimiento y aseguramiento del delincuente."
+      ],
+      "correcta": 2,
+      "explicacion": "Así lo establece el art. 126.",
+      "referencia": "art. 126 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-034",
+      "enunciado": "¿En qué entidades se organiza territorialmente el Estado según el artículo 137?",
+      "opciones": [
+        "Municipios, provincias y Comunidades Autónomas.",
+        "Comarcas, provincias y regiones.",
+        "Municipios, comarcas y Comunidades Autónomas."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 137 enumera municipios, provincias y Comunidades Autónomas.",
+      "referencia": "art. 137 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-035",
+      "enunciado": "¿Cuántos miembros componen el Tribunal Constitucional?",
+      "opciones": [
+        "Nueve.",
+        "Doce.",
+        "Quince."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 159.1 lo compone de 12 miembros nombrados por el Rey.",
+      "referencia": "art. 159.1 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-036",
+      "enunciado": "¿Cuántos magistrados del Tribunal Constitucional se nombran a propuesta del Gobierno?",
+      "opciones": [
+        "Cuatro.",
+        "Ninguno.",
+        "Dos."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 159.1: cuatro a propuesta del Congreso, cuatro del Senado, dos del Gobierno y dos del CGPJ.",
+      "referencia": "art. 159.1 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-037",
+      "enunciado": "¿Por cuánto tiempo son designados los miembros del Tribunal Constitucional?",
+      "opciones": [
+        "Nueve años, renovándose por terceras partes cada tres.",
+        "Seis años, renovándose por mitades cada tres.",
+        "Cinco años, coincidiendo con el CGPJ."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 159.3 fija nueve años con renovación por terceras partes cada tres.",
+      "referencia": "art. 159.3 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-038",
+      "enunciado": "¿Qué mayoría exige la reforma constitucional ordinaria del artículo 167?",
+      "opciones": [
+        "Dos tercios de cada una de las Cámaras.",
+        "Tres quintos de cada una de las Cámaras.",
+        "Mayoría absoluta del Congreso."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 167.1 exige mayoría de tres quintos de cada Cámara.",
+      "referencia": "art. 167.1 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T03-039",
+      "enunciado": "En la reforma del artículo 167, el referéndum de ratificación se celebra:",
+      "opciones": [
+        "Siempre, de forma obligatoria.",
+        "Solo si lo solicita el Gobierno.",
+        "Si lo solicita una décima parte de los miembros de cualquiera de las Cámaras en los quince días siguientes."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 167.3 lo condiciona a esa solicitud.",
+      "referencia": "art. 167.3 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T03-040",
+      "enunciado": "¿Cuál de estas partes de la Constitución exige el procedimiento agravado del artículo 168 para su reforma?",
+      "opciones": [
+        "El Título II, de la Corona.",
+        "El Título VIII, de la organización territorial.",
+        "El Título III, de las Cortes Generales."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 168.1 lo exige para la revisión total o la parcial que afecte al Título Preliminar, a la Sección 1.ª del Capítulo II del Título I o al Título II.",
+      "referencia": "art. 168.1 CE",
+      "dificultad": 2
+    }
+  ]
+}

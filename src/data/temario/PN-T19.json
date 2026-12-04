@@ -1,0 +1,556 @@
+{
+  "id": "PN-T19",
+  "cuerpo": "PN",
+  "numero": 19,
+  "bloque": 0,
+  "titulo": "Delitos contra el orden público: de los atentados contra la autoridad, sus agentes y los funcionarios públicos, resistencia y desobediencia. Desórdenes públicos. Disposición común. Tenencia, tráfico y depósito de armas, municiones o explosivos.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal (texto consolidado), Libro II, Título XXII, Capítulos II a V",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "Atentados contra la autoridad, sus agentes y los funcionarios públicos (arts. 550 a 554)",
+      "puntos": [
+        "Cometen atentado quienes agreden o, con intimidación grave o violencia, oponen resistencia grave a la autoridad, sus agentes o funcionarios públicos, o los acometen, cuando están en el ejercicio de sus funciones o con ocasión de ellas. Siempre es atentado el cometido contra funcionarios docentes o sanitarios en el ejercicio de sus funciones (art. 550.1).",
+        "Penas: prisión de uno a cuatro años y multa de tres a seis meses si es contra autoridad; prisión de seis meses a tres años en los demás casos (art. 550.2). Pena mayor si la autoridad es miembro del Gobierno, de las Cortes, juez, fiscal, etc. (art. 550.3).",
+        "Pena superior en grado: uso de armas u objetos peligrosos, violencia potencialmente peligrosa para la vida (lanzamiento de objetos, líquidos inflamables, incendio, explosivos), acometimiento con vehículo de motor y motín en centro penitenciario (art. 551).",
+        "Provocación, conspiración y proposición: pena inferior en uno o dos grados (art. 553).",
+        "Mismas penas si se atenta contra militares de uniforme en servicio, contra quienes auxilian a la autoridad, contra bomberos, sanitarios o equipos de socorro en emergencias y contra vigilantes de seguridad privada que cooperan con las Fuerzas y Cuerpos de Seguridad (art. 554)."
+      ]
+    },
+    {
+      "titulo": "Resistencia y desobediencia (art. 556)",
+      "puntos": [
+        "Resistir o desobedecer gravemente a la autoridad o sus agentes en el ejercicio de sus funciones, fuera de los casos del art. 550: prisión de tres meses a un año o multa de seis a dieciocho meses. Incluye al personal de seguridad privada identificado que coopera con las FCS (art. 556.1).",
+        "Faltar al respeto y consideración debida a la autoridad en el ejercicio de sus funciones: multa de uno a tres meses (art. 556.2). Las faltas de respeto a los agentes son infracción leve de la LO 4/2015."
+      ]
+    },
+    {
+      "titulo": "Desórdenes públicos (arts. 557 a 561)",
+      "puntos": [
+        "Actuar en grupo, con el fin de atentar contra la paz pública, ejecutando actos de violencia o intimidación sobre personas o cosas, obstaculizando vías públicas con peligro para la vida o salud, o invadiendo instalaciones y alterando gravemente servicios esenciales: prisión de seis meses a tres años (art. 557.1).",
+        "Si los comete una multitud idónea para afectar gravemente el orden público: prisión de tres a cinco años e inhabilitación especial (art. 557.2). Mitad superior con instrumentos peligrosos o pillaje; grado superior con armas de fuego (art. 557.3).",
+        "Invasión u ocupación en grupo del domicilio de una persona jurídica, despacho, oficina o local con perturbación relevante de la paz pública: prisión de tres a seis meses o multa (art. 557 bis).",
+        "Perturbación grave del orden en la audiencia de un tribunal, actos públicos, colegios electorales, centros docentes o espectáculos deportivos o culturales (art. 558).",
+        "Daños en telecomunicaciones, vías férreas o conducciones de agua, gas o electricidad que interrumpan el servicio: prisión de uno a cinco años (art. 560).",
+        "Falsa alarma: simular un peligro o siniestro que movilice a los servicios de policía, asistencia o salvamento (art. 561)."
+      ]
+    },
+    {
+      "titulo": "Disposición común (art. 562)",
+      "texto": "Si el autor de cualquiera de los delitos anteriores está constituido en autoridad, la inhabilitación prevista se sustituye por inhabilitación absoluta de diez a quince años, salvo que el tipo ya contemple esa circunstancia."
+    },
+    {
+      "titulo": "Tenencia, tráfico y depósito de armas, municiones o explosivos (arts. 563 a 570)",
+      "puntos": [
+        "Tenencia de armas prohibidas o de armas reglamentadas modificadas sustancialmente: prisión de uno a tres años (art. 563).",
+        "Tenencia de armas de fuego reglamentadas sin licencia: uno a dos años si son cortas y seis meses a un año si son largas; pena mayor si carecen de marcas o número, se introdujeron ilegalmente o han sido transformadas (art. 564).",
+        "El juez puede rebajar un grado la pena si se evidencia la falta de intención de usar las armas con fines ilícitos (art. 565).",
+        "Fabricación, comercio o depósito no autorizado de armas o municiones: penas distintas para promotores y organizadores y para cooperadores; mayores si son de guerra o químicas, biológicas, nucleares o radiológicas (arts. 566 y 567).",
+        "Tenencia o depósito de explosivos, inflamables, incendiarios o asfixiantes no autorizados: cuatro a ocho años para promotores y organizadores y tres a cinco para cooperadores (art. 568).",
+        "Puede imponerse la privación del derecho a la tenencia y porte de armas por tiempo superior en tres años a la prisión (art. 570)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T19-001",
+      "enunciado": "Según el art. 550 CP, cometen atentado quienes acometen a la autoridad o sus agentes:",
+      "opciones": [
+        "Cuando se hallen en el ejercicio de las funciones de sus cargos o con ocasión de ellas.",
+        "Solo cuando vistan uniforme.",
+        "Solo cuando estén practicando una detención."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 550.1 CP.",
+      "referencia": "art. 550.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T19-002",
+      "enunciado": "¿Qué tipo de resistencia a los agentes constituye atentado del art. 550?",
+      "opciones": [
+        "Cualquier resistencia pasiva.",
+        "La resistencia grave opuesta con intimidación grave o violencia.",
+        "La simple negativa a identificarse."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 550.1 CP. La resistencia grave sin esos medios es el delito del art. 556.",
+      "referencia": "art. 550.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-003",
+      "enunciado": "¿Son siempre actos de atentado los cometidos contra funcionarios docentes o sanitarios en el ejercicio de sus funciones?",
+      "opciones": [
+        "No, solo si usan armas.",
+        "Solo si trabajan en centros públicos penitenciarios.",
+        "Sí, en todo caso."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 550.1, segundo inciso, CP.",
+      "referencia": "art. 550.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-004",
+      "enunciado": "El atentado contra agentes de la autoridad (no autoridad) en su tipo básico se castiga con:",
+      "opciones": [
+        "Prisión de seis meses a tres años.",
+        "Prisión de uno a cuatro años y multa de tres a seis meses.",
+        "Prisión de tres meses a un año."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 550.2 CP: la pena de uno a cuatro años con multa es para el atentado contra autoridad.",
+      "referencia": "art. 550.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-005",
+      "enunciado": "El atentado contra la autoridad se castiga con:",
+      "opciones": [
+        "Prisión de seis meses a tres años.",
+        "Prisión de uno a cuatro años y multa de tres a seis meses.",
+        "Prisión de dos a cinco años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 550.2 CP.",
+      "referencia": "art. 550.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-006",
+      "enunciado": "El atentado se castiga con la pena superior en grado cuando se comete:",
+      "opciones": [
+        "De noche.",
+        "Por un grupo de dos personas.",
+        "Acometiendo al agente con un vehículo de motor."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 551.3.º CP.",
+      "referencia": "art. 551 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-007",
+      "enunciado": "¿Cuál de los siguientes supuestos agrava el atentado según el art. 551 CP?",
+      "opciones": [
+        "El lanzamiento de líquidos inflamables contra los agentes.",
+        "Insultar a los agentes durante la detención.",
+        "Huir corriendo tras la orden de alto."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 551.2.º CP: violencia potencialmente peligrosa para la vida, incluidos líquidos inflamables, incendio o explosivos.",
+      "referencia": "art. 551 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-008",
+      "enunciado": "El atentado cometido con ocasión de un motín en el interior de un centro penitenciario:",
+      "opciones": [
+        "Se castiga como desobediencia.",
+        "Se castiga con la pena superior en grado.",
+        "Se castiga con la pena en su mitad inferior."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 551.4.º CP.",
+      "referencia": "art. 551 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-009",
+      "enunciado": "La provocación, la conspiración y la proposición para cometer atentado se castigan con:",
+      "opciones": [
+        "La misma pena que el atentado consumado.",
+        "No se castigan.",
+        "La pena inferior en uno o dos grados."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 553 CP.",
+      "referencia": "art. 553 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-010",
+      "enunciado": "Acometer a un militar de uniforme que presta un servicio legalmente encomendado:",
+      "opciones": [
+        "Se castiga con las penas del atentado (arts. 550 y 551).",
+        "Solo es delito militar.",
+        "Se castiga como desórdenes públicos."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 554.1 CP.",
+      "referencia": "art. 554.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-011",
+      "enunciado": "Intimidar gravemente a los bomberos que intervienen en un siniestro para impedirles ejercer sus funciones:",
+      "opciones": [
+        "Es una falta de respeto del art. 556.2.",
+        "Se castiga con las penas de los arts. 550 y 551.",
+        "Es una infracción administrativa."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 554.3.a) CP.",
+      "referencia": "art. 554.3 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-012",
+      "enunciado": "Acometer a quienes acuden en auxilio de la autoridad o sus agentes:",
+      "opciones": [
+        "Se castiga como lesiones únicamente.",
+        "Se castiga con multa.",
+        "Se castiga con las mismas penas que el atentado."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 554.2 CP.",
+      "referencia": "art. 554.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-013",
+      "enunciado": "¿En qué condiciones se protege como atentado al personal de seguridad privada?",
+      "opciones": [
+        "Cuando, debidamente identificado, desarrolla actividades en cooperación y bajo el mando de las Fuerzas y Cuerpos de Seguridad.",
+        "Siempre que esté de servicio.",
+        "Nunca, porque no son agentes de la autoridad."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 554.3.b) CP.",
+      "referencia": "art. 554.3 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-014",
+      "enunciado": "La resistencia o desobediencia grave a la autoridad o sus agentes en el ejercicio de sus funciones, fuera del art. 550, se castiga con:",
+      "opciones": [
+        "Prisión de seis meses a tres años.",
+        "Prisión de tres meses a un año o multa de seis a dieciocho meses.",
+        "Multa de uno a tres meses."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 556.1 CP.",
+      "referencia": "art. 556.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T19-015",
+      "enunciado": "Faltar al respeto y consideración debida a la autoridad en el ejercicio de sus funciones es delito castigado con:",
+      "opciones": [
+        "Prisión de tres meses a un año.",
+        "Trabajos en beneficio de la comunidad de uno a treinta días.",
+        "Multa de uno a tres meses."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 556.2 CP.",
+      "referencia": "art. 556.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-016",
+      "enunciado": "¿Qué requisito es común a los desórdenes públicos del art. 557.1 CP?",
+      "opciones": [
+        "Actuar en grupo y con el fin de atentar contra la paz pública.",
+        "Actuar con armas de fuego.",
+        "Que haya más de cien personas."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 557.1 CP.",
+      "referencia": "art. 557.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T19-017",
+      "enunciado": "Los desórdenes públicos del art. 557.1 CP se castigan con prisión de:",
+      "opciones": [
+        "Tres a cinco años.",
+        "Seis meses a tres años.",
+        "Uno a cinco años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 557.1 CP.",
+      "referencia": "art. 557.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-018",
+      "enunciado": "Cuando los desórdenes se cometen por una multitud cuyo número, organización y propósito sean idóneos para afectar gravemente el orden público, la pena es:",
+      "opciones": [
+        "Prisión de seis meses a tres años.",
+        "Prisión de cinco a ocho años.",
+        "Prisión de tres a cinco años e inhabilitación especial para empleo o cargo público por el mismo tiempo."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 557.2 CP.",
+      "referencia": "art. 557.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-019",
+      "enunciado": "En los desórdenes públicos, si los intervinientes portan armas de fuego:",
+      "opciones": [
+        "Las penas se aplican en un grado superior.",
+        "Las penas se imponen en su mitad superior.",
+        "Se aplica solo la pena por tenencia ilícita de armas."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 557.3 CP. Los instrumentos peligrosos o el pillaje determinan la mitad superior.",
+      "referencia": "art. 557.3 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T19-020",
+      "enunciado": "Obstaculizar en grupo las vías públicas ocasionando un peligro para la vida o salud de las personas, con el fin de atentar contra la paz pública, es:",
+      "opciones": [
+        "Una coacción leve.",
+        "Un delito de desórdenes públicos.",
+        "Una infracción administrativa leve."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 557.1.b) CP.",
+      "referencia": "art. 557.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-021",
+      "enunciado": "Invadir en grupo, contra la voluntad de su titular, la oficina de una empresa causando una perturbación relevante de la paz pública se castiga en el:",
+      "opciones": [
+        "Artículo 202 CP (allanamiento de morada).",
+        "Artículo 245 CP (usurpación).",
+        "Artículo 557 bis CP."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 557 bis CP: prisión de tres a seis meses o multa de seis a doce meses.",
+      "referencia": "art. 557 bis CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-022",
+      "enunciado": "Perturbar gravemente el orden con motivo de un espectáculo deportivo se castiga con:",
+      "opciones": [
+        "Prisión de tres a seis meses o multa de seis a doce meses.",
+        "Prisión de seis meses a tres años.",
+        "Multa de uno a tres meses."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 558 CP; puede añadirse la privación de acudir a eventos de la misma naturaleza.",
+      "referencia": "art. 558 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-023",
+      "enunciado": "Causar daños que interrumpan líneas de telecomunicaciones se castiga con prisión de:",
+      "opciones": [
+        "Seis meses a tres años.",
+        "Uno a cinco años.",
+        "Tres a seis meses."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 560.1 CP.",
+      "referencia": "art. 560.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-024",
+      "enunciado": "Simular un siniestro y provocar con ello la movilización de los servicios de policía o salvamento es delito de:",
+      "opciones": [
+        "Estafa.",
+        "Desobediencia.",
+        "Falsa alarma (art. 561 CP)."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 561 CP: prisión de tres meses y un día a un año o multa de tres a dieciocho meses.",
+      "referencia": "art. 561 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T19-025",
+      "enunciado": "Según la disposición común del art. 562 CP, si el autor de un delito contra el orden público está constituido en autoridad:",
+      "opciones": [
+        "La inhabilitación prevista se sustituye por inhabilitación absoluta de diez a quince años.",
+        "La pena se agrava en dos grados.",
+        "Se le impone la pena en su mitad inferior."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 562 CP, salvo que el tipo ya contemple esa circunstancia.",
+      "referencia": "art. 562 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-026",
+      "enunciado": "La tenencia de armas prohibidas se castiga con prisión de:",
+      "opciones": [
+        "Seis meses a un año.",
+        "Uno a tres años.",
+        "Dos a cuatro años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 563 CP.",
+      "referencia": "art. 563 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-027",
+      "enunciado": "La tenencia de un arma de fuego corta reglamentada sin licencia se castiga con prisión de:",
+      "opciones": [
+        "Seis meses a un año.",
+        "Dos a tres años.",
+        "Uno a dos años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 564.1.1.º CP.",
+      "referencia": "art. 564.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T19-028",
+      "enunciado": "La tenencia de un arma de fuego larga reglamentada sin licencia se castiga con prisión de:",
+      "opciones": [
+        "Seis meses a un año.",
+        "Uno a dos años.",
+        "Tres a seis meses."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 564.1.2.º CP.",
+      "referencia": "art. 564.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-029",
+      "enunciado": "La tenencia ilícita de armas de fuego reglamentadas se agrava cuando:",
+      "opciones": [
+        "El arma está descargada.",
+        "Las armas carecen de número de fábrica o lo tienen borrado.",
+        "El poseedor tiene licencia de caza."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 564.2.1.ª CP.",
+      "referencia": "art. 564.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-030",
+      "enunciado": "El juez puede rebajar en un grado las penas por tenencia ilícita de armas cuando:",
+      "opciones": [
+        "El arma es de colección.",
+        "El autor confiesa antes del juicio.",
+        "Se evidencia la falta de intención de usar las armas con fines ilícitos."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 565 CP.",
+      "referencia": "art. 565 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-031",
+      "enunciado": "¿Qué se considera depósito de armas de guerra según el art. 567 CP?",
+      "opciones": [
+        "La fabricación, comercialización o tenencia de cualquiera de dichas armas, aun desmontadas en piezas.",
+        "Solo la tenencia de cinco o más armas de guerra.",
+        "Solo la fabricación industrial."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 567.1 CP.",
+      "referencia": "art. 567.1 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T19-032",
+      "enunciado": "El depósito no autorizado de armas de fuego reglamentadas se castiga a los promotores y organizadores con prisión de:",
+      "opciones": [
+        "Cinco a diez años.",
+        "Dos a cuatro años.",
+        "Seis meses a dos años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 566.1.2.º CP. Los cooperadores, de seis meses a dos años.",
+      "referencia": "art. 566.1 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T19-033",
+      "enunciado": "La tenencia no autorizada de sustancias explosivas se castiga a los promotores y organizadores con prisión de:",
+      "opciones": [
+        "Tres a cinco años.",
+        "Uno a tres años.",
+        "Cuatro a ocho años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 568.1 CP.",
+      "referencia": "art. 568.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-034",
+      "enunciado": "Cuando la sustancia inflamable del art. 568 es un combustible líquido, la pena es:",
+      "opciones": [
+        "Prisión de tres a cinco años.",
+        "Prisión de cuatro a ocho años.",
+        "Multa de seis a doce meses."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 568.2 CP.",
+      "referencia": "art. 568.2 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T19-035",
+      "enunciado": "Los depósitos de armas establecidos en nombre de una asociación con propósito delictivo determinan:",
+      "opciones": [
+        "Solo el comiso de las armas.",
+        "La declaración judicial de ilicitud y la disolución de la asociación.",
+        "Una multa a la asociación."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 569 CP.",
+      "referencia": "art. 569 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-036",
+      "enunciado": "En los delitos de tenencia y tráfico de armas, la privación del derecho a la tenencia y porte de armas puede imponerse por tiempo:",
+      "opciones": [
+        "Igual a la pena de prisión impuesta.",
+        "De diez años en todo caso.",
+        "Superior en tres años a la pena de prisión impuesta."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 570.1 CP.",
+      "referencia": "art. 570.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T19-037",
+      "enunciado": "Si quien comete un delito de tráfico de armas estaba autorizado para traficar con ellas, sufre además:",
+      "opciones": [
+        "Inhabilitación especial para su industria o comercio de 12 a 20 años.",
+        "Inhabilitación absoluta de seis a doce años.",
+        "Solo la retirada de la autorización."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 570.2 CP.",
+      "referencia": "art. 570.2 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T19-038",
+      "enunciado": "¿En qué capítulo del Código Penal se regulan los atentados, la resistencia y la desobediencia?",
+      "opciones": [
+        "En el Título XIX, delitos contra la Administración pública.",
+        "En el Título XXII, delitos contra el orden público.",
+        "En el Título XXI, delitos contra la Constitución."
+      ],
+      "correcta": 1,
+      "explicacion": "El Título XXII del Libro II CP agrupa los delitos contra el orden público (arts. 544 a 580 bis).",
+      "referencia": "Título XXII, Libro II CP",
+      "dificultad": 2
+    }
+  ]
+}
