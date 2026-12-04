@@ -59,7 +59,7 @@ export const REGLAS: Record<CuerpoId, ReglasCuerpo> = {
     notaMinima: 50,
     notaCorte: 76.46,
     referenciaTexto: 'Corte acceso libre 2026: 76,46',
-    simulacro: { preguntas: 100, minutos: 60, descripcion: '100 preguntas de conocimientos' },
+    simulacro: { preguntas: 100, minutos: 140, descripcion: '100 preguntas en una sesión de 140 minutos que incluye ortografía, gramática e inglés' },
     bloques: ['Ciencias jurídicas', 'Materias socioculturales', 'Materias técnico-científicas'],
     ortografiaElimina: 6,
     colores: { principal: '#0b5d3a', principalOscuro: '#5fcf96', suave: '#e3f2ea', suaveOscuro: '#14291f' },

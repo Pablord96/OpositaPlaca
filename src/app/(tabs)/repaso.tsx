@@ -20,7 +20,13 @@ export default function Repaso() {
   const fila = ([id, e]: [string, EntradaRepaso]) => {
     const p = buscarPregunta(cuerpo, id);
     if (!p) return null;
-    const etiqueta = esPreguntaCuerpo(p) ? reglas.bloques[p.bloque] : 'Ortografía';
+    const etiqueta = esPreguntaCuerpo(p)
+      ? p.origen
+        ? `Examen ${p.origen.anio} · pregunta ${p.origen.numero}`
+        : p.bloque != null
+          ? reglas.bloques[p.bloque]
+          : reglas.nombre
+      : 'Ortografía';
     return (
       <Tarjeta key={id} style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
         <View style={{ flexDirection: 'row', gap: 3 }} accessibilityLabel={`${e.racha} de ${ACIERTOS_PARA_SALIR} aciertos seguidos`}>

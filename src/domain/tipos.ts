@@ -24,14 +24,16 @@ export type FechaISO = string;
 export interface Pregunta {
   id: string;
   cuerpo: CuerpoId;
-  /** Índice del bloque dentro de las reglas del cuerpo. */
-  bloque: number;
+  /** Índice del bloque dentro de las reglas del cuerpo, o null si aún no se ha clasificado. */
+  bloque: number | null;
   /** Tema del temario común a los dos cuerpos (se marca, pero el progreso no se comparte). */
   comun: boolean;
   enunciado: string;
   opciones: string[];
   correcta: number;
   explicacion: string;
+  /** Examen oficial del que sale la pregunta, o null si es de ejemplo. */
+  origen: { examen: string; anio: number; numero: number } | null;
 }
 
 export interface PreguntaOrtografia {
@@ -44,6 +46,8 @@ export interface PreguntaOrtografia {
 
 export interface ResultadoSimulacro {
   fecha: FechaISO;
+  /** Examen oficial que se hizo como simulacro. */
+  examen?: string;
   nota: number;
   aciertos: number;
   errores: number;
@@ -63,6 +67,12 @@ export interface Marca {
   valor: number;
 }
 
+/** Actividad de un día, para el calendario. */
+export interface ActividadDia {
+  preguntas: number;
+  aciertos: number;
+}
+
 export interface AciertosBloque {
   aciertos: number;
   total: number;
@@ -77,4 +87,6 @@ export interface EstadoCuerpo {
   repaso: Record<string, EntradaRepaso>;
   marcas: Marca[];
   ortografia: { fecha: FechaISO; errores: number }[];
+  /** Preguntas respondidas por día en este cuerpo. */
+  actividad: Record<FechaISO, ActividadDia>;
 }

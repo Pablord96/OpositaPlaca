@@ -27,8 +27,11 @@ Objetivo: publicar el MVP en App Store y Google Play antes de la primavera de 20
 
 ## Fase 2. Contenido real (en paralelo, la parte más larga)
 
-- [ ] Banco de preguntas por tema: 44 temas de PN y 25 de GC, con explicación de cada respuesta.
-- [ ] Al menos los dos últimos exámenes oficiales de cada cuerpo, con su plantilla.
+- [x] Formato de importación de exámenes oficiales (`src/domain/examenes.ts`), validación y script `scripts/cargar-examenes.mjs`.
+- [x] Simulacros reales: examen oficial completo, en su orden, con su tiempo y su penalización; las anuladas se sustituyen por las de reserva.
+- [ ] Cargar los exámenes oficiales de los últimos 10 años de cada cuerpo, con su plantilla definitiva.
+- [ ] Clasificar por bloque las preguntas oficiales para el test por bloque.
+- [ ] Explicación propia de cada respuesta oficial.
 - [ ] Banco de ortografía y gramática con el formato de GC.
 - [ ] Descarga del banco por cuerpo y caché local (sustituye a `src/data/preguntas-ejemplo.ts`).
 - [ ] Leer reglas y baremos de las tablas `convocatorias` y `baremos_fisicos` en lugar de los valores locales.

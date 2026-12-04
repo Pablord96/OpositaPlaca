@@ -1,13 +1,45 @@
+import { preguntasQuePuntuan, type ExamenOficial } from '@/domain/examenes';
 import type { CuerpoId, Pregunta, PreguntaOrtografia } from '@/domain/tipos';
 
+import { EXAMENES_OFICIALES } from './examenes';
 import { ORTOGRAFIA_EJEMPLO, PREGUNTAS_EJEMPLO } from './preguntas-ejemplo';
 
 /**
- * Acceso al banco de preguntas. Hoy lee el banco de ejemplo; cuando el banco
- * real esté en Supabase, estas funciones leerán la caché local descargada
- * por cuerpo (ver docs/PLAN.md, fase 2).
+ * Acceso al banco de preguntas.
+ *
+ * Las preguntas salen de los exámenes oficiales importados. Mientras un cuerpo
+ * no tenga ninguno cargado, se usa el banco de ejemplo y la app lo indica.
  */
-export const preguntasDe = (cuerpo: CuerpoId): Pregunta[] => PREGUNTAS_EJEMPLO.filter((p) => p.cuerpo === cuerpo);
+
+export const examenesDe = (cuerpo: CuerpoId): ExamenOficial[] =>
+  EXAMENES_OFICIALES.filter((e) => e.cuerpo === cuerpo).sort((a, b) => b.anio - a.anio || (a.modelo ?? '').localeCompare(b.modelo ?? ''));
+
+export const buscarExamen = (id: string) => EXAMENES_OFICIALES.find((e) => e.id === id);
+
+export const hayOficiales = (cuerpo: CuerpoId) => examenesDe(cuerpo).length > 0;
+
+export const idPreguntaOficial = (examen: ExamenOficial, numero: number) => `${examen.id}-${numero}`;
+
+/** Preguntas de un examen oficial, en el orden del cuestionario y como las puntúa el tribunal. */
+export function preguntasDeExamen(examen: ExamenOficial): Pregunta[] {
+  return preguntasQuePuntuan(examen).map((p) => ({
+    id: idPreguntaOficial(examen, p.numero),
+    cuerpo: examen.cuerpo,
+    bloque: p.bloque,
+    comun: false,
+    enunciado: p.enunciado,
+    opciones: p.opciones,
+    correcta: p.correcta as number,
+    explicacion: `Examen oficial de ${examen.anio}${examen.modelo ? `, modelo ${examen.modelo}` : ''}, pregunta ${p.numero}. Respuesta según la plantilla definitiva.`,
+    origen: { examen: examen.id, anio: examen.anio, numero: p.numero },
+  }));
+}
+
+export function preguntasDe(cuerpo: CuerpoId): Pregunta[] {
+  const examenes = examenesDe(cuerpo);
+  if (examenes.length) return examenes.flatMap(preguntasDeExamen);
+  return PREGUNTAS_EJEMPLO.filter((p) => p.cuerpo === cuerpo);
+}
 
 export const preguntasDeBloque = (cuerpo: CuerpoId, bloque: number) =>
   preguntasDe(cuerpo).filter((p) => p.bloque === bloque);

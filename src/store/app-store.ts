@@ -23,6 +23,7 @@ const estadoCuerpoVacio = (cuerpo: CuerpoId): EstadoCuerpo => ({
   repaso: {},
   marcas: [],
   ortografia: [],
+  actividad: {},
 });
 
 export interface RespuestaTest {
@@ -107,6 +108,14 @@ export const useAppStore = create<Estado>()(
           const cambios = conCuerpo(s, cuerpo, (c) => {
             let repaso = c.repaso;
             const bloques = c.bloques.map((b) => ({ ...b }));
+            const dia = c.actividad[fecha] ?? { preguntas: 0, aciertos: 0 };
+            const actividad = {
+              ...c.actividad,
+              [fecha]: {
+                preguntas: dia.preguntas + respuestas.length,
+                aciertos: dia.aciertos + respuestas.filter((r) => r.acierto).length,
+              },
+            };
             for (const r of respuestas) {
               repaso = aplicarRespuesta(repaso, r.preguntaId, r.acierto, fecha);
               if (r.bloque != null && bloques[r.bloque]) {
@@ -114,7 +123,7 @@ export const useAppStore = create<Estado>()(
                 if (r.acierto) bloques[r.bloque].aciertos += 1;
               }
             }
-            return { ...c, repaso, bloques };
+            return { ...c, repaso, bloques, actividad };
           });
           return {
             ...cambios,
@@ -138,7 +147,15 @@ export const useAppStore = create<Estado>()(
     }),
     {
       name: 'oposita-placa',
-      version: 1,
+      version: 2,
+      migrate: (guardado, version) => {
+        const s = guardado as { cuerpos?: Record<CuerpoId, EstadoCuerpo> };
+        // v2: actividad diaria por cuerpo para el calendario.
+        if (version < 2 && s.cuerpos) {
+          for (const c of CUERPOS) s.cuerpos[c] = { ...s.cuerpos[c], actividad: s.cuerpos[c].actividad ?? {} };
+        }
+        return s as never;
+      },
       storage: createJSONStorage(() => Storage),
       partialize: ({ altaCompletada, perfil, cuerpoActual, cuerpos, uso }) => ({
         altaCompletada,
