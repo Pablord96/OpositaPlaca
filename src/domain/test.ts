@@ -1,6 +1,7 @@
-import type { Pregunta, PreguntaOrtografia } from './tipos';
+import type { PreguntaPsico } from './bancos';
+import type { Pregunta } from './tipos';
 
-export type ModoTest = 'simulacro' | 'tema' | 'dia' | 'aleatorio' | 'ortografia' | 'repaso';
+export type ModoTest = 'simulacro' | 'tema' | 'dia' | 'aleatorio' | 'psico' | 'psico-simulacro' | 'repaso';
 
 /** Pregunta lista para mostrarse, con las opciones ya barajadas. */
 export interface ItemTest {
@@ -14,6 +15,11 @@ export interface ItemTest {
   tema: string | null;
   /** Artículo en que se basa la respuesta. */
   referencia: string | null;
+  /** Tipo de psicotécnico, si lo es. */
+  psico?: string;
+  svg?: string;
+  opcionesSvg?: string[];
+  estimulo?: PreguntaPsico['estimulo'];
 }
 
 export function barajar<T>(lista: readonly T[], aleatorio: () => number = Math.random): T[] {
@@ -25,7 +31,7 @@ export function barajar<T>(lista: readonly T[], aleatorio: () => number = Math.r
   return a;
 }
 
-export function aItem(p: Pregunta | PreguntaOrtografia, barajarOpciones = true): ItemTest {
+export function aItem(p: Pregunta | PreguntaPsico, barajarOpciones = true): ItemTest {
   const orden = barajarOpciones ? barajar(p.opciones.map((_, i) => i)) : p.opciones.map((_, i) => i);
   return {
     id: p.id,
@@ -36,6 +42,9 @@ export function aItem(p: Pregunta | PreguntaOrtografia, barajarOpciones = true):
     bloque: 'bloque' in p ? p.bloque : null,
     tema: 'tema' in p ? p.tema : null,
     referencia: 'referencia' in p && p.referencia ? p.referencia : null,
+    ...('tipo' in p
+      ? { psico: p.tipo, svg: p.svg, opcionesSvg: p.opciones_svg ? orden.map((i) => p.opciones_svg![i]) : undefined, estimulo: p.estimulo }
+      : {}),
   };
 }
 

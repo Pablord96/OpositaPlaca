@@ -1,8 +1,10 @@
 import { REGLAS } from '@/domain/reglas';
 import { preguntasDeTema, type Tema } from '@/domain/temario';
-import type { CuerpoId, Pregunta, PreguntaOrtografia } from '@/domain/tipos';
+import type { PreguntaPsico } from '@/domain/bancos';
+import type { CuerpoId, Pregunta } from '@/domain/tipos';
 
-import { ORTOGRAFIA_EJEMPLO, PREGUNTAS_EJEMPLO } from './preguntas-ejemplo';
+import { buscarPsico } from './bancos';
+import { PREGUNTAS_EJEMPLO } from './preguntas-ejemplo';
 import { TEMARIO } from './temario';
 import CONVOCATORIA_PN from './temario/convocatoria-PN.json';
 
@@ -89,11 +91,9 @@ export const buscarTema = (cuerpo: CuerpoId, id: string) => temasDe(cuerpo).find
 
 export const preguntasDe = (cuerpo: CuerpoId): Pregunta[] => temasDe(cuerpo).flatMap(preguntasDeTema);
 
-export const ortografia = (): PreguntaOrtografia[] => ORTOGRAFIA_EJEMPLO;
-
-/** Busca una pregunta del cuerpo o de ortografía por id. */
-export function buscarPregunta(cuerpo: CuerpoId, id: string): Pregunta | PreguntaOrtografia | undefined {
-  return preguntasDe(cuerpo).find((p) => p.id === id) ?? ORTOGRAFIA_EJEMPLO.find((p) => p.id === id);
+/** Busca una pregunta del temario o de psicotécnicos por id. */
+export function buscarPregunta(cuerpo: CuerpoId, id: string): Pregunta | PreguntaPsico | undefined {
+  return preguntasDe(cuerpo).find((p) => p.id === id) ?? buscarPsico(cuerpo, id);
 }
 
-export const esPreguntaCuerpo = (p: Pregunta | PreguntaOrtografia): p is Pregunta => 'cuerpo' in p;
+export const esPreguntaCuerpo = (p: Pregunta | PreguntaPsico): p is Pregunta => 'cuerpo' in p;

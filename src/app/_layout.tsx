@@ -48,6 +48,7 @@ export default function RootLayout() {
             <Stack.Screen name="calendario" options={{ title: 'Calendario' }} />
             <Stack.Screen name="perfil" options={{ title: 'Perfil' }} />
             <Stack.Screen name="tema" options={{ title: 'Tema' }} />
+            <Stack.Screen name="lengua" options={{ title: 'Ortografía' }} />
             <Stack.Screen
               name="dia"
               options={{

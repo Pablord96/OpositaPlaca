@@ -106,7 +106,7 @@ export default function Dia() {
               </View>
             );
           })}
-          {r.ortografia ? <Text style={{ color: t.suave }}>{r.ortografia} prácticas de ortografía</Text> : null}
+          {r.ortografia ? <Text style={{ color: t.suave }}>{r.ortografia} fichas de ortografía y gramática</Text> : null}
         </>
       ) : (
         <Text style={{ color: t.suave }}>{fecha <= fechaHoy ? 'Sin actividad registrada este día.' : 'Todavía no ha llegado este día.'}</Text>

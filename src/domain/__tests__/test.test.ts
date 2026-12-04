@@ -2,7 +2,7 @@ import { aItem, recontar } from '../test';
 
 describe('aItem', () => {
   it('mantiene la respuesta correcta al barajar las opciones', () => {
-    const p = { id: 'x', enunciado: '¿?', opciones: ['A', 'B', 'C', 'D'], correcta: 2, explicacion: '' };
+    const p = { id: 'x', tipo: 'verbal' as const, dificultad: 1 as const, enunciado: '¿?', opciones: ['A', 'B', 'C', 'D'], correcta: 2, explicacion: '' };
     for (let i = 0; i < 20; i++) {
       const it = aItem(p);
       expect(it.opciones[it.correcta]).toBe('C');

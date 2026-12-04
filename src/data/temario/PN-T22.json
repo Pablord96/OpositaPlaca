@@ -1,0 +1,565 @@
+{
+  "id": "PN-T22",
+  "cuerpo": "PN",
+  "numero": 22,
+  "bloque": 0,
+  "titulo": "La Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito. Ámbito. Concepto general de víctima. Derechos básicos. Protección de las víctimas. Medidas de protección a la víctima.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-4606"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "Ámbito y concepto de víctima (arts. 1 y 2)",
+      "puntos": [
+        "Se aplica a las víctimas de delitos cometidos en España o que puedan perseguirse en España, sea cual sea su nacionalidad, su edad o su situación de residencia (art. 1).",
+        "Víctima directa: toda persona física que haya sufrido un daño o perjuicio sobre su persona o patrimonio, en especial lesiones físicas o psíquicas, daños emocionales o perjuicios económicos causados directamente por un delito (art. 2.a).",
+        "Víctima indirecta: en caso de muerte o desaparición causada por un delito, el cónyuge no separado o la pareja, los hijos convivientes, los progenitores y parientes hasta el tercer grado bajo su guarda y, en su defecto, los demás parientes en línea recta y los hermanos. Nunca los responsables de los hechos (art. 2.b).",
+        "No se aplica a terceros que hayan sufrido perjuicios derivados del delito (art. 2, último párrafo)."
+      ]
+    },
+    {
+      "titulo": "Derechos básicos (arts. 3 a 10)",
+      "puntos": [
+        "Derecho a la protección, información, apoyo, asistencia, atención y reparación, a participar activamente en el proceso y a un trato respetuoso, profesional, individualizado y no discriminatorio desde el primer contacto con las autoridades, se conozca o no al infractor. Está prohibida la mediación y la conciliación en violencia sexual y de género (art. 3).",
+        "Derecho a entender y ser entendida: lenguaje claro, sencillo y accesible, y apoyo para hacerse entender (art. 4).",
+        "Derecho a la información desde el primer contacto, incluso antes de denunciar: asistencia disponible, cómo denunciar, asesoramiento jurídico y justicia gratuita, medidas de protección, indemnizaciones, intérprete, etc. (art. 5).",
+        "Como denunciante: copia certificada de la denuncia y asistencia lingüística y traducción gratuita de esa copia si no entiende la lengua oficial (art. 6).",
+        "Información sobre la causa: fecha y lugar del juicio, acusación y resoluciones como el no inicio del procedimiento, la sentencia, la prisión o libertad del infractor o su fuga (art. 7).",
+        "Traducción e interpretación gratuitas (art. 9) y acceso gratuito y confidencial a los servicios de asistencia y a las Oficinas de Asistencia a las Víctimas (art. 10)."
+      ]
+    },
+    {
+      "titulo": "Participación en el proceso penal (arts. 11 a 18)",
+      "puntos": [
+        "Puede ejercer la acción penal y civil y aportar fuentes de prueba (art. 11).",
+        "Se le comunica el sobreseimiento y puede recurrirlo sin haberse personado antes (art. 12).",
+        "Puede recurrir determinadas resoluciones de ejecución, como el tercer grado anticipado, en delitos graves aunque no sea parte (art. 13).",
+        "Justicia restaurativa: requiere que el infractor reconozca los hechos esenciales, consentimiento informado de víctima e infractor, que no haya riesgo para la víctima y que la ley no la prohíba; los debates son confidenciales (art. 15).",
+        "Las víctimas residentes en España pueden denunciar aquí delitos cometidos en otros países de la UE (art. 17)."
+      ]
+    },
+    {
+      "titulo": "Protección de las víctimas (arts. 19 a 26)",
+      "puntos": [
+        "Las autoridades adoptan medidas para garantizar la vida, integridad, libertad, seguridad e intimidad de la víctima y evitar la victimización secundaria o reiterada (art. 19).",
+        "Se evita el contacto directo entre víctima e infractor en las dependencias donde se desarrolle el procedimiento (art. 20).",
+        "Durante la investigación: declarar sin dilaciones, el menor número de veces posible, acompañada de una persona de su elección y con los mínimos reconocimientos médicos imprescindibles (art. 21).",
+        "Protección de la intimidad, especialmente impidiendo la identificación de menores y personas con discapacidad necesitadas de especial protección (art. 22).",
+        "Evaluación individual de las necesidades de protección según las circunstancias de la víctima, la naturaleza del delito y el riesgo de reiteración (art. 23). En la fase inicial, la evaluación provisional la hacen también los funcionarios de policía (art. 24)."
+      ]
+    },
+    {
+      "titulo": "Medidas de protección (arts. 25 y 26)",
+      "puntos": [
+        "En la investigación: declarar en dependencias adaptadas, ante profesionales formados, siempre ante la misma persona y, en ciertos delitos, ante una persona del mismo sexo si la víctima lo pide (art. 25.1).",
+        "En el juicio: evitar el contacto visual con el acusado, ser oída sin estar en la sala mediante tecnologías de la comunicación, evitar preguntas sobre su vida privada sin relevancia y celebrar la vista sin público (art. 25.2).",
+        "Menores, personas con discapacidad necesitadas de especial protección y víctimas de violencias sexuales: grabación audiovisual de las declaraciones para reproducirlas en juicio y declaración por medio de personas expertas (art. 26)."
+      ]
+    },
+    {
+      "titulo": "Oficinas de Asistencia a las Víctimas (arts. 27 a 29)",
+      "texto": "Las organizan el Gobierno y las Comunidades Autónomas con competencias en Justicia (art. 27). Informan de los derechos y de la indemnización pública, prestan apoyo emocional, asesoran sobre derechos económicos y sobre cómo prevenir la victimización secundaria, y coordinan los servicios de apoyo (art. 28). También apoyan la justicia restaurativa (art. 29)."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T22-001",
+      "enunciado": "El Estatuto de la víctima se aplica a las víctimas de delitos cometidos en España:",
+      "opciones": [
+        "Con independencia de su nacionalidad, de su edad y de que tengan o no residencia legal.",
+        "Solo si son españolas o residentes legales.",
+        "Solo si son mayores de edad."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 1 Ley 4/2015.",
+      "referencia": "art. 1 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-002",
+      "enunciado": "Según la Ley 4/2015, es víctima directa:",
+      "opciones": [
+        "Cualquier persona física o jurídica perjudicada por un delito.",
+        "Toda persona física que haya sufrido un daño o perjuicio sobre su persona o patrimonio causado directamente por un delito.",
+        "Solo quien haya sufrido lesiones físicas."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 2.a) Ley 4/2015.",
+      "referencia": "art. 2.a) Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-003",
+      "enunciado": "¿En qué casos existen víctimas indirectas según el Estatuto?",
+      "opciones": [
+        "En cualquier delito contra el patrimonio.",
+        "Cuando la víctima directa es menor de edad.",
+        "En los casos de muerte o desaparición de una persona causada directamente por un delito."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 2.b) Ley 4/2015.",
+      "referencia": "art. 2.b) Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-004",
+      "enunciado": "¿Puede ser víctima indirecta el responsable de los hechos aunque sea cónyuge de la víctima?",
+      "opciones": [
+        "No.",
+        "Sí, si no estaba separado.",
+        "Sí, a efectos de información únicamente."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 2.b) Ley 4/2015: se excluye a los responsables de los hechos.",
+      "referencia": "art. 2.b) Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-005",
+      "enunciado": "¿Se aplica el Estatuto a terceros que hayan sufrido perjuicios derivados del delito?",
+      "opciones": [
+        "Sí, como víctimas indirectas.",
+        "No.",
+        "Sí, si reclaman indemnización."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 2, último párrafo, Ley 4/2015.",
+      "referencia": "art. 2 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-006",
+      "enunciado": "Los derechos de la víctima se reconocen:",
+      "opciones": [
+        "Solo cuando el infractor está identificado.",
+        "Solo si hay sentencia condenatoria.",
+        "Con independencia de que se conozca o no la identidad del infractor y del resultado del proceso."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 3.1 Ley 4/2015.",
+      "referencia": "art. 3.1 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-007",
+      "enunciado": "Según el art. 3 de la Ley 4/2015, está vedada en todo caso la mediación y la conciliación en supuestos de:",
+      "opciones": [
+        "Violencia sexual y violencia de género.",
+        "Delitos leves contra el patrimonio.",
+        "Delitos cometidos por menores."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 3.1, último inciso, Ley 4/2015.",
+      "referencia": "art. 3.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-008",
+      "enunciado": "Si la víctima es menor de edad, las comunicaciones del proceso se dirigen:",
+      "opciones": [
+        "Solo al propio menor.",
+        "A su representante o a la persona que le asista.",
+        "Al Ministerio Fiscal exclusivamente."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 4.a) Ley 4/2015.",
+      "referencia": "art. 4 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-009",
+      "enunciado": "¿Desde qué momento tiene la víctima derecho a recibir información según el art. 5?",
+      "opciones": [
+        "Desde que se admite a trámite la denuncia.",
+        "Desde que se abre juicio oral.",
+        "Desde el primer contacto con las autoridades, incluido el momento previo a la denuncia."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 5.1 Ley 4/2015.",
+      "referencia": "art. 5.1 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-010",
+      "enunciado": "Al presentar la denuncia, la víctima tiene derecho a:",
+      "opciones": [
+        "Obtener una copia de la denuncia debidamente certificada.",
+        "Que se detenga de inmediato al denunciado.",
+        "Elegir el juzgado que instruirá la causa."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 6.a) Ley 4/2015.",
+      "referencia": "art. 6 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-011",
+      "enunciado": "Una víctima que no habla ninguna lengua oficial del lugar donde denuncia tiene derecho a:",
+      "opciones": [
+        "Presentar la denuncia solo por escrito en su idioma.",
+        "Asistencia lingüística gratuita y traducción escrita de la copia de la denuncia.",
+        "Que la denuncia se tramite en su embajada."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 6.b) Ley 4/2015.",
+      "referencia": "art. 6.b) Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-012",
+      "enunciado": "¿Cuál de las siguientes resoluciones debe notificarse a la víctima según el art. 7?",
+      "opciones": [
+        "Las providencias de mero trámite.",
+        "Las resoluciones sobre la situación laboral del infractor.",
+        "La que acuerda la prisión o la posterior puesta en libertad del infractor."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 7.1.c) Ley 4/2015.",
+      "referencia": "art. 7.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-013",
+      "enunciado": "El derecho a intérprete gratuito de la víctima se aplica, entre otros casos, cuando declara:",
+      "opciones": [
+        "Ante el juez, el fiscal o funcionarios de policía en la fase de investigación.",
+        "Solo en el juicio oral.",
+        "Solo ante el juez."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 9.1.a) Ley 4/2015; también se aplica a personas con limitaciones auditivas o de expresión oral.",
+      "referencia": "art. 9.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-014",
+      "enunciado": "El acceso de la víctima a los servicios de asistencia y apoyo es:",
+      "opciones": [
+        "Gratuito solo si carece de recursos.",
+        "Gratuito y confidencial.",
+        "Confidencial pero sujeto a tasa."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 10 Ley 4/2015.",
+      "referencia": "art. 10 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-015",
+      "enunciado": "¿Cuándo deben las autoridades derivar a la víctima a las Oficinas de Asistencia a las Víctimas?",
+      "opciones": [
+        "Siempre, en todos los delitos.",
+        "Solo por orden judicial.",
+        "Cuando resulte necesario por la gravedad del delito o cuando la víctima lo solicite."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 10, tercer párrafo, Ley 4/2015.",
+      "referencia": "art. 10 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-016",
+      "enunciado": "¿Puede la víctima recurrir el sobreseimiento sin haberse personado antes en el proceso?",
+      "opciones": [
+        "Sí.",
+        "No, debe haberse personado como acusación.",
+        "Solo con autorización del fiscal."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 12.2 Ley 4/2015.",
+      "referencia": "art. 12.2 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-017",
+      "enunciado": "¿Cuál de estos es requisito para acceder a los servicios de justicia restaurativa?",
+      "opciones": [
+        "Que el delito sea de violencia de género.",
+        "Que el infractor haya reconocido los hechos esenciales de los que deriva su responsabilidad.",
+        "Que exista sentencia firme."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 15.1.a) Ley 4/2015.",
+      "referencia": "art. 15.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-018",
+      "enunciado": "Los debates desarrollados en el procedimiento de mediación son:",
+      "opciones": [
+        "Públicos.",
+        "Incorporados automáticamente al juicio oral.",
+        "Confidenciales y no pueden difundirse sin el consentimiento de ambas partes."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 15.2 Ley 4/2015.",
+      "referencia": "art. 15.2 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-019",
+      "enunciado": "Una víctima residente en España que sufrió un delito en otro país de la UE:",
+      "opciones": [
+        "Puede denunciarlo ante las autoridades españolas.",
+        "Solo puede denunciarlo en el país donde ocurrió.",
+        "Solo puede denunciarlo a través de Europol."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 17 Ley 4/2015; si España no tiene jurisdicción, remite la denuncia al Estado competente.",
+      "referencia": "art. 17 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-020",
+      "enunciado": "¿Ante quién puede la víctima presentar la solicitud de asistencia jurídica gratuita según el art. 16?",
+      "opciones": [
+        "Solo ante el juzgado de guardia.",
+        "Ante el funcionario o autoridad que le informe de sus derechos, que la traslada al Colegio de Abogados.",
+        "Solo ante el Ministerio de Justicia."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 16 Ley 4/2015; también ante las Oficinas de Asistencia a las Víctimas.",
+      "referencia": "art. 16 Ley 4/2015",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T22-021",
+      "enunciado": "En el caso de víctimas menores de edad, ¿quién vela especialmente por su derecho a la protección?",
+      "opciones": [
+        "El Defensor del Pueblo.",
+        "Los servicios sociales municipales.",
+        "La Fiscalía."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 19, segundo párrafo, Ley 4/2015.",
+      "referencia": "art. 19 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-022",
+      "enunciado": "Según el art. 20, las dependencias en las que se desarrollen actos del procedimiento penal deben estar dispuestas para:",
+      "opciones": [
+        "Evitar el contacto directo entre las víctimas y sus familiares y el sospechoso o acusado.",
+        "Facilitar careos entre víctima y acusado.",
+        "Separar a los testigos de los peritos."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 20 Ley 4/2015.",
+      "referencia": "art. 20 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-023",
+      "enunciado": "Durante la investigación, a la víctima se le debe tomar declaración:",
+      "opciones": [
+        "Al menos dos veces para contrastar su versión.",
+        "El menor número de veces posible y solo cuando sea estrictamente necesario.",
+        "Siempre en presencia del investigado."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 21.b) Ley 4/2015.",
+      "referencia": "art. 21 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-024",
+      "enunciado": "En las diligencias en que deba intervenir, la víctima puede estar acompañada:",
+      "opciones": [
+        "Solo por su abogado.",
+        "Por nadie, para no contaminar su declaración.",
+        "Además de por su representante procesal, por una persona de su elección, salvo resolución motivada en contrario."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 21.c) Ley 4/2015.",
+      "referencia": "art. 21 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-025",
+      "enunciado": "Los reconocimientos médicos de la víctima deben:",
+      "opciones": [
+        "Realizarse solo cuando sean imprescindibles y reducirse al mínimo.",
+        "Repetirse en cada fase del proceso.",
+        "Realizarse siempre por dos médicos forenses."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 21.d) Ley 4/2015.",
+      "referencia": "art. 21 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-026",
+      "enunciado": "El art. 22 obliga especialmente a impedir la difusión de información que permita identificar a:",
+      "opciones": [
+        "Los agentes que intervienen en la investigación.",
+        "Las víctimas menores de edad o con discapacidad necesitadas de especial protección.",
+        "Los testigos de cargo."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 22 Ley 4/2015.",
+      "referencia": "art. 22 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-027",
+      "enunciado": "La evaluación individual de la víctima (art. 23) tiene en cuenta, entre otros factores:",
+      "opciones": [
+        "Los antecedentes penales de la víctima.",
+        "La nacionalidad del infractor.",
+        "La naturaleza del delito, la gravedad de los perjuicios y el riesgo de reiteración."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 23.2 Ley 4/2015.",
+      "referencia": "art. 23.2 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-028",
+      "enunciado": "En la fase inicial de la investigación, ¿pueden los funcionarios de policía realizar una evaluación provisional de las necesidades de protección de la víctima?",
+      "opciones": [
+        "Sí.",
+        "No, corresponde solo al juez.",
+        "Solo con autorización del fiscal."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 24.1.a) Ley 4/2015.",
+      "referencia": "art. 24.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-029",
+      "enunciado": "Durante la fase de enjuiciamiento, la evaluación de las necesidades de la víctima corresponde a:",
+      "opciones": [
+        "La Policía Judicial.",
+        "El juez o tribunal que conozca de la causa.",
+        "La Oficina de Asistencia a las Víctimas."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 24.1.b) Ley 4/2015.",
+      "referencia": "art. 24.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-030",
+      "enunciado": "¿Cuál de estas medidas puede adoptarse en la fase de investigación según el art. 25.1?",
+      "opciones": [
+        "Que la víctima declare sin que conste en acta.",
+        "Que el investigado esté presente en la declaración de la víctima.",
+        "Que las sucesivas declaraciones de una misma víctima las tome la misma persona."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 25.1.c) Ley 4/2015.",
+      "referencia": "art. 25.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-031",
+      "enunciado": "¿Cuál de las siguientes es una medida de protección de la víctima en la fase de enjuiciamiento?",
+      "opciones": [
+        "Celebrar la vista oral sin presencia de público.",
+        "Impedir al acusado tener abogado.",
+        "Juzgar al acusado en rebeldía."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 25.2.d) Ley 4/2015.",
+      "referencia": "art. 25.2 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-032",
+      "enunciado": "Las medidas para evitar preguntas sobre la vida privada de la víctima sin relevancia con el hecho:",
+      "opciones": [
+        "Solo pueden adoptarse en el juicio oral.",
+        "Pueden adoptarse también durante la fase de investigación.",
+        "Solo pueden adoptarse en delitos de terrorismo."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 25.2, último párrafo, Ley 4/2015 (también la de evitar el contacto visual).",
+      "referencia": "art. 25.2 Ley 4/2015",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T22-033",
+      "enunciado": "En el caso de víctimas menores de edad, las declaraciones recibidas durante la investigación:",
+      "opciones": [
+        "No pueden grabarse en ningún caso.",
+        "Sustituyen siempre a la declaración del acusado.",
+        "Se graban por medios audiovisuales y pueden reproducirse en el juicio en los casos que prevé la LECrim."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 26.1.a) Ley 4/2015.",
+      "referencia": "art. 26.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-034",
+      "enunciado": "¿Quiénes organizan las Oficinas de Asistencia a las Víctimas?",
+      "opciones": [
+        "El Gobierno y las Comunidades Autónomas con competencias en materia de Justicia.",
+        "Los Colegios de Abogados.",
+        "Las Delegaciones del Gobierno exclusivamente."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 27.1 Ley 4/2015.",
+      "referencia": "art. 27.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-035",
+      "enunciado": "¿Cuál de estas funciones corresponde a las Oficinas de Asistencia a las Víctimas?",
+      "opciones": [
+        "Instruir el procedimiento penal.",
+        "Prestar apoyo emocional a la víctima.",
+        "Imponer medidas cautelares al investigado."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 28.1.c) Ley 4/2015.",
+      "referencia": "art. 28.1 Ley 4/2015",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T22-036",
+      "enunciado": "Según el art. 30, la formación en protección de víctimas debe incluirse en los cursos de formación de:",
+      "opciones": [
+        "Solo de jueces y fiscales.",
+        "Solo del personal de las Oficinas de Asistencia.",
+        "Jueces, fiscales, Fuerzas y Cuerpos de Seguridad, médicos forenses y personal de la Administración de Justicia, entre otros."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 30.1 Ley 4/2015.",
+      "referencia": "art. 30.1 Ley 4/2015",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T22-037",
+      "enunciado": "La víctima que ha participado en el proceso tiene derecho al reembolso de sus gastos cuando, entre otros supuestos:",
+      "opciones": [
+        "Se condena al acusado, a instancia de la víctima, por delitos por los que el fiscal no había acusado.",
+        "El acusado es absuelto.",
+        "La víctima retira la denuncia."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 14 Ley 4/2015.",
+      "referencia": "art. 14 Ley 4/2015",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T22-038",
+      "enunciado": "Según el art. 34, los poderes públicos fomentarán la autorregulación de los medios de comunicación para preservar:",
+      "opciones": [
+        "El secreto de sumario exclusivamente.",
+        "La intimidad, la imagen, la dignidad y los demás derechos de las víctimas.",
+        "La identidad de los agentes."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 34 Ley 4/2015.",
+      "referencia": "art. 34 Ley 4/2015",
+      "dificultad": 2
+    }
+  ]
+}

@@ -28,6 +28,8 @@ const estadoCuerpoVacio = (cuerpo: CuerpoId): EstadoCuerpo => ({
   superadas: { teorica: false, fisicas: false },
   temas: {},
   vistas: {},
+  psicotecnicos: {},
+  simulacrosPsico: [],
 });
 
 export interface RespuestaTest {
@@ -36,6 +38,8 @@ export interface RespuestaTest {
   bloque: number | null;
   /** Tema del temario, si la pregunta es de uno. */
   tema?: string | null;
+  /** Tipo de psicotécnico, si la pregunta es de uno. */
+  psico?: string | null;
   acierto: boolean;
 }
 
@@ -57,7 +61,8 @@ interface Estado {
   marcarSuperada: (cuerpo: CuerpoId, prueba: keyof PruebasSuperadas, superada: boolean) => void;
   registrarRespuestas: (cuerpo: CuerpoId, respuestas: RespuestaTest[], opciones?: { simulacro?: boolean }) => void;
   guardarSimulacro: (cuerpo: CuerpoId, resultado: ResultadoSimulacro) => void;
-  guardarOrtografia: (cuerpo: CuerpoId, errores: number) => void;
+  guardarOrtografia: (cuerpo: CuerpoId, errores: number, tipo?: 'ortografia' | 'gramatica', vistos?: string[]) => void;
+  guardarSimulacroPsico: (cuerpo: CuerpoId, resultado: ResultadoSimulacro) => void;
   guardarMarca: (cuerpo: CuerpoId, marca: Omit<Marca, 'id'>) => void;
   borrarMarca: (cuerpo: CuerpoId, id: string) => void;
   reiniciar: () => void;
@@ -120,6 +125,7 @@ export const useAppStore = create<Estado>()(
             const bloques = c.bloques.map((b) => ({ ...b }));
             const temas = { ...c.temas };
             const vistas = { ...c.vistas };
+            const psicotecnicos = { ...c.psicotecnicos };
             const dia = c.actividad[fecha] ?? { preguntas: 0, aciertos: 0 };
             const actividad = {
               ...c.actividad,
@@ -138,9 +144,13 @@ export const useAppStore = create<Estado>()(
                 const t = temas[r.tema] ?? { aciertos: 0, total: 0 };
                 temas[r.tema] = { aciertos: t.aciertos + (r.acierto ? 1 : 0), total: t.total + 1 };
               }
-              if (r.bloque != null) vistas[r.preguntaId] = fecha;
+              if (r.psico) {
+                const t = psicotecnicos[r.psico] ?? { aciertos: 0, total: 0 };
+                psicotecnicos[r.psico] = { aciertos: t.aciertos + (r.acierto ? 1 : 0), total: t.total + 1 };
+              }
+              if (r.bloque != null || r.psico) vistas[r.preguntaId] = fecha;
             }
-            return { ...c, repaso, bloques, actividad, temas, vistas };
+            return { ...c, repaso, bloques, actividad, temas, vistas, psicotecnicos };
           });
           return {
             ...cambios,
@@ -151,8 +161,18 @@ export const useAppStore = create<Estado>()(
       guardarSimulacro: (cuerpo, resultado) =>
         set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, simulacros: [...c.simulacros, resultado] }))),
 
-      guardarOrtografia: (cuerpo, errores) =>
-        set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, ortografia: [...c.ortografia, { fecha: hoy(), errores }] }))),
+      guardarOrtografia: (cuerpo, errores, tipo = 'ortografia', vistos = []) =>
+        set((s) =>
+          conCuerpo(s, cuerpo, (c) => {
+            const fecha = hoy();
+            const vistas = { ...c.vistas };
+            for (const id of vistos) vistas[id] = fecha;
+            return { ...c, vistas, ortografia: [...c.ortografia, { fecha, errores, tipo }] };
+          }),
+        ),
+
+      guardarSimulacroPsico: (cuerpo, resultado) =>
+        set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, simulacrosPsico: [...c.simulacrosPsico, resultado] }))),
 
       guardarMarca: (cuerpo, marca) =>
         set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, marcas: [...c.marcas, { ...marca, id: nuevoId() }] }))),
@@ -164,7 +184,7 @@ export const useAppStore = create<Estado>()(
     }),
     {
       name: 'oposita-placa',
-      version: 4,
+      version: 5,
       migrate: (guardado, version) => {
         const s = guardado as { cuerpos?: Record<CuerpoId, EstadoCuerpo> };
         // v2: actividad diaria por cuerpo para el calendario.
@@ -180,6 +200,12 @@ export const useAppStore = create<Estado>()(
         // v4: progreso por tema del temario y preguntas vistas.
         if (version < 4 && s.cuerpos) {
           for (const c of CUERPOS) s.cuerpos[c] = { ...s.cuerpos[c], temas: s.cuerpos[c].temas ?? {}, vistas: s.cuerpos[c].vistas ?? {} };
+        }
+        // v5: psicotécnicos por cuerpo.
+        if (version < 5 && s.cuerpos) {
+          for (const c of CUERPOS) {
+            s.cuerpos[c] = { ...s.cuerpos[c], psicotecnicos: s.cuerpos[c].psicotecnicos ?? {}, simulacrosPsico: s.cuerpos[c].simulacrosPsico ?? [] };
+          }
         }
         return s as never;
       },

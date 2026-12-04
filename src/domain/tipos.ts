@@ -38,14 +38,6 @@ export interface Pregunta {
   referencia?: string;
 }
 
-export interface PreguntaOrtografia {
-  id: string;
-  enunciado: string;
-  opciones: string[];
-  correcta: number;
-  explicacion: string;
-}
-
 export interface ResultadoSimulacro {
   fecha: FechaISO;
   /** Resultados antiguos de exámenes oficiales, que ya no se usan. */
@@ -90,7 +82,12 @@ export interface EstadoCuerpo {
   bloques: AciertosBloque[];
   repaso: Record<string, EntradaRepaso>;
   marcas: Marca[];
-  ortografia: { fecha: FechaISO; errores: number }[];
+  /** Fichas de ortografía y gramática. Sin tipo, las antiguas de ortografía. */
+  ortografia: { fecha: FechaISO; errores: number; tipo?: 'ortografia' | 'gramatica' }[];
+  /** Aciertos por tipo de psicotécnico. */
+  psicotecnicos: Record<string, AciertosBloque>;
+  /** Simulacros de psicotécnicos (nota sobre 10). */
+  simulacrosPsico: ResultadoSimulacro[];
   /** Preguntas respondidas por día en este cuerpo. */
   actividad: Record<FechaISO, ActividadDia>;
   /** Aciertos por tema del temario (clave: id del tema). */

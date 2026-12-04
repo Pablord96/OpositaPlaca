@@ -12,6 +12,7 @@ import PN_T17 from './PN-T17.json';
 import PN_T18 from './PN-T18.json';
 import PN_T19 from './PN-T19.json';
 import PN_T21 from './PN-T21.json';
+import PN_T22 from './PN-T22.json';
 
 export const TEMARIO: Tema[] = [
   PN_T02 as Tema,
@@ -23,4 +24,5 @@ export const TEMARIO: Tema[] = [
   PN_T18 as Tema,
   PN_T19 as Tema,
   PN_T21 as Tema,
+  PN_T22 as Tema,
 ];

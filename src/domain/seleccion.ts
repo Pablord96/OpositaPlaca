@@ -21,7 +21,7 @@ export function barajarCon<T>(lista: readonly T[], azar: Azar): T[] {
  * Ordena las preguntas para no repetir pronto: primero las nunca vistas,
  * después las vistas hace más tiempo. Dentro de cada grupo, al azar.
  */
-export function porNovedad(preguntas: readonly Pregunta[], vistas: Record<string, FechaISO>, azar: Azar): Pregunta[] {
+export function porNovedad<T extends { id: string }>(preguntas: readonly T[], vistas: Record<string, FechaISO>, azar: Azar): T[] {
   return barajarCon(preguntas, azar)
     .map((p, i) => ({ p, i, v: vistas[p.id] ?? '' }))
     .sort((a, b) => a.v.localeCompare(b.v) || a.i - b.i)
@@ -29,7 +29,7 @@ export function porNovedad(preguntas: readonly Pregunta[], vistas: Record<string
 }
 
 /** Las n preguntas más nuevas para el opositor, en orden aleatorio. */
-export const elegir = (preguntas: readonly Pregunta[], n: number, vistas: Record<string, FechaISO>, azar: Azar) =>
+export const elegir = <T extends { id: string }>(preguntas: readonly T[], n: number, vistas: Record<string, FechaISO>, azar: Azar) =>
   barajarCon(porNovedad(preguntas, vistas, azar).slice(0, n), azar);
 
 /**

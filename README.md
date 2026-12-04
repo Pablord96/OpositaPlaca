@@ -76,6 +76,8 @@ node scripts/cargar-temario.mjs <carpeta-con-los-json>
 npm test   # valida cada tema con validarTema
 ```
 
+Ortografía, gramática (formato de Guardia Civil) y psicotécnicos (un banco por cuerpo) se cargan igual con `node scripts/cargar-bancos.mjs <carpeta>`, con el formato de `src/domain/bancos.ts`.
+
 Los simulacros se generan a partir del temario con el formato oficial de cada cuerpo (número de preguntas, tiempo y penalización), repartidos entre todos los temas y empezando por las preguntas no vistas. Mientras un cuerpo no tenga temario cargado, la app muestra temas de ejemplo y lo indica.
 
 ## Publicación

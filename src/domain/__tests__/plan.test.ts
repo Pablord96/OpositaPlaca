@@ -18,6 +18,8 @@ const estadoBase = (extra: Partial<EstadoCuerpo> = {}): EstadoCuerpo => ({
   superadas: { teorica: false, fisicas: false },
   temas: {},
   vistas: {},
+    psicotecnicos: {},
+    simulacrosPsico: [],
   ...extra,
 });
 
