@@ -35,14 +35,19 @@ export interface ExamenOficial {
   modelo: string | null;
   /** Tiempo oficial en minutos. */
   minutos: number;
+  /**
+   * Preguntas ordinarias del cuestionario original (sin contar las de reserva).
+   * El simulacro tiene exactamente este número, sin recortes.
+   */
+  preguntasOficiales: number;
   /** Aclaración sobre el tiempo, p. ej. que en GC incluye ortografía, gramática e inglés. */
   notaTiempo: string | null;
   fuentes: { cuestionario: string; plantilla: string };
   preguntas: PreguntaOficial[];
 }
 
-/** Preguntas ordinarias que exige cada cuerpo en el test de conocimientos. */
-export const PREGUNTAS_EXAMEN: Record<CuerpoId, number> = { PN: 100, GC: 100 };
+/** Preguntas ordinarias habituales del test de conocimientos (convocatorias recientes). */
+export const PREGUNTAS_HABITUALES: Record<CuerpoId, number> = { PN: 100, GC: 100 };
 
 /**
  * Preguntas que puntúan, como hace el tribunal: las ordinarias no anuladas y,
@@ -67,9 +72,15 @@ export function validarExamen(e: ExamenOficial): ProblemaExamen[] {
   const mal = (mensaje: string) => problemas.push({ examen: e.id, mensaje });
   const opciones = REGLAS[e.cuerpo].opciones;
 
+  const total = e.preguntasOficiales;
+  if (!Number.isInteger(total) || total <= 0) mal('falta el número de preguntas del examen original');
   const ordinarias = e.preguntas.filter((p) => !p.reserva);
-  if (ordinarias.length !== PREGUNTAS_EXAMEN[e.cuerpo]) {
-    mal(`tiene ${ordinarias.length} preguntas ordinarias y deberían ser ${PREGUNTAS_EXAMEN[e.cuerpo]}`);
+  if (ordinarias.length !== total) {
+    mal(`tiene ${ordinarias.length} preguntas ordinarias y el examen original tenía ${total}`);
+  }
+  for (const p of e.preguntas) {
+    if (p.reserva && p.numero <= total) mal(`la pregunta de reserva ${p.numero} lleva un número de pregunta ordinaria`);
+    if (!p.reserva && p.numero > total) mal(`la pregunta ${p.numero} pasa del total del examen original`);
   }
   const numeros = new Set<number>();
   for (const p of e.preguntas) {
@@ -82,9 +93,9 @@ export function validarExamen(e: ExamenOficial): ProblemaExamen[] {
       mal(`la respuesta de la pregunta ${p.numero} no es válida`);
     }
   }
-  const sinNumero = Array.from({ length: PREGUNTAS_EXAMEN[e.cuerpo] }, (_, i) => i + 1).filter((n) => !numeros.has(n));
+  const sinNumero = Array.from({ length: total > 0 ? total : 0 }, (_, i) => i + 1).filter((n) => !numeros.has(n));
   if (sinNumero.length) mal(`faltan las preguntas ${sinNumero.join(', ')}`);
-  if (preguntasQuePuntuan(e).length < PREGUNTAS_EXAMEN[e.cuerpo] && ordinarias.length === PREGUNTAS_EXAMEN[e.cuerpo]) {
+  if (preguntasQuePuntuan(e).length < total && ordinarias.length === total) {
     mal('no hay suficientes preguntas de reserva para cubrir las anuladas');
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(e.fecha)) mal('la fecha no tiene formato YYYY-MM-DD');

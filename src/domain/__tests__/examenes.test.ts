@@ -20,6 +20,7 @@ const examen = (preguntas: PreguntaOficial[]): ExamenOficial => ({
   fecha: '2099-07-10',
   modelo: 'A',
   minutos: 140,
+  preguntasOficiales: 100,
   notaTiempo: null,
   fuentes: { cuestionario: 'https://example.org/c.pdf', plantilla: 'https://example.org/p.pdf' },
   preguntas,
@@ -59,12 +60,26 @@ describe('validarExamen', () => {
     const problemas = validarExamen(examen(ps)).map((p) => p.mensaje);
     expect(problemas).toEqual(
       expect.arrayContaining([
-        'tiene 99 preguntas ordinarias y deberían ser 100',
+        'tiene 99 preguntas ordinarias y el examen original tenía 100',
         'la pregunta 1 tiene 3 opciones y deberían ser 4',
         'la respuesta de la pregunta 2 no es válida',
         'faltan las preguntas 7',
       ]),
     );
+  });
+});
+
+describe('número de preguntas del examen original', () => {
+  it('respeta un examen con un número distinto de 100', () => {
+    const ps = Array.from({ length: 123 }, (_, i) => pregunta(i + 1, { reserva: i + 1 > 120 }));
+    const e = { ...examen(ps), preguntasOficiales: 120 };
+    expect(validarExamen(e)).toEqual([]);
+    expect(preguntasQuePuntuan(e)).toHaveLength(120);
+  });
+
+  it('rechaza un examen recortado', () => {
+    const e = { ...examen(completo().slice(0, 60)), preguntasOficiales: 100 };
+    expect(validarExamen(e).map((p) => p.mensaje)).toContain('tiene 60 preguntas ordinarias y el examen original tenía 100');
   });
 });
 

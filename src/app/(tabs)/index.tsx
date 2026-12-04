@@ -31,6 +31,14 @@ export default function Inicio() {
 
   return (
     <Pantalla>
+      <Fila style={{ marginBottom: 12 }}>
+        <Text style={{ fontSize: 22, fontWeight: '800', color: t.texto }}>{reglas.nombre}</Text>
+        <Link href="/perfil" asChild>
+          <Pressable accessibilityRole="button" hitSlop={10} style={{ borderWidth: 1.5, borderColor: t.linea, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 6 }}>
+            <Text style={{ color: t.acento, fontWeight: '700' }}>Perfil</Text>
+          </Pressable>
+        </Link>
+      </Fila>
       <SelectorCuerpo />
 
       <Tarjeta destacada>
@@ -73,7 +81,7 @@ export default function Inicio() {
       ) : null}
 
       <View style={{ flexDirection: 'row', gap: 12, marginTop: 8 }}>
-        <Boton titulo="Simulacro" style={{ flex: 1 }} onPress={() => router.navigate('/estudiar')} />
+        <Boton titulo="Simulacro" style={{ flex: 1 }} onPress={() => router.navigate('/examenes')} />
         <Boton titulo={`Repaso (${repasoHoy})`} variante="secundario" style={{ flex: 1 }} onPress={() => router.navigate('/repaso')} />
       </View>
 

@@ -6,7 +6,7 @@ import { CampoFecha } from '@/components/campo-fecha';
 import { CampoTexto } from '@/components/campo-texto';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorSexo } from '@/components/selector-sexo';
-import { Boton, Fila, Nota, Opcion, Subtitulo, Tarjeta, Texto, Titulo } from '@/components/ui';
+import { Boton, Fila, Nota, Opcion, Subtitulo, Tarjeta, Texto } from '@/components/ui';
 import type { Derecho } from '@/domain/acceso';
 import { REGLAS } from '@/domain/reglas';
 import { CUERPOS } from '@/domain/tipos';
@@ -54,9 +54,7 @@ export default function Perfil() {
           : 'Gratis';
 
   return (
-    <Pantalla>
-      <Titulo>Perfil</Titulo>
-
+    <Pantalla conCabecera>
       <Subtitulo>Cuerpos que preparas</Subtitulo>
       {CUERPOS.map((c) => (
         <Opcion

@@ -69,7 +69,7 @@ docs/PLAN.md      Plan de trabajo hasta la publicación
 
 ## Exámenes oficiales
 
-Las preguntas y los simulacros salen de los exámenes oficiales. Cada examen es un JSON en `src/data/examenes/` con el formato de `src/domain/examenes.ts` (año, convocatoria, cuerpo, preguntas, reservas, anuladas y respuesta de la plantilla definitiva). Para cargarlos:
+Las preguntas y los simulacros salen de los exámenes oficiales. Cada examen es un JSON en `src/data/examenes/` con el formato de `src/domain/examenes.ts` (año, convocatoria, cuerpo, número de preguntas del original, preguntas, reservas, anuladas y respuesta de la plantilla definitiva). Para cargarlos:
 
 ```bash
 node scripts/cargar-examenes.mjs <carpeta-con-los-json>

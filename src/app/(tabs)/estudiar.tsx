@@ -4,7 +4,6 @@ import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
 import { Boton, Nota, Opcion, Subtitulo, Tarjeta, Texto, Titulo } from '@/components/ui';
 import { examenesDe, preguntasDe, preguntasDeBloque } from '@/data/banco';
-import { preguntasQuePuntuan, tituloExamen } from '@/domain/examenes';
 import { LIMITES_GRATIS } from '@/domain/acceso';
 import { useAcceso } from '@/hooks/use-acceso';
 import { useCuerpoActual } from '@/store/app-store';
@@ -41,26 +40,15 @@ export default function Estudiar() {
         </Tarjeta>
       ) : null}
 
-      <Subtitulo>Simulacros con exámenes oficiales</Subtitulo>
-      <Nota>
-        El examen completo, en el mismo orden, con {reglas.opciones} opciones, {reglas.penalizacionTexto} y el tiempo oficial. Las
-        preguntas anuladas se sustituyen por las de reserva, como hace el tribunal.
-      </Nota>
-      {examenes.length ? (
-        examenes.map((e) => (
-          <Opcion
-            key={e.id}
-            letra={String(e.anio).slice(2)}
-            texto={tituloExamen(e)}
-            detalle={`${preguntasQuePuntuan(e).length} preguntas · ${e.minutos} min · ${e.convocatoria}${e.notaTiempo ? `. ${e.notaTiempo}` : ''}`}
-            onPress={() => abrir({ modo: 'simulacro', examen: e.id })}
-          />
-        ))
-      ) : (
-        <Tarjeta>
-          <Texto suave>Todavía no hay exámenes oficiales de {reglas.nombre} cargados en la app.</Texto>
-        </Tarjeta>
-      )}
+      <Tarjeta destacada>
+        <Subtitulo>Exámenes oficiales</Subtitulo>
+        <Nota>
+          {examenes.length
+            ? `${examenes.length} exámenes de ${reglas.nombre} para hacer completos, con el tiempo y la penalización oficiales.`
+            : `Los exámenes oficiales de ${reglas.nombre} aún no están cargados.`}
+        </Nota>
+        <Boton titulo="Ir a Exámenes" style={{ marginTop: 8 }} onPress={() => router.navigate('/examenes')} />
+      </Tarjeta>
 
       <Subtitulo>Practicar</Subtitulo>
       <Opcion
