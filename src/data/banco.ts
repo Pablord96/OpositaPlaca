@@ -35,9 +35,22 @@ export function preguntasDeExamen(examen: ExamenOficial): Pregunta[] {
   }));
 }
 
+/** Clave para detectar la misma pregunta en modelos distintos (A, B...) del mismo examen. */
+const claveDuplicado = (p: Pregunta) =>
+  `${p.enunciado}|${p.opciones[p.correcta]}`.toLocaleLowerCase('es').replace(/[.\s]+$/g, '').replace(/\s+/g, ' ').trim();
+
+/** Todas las preguntas oficiales de un cuerpo, sin repetir las que aparecen en varios modelos. */
 export function preguntasDe(cuerpo: CuerpoId): Pregunta[] {
   const examenes = examenesDe(cuerpo);
-  if (examenes.length) return examenes.flatMap(preguntasDeExamen);
+  if (examenes.length) {
+    const vistas = new Set<string>();
+    return examenes.flatMap(preguntasDeExamen).filter((p) => {
+      const k = claveDuplicado(p);
+      if (vistas.has(k)) return false;
+      vistas.add(k);
+      return true;
+    });
+  }
   return PREGUNTAS_EJEMPLO.filter((p) => p.cuerpo === cuerpo);
 }
 

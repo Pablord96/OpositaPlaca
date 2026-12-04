@@ -1,0 +1,1382 @@
+{
+  "id": "GC-2026-A",
+  "cuerpo": "GC",
+  "anio": 2026,
+  "convocatoria": "Resolución 160/38243/2026, de 5 de mayo (BOE nº 112, de 8 de mayo)",
+  "fecha": "2026-07-11",
+  "modelo": "A",
+  "minutos": 140,
+  "preguntasOficiales": 100,
+  "notaTiempo": "Sesión completa con ortografía, gramática, conocimientos e inglés",
+  "fuentes": {
+    "cuestionario": "https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/pdfs/2026/Procesos_Selectivos_2026/INGRESO-GC-2026-TIPO-A.pdf",
+    "plantilla": "https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/pdfs/2026/PLANTILLAS-INGRESO_CABOS_-Y_GUARDIAS.-2026-2.pdf"
+  },
+  "preguntas": [
+    {
+      "numero": 1,
+      "enunciado": "Carta de las Naciones Unidas. Todo Miembro de las Naciones Unidas que haya violado repetidamente los Principios contenidos en esta Carta podrá ser expulsado de la Organización a recomendación…:",
+      "opciones": [
+        "Del Consejo de Seguridad.",
+        "De la Secretaría.",
+        "De la Corte Internacional de Justicia.",
+        "De la Asamblea General."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 2,
+      "enunciado": "Declaración Universal de Derechos Humanos. Señale la proposición INCORRECTA.",
+      "opciones": [
+        "Nadie será objeto de injerencias arbitrarias en su vida privada, su familia, su domicilio o su correspondencia, ni de ataques a su honra o a su reputación.",
+        "La educación tendrá por objeto favorecer la comprensión, la tolerancia y la amistad entre todas las naciones y todos los grupos étnicos o religiosos.",
+        "Nada en esta Declaración podrá interpretarse en el sentido de que confiere derecho alguno a una persona, para emprender y desarrollar actividades o realizar actos tendientes a la supresión de cualquiera de los derechos y libertades proclamados en esta Declaración.",
+        "Toda persona tiene derecho a que se establezca un orden social e internacional en el que los derechos y libertades proclamados en esta Declaración se hagan plenamente efectivos."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 3,
+      "enunciado": "Convenio para la protección de los derechos humanos y de las libertades fundamentales. Tribunal Europeo de Derechos Humanos. Motivación de las opiniones consultivas. Señale la proposición INCORRECTA.",
+      "opciones": [
+        "La opinión del Tribunal será motivada.",
+        "Si la opinión no expresa en todo la opinión unánime de los jueces, todo juez tendrá derecho a unir a ellas su opinión por separado.",
+        "La opinión del Tribunal se comunicará al Parlamento.",
+        "Si la opinión no expresa en parte la opinión unánime de los jueces, todo juez tendrá derecho a unir a ellas su opinión por separado."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 4,
+      "enunciado": "Carta Social Europea revisada. Respecto al derecho a la vivienda. ¿Qué medidas destinadas a garantizar el ejercicio efectivo de dicho derecho se comprometen a adoptar las Partes?",
+      "opciones": [
+        "Favorecer el acceso a la vivienda de una calidad suficiente.",
+        "Prevenir y paliar la situación de carencia de hogar con vistas a eliminar progresivamente dicha situación.",
+        "Hacer asequible el precio de las viviendas a las personas que no dispongan de recursos suficientes.",
+        "Las descritas en las opciones anteriores."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 5,
+      "enunciado": "Pacto Internacional de Derechos Económicos, Sociales y Culturales. Los Estados Partes en el presente Pacto reconocen que se debe conceder especial protección a las madres durante…:",
+      "opciones": [
+        "Un período de diecinueve semanas ininterrumpidas después del parto.",
+        "Un período de tiempo razonable antes y después del parto.",
+        "Un período de cuatro meses antes y después del parto.",
+        "Un período de dieciséis semanas ininterrumpidas antes y después del parto."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 6,
+      "enunciado": "Pacto Internacional de Derechos Civiles y Políticos. En relación con el Comité de Derechos Humanos que establece este Pacto, señale la proposición INCORRECTA.",
+      "opciones": [
+        "Los miembros del Comité serán elegidos y ejercerán sus funciones a título personal.",
+        "Se compondrá de dieciocho miembros.",
+        "Deberán ser personas de gran prestigio y reconocida experiencia en derechos políticos.",
+        "Cada Estado Parte en el presente Pacto podrá proponer hasta dos personas para ser elegidos como miembros del Comité."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 7,
+      "enunciado": "Consejo de Derechos Humanos de la Organización de las Naciones Unidas. En relación con los miembros del Consejo de Derechos Humanos y su distribución geográfica. ¿De cuántos miembros estará compuesto el Grupo de “Estados de Europa occidental y otros Estados”?",
+      "opciones": [
+        "Siete.",
+        "Seis.",
+        "Trece.",
+        "Ocho."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 8,
+      "enunciado": "Protocolo Facultativo de la Convención contra la tortura y otros tratos o penas crueles, inhumanos o degradantes. En relación con las visitas a los lugares en que se encuentren personas privadas de su libertad por el Subcomité para la Prevención. Señale la proposición CORRECTA.",
+      "opciones": [
+        "El Subcomité para la Prevención establecerá, primeramente por sorteo, un programa de visitas periódicas a los Estados Partes para dar cumplimiento a su mandato de conformidad con lo estipulado en el Protocolo.",
+        "El Subcomité para la Prevención notificará su programa a los Estados Partes para que éstos puedan, en el plazo de un mes, adoptar las disposiciones prácticas necesarias para la realización de las visitas.",
+        "Las visitas serán realizadas por tres miembros como mínimo del Subcomité para la Prevención.",
+        "El Estado Parte de que se trate no podrá oponerse a la inclusión de un determinado experto para que acompañe al Subcomité para la Prevención en la visita."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 9,
+      "enunciado": "Carta de los Derechos Fundamentales de la Unión Europea. ¿Con qué fin la Unión reconoce y respeta el derecho a una ayuda social y a una ayuda de vivienda para garantizar una existencia digna a todos aquellos que no dispongan de recursos suficientes, según las modalidades establecidas por el Derecho de la Unión y por las legislaciones y prácticas nacionales?",
+      "opciones": [
+        "Con el de proteger a las personas menos favorecidas.",
+        "Con el de fomentar las ayudas sociales por los Estados Partes.",
+        "Con el de acceder a una propiedad particular.",
+        "Con el de combatir la pobreza y la exclusión social."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 10,
+      "enunciado": "Estatuto de Roma de la Corte Penal Internacional. La Corte tendrá competencia, de conformidad con el presente Estatuto, respecto de los siguientes crímenes…: Señale la opción INCORRECTA.",
+      "opciones": [
+        "Los crímenes de guerra.",
+        "El crimen de genocidio.",
+        "Los crímenes de terrorismo.",
+        "Los crímenes de lesa humanidad."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 11,
+      "enunciado": "Ley Orgánica de Cooperación con la Corte Penal Internacional. Señale la proposición CORRECTA.",
+      "opciones": [
+        "Son autoridades competentes para la aplicación de esta Ley, entre otras, los órganos judiciales militares y, en particular, el Tribunal Militar Central.",
+        "Cuando fuere detenida una persona, en cumplimiento de una orden de la Corte de detención provisional, la autoridad que la practique deberá ponerla a disposición del Juez Central de Instrucción en el plazo máximo de veinticuatro horas siguientes a la detención.",
+        "Cuando la Corte hubiere dictado una orden de comparecencia, el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación remitirá la solicitud de la Corte al Juzgado Central de Instrucción.",
+        "Todas las personas que sean citadas como peritos o testigos para comparecer en la sede de la Corte, deberán realizarlo con carácter obligatorio."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 12,
+      "enunciado": "Reglamento de Organización y Funcionamiento del Defensor del Pueblo. Consejo Asesor del Mecanismo Nacional de Prevención de Tortura. Los Vocales del Consejo Asesor serán designados para un período de __________años y se renovarán por mitades cada __________.",
+      "opciones": [
+        "Cinco / Tres.",
+        "Cuatro / Dos.",
+        "Ocho / Cuatro.",
+        "Seis / Tres."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 13,
+      "enunciado": "Ley Orgánica para la igualdad efectiva de mujeres y hombres. El principio de igualdad y la tutela contra la discriminación. Señale la opción INCORRECTA.",
+      "opciones": [
+        "Con el fin de hacer efectivo el derecho constitucional de la igualdad, los Poderes Públicos adoptarán medidas específicas en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres.",
+        "Cualquier persona podrá recabar de los tribunales la tutela del derecho a la igualdad entre mujeres y hombres, de acuerdo con lo establecido en la Constitución.",
+        "En aquellos procesos penales en los que las alegaciones de la parte actora se fundamenten en actuaciones discriminatorias, por razón de sexo, corresponderá a la persona demandada probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad.",
+        "La igualdad de trato y de oportunidades entre mujeres y hombres es un principio informador del ordenamiento jurídico y, como tal, se integrará y observará en la interpretación y aplicación de las normas jurídicas."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 14,
+      "enunciado": "Ley de Prevención de Riesgos Laborales. Cuando concurran circunstancias de excepcional gravedad en las infracciones en materia de seguridad y salud en el trabajo, ¿por quién podrá acordarse, en caso extremo, el cierre del centro de trabajo correspondiente?",
+      "opciones": [
+        "Por el Gobierno.",
+        "Por el Ministerio de Trabajo y Economía Social.",
+        "Por los órganos de gobierno de las Comunidades Autónomas con competencias en la materia.",
+        "Por los referidos en las opciones a) y c)."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 15,
+      "enunciado": "Real Decreto de adaptación de la legislación de prevención de riesgos laborales a la Administración General del Estado. El Plan de Prevención de Riesgos Laborales habrá de reflejarse en un documento que se conservará a disposición de…:",
+      "opciones": [
+        "Las autoridades sanitarias.",
+        "Los representantes de los trabajadores.",
+        "La autoridad laboral.",
+        "Todos los anteriores."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 16,
+      "enunciado": "Real Decreto sobre prevención de riesgos laborales en la Guardia Civil. ¿Qué principio es aquel que recoge que el personal incluido en el ámbito de aplicación de este Real Decreto tendrá derecho a efectuar propuestas a los Órganos de Prevención, que serán analizadas y valoradas por el Consejo de la Guardia Civil, dirigidas a la mejora de los niveles de protección de la seguridad y la salud?",
+      "opciones": [
+        "Principio de información.",
+        "Principio de participación.",
+        "Principio de protección.",
+        "Principio de intervención."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 17,
+      "enunciado": "Constitución Española. En relación con los derechos y deberes de los ciudadanos, señale la proposición INCORRECTA.",
+      "opciones": [
+        "Podrá establecerse un servicio social obligatorio para el cumplimiento de fines de interés general.",
+        "La ley fijará las obligaciones militares de los españoles.",
+        "Mediante ley podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+        "La ley regulará, con las debidas garantías, la objeción de conciencia."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 18,
+      "enunciado": "Constitución Española. ¿Cuál de los siguientes derechos puede ser suspendido en la forma prevista en la Constitución para personas determinadas en relación con las investigaciones correspondientes a la actuación de bandas armadas o elementos terroristas?",
+      "opciones": [
+        "El derecho al honor.",
+        "El derecho a la inviolabilidad del domicilio.",
+        "El derecho de toda persona detenida de ser informada de forma inmediata, y de modo que le sea comprensible, de las razones de su detención.",
+        "El derecho a la intimidad personal y familiar y a la propia imagen."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 19,
+      "enunciado": "Constitución Española. Si el Rey se inhabilitare para el ejercicio de su autoridad, ¿quién debe reconocer dicha imposibilidad, para que entre a ejercer inmediatamente la Regencia el Príncipe heredero de la Corona, si fuere mayor de edad?",
+      "opciones": [
+        "Las Cortes Generales.",
+        "El Congreso de los Diputados.",
+        "El Gobierno.",
+        "La Casa de SM el Rey."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 20,
+      "enunciado": "Constitución Española. De las Cámaras. Según lo dispuesto en la misma, señale la proposición CORRECTA.",
+      "opciones": [
+        "El Congreso electo deberá ser convocado dentro de los veinticinco días siguientes a la celebración de las elecciones.",
+        "La elección de los Diputados se verificará en cada circunscripción atendiendo a criterios de representación territorial.",
+        "Son electores y elegibles al Congreso todos los españoles que estén en pleno uso de sus derechos sociales.",
+        "Las elecciones tendrán lugar entre los treinta y cuarenta días desde la terminación del mandato."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 21,
+      "enunciado": "Constitución Española. Si una Comunidad Autónoma actuare de forma que atente gravemente al interés general de España, y en el caso de que no sea atendido el requerimiento previo realizado por el Gobierno al Presidente de la Comunidad Autónoma…:",
+      "opciones": [
+        "Con la aprobación por mayoría absoluta del Congreso, el Gobierno podrá adoptar las medidas necesarias para la protección del mencionado interés general.",
+        "Con la aprobación de las Cortes Generales, el Presidente del Gobierno podrá adoptar las medidas necesarias para la protección del mencionado interés general.",
+        "Con la aprobación por mayoría absoluta del Senado, el Gobierno podrá adoptar las medidas necesarias para la protección del mencionado interés general.",
+        "Con el informe favorable del Congreso de los Diputados, el Presidente del Gobierno podrá adoptar las medidas necesarias para la protección del mencionado interés general."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 22,
+      "enunciado": "Ley Orgánica del Defensor del Pueblo. ¿En qué plazo se convocará inicialmente al Pleno del Congreso para que proceda a la elección del candidato o candidatos que se proponen para Defensor del Pueblo?",
+      "opciones": [
+        "En un plazo no superior a siete días.",
+        "En un plazo no inferior a diez días.",
+        "En un plazo no superior a cinco días.",
+        "En un plazo no inferior a quince días."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 23,
+      "enunciado": "Ley Orgánica sobre protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. La tutela judicial comprenderá la adopción de todas las medidas necesarias para poner fin a la intromisión ilegítima de que se trate y, en particular, las necesarias para...: Señale la opción INCORRECTA.",
+      "opciones": [
+        "Prevenir intromisiones inminentes o ulteriores.",
+        "La indemnización de los daños y perjuicios causados.",
+        "En caso de intromisión en el derecho al honor, el restablecimiento se hará con la publicación total de la sentencia condenatoria, sin que haya derecho de réplica.",
+        "La apropiación por el perjudicado del lucro obtenido con la intromisión ilegítima en sus derechos."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 24,
+      "enunciado": "Tratado de la Unión Europea. Disposiciones sobre las Instituciones. De las siguientes, ¿cuál NO es una de las Instituciones de la Unión?",
+      "opciones": [
+        "La Comisión Europea.",
+        "La Corte Internacional de Justicia.",
+        "El Banco Central Europeo.",
+        "El Consejo."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 25,
+      "enunciado": "Tratado de la Unión Europea. Disposiciones sobre las Instituciones. El mandato de la Comisión será de…:",
+      "opciones": [
+        "Cinco años.",
+        "Seis años.",
+        "Cuatro años.",
+        "Tres años."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 26,
+      "enunciado": "Tratado de Funcionamiento de la Unión Europea. Libre circulación de personas, servicios y capitales. Señale la opción INCORRECTA.",
+      "opciones": [
+        "Quedará asegurada la libre circulación de los trabajadores dentro de la Unión.",
+        "Sin perjuicio de las limitaciones justificadas por razones de orden público, seguridad y salud públicas, la libre circulación de los trabajadores implicará el derecho de responder a ofertas efectivas de trabajo.",
+        "Los Estados miembros facilitarán, en el marco de un programa común, el intercambio de trabajadores jóvenes.",
+        "El Parlamento Europeo con arreglo al procedimiento legislativo ordinario y previa consulta a la Comisión, adoptará, mediante directivas o reglamentos, las medidas necesarias a fin de hacer efectiva la libre circulación de los trabajadores."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 27,
+      "enunciado": "Tratado de Funcionamiento de la Unión Europea. El Consejo se reunirá por convocatoria de su Presidente. ¿A iniciativa de quién? Señale la opción INCORRECTA.",
+      "opciones": [
+        "De uno de sus miembros.",
+        "Del Parlamento Europeo.",
+        "De la Comisión.",
+        "De su Presidente."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 28,
+      "enunciado": "Instituciones Internacionales. Organización de las Naciones Unidas. António Manuel de Oliveira Guterres, es el _________ Secretario General de las Naciones Unidas.",
+      "opciones": [
+        "Séptimo.",
+        "Décimo.",
+        "Noveno",
+        "Octavo."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 29,
+      "enunciado": "Instituciones Internacionales. Consejo de Europa. ¿Cuál de los siguientes países NO es uno de los miembros fundadores del Consejo de Europa?",
+      "opciones": [
+        "Luxemburgo.",
+        "Alemania.",
+        "Bélgica.",
+        "Francia."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 30,
+      "enunciado": "Instituciones Internacionales. Organización del Tratado del Atlántico Norte. ¿Quién es el actual Secretario General de la OTAN?",
+      "opciones": [
+        "Mark Rutte.",
+        "Jean-Claude Juncker.",
+        "Jens Stoltenberg.",
+        "Donald Tusk."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 31,
+      "enunciado": "Instituciones Internacionales. ¿Qué nombre recibe la agencia que tiene la misión de asistir a los Estados miembros de la Unión Europea en la prevención y la lucha contra toda forma grave y organizada de delincuencia, ciberdelincuencia y terrorismo a escala internacional?",
+      "opciones": [
+        "EUROPOL.",
+        "EUROJUST.",
+        "INTERPOL.",
+        "CEPOL."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 32,
+      "enunciado": "Instituciones Internacionales. ¿Dónde se encuentra la sede central de la Agencia Europea de la Guardia de Fronteras y Costas, FRONTEX?",
+      "opciones": [
+        "En Estrasburgo, (Francia).",
+        "En Budapest, (Hungría).",
+        "En Varsovia, (Polonia).",
+        "En Bruselas, (Bélgica)."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 33,
+      "enunciado": "Código Civil. En relación con la eficacia general de las normas jurídicas, señale la opción INCORRECTA.",
+      "opciones": [
+        "La ignorancia de las leyes no excusa de su cumplimiento. El error de derecho producirá únicamente aquellos efectos que las leyes determinen.",
+        "Los derechos deberán ejercitarse conforme a las exigencias de la buena fe.",
+        "Los actos realizados al amparo del texto de una norma que persigan un resultado prohibido por el ordenamiento jurídico, se considerarán ejecutados en fraude de ley impidiendo la debida aplicación de la norma que se hubiere tratado de eludir.",
+        "La ley no ampara el abuso del derecho o el ejercicio antisocial del mismo."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 34,
+      "enunciado": "Código Civil. Cuando concurra causa grave suficientemente probada, podrá autorizarse el matrimonio secreto por…:",
+      "opciones": [
+        "El Ministro de la Presidencia, Justicia y Relaciones con las Cortes.",
+        "El Juez encargado del Registro Civil.",
+        "El Ministerio Fiscal.",
+        "El Alcalde del lugar donde se vaya a celebrar el matrimonio."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 35,
+      "enunciado": "Código Civil. De los alimentos entre parientes. ¿Cuál de los siguientes NO es uno de los casos por los cuales cesará la obligación de suministrar alimentos?",
+      "opciones": [
+        "Por muerte del alimentista.",
+        "Con la muerte del obligado en todo caso.",
+        "Cuando el alimentista, sea o no sea heredero forzoso, hubiese cometido alguna falta.",
+        "Cuando el alimentista haya mejorado de fortuna, de suerte que no le sea necesaria la pensión alimenticia para su subsistencia."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 36,
+      "enunciado": "Código Civil. De la guarda de hecho de las personas con discapacidad. La guarda de hecho se extingue…: Señale la proposición INCORRECTA.",
+      "opciones": [
+        "Cuando la persona a quien se preste apoyo solicite que este se organice de otro modo.",
+        "Cuando desaparezcan las causas que la motivaron.",
+        "Cuando el guardador desista de su actuación, en cuyo caso deberá ponerlo previamente en conocimiento de la entidad pública que en el respectivo territorio tenga encomendada las funciones de promoción de la autonomía y asistencia a las personas con discapacidad.",
+        "Cuando, a solicitud de quien se interese por ejercer el apoyo de la persona bajo guarda, el Ministerio Fiscal lo considere conveniente."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 37,
+      "enunciado": "Ley Orgánica del Código Penal. De la infracción penal. Cuando en un hecho intervengan varios sujetos, ¿quién o quiénes quedarán exentos de responsabilidad penal por el delito intentado?",
+      "opciones": [
+        "Aquél o aquéllos que desistan de la ejecución ya iniciada e intenten impedir, seria, firme y decididamente, la consumación.",
+        "Aquél o aquéllos que desistan de la ejecución ya iniciada.",
+        "Aquél o aquéllos que desistan de la ejecución ya iniciada e impidan, seria, firme y decididamente, la consumación.",
+        "Los especificados en las opciones a) y c)."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 38,
+      "enunciado": "Ley Orgánica del Código Penal. Cuando directamente se incita ante una concurrencia de personas a la perpetración de un delito existe…:",
+      "opciones": [
+        "Inducción.",
+        "Provocación.",
+        "Conspiración.",
+        "Proposición."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 39,
+      "enunciado": "Ley Orgánica del Código Penal. Es circunstancia que puede atenuar o agravar la responsabilidad, según la naturaleza, los motivos, y los efectos del delito…:",
+      "opciones": [
+        "El ser el agraviado hermano por naturaleza del ofensor.",
+        "El ser el agraviado pariente de segundo grado en línea colateral del ofensor con o sin consanguinidad.",
+        "El haber sido el agraviado cónyuge o persona que haya estado ligada por análoga relación de afectividad.",
+        "Las descritas en las opciones a) y c)."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 40,
+      "enunciado": "Ley Orgánica del Código Penal. En función de su naturaleza y duración, ¿cómo se clasifica la pena impuesta de prohibición de aproximarse a la víctima o a aquellos de sus familiares u otras personas que determine el juez o tribunal, por tiempo de seis meses a cinco años?",
+      "opciones": [
+        "Menos grave.",
+        "Leve.",
+        "Muy grave.",
+        "Grave."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 41,
+      "enunciado": "Ley Orgánica del Código Penal. Los condenados que hayan extinguido su responsabilidad penal tienen derecho a obtener del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, de oficio o a instancia de parte, la cancelación de sus antecedentes penales, cuando hayan transcurrido sin haber vuelto a delinquir los siguientes plazos...:",
+      "opciones": [
+        "Un año para las penas que no excedan de doce meses.",
+        "Cinco años para las penas graves.",
+        "Dos años para las penas impuestas por delitos imprudentes.",
+        "Tres meses para las penas leves."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 42,
+      "enunciado": "Ley de Enjuiciamiento Criminal. De la Policía Judicial. Cuando no exista autor conocido del delito la Policía Judicial conservará el atestado a disposición del Ministerio Fiscal y de la autoridad judicial, sin enviárselo, salvo que concurra alguna de las siguientes circunstancias…: Señale la opción INCORRECTA.",
+      "opciones": [
+        "Que se practique cualquier diligencia después de transcurridas veinticuatro horas desde la apertura del atestado y éstas hayan tenido algún resultado.",
+        "Que la autoridad judicial solicite la remisión.",
+        "Que se trate de delitos contra la vida, contra la integridad física, contra la libertad e indemnidad sexuales o de delitos relacionados con la corrupción.",
+        "Que el Ministerio Fiscal solicite la remisión."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 43,
+      "enunciado": "Ley de Enjuiciamiento Criminal. En caso de muerte sobrevenida por consecuencia de un accidente ocurrido en las vías férreas yendo un tren en marcha, la citada Ley establece que…:",
+      "opciones": [
+        "No podrá continuar el tren hasta la llegada del Juez para proceder al levantamiento del cadáver.",
+        "Únicamente se detendrá el tren el tiempo preciso para separar el cadáver o cadáveres de la vía.",
+        "Cualquier persona podrá separar el cadáver de la vía para permitir la marcha del tren.",
+        "No podrá continuar el tren su marcha hasta que sea avisada la Autoridad que deba instruir las primeras diligencias."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 44,
+      "enunciado": "Ley de Enjuiciamiento Criminal. De la identidad del delincuente y de sus circunstancias personales. En relación con la diligencia de reconocimiento. Señale la proposición INCORRECTA.",
+      "opciones": [
+        "Cuando fueren varios los que hubieren de reconocer a una persona, deberá practicarse separadamente con cada uno de ellos, sin que puedan comunicarse entre sí hasta que se haya efectuado el último reconocimiento.",
+        "El que haya de practicar el reconocimiento deberá efectuarlo desde un punto en que no pudiere ser visto.",
+        "Cuando fueren varios los que hubieren de ser reconocidos por una misma persona, podrá hacerse el reconocimiento de todos en un solo acto.",
+        "En la diligencia que se extienda se harán constar todas las circunstancias del acto, así como los nombres de todos los que hubiesen formado la rueda o grupo."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 45,
+      "enunciado": "Ley de Enjuiciamiento Criminal. De la detención. Cualquier persona puede detener…:",
+      "opciones": [
+        "Al que estuviere planeando cometer un delito.",
+        "Al procesado o condenado.",
+        "Al que se fugare del establecimiento penal en que se halle extinguiendo condena.",
+        "A cualquiera que se halle en alguno de los casos anteriores."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 46,
+      "enunciado": "Ley de Enjuiciamiento Criminal. En todo caso, con carácter general el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial en un plazo máximo de…:",
+      "opciones": [
+        "72 horas.",
+        "24 horas.",
+        "48 horas.",
+        "36 horas."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 47,
+      "enunciado": "Ley Orgánica reguladora del procedimiento de Habeas Corpus. ¿En qué principios complementarios se inspira la presente Ley?",
+      "opciones": [
+        "Universalidad, legalidad, carencia de formalismos y agilidad.",
+        "Agilidad, carencia de formalismos y sencillez, tipicidad, y universalidad.",
+        "Universalidad, sencillez y carencia de formalismos, generalidad y tipicidad.",
+        "Generalidad, sencillez y carencia de formalismos, universalidad y agilidad."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 48,
+      "enunciado": "Ley Orgánica del Poder Judicial. De la composición y atribuciones de los órganos jurisdiccionales. En relación con las Salas que integran el Tribunal Supremo, indique la opción CORRECTA.",
+      "opciones": [
+        "La Cuarta, es la de lo Social.",
+        "La Primera, es la de lo Penal.",
+        "La Tercera, es la de lo Civil.",
+        "La Segunda, es la de lo Contencioso-administrativo."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 49,
+      "enunciado": "Ley Orgánica del Poder Judicial. ¿Quién conocerá del enjuiciamiento de las causas por los delitos cometidos contra la forma de Gobierno, salvo que corresponda en primera instancia a la Sección de lo Penal del Tribunal Central de Instancia?",
+      "opciones": [
+        "La Sala de lo Penal del Tribunal Supremo.",
+        "La Sala de lo Penal de la Audiencia Nacional.",
+        "La Sala Quinta del Tribunal Supremo.",
+        "La Sala de lo Civil y Penal del Tribunal Superior de Justicia."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 50,
+      "enunciado": "Ley del Estatuto de la víctima del delito. Servicios de justicia restaurativa. Las víctimas podrán acceder a servicios de justicia restaurativa, en los términos que reglamentariamente se determinen, con la finalidad de obtener una adecuada reparación material y moral de los perjuicios derivados del delito, cuando se cumplan los siguientes requisitos…: Señale la opción INCORRECTA.",
+      "opciones": [
+        "Que el infractor haya reconocido los hechos esenciales de los que deriva su responsabilidad.",
+        "Que la víctima haya prestado su consentimiento, después de haber recibido información exhaustiva e imparcial sobre su contenido, sus posibles resultados y los procedimientos existentes para hacer efectivo su cumplimiento.",
+        "Que el infractor haya prestado su consentimiento.",
+        "Que el procedimiento de mediación no entrañe un riesgo para la seguridad de la víctima, aunque su desarrollo pueda causar nuevos perjuicios para ella."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 51,
+      "enunciado": "Ley del Procedimiento Administrativo Común de las Administraciones Públicas. De los actos administrativos. Nulidad y anulabilidad de los actos administrativos. ¿Qué consecuencias jurídicas atribuye la ley a la “desviación de poder”?",
+      "opciones": [
+        "La nulidad de pleno derecho.",
+        "La anulabilidad.",
+        "La nulidad parcial.",
+        "Ninguna."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 52,
+      "enunciado": "Ley del Procedimiento Administrativo Común de las Administraciones Públicas. Recurso extraordinario de revisión. Transcurrido el plazo de ______________desde la interposición del recurso extraordinario de revisión sin haberse dictado y notificado la resolución, se entenderá desestimado, quedando expedita la vía jurisdiccional contencioso-administrativa.",
+      "opciones": [
+        "Tres meses.",
+        "Un año.",
+        "Quince días.",
+        "Un mes."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 53,
+      "enunciado": "Ley de Régimen Jurídico del Sector Público. En relación con la delegación de competencias, señale la opción CORRECTA.",
+      "opciones": [
+        "Las resoluciones administrativas que se adopten por delegación indicarán expresamente esta circunstancia y se considerarán dictadas por el órgano delegado.",
+        "No podrán delegarse las competencias que se ejerzan por delegación.",
+        "La delegación será revocable en cualquier momento por el órgano que la haya conferido.",
+        "La revocación de las delegaciones de competencias no necesita ser publicada en ningún boletín oficial de las diferentes administraciones."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 54,
+      "enunciado": "Ley de Régimen Jurídico del Sector Público. Con respecto a la Estructura de la Administración General del Estado, señale la proposición INCORRECTA.",
+      "opciones": [
+        "Los estatutos de los Organismos públicos determinarán sus respectivos órganos directivos.",
+        "Los Subsecretarios y Secretarios generales son órganos superiores.",
+        "Corresponde a los órganos superiores establecer los planes de actuación de la organización situada bajo su responsabilidad y a los órganos directivos su desarrollo y ejecución.",
+        "Los Subdirectores generales son órganos directivos."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 55,
+      "enunciado": "Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales. En todo caso, ¿para cuál de las siguientes entidades NO es obligatoria la designación de un Delegado de Protección de Datos por los responsables y encargados del tratamiento?",
+      "opciones": [
+        "Las entidades que exploten redes y presten servicios de comunicaciones electrónicas.",
+        "Los centros docentes que ofrezcan enseñanzas en cualquiera de los niveles establecidos en la legislación reguladora del derecho a la educación.",
+        "Los prestadores de servicios de la sociedad de la información cuando elaboren a gran escala perfiles de los usuarios del servicio.",
+        "Las empresas de servicios de inversión, reguladas por la legislación del Mercado de Valores."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 56,
+      "enunciado": "Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales. ¿Quiénes colaborarán en aras del adecuado ejercicio de las respectivas competencias que la Ley Orgánica del Poder Judicial les atribuye en materia de protección de datos personales en el ámbito de la Administración de Justicia?",
+      "opciones": [
+        "La Agencia Española de Protección de Datos.",
+        "El Consejo General del Poder Judicial.",
+        "En su caso, la Fiscalía General del Estado.",
+        "Todos los indicados en las opciones anteriores."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 57,
+      "enunciado": "Ley orgánica sobre derechos y libertades de los extranjeros en España y su integración social. En relación con los efectos de la reagrupación familiar en circunstancias especiales, señale la opción CORRECTA.",
+      "opciones": [
+        "Los hijos reagrupados obtendrán una autorización de residencia independiente cuando dispongan de medios económicos suficientes.",
+        "En caso de muerte del reagrupante, los familiares reagrupados no podrán obtener una autorización de residencia independiente.",
+        "En caso de que la cónyuge reagrupada fuera víctima de violencia de género, obtendrá la autorización de residencia y trabajo independiente, siempre que disponga de medios económicos suficientes y estuviese en trámite una orden de protección.",
+        "La autorización de residencia por reagrupación familiar de la que sean titulares el cónyuge e hijos reagrupados cuando alcancen la edad laboral, habilitará para trabajar sin necesidad de ningún otro trámite administrativo."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 58,
+      "enunciado": "Ley orgánica sobre derechos y libertades de los extranjeros en España y su integración social. ¿Cuál de los siguientes NO es un tipo de visado de los recogidos en esta Ley?",
+      "opciones": [
+        "De residencia y trabajo.",
+        "De residencia y estancia prolongada.",
+        "De residencia.",
+        "De residencia y trabajo de temporada."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 59,
+      "enunciado": "Real Decreto sobre entrada, libre circulación y residencia en España de ciudadanos de los Estados miembros de la Unión Europea y de otros Estados parte en el Acuerdo sobre el Espacio Económico Europeo. De las siguientes opciones, señale la CORRECTA.",
+      "opciones": [
+        "La salida de España o el fallecimiento del ciudadano de un Estado miembro de la Unión Europea o de un Estado parte en el Acuerdo sobre el Espacio Económico Europeo supondrá inmediatamente la pérdida del derecho de residencia de sus hijos.",
+        "Se perderá el derecho de residencia permanente por ausencia del territorio español durante más de 18 meses consecutivos.",
+        "La caducidad del documento de identidad o del pasaporte con el que el interesado efectuara su entrada en España, o, en su caso, de la tarjeta de residencia, no podrá ser causa de expulsión.",
+        "La tarjeta de residencia de familiar de ciudadano de la Unión tendrá una validez de diez años a partir de la fecha de su expedición, o por el período previsto de residencia del ciudadano de la Unión si dicho periodo fuera inferior a diez años."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 60,
+      "enunciado": "Ley Orgánica de protección de la seguridad ciudadana. Identificación de personas. ¿Qué debe acreditar el volante que se les deberá expedir a las personas desplazadas a dependencias policiales a efectos de identificación, a su salida de las mismas?",
+      "opciones": [
+        "La causa de la identificación.",
+        "El tiempo de permanencia en las dependencias policiales y la causa de la identificación.",
+        "La causa de la identificación y la identidad de los agentes actuantes.",
+        "El tiempo de permanencia en las dependencias policiales, la causa de la identificación y la identidad de los agentes actuantes."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 61,
+      "enunciado": "Ley Orgánica de protección de la seguridad ciudadana. Sobre los registros corporales externos…:",
+      "opciones": [
+        "La persona sobre la que se practique debe ser informada de modo inmediato y comprensible de las razones de su realización.",
+        "Se realizará siempre por un agente del mismo sexo que la persona sobre la que se practique.",
+        "Si exigiera dejar a la vista partes del cuerpo normalmente cubiertas por ropa, se efectuará en todo caso en un lugar reservado y fuera de la vista de terceros.",
+        "Podrán llevarse a cabo contra la voluntad del afectado, conforme a los principios de necesidad y oportunidad."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 62,
+      "enunciado": "Ley Orgánica de protección de seguridad ciudadana. Medidas de seguridad extraordinarias. Se entiende por____________ aquella situación de riesgo sobrevenida por un evento que pone en peligro inminente a personas o bienes y exige una actuación rápida por parte de la autoridad o de sus agentes para evitarla o mitigar sus efectos.",
+      "opciones": [
+        "Peligro.",
+        "Alerta.",
+        "Emergencia.",
+        "Alarma."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 63,
+      "enunciado": "Ley de Seguridad Privada. Prohibiciones. Señale la opción INCORRECTA.",
+      "opciones": [
+        "Está prohibida la publicidad de servicios de seguridad privada por parte de personas jurídicas carentes de la correspondiente autorización o sin haber prestado declaración responsable.",
+        "Está prohibido el ejercicio de funciones de seguridad privada por parte de personas físicas carentes de la correspondiente habilitación o acreditación profesional.",
+        "Los despachos de detectives no podrán celebrar contratos que tengan por objeto la investigación de delitos perseguibles de oficio.",
+        "Los despachos de detectives privados podrán prestar servicios propios de las empresas de seguridad privada."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 64,
+      "enunciado": "Real Decreto por el que se desarrolla la estructura orgánica básica del Ministerio del Interior. ¿De qué órgano depende la Dirección General de Protección Civil y Emergencias?",
+      "opciones": [
+        "De la Secretaría de Estado de Seguridad.",
+        "De la Secretaría General de Protección Civil y Emergencias.",
+        "De la Subsecretaría de Interior.",
+        "De la Secretaría de Estado de Coordinación y Estudios."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 65,
+      "enunciado": "Real Decreto por el que se desarrolla la estructura orgánica básica del Ministerio del Interior. ¿Cuál de los siguientes NO es uno de los órganos directivos con nivel orgánico de Subdirección General por los cuales está integrada la Dirección General de Protección Civil y Emergencias?",
+      "opciones": [
+        "Subdirección General de Tecnología.",
+        "Subdirección General de Anticipación y Preparación.",
+        "Subdirección General de Planificación y Gestión de Emergencias.",
+        "Subdirección General de Resiliencia y Recuperación."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 66,
+      "enunciado": "Real Decreto por el que se desarrolla la estructura orgánica básica del Ministerio de Defensa. ¿Qué Órgano de este Ministerio proporcionará las capacidades en el ámbito de las tecnologías de la información y de las comunicaciones (TIC) que resulten necesarias para garantizar el ejercicio de las funciones propias de la Jefatura del Estado?",
+      "opciones": [
+        "La Subdirección General de Información y Telecomunicaciones.",
+        "La Subdirección General de Transformación Digital.",
+        "El Centro de Seguridad de la Información y de la Inteligencia Artificial.",
+        "El Centro de Sistemas y Tecnologías de la Información y las Comunicaciones."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 67,
+      "enunciado": "Real Decreto por el que se desarrolla la estructura orgánica básica del Ministerio de Defensa. ¿De quién dependen las representaciones militares en los organismos internacionales?",
+      "opciones": [
+        "Del Jefe de Estado Mayor de la Defensa.",
+        "Del Jefe de Estado Mayor del Ejército de Tierra.",
+        "Del Secretario de Estado de Defensa.",
+        "Del Secretario General de Política de Defensa."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 68,
+      "enunciado": "Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Disposiciones generales. ¿Cuál de los siguientes son Fuerzas y Cuerpos de Seguridad?",
+      "opciones": [
+        "Las Personas y entidades de seguridad privada.",
+        "Los Cuerpos dependientes del Departamento de Vigilancia Aduanera.",
+        "El Ejército de Tierra.",
+        "Los Cuerpos de Policía dependientes de las Corporaciones Locales."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 69,
+      "enunciado": "Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Principios básicos de actuación. ¿Cuál de las siguientes afirmaciones en relación a sus miembros es INCORRECTA?",
+      "opciones": [
+        "Deberán identificarse debidamente como tales en el momento de efectuar una detención.",
+        "No estarán obligados a revelar las fuentes de información.",
+        "Deben intervenir siempre, en cualquier tiempo y lugar, se hallaren o no de servicio, en defensa de la Ley y de la seguridad ciudadana.",
+        "Velarán por la vida y la integridad física de las personas a quienes detuvieren o que se encuentren bajo su custodia."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 70,
+      "enunciado": "Ley de Régimen del Personal de la Guardia Civil. Ordenación del personal. Reglas de comportamiento del guardia civil. Señale la opción INCORRECTA.",
+      "opciones": [
+        "La disciplina es un factor de cohesión que obliga a mandar con responsabilidad y a obedecer lo mandado.",
+        "Usará el saludo militar como muestra de respeto mutuo, disciplina y unión entre los integrantes del Instituto.",
+        "Cumplirá con exactitud sus deberes y obligaciones impulsado por el sentimiento de disciplina, verdadera seña de identidad del guardia civil.",
+        "Hará un empleo legítimo de la fuerza, con un uso gradual y proporcionado de la misma, siendo la persuasión y la fuerza moral sus primeras armas."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 71,
+      "enunciado": "Ley de Régimen del Personal de la Guardia Civil. Empleos del Cuerpo de la Guardia Civil. ¿Quién determinará las divisas de los diferentes empleos?",
+      "opciones": [
+        "El Presidente del Gobierno.",
+        "La persona titular del Ministerio de Defensa.",
+        "La persona titular del Ministerio del Interior.",
+        "La persona titular de la Dirección General de la Guardia Civil."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 72,
+      "enunciado": "Estructura orgánica de los Servicios Centrales de la Dirección General de la Guardia Civil. ¿Qué órgano es el encargado de la custodia, control y vigilancia de los espacios marítimos en los que España ejerce soberanía y, en este último ámbito, el control de la inmigración irregular?",
+      "opciones": [
+        "A la Jefatura de Policía Marítima.",
+        "A la Jefatura de Fiscal y de Fronteras.",
+        "A la Jefatura de Unidades Especiales y de Reserva.",
+        "A la Jefatura de Policía Judicial."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 73,
+      "enunciado": "Estructura orgánica de los Servicios Centrales de la Dirección General de la Guardia Civil. ¿Cuál de los siguientes órganos NO depende de la persona titular de la Dirección Adjunta Operativa?",
+      "opciones": [
+        "La Jefatura de Transformación Digital y Ciberseguridad.",
+        "La Jefatura de Servicios Técnicos.",
+        "La Jefatura de Cooperación Internacional.",
+        "La Jefatura de Información."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 74,
+      "enunciado": "Historia de la Guardia Civil. El Franquismo. Durante este período…:",
+      "opciones": [
+        "Se suprime el Cuerpo de Carabineros y sus funciones son asumidas por la Guardia Civil.",
+        "Se crea un Estado Mayor formado por oficiales del Ejército y de la Guardia Civil.",
+        "Se crea el Servicio de Montaña, primera especialidad del Cuerpo.",
+        "Para formar a los guardias de nuevo ingreso se crean ocho academias regionales que se reducirán a dos: Úbeda y El Escorial."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 75,
+      "enunciado": "Ley Orgánica reguladora de los derechos y deberes de los miembros de la Guardia Civil. De las asociaciones profesionales. En relación con las reuniones que tienen derecho a celebrar en centros oficiales de la Guardia Civil, señale la opción CORRECTA.",
+      "opciones": [
+        "Podrán realizarse tanto fuera de las horas de servicio como durante las mismas.",
+        "Deben solicitarse por escrito con una antelación mínima de 48 horas.",
+        "Si antes de las 48 horas anteriores a la fecha de la celebración de la reunión la autoridad competente no formulase objeciones a la misma mediante resolución expresa, podrá celebrarse sin otro requisito posterior.",
+        "El Jefe de la unidad, centro u órgano que reciba la solicitud podrá denegarla, cuando considere que el servicio pueda verse afectado."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 76,
+      "enunciado": "Ley Orgánica reguladora de los derechos y deberes de los miembros de la Guardia Civil. ¿En qué casos podrán presentarse las quejas, en última instancia, ante los órganos de inspección de la Secretaría de Estado de Seguridad?",
+      "opciones": [
+        "En cualquier caso.",
+        "Cuando se trate de un hecho grave.",
+        "Cuando se trate de un hecho urgente.",
+        "Cuando se refieran al mando inmediato superior."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 77,
+      "enunciado": "Ley del Sistema Nacional de Protección Civil. Derecho a la protección en caso de catástrofe. Los poderes públicos velarán para que se adopten medidas específicas que garanticen una serie de aspectos para las personas con discapacidad. ¿Cuáles son estos?",
+      "opciones": [
+        "Que sean atendidas e informadas en casos de emergencia.",
+        "Que participen en los planes de protección civil.",
+        "Que conozcan los riesgos y las medidas de autoprotección y prevención.",
+        "Los especificados en las opciones anteriores."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 78,
+      "enunciado": "Ley del Sistema Nacional de Protección Civil. ¿Cuál NO es una de las competencias del Gobierno en materia de protección civil?",
+      "opciones": [
+        "Declarar una zona afectada gravemente por una emergencia de protección civil.",
+        "Aprobar el Protocolo de Intervención de la Unidad Militar de Emergencias y, en su caso, el de otros medios del Estado que puedan destinarse a la protección civil.",
+        "Regular la Red Nacional de Información sobre Protección Civil y la Red de Alerta Nacional de Protección Civil.",
+        "Elaborar el Plan Estatal General y los Planes Especiales de Protección Civil de ámbito y competencia estatal."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 79,
+      "enunciado": "Ley del Patrimonio Natural y de la Biodiversidad. A efectos de esta Ley, ¿qué se entenderá por ecosistema?",
+      "opciones": [
+        "El complejo dinámico de comunidades vegetales, animales y de microorganismos y su medio no viviente que interactúan como una unidad funcional.",
+        "El conjunto de bienes y recursos de la naturaleza fuente de diversidad biológica y geológica, que tienen un valor relevante medioambiental, paisajístico, científico o cultural.",
+        "La variabilidad de los organismos vivos de cualquier fuente, incluidos los ecosistemas terrestres y marinos y otros ecosistemas acuáticos.",
+        "Las zonas terrestres o acuáticas diferenciadas por sus características geográficas, abióticas y bióticas, tanto si son enteramente naturales como seminaturales."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 80,
+      "enunciado": "Ley General de Telecomunicaciones. Salvaguardia de derechos fundamentales. Las medidas que se adopten en relación al acceso o al uso por parte de los usuarios finales de los servicios y las aplicaciones a través de redes de comunicaciones electrónicas respetarán los derechos y libertades fundamentales, como queda garantizado en…: Señale la proposición INCORRECTA.",
+      "opciones": [
+        "La Carta de Derechos Fundamentales de la Unión Europea.",
+        "La Declaración de Libertades.",
+        "La Constitución Española.",
+        "El Convenio Europeo para la Protección de los Derechos Humanos y de las Libertades Fundamentales."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 81,
+      "enunciado": "Ley reguladora de determinados aspectos de los servicios electrónicos de confianza. Vigencia y caducidad de los certificados electrónicos. En atención a las características y tecnología empleada, ¿para generar qué datos se fijará el periodo de vigencia de los certificados cualificados?",
+      "opciones": [
+        "Los de creación de firma.",
+        "Los de creación de sello.",
+        "Los de autenticación de sitio web.",
+        "Los descritos en las opciones anteriores."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 82,
+      "enunciado": "Principios y recomendaciones básicas en Ciberseguridad del CCN-CERT. Mensajería instantánea. ¿En qué año fue lanzada al mercado la aplicación de mensajería WhatsApp?",
+      "opciones": [
+        "En 2008.",
+        "En 2009.",
+        "En 2010.",
+        "En 2011."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 83,
+      "enunciado": "Real Decreto por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica. ¿Quién aprobará las normas técnicas de interoperabilidad?",
+      "opciones": [
+        "La Comisión Sectorial de Administración Electrónica.",
+        "La Secretaría de Estado de Función Pública.",
+        "El Ministerio para la Transformación Digital y de la Función Pública.",
+        "Centro de interoperabilidad semántica de la Administración."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 84,
+      "enunciado": "Topografía. La distancia entre dos puntos en el terreno es de 500 metros, ¿cuál es la separación de esos dos puntos en un plano con una escala 1:25.000?",
+      "opciones": [
+        "2 centímetros.",
+        "0,2 metros.",
+        "0,02 centímetros.",
+        "0,002 metros."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 85,
+      "enunciado": "Topografía. En relación con las Unidades de Medida, señale la proposición INCORRECTA.",
+      "opciones": [
+        "El radián es una unidad angular que se define como el ángulo que tiene un arco cuya longitud es igual al radio.",
+        "El grado centesimal se define como el ángulo que resulta en dividir la circunferencia en 100 partes iguales.",
+        "La milésima es la unidad de la graduación milesimal, y que se define como el ángulo que resulta de dividir un radián en 1000 partes iguales.",
+        "El grado sexagesimal se obtiene al dividir el ángulo recto en 90 partes iguales. Cada grado, a su vez, se divide en 60 partes, llamadas minutos y cada minuto en otras 60, llamadas segundos."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 86,
+      "enunciado": "Real Decreto por el que se aprueba el Código de Conducta del personal de la Guardia Civil. En relación con la inclusión del Código de Conducta en los procesos selectivos para acceso a las escalas por promoción profesional de la Guardia Civil, señale la proposición CORRECTA.",
+      "opciones": [
+        "Se adecuará a los perfiles profesionales a alcanzar en el último empleo correspondiente.",
+        "Se adecuará a los perfiles profesionales a alcanzar en cada uno de los sucesivos empleos de cada escala.",
+        "Se adecuará a los perfiles profesionales a alcanzar en el primer empleo correspondiente.",
+        "Son correctas las opciones a) y c)."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 87,
+      "enunciado": "Real Decreto por el que se aprueba el Código de Conducta del personal de la Guardia Civil. Respecto al Capítulo sobre los valores fundamentales, ¿cuál de las siguientes opciones se corresponde con uno de los aspectos que recoge el referido a la dignidad?",
+      "opciones": [
+        "Mantendrán una disposición permanente para anteponer el bien común al suyo propio, aceptando con abnegación las exigencias que conlleva el cumplimiento del deber.",
+        "Actuarán con absoluta imparcialidad y neutralidad, carentes de prejuicio alguno y sin establecer trato discriminatorio hacia ninguna persona o colectivo.",
+        "Su comportamiento se desarrollará con responsabilidad, seriedad y respeto hacia sí mismos y hacia los demás.",
+        "Mostrarán el máximo compromiso personal de fidelidad, respeto y sinceridad hacia los demás componentes del Cuerpo, independientemente de su empleo, situación o destino."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 88,
+      "enunciado": "Principios Básicos sobre el empleo de la Fuerza y Armas de Fuego por los Funcionarios encargados de hacer cumplir la ley. ¿Con qué fin se hará una cuidadosa evaluación de la fabricación y distribución de armas no letales incapacitantes?",
+      "opciones": [
+        "Con el fin de demostrar que otros medios resultan ineficaces o no garanticen de ninguna manera el logro del resultado previsto.",
+        "A fin de que en la legislación se castigue como delito el empleo arbitrario o abusivo de las mismas.",
+        "Con el fin de emplearlas cuando fuera apropiado, con miras a restringir cada vez más el empleo de otros medios.",
+        "A fin de reducir al mínimo el riesgo de causar lesiones a personas ajenas a los hechos."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 89,
+      "enunciado": "Ley Orgánica reguladora de la responsabilidad penal de los menores. Los hechos delictivos cometidos por menores cuando se trata de un delito menos grave prescriben…:",
+      "opciones": [
+        "A los cuatro años.",
+        "A los tres años.",
+        "Al año.",
+        "A los tres meses."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 90,
+      "enunciado": "Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género. ¿En el seno de qué órgano las Administraciones sanitarias, promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género?",
+      "opciones": [
+        "Del Consejo Interterritorial del Sistema Nacional de Salud.",
+        "Del Observatorio Territorial del Ministerio de sanidad.",
+        "Del Instituto Nacional de salud.",
+        "De la Delegación Estatal de Salud."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 91,
+      "enunciado": "Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género. Derechos laborales y prestaciones de la Seguridad Social. ¿Cuál de las siguientes es una forma de acreditar las situaciones de violencia de género ejercida sobre las trabajadoras al objeto del reconocimiento de dichos derechos?",
+      "opciones": [
+        "Excepcionalmente con el informe del Letrado de la Administración de Justicia.",
+        "Con la orden de protección a favor de la víctima",
+        "Con el informe de la Unidad Orgánica de Policía Judicial que indique la existencia de indicios de que la demandante es víctima de violencia de género.",
+        "Con la copia de la denuncia hasta tanto se dicte la orden de protección."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 92,
+      "enunciado": "Reglamento de Armas. De las siguientes opciones, ¿cuál NO estimaremos como una modificación sustancial de una fábrica de armas?",
+      "opciones": [
+        "La extensión de la fabricación a otros tipos de armas.",
+        "La ampliación de sus instalaciones.",
+        "La extensión de la fabricación a otras clases de armas.",
+        "La sustitución de la fabricación de unas armas por otras."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 93,
+      "enunciado": "Reglamento de Armas. En relación con el pase de la revista de Armas, señale la opción CORRECTA.",
+      "opciones": [
+        "Los poseedores de licencia C pasarán revista durante el mes de abril ante la Intervención de Armas correspondiente.",
+        "Para el pase de la revista, es inexcusable la presentación del arma personalmente, siendo anotadas las revistas exclusivamente por los Interventores de Armas.",
+        "Los funcionarios afectos al servicio exterior pasarán revista durante el mes de mayo, ante el correspondiente Jefe de Misión.",
+        "Las armas que precisen guía de pertenencia, pasarán revista cada cinco años. Las revistas se pasarán en el momento de presentar las solicitudes de renovación de las correspondientes licencias de armas de los titulares de aquellas."
+      ],
+      "correcta": 3,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 94,
+      "enunciado": "Reglamento de Explosivos. Clasificación de explosivos. Divisiones de riesgo. ¿Cuál de las siguientes opciones corresponde a la División 1.4, según la graduación del riesgo involucrado en su manipulación, almacenamiento y transporte?",
+      "opciones": [
+        "Materias y objetos que presentan un riesgo de proyección sin riesgo de explosión en masa.",
+        "Materias y objetos que solo presentan un pequeño riesgo de explosión en caso de ignición o cebado durante el transporte.",
+        "Materias y objetos que presentan un riesgo de explosión en masa.",
+        "Objetos extremadamente poco sensibles que no supongan riesgo de explosión en masa."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 95,
+      "enunciado": "Reglamento de Explosivos. Los responsables del libro registro de consumo y de las actas de uso de explosivos remitirán mensualmente estos a…:",
+      "opciones": [
+        "La Intervención Central de Armas y Explosivos.",
+        "La Dirección General de la Guardia Civil.",
+        "La Intervención de Armas y Explosivos de la localidad a la que esté adscrita la explotación u obra.",
+        "Los indicados en las opciones b) y c)."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 96,
+      "enunciado": "Ley Orgánica de Represión del Contrabando. Con arreglo a lo especificado en esta Ley, el Servicio de Vigilancia Aduanera en la investigación, persecución y represión de los delitos de contrabando, actuará en coordinación con las Fuerzas y Cuerpos de Seguridad del Estado y tendrá, en estos casos, a todos los efectos legales…:",
+      "opciones": [
+        "El carácter de policía judicial.",
+        "El carácter de colaborador de los mismos.",
+        "El carácter de agente de la autoridad.",
+        "El carácter de fuerza auxiliar de los mismos."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 97,
+      "enunciado": "Real Decreto relativo a las infracciones administrativas de contrabando. El plazo máximo de seis meses para resolver el procedimiento sancionador desde la fecha del acuerdo de iniciación podrá prorrogarse por resolución expresa del órgano competente para resolver, previa petición motivada del órgano instructor, por un único plazo improrrogable de…:",
+      "opciones": [
+        "6 meses.",
+        "12 meses.",
+        "3 meses.",
+        "3 meses en infracciones graves."
+      ],
+      "correcta": 0,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 98,
+      "enunciado": "Reglamento por el que se establece el Código Aduanero de la Unión. Se entenderá por____________________, el acto por el que una persona expresa, en la forma y el modo establecidos, la voluntad de sacar del territorio aduanero de la Unión mercancías no pertenecientes a la Unión en régimen de zona franca o en depósito temporal.",
+      "opciones": [
+        "Declaración sumaria de salida.",
+        "Notificación de reexportación.",
+        "Declaración de reexportación.",
+        "Notificación de salida aduanera."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 99,
+      "enunciado": "Reglamento por el que se establece el Código Aduanero de la Unión. De los territorios que a continuación se indican, ¿cuál NO pertenece al territorio aduanero de la Unión?",
+      "opciones": [
+        "Malta.",
+        "La Isla de Man.",
+        "Groenlandia.",
+        "Irlanda."
+      ],
+      "correcta": 2,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 100,
+      "enunciado": "Reglamento por el que se establece el Código Aduanero de la Unión. ¿A qué régimen aduanero nos referimos, cuando se confiere a las mercancías no pertenecientes a la Unión el estatuto aduanero de mercancías de la Unión?",
+      "opciones": [
+        "La exportación.",
+        "El despacho a libre práctica.",
+        "El perfeccionamiento activo.",
+        "La transformación bajo control aduanero."
+      ],
+      "correcta": 1,
+      "reserva": false,
+      "bloque": null
+    },
+    {
+      "numero": 101,
+      "enunciado": "Real Decreto por el que se desarrolla la estructura orgánica básica del Ministerio del Interior. ¿Al titular de qué órgano le corresponde “La dirección y coordinación de la cooperación policial internacional, especialmente con EUROPOL, INTERPOL, SIRENE, los Sistemas de Información de Schengen y los Centros de Cooperación Policial y Aduanera”?",
+      "opciones": [
+        "La Dirección General de Relaciones Internacionales y Extranjería.",
+        "La Secretaría de Estado de Seguridad.",
+        "La Subdirección General de Cooperación Policial Internacional.",
+        "La Subsecretaría del Interior."
+      ],
+      "correcta": 1,
+      "reserva": true,
+      "bloque": null
+    },
+    {
+      "numero": 102,
+      "enunciado": "Ley del Procedimiento Administrativo Común de las Administraciones Públicas. Cuando en virtud de una norma sea preciso remitir el expediente electrónico, se hará de acuerdo con lo previsto…:",
+      "opciones": [
+        "En el Esquema de Transmisibilidad y las Normas de Interoperatividad.",
+        "En las Normas Técnicas de Operatividad y el Esquema Nacional de Intercomunicación.",
+        "En el Esquema Nacional de Interoperabilidad y en las correspondientes Normas Técnicas de Interoperabilidad.",
+        "En el Esquema de Transmisibilidad Nacional y el Código Técnico de Operatividad."
+      ],
+      "correcta": 2,
+      "reserva": true,
+      "bloque": null
+    },
+    {
+      "numero": 103,
+      "enunciado": "Ley Orgánica del Poder Judicial. ¿Qué circunstancias han de concurrir para que las Secciones del Tribunal de Instancia cuenten con una Presidencia de Sección?",
+      "opciones": [
+        "Que en el Tribunal de Instancia hubiere dos o más Secciones.",
+        "Que en la Sección de que se trate existan ocho o más plazas judiciales.",
+        "Que el número total de plazas judiciales del Tribunal de Instancia sea igual o superior a doce.",
+        "Las descritas en las opciones anteriores."
+      ],
+      "correcta": 3,
+      "reserva": true,
+      "bloque": null
+    },
+    {
+      "numero": 104,
+      "enunciado": "Constitución Española. De las garantías de las libertades y derechos fundamentales. Los principios rectores de la política social y económica, sólo podrán ser alegados...:",
+      "opciones": [
+        "A través del recurso de inconstitucionalidad.",
+        "Ante la jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen.",
+        "Ante los tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad.",
+        "A través del recurso de amparo ante el tribunal Constitucional."
+      ],
+      "correcta": 1,
+      "reserva": true,
+      "bloque": null
+    },
+    {
+      "numero": 105,
+      "enunciado": "Código Civil. De la extinción de la patria potestad. ¿Por cuál de las siguientes circunstancias se acaba la patria potestad?",
+      "opciones": [
+        "Por la muerte o la declaración de fallecimiento de los padres o del hijo.",
+        "Por la emancipación.",
+        "Por la adopción del hijo.",
+        "Por cualquiera de las causas anteriores."
+      ],
+      "correcta": 3,
+      "reserva": true,
+      "bloque": null
+    }
+  ]
+}
