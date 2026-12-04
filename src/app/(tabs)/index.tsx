@@ -7,10 +7,12 @@ import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
 import { Barra, Boton, Etiqueta, Fila, Nota, Subtitulo, Tarjeta, Texto } from '@/components/ui';
 import { resumenFisico } from '@/domain/baremos';
-import { DIAS_SEMANA, diaSemana, planSemanal } from '@/domain/calendario';
-import { diasHasta, formatoFechaCorta, formatoNumero, hoy } from '@/domain/fechas';
+import { DIAS_SEMANA, diaSemana } from '@/domain/calendario';
+import { aISO, deISO, diasHasta, formatoFechaCorta, formatoNumero, hoy } from '@/domain/fechas';
 import { notaEstimada, notaReferencia, porcentaje } from '@/domain/nota';
 import { pendientes } from '@/domain/repaso';
+import { useColoresCalendario } from '@/hooks/use-colores-calendario';
+import { usePlan } from '@/hooks/use-plan';
 import { useTema } from '@/hooks/use-tema';
 import { useAppStore, useCuerpoActual } from '@/store/app-store';
 
@@ -25,7 +27,14 @@ export default function Inicio() {
   const repasoHoy = pendientes(estado.repaso, hoy()).hoy.length;
   const fisico = resumenFisico(cuerpo, perfil, estado.marcas);
   const hoyDia = diaSemana(hoy());
-  const plan = planSemanal(cuerpo);
+  const { plan } = usePlan();
+  const col = useColoresCalendario();
+  const semana = DIAS_SEMANA.map((_, i) => {
+    const d = deISO(hoy());
+    d.setDate(d.getDate() - hoyDia + i);
+    return plan(aISO(d));
+  });
+  const hoyPlan = semana[hoyDia];
 
   const hueco = estimada == null ? null : ref.valor - estimada;
   const nombreRef = ref.esCorte ? 'la nota de corte' : 'la referencia';
@@ -108,15 +117,39 @@ export default function Inicio() {
         </Pressable>
       </Link>
 
-      <Subtitulo>Plan de la semana</Subtitulo>
+      <Subtitulo>Tu plan de hoy</Subtitulo>
+      <Pressable accessibilityRole="button" onPress={() => router.push({ pathname: '/dia', params: { fecha: hoy() } })}>
+        <Tarjeta>
+          {hoyPlan.tareas.map((ta, i) => (
+            <View key={i} style={{ flexDirection: 'row', gap: 10, marginBottom: i < hoyPlan.tareas.length - 1 ? 10 : 0 }}>
+              <View style={{ width: 4, borderRadius: 2, backgroundColor: col.categoria[ta.tipo] }} />
+              <View style={{ flex: 1 }}>
+                <Text style={{ fontWeight: '700', color: t.texto, fontSize: 16 }}>{ta.titulo}</Text>
+                <Nota>{ta.motivo}</Nota>
+              </View>
+            </View>
+          ))}
+        </Tarjeta>
+      </Pressable>
+
+      <Subtitulo>Esta semana</Subtitulo>
       <View style={{ flexDirection: 'row', gap: 4 }}>
         {DIAS_SEMANA.map((d, i) => (
-          <View
+          <Pressable
             key={d}
-            style={{ flex: 1, backgroundColor: i === hoyDia ? t.cabecera : t.tarjeta, borderRadius: 10, padding: 6, minHeight: 92 }}>
+            accessibilityRole="button"
+            onPress={() => router.push({ pathname: '/dia', params: { fecha: semana[i].fecha } })}
+            style={{ flex: 1, backgroundColor: i === hoyDia ? t.cabecera : t.tarjeta, borderRadius: 10, padding: 6, minHeight: 92, gap: 4 }}>
             <Text style={{ fontWeight: '800', color: i === hoyDia ? '#fff' : t.texto }}>{d}</Text>
-            <Text style={{ fontSize: 11, color: i === hoyDia ? '#fff' : t.suave }}>{plan[i]}</Text>
-          </View>
+            {semana[i].tareas.map((ta, k) => (
+              <View key={k} style={{ gap: 2 }}>
+                <View style={{ height: 3, borderRadius: 2, backgroundColor: col.categoria[ta.tipo] }} />
+                <Text numberOfLines={2} style={{ fontSize: 10, color: i === hoyDia ? '#fff' : t.suave }}>
+                  {col.nombreCategoria[ta.tipo]}
+                </Text>
+              </View>
+            ))}
+          </Pressable>
         ))}
       </View>
       <Boton titulo="Ver calendario completo" variante="secundario" style={{ marginTop: 12 }} onPress={() => router.push('/calendario')} />

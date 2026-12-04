@@ -12,6 +12,7 @@ import {
   type EstadoCuerpo,
   type Marca,
   type PerfilFisico,
+  type PruebasSuperadas,
   type ResultadoSimulacro,
 } from '@/domain/tipos';
 
@@ -24,6 +25,7 @@ const estadoCuerpoVacio = (cuerpo: CuerpoId): EstadoCuerpo => ({
   marcas: [],
   ortografia: [],
   actividad: {},
+  superadas: { teorica: false, fisicas: false },
 });
 
 export interface RespuestaTest {
@@ -48,6 +50,7 @@ interface Estado {
   actualizarPerfil: (perfil: PerfilFisico) => void;
   activarCuerpo: (cuerpo: CuerpoId, activo: boolean) => void;
   fijarFechaExamen: (cuerpo: CuerpoId, fecha: string | null) => void;
+  marcarSuperada: (cuerpo: CuerpoId, prueba: keyof PruebasSuperadas, superada: boolean) => void;
   registrarRespuestas: (cuerpo: CuerpoId, respuestas: RespuestaTest[], opciones?: { simulacro?: boolean }) => void;
   guardarSimulacro: (cuerpo: CuerpoId, resultado: ResultadoSimulacro) => void;
   guardarOrtografia: (cuerpo: CuerpoId, errores: number) => void;
@@ -102,6 +105,9 @@ export const useAppStore = create<Estado>()(
 
       fijarFechaExamen: (cuerpo, fecha) => set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, fechaExamen: fecha }))),
 
+      marcarSuperada: (cuerpo, prueba, superada) =>
+        set((s) => conCuerpo(s, cuerpo, (c) => ({ ...c, superadas: { ...c.superadas, [prueba]: superada } }))),
+
       registrarRespuestas: (cuerpo, respuestas, opciones) =>
         set((s) => {
           const fecha = hoy();
@@ -147,12 +153,18 @@ export const useAppStore = create<Estado>()(
     }),
     {
       name: 'oposita-placa',
-      version: 2,
+      version: 3,
       migrate: (guardado, version) => {
         const s = guardado as { cuerpos?: Record<CuerpoId, EstadoCuerpo> };
         // v2: actividad diaria por cuerpo para el calendario.
         if (version < 2 && s.cuerpos) {
           for (const c of CUERPOS) s.cuerpos[c] = { ...s.cuerpos[c], actividad: s.cuerpos[c].actividad ?? {} };
+        }
+        // v3: pruebas superadas por cuerpo para el plan adaptativo.
+        if (version < 3 && s.cuerpos) {
+          for (const c of CUERPOS) {
+            s.cuerpos[c] = { ...s.cuerpos[c], superadas: s.cuerpos[c].superadas ?? { teorica: false, fisicas: false } };
+          }
         }
         return s as never;
       },

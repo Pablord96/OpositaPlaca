@@ -1,4 +1,4 @@
-import { categoriaTarea, huboActividad, intensidad, moverMes, rachaActual, resumenDia, resumenMes, semanasDelMes, tareaDelDia } from '../calendario';
+import { huboActividad, intensidad, moverMes, rachaActual, resumenDia, resumenMes, semanasDelMes } from '../calendario';
 import type { EstadoCuerpo } from '../tipos';
 
 describe('semanasDelMes', () => {
@@ -15,18 +15,6 @@ describe('semanasDelMes', () => {
   });
 });
 
-describe('tareaDelDia', () => {
-  it('sigue la plantilla semanal hasta el examen', () => {
-    expect(tareaDelDia('PN', '2026-12-07', '2027-09-25')).toBe('Test de jurídicas 40′'); // lunes
-    expect(tareaDelDia('GC', '2026-12-12', null)).toBe('Ortografía y simulacro'); // sábado
-  });
-
-  it('marca el día del examen y no planifica después', () => {
-    expect(tareaDelDia('GC', '2027-07-10', '2027-07-10')).toBe('Examen');
-    expect(tareaDelDia('GC', '2027-07-11', '2027-07-10')).toBeNull();
-  });
-});
-
 describe('resumenDia', () => {
   const estado: EstadoCuerpo = {
     activo: true,
@@ -37,6 +25,7 @@ describe('resumenDia', () => {
     marcas: [{ id: 'm', fecha: '2026-12-04', prueba: 'circuito', valor: 9.8 }],
     ortografia: [],
     actividad: { '2026-12-04': { preguntas: 100, aciertos: 80 } },
+    superadas: { teorica: false, fisicas: false },
   };
 
   it('reúne la actividad de un día', () => {
@@ -66,15 +55,8 @@ describe('mapa de calor y rachas', () => {
     marcas: [],
     ortografia: [],
     actividad: {},
+    superadas: { teorica: false, fisicas: false },
   };
-
-  it('clasifica las tareas del plan', () => {
-    expect(categoriaTarea('Carrera continua')).toBe('fisico');
-    expect(categoriaTarea('Simulacro oficial')).toBe('simulacro');
-    expect(categoriaTarea('Descanso')).toBe('descanso');
-    expect(categoriaTarea('Examen')).toBe('examen');
-    expect(categoriaTarea(null)).toBeNull();
-  });
 
   it('da más intensidad a más trabajo y la máxima a un simulacro', () => {
     const r = (preguntas: number, simulacros = 0) => ({ preguntas, aciertos: 0, simulacros: Array(simulacros).fill({ nota: 5 }), marcas: 0, ortografia: 0 });

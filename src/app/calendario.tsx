@@ -7,7 +7,6 @@ import Animated, { FadeIn, FadeOut, SlideInLeft, SlideInRight } from 'react-nati
 
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
 import {
-  categoriaTarea,
   DIAS_SEMANA,
   intensidad,
   MESES,
@@ -16,21 +15,55 @@ import {
   resumenDia,
   resumenMes,
   semanasDelMes,
-  tareaDelDia,
   type CategoriaPlan,
 } from '@/domain/calendario';
-import { deISO, diasHasta, hoy } from '@/domain/fechas';
+import { deISO, diasHasta, formatoNumero, hoy } from '@/domain/fechas';
 import { useColoresCalendario } from '@/hooks/use-colores-calendario';
+import { usePlan } from '@/hooks/use-plan';
+import { NOMBRE_FASE, type Diagnostico } from '@/domain/plan';
 import { ESPACIO, RADIO, useTema } from '@/hooks/use-tema';
 import { useCuerpoActual } from '@/store/app-store';
 
 type Vista = 'mes' | 'anio';
+
+/** Frases que explican en qué se basa el plan ahora mismo. */
+function razonesPlan(d: Diagnostico, escala: number): string[] {
+  const r: string[] = [];
+  const dias = d.diasHastaExamen(hoy());
+  r.push(dias == null ? 'Sin fecha de examen: plan de base. Añádela en Perfil para ajustar las fases.' : `Faltan ${dias} días para el examen.`);
+  if (!d.teoriaPendiente && !d.fisicasPendientes) r.push('Has marcado la teórica y las físicas como superadas.');
+  else if (!d.teoriaPendiente) r.push('Teórica superada: el plan se centra en las físicas.');
+  else if (!d.fisicasPendientes) r.push('Físicas superadas: el plan se centra en la teórica.');
+  if (d.teoriaPendiente) {
+    if (d.sinSimulacros) r.push('Aún no hay simulacros: el primero sirve de diagnóstico.');
+    else if (d.huecoTeoria != null)
+      r.push(
+        d.huecoTeoria > 0
+          ? `Tu nota estimada está ${formatoNumero(d.huecoTeoria * escala)} puntos por debajo de la referencia: más simulacros y repaso.`
+          : 'Tu nota estimada supera la referencia: el plan mantiene el ritmo.',
+      );
+    const flojo = d.bloques.find((b) => b.pct != null);
+    if (flojo) r.push(`Bloque más flojo: ${flojo.nombre} (${flojo.pct} %).`);
+  }
+  if (d.fisicasPendientes) {
+    r.push(
+      {
+        'sin-datos': 'Faltan marcas físicas: el plan empieza por un test de marcas.',
+        flojo: `Físicas por debajo del baremo${d.pruebaFloja ? `, sobre todo ${d.pruebaFloja}` : ''}: más entrenamiento.`,
+        justo: `Físicas justas${d.pruebaFloja ? ` (${d.pruebaFloja} es la que menos margen tiene)` : ''}.`,
+        bien: 'Físicas con margen sobre el baremo: entrenamiento de mantenimiento.',
+      }[d.fisico],
+    );
+  }
+  return r;
+}
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export default function Calendario() {
   const t = useTema();
   const col = useColoresCalendario();
-  const { cuerpo, estado, reglas } = useCuerpoActual();
+  const { estado, reglas } = useCuerpoActual();
+  const { plan, diagnostico } = usePlan();
   const fechaHoy = hoy();
   const [vista, setVista] = useState<Vista>('mes');
   const [{ anio, mes }, setMes] = useState(() => ({ anio: deISO(fechaHoy).getFullYear(), mes: deISO(fechaHoy).getMonth() }));
@@ -119,6 +152,23 @@ export default function Calendario() {
         )}
       </Pressable>
 
+      {/* Por qué el plan es así */}
+      <View style={{ backgroundColor: t.tarjeta, borderRadius: RADIO.l, padding: ESPACIO.l, marginBottom: ESPACIO.m, gap: 6 }}>
+        <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+          <Text style={{ fontSize: 16, fontWeight: '800', color: t.texto }}>Tu plan se adapta a ti</Text>
+          <View style={{ backgroundColor: t.acentoSuave, borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3 }}>
+            <Text style={{ color: t.acento, fontWeight: '700', fontSize: 12 }}>Fase: {NOMBRE_FASE[diagnostico.fase(fechaHoy)]}</Text>
+          </View>
+        </View>
+        {razonesPlan(diagnostico, reglas.escalaNota).map((r) => (
+          <View key={r} style={{ flexDirection: 'row', gap: 8 }}>
+            <Text style={{ color: t.acento, fontWeight: '800' }}>·</Text>
+            <Text style={{ flex: 1, color: t.suave, fontSize: 14, lineHeight: 20 }}>{r}</Text>
+          </View>
+        ))}
+        <Text style={{ color: t.suave, fontSize: 12, marginTop: 2 }}>El plan se recalcula cada vez que haces un test, un simulacro o registras una marca.</Text>
+      </View>
+
       {/* Mes / Año */}
       <View style={{ flexDirection: 'row', backgroundColor: t.linea, borderRadius: 999, padding: 3, marginBottom: ESPACIO.m }} accessibilityRole="tablist">
         {(['mes', 'anio'] as const).map((v) => (
@@ -181,7 +231,7 @@ export default function Calendario() {
                     const esExamen = f === examen;
                     const esHoy = f === fechaHoy;
                     const futuro = f > fechaHoy;
-                    const cat = categoriaTarea(tareaDelDia(cuerpo, f, examen));
+                    const tareasDia = futuro || esHoy ? plan(f).tareas : [];
                     return (
                       <Pressable
                         key={f}
@@ -212,8 +262,12 @@ export default function Calendario() {
                         </Text>
                         {esExamen ? (
                           <Text style={{ fontSize: 8, fontWeight: '800', color: '#fff', letterSpacing: 0.3 }}>EXAMEN</Text>
-                        ) : futuro && cat ? (
-                          <View style={{ width: 14, height: 3, borderRadius: 2, marginTop: 3, backgroundColor: col.categoria[cat] }} />
+                        ) : tareasDia.length ? (
+                          <View style={{ flexDirection: 'row', gap: 2, marginTop: 3 }}>
+                            {tareasDia.slice(0, 2).map((ta, k) => (
+                              <View key={k} style={{ width: tareasDia.length > 1 ? 7 : 14, height: 3, borderRadius: 2, backgroundColor: col.categoria[ta.tipo] }} />
+                            ))}
+                          </View>
                         ) : (
                           <View style={{ height: 6 }} />
                         )}

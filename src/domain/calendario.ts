@@ -1,5 +1,6 @@
 import { aISO, deISO } from './fechas';
-import type { CuerpoId, EstadoCuerpo, FechaISO } from './tipos';
+import type { TipoTarea } from './plan';
+import type { EstadoCuerpo, FechaISO } from './tipos';
 
 export const DIAS_SEMANA = ['L', 'M', 'X', 'J', 'V', 'S', 'D'] as const;
 export const MESES = [
@@ -7,30 +8,8 @@ export const MESES = [
   'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre',
 ] as const;
 
-/** Plantilla semanal fija del MVP, de lunes a domingo. */
-export function planSemanal(cuerpo: CuerpoId): string[] {
-  return [
-    'Test de jurídicas 40′',
-    'Carrera continua',
-    'Simulacro oficial',
-    'Repaso de fallos',
-    'Fuerza y circuito',
-    cuerpo === 'GC' ? 'Ortografía y simulacro' : 'Simulacro oficial',
-    'Descanso',
-  ];
-}
-
 /** Lunes = 0 ... domingo = 6. */
 export const diaSemana = (fecha: FechaISO) => (deISO(fecha).getDay() + 6) % 7;
-
-/** Tarea del plan para un día, teniendo en cuenta la fecha del examen del cuerpo. */
-export function tareaDelDia(cuerpo: CuerpoId, fecha: FechaISO, fechaExamen: FechaISO | null): string | null {
-  if (fechaExamen) {
-    if (fecha === fechaExamen) return 'Examen';
-    if (fecha > fechaExamen) return null;
-  }
-  return planSemanal(cuerpo)[diaSemana(fecha)];
-}
 
 /**
  * Semanas de un mes para pintar el calendario, empezando en lunes.
@@ -76,18 +55,8 @@ export function moverMes(anio: number, mes: number, delta: number): { anio: numb
   return { anio: d.getFullYear(), mes: d.getMonth() };
 }
 
-export type CategoriaPlan = 'estudio' | 'simulacro' | 'fisico' | 'repaso' | 'descanso' | 'examen';
-
-/** Tipo de tarea del plan, para colorear el día. */
-export function categoriaTarea(tarea: string | null): CategoriaPlan | null {
-  if (!tarea) return null;
-  if (tarea === 'Examen') return 'examen';
-  if (/simulacro/i.test(tarea)) return 'simulacro';
-  if (/carrera|fuerza|circuito/i.test(tarea)) return 'fisico';
-  if (/repaso/i.test(tarea)) return 'repaso';
-  if (/descanso/i.test(tarea)) return 'descanso';
-  return 'estudio';
-}
+/** Tipo de tarea del plan, que da color al día. */
+export type CategoriaPlan = TipoTarea;
 
 /** Intensidad de 0 a 4 según lo que se hizo el día, para el mapa de calor. */
 export function intensidad(r: ResumenDia): 0 | 1 | 2 | 3 | 4 {

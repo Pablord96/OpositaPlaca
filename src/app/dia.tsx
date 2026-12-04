@@ -3,18 +3,20 @@ import { ScrollView, Text, View } from 'react-native';
 
 import { Boton } from '@/components/ui';
 import { buscarExamen } from '@/data/banco';
-import { categoriaTarea, huboActividad, resumenDia, tareaDelDia } from '@/domain/calendario';
+import { huboActividad, resumenDia } from '@/domain/calendario';
+import { NOMBRE_FASE, type DestinoTarea } from '@/domain/plan';
 import { tituloExamen } from '@/domain/examenes';
 import { deISO, diasHasta, esFechaISO, formatoNumero, hoy } from '@/domain/fechas';
 import { useColoresCalendario } from '@/hooks/use-colores-calendario';
+import { usePlan } from '@/hooks/use-plan';
 import { ESPACIO, useTema } from '@/hooks/use-tema';
 import { useCuerpoActual } from '@/store/app-store';
 
-const DESTINO: Record<string, Href> = {
-  simulacro: '/examenes',
-  fisico: '/fisicas',
+const DESTINO: Record<NonNullable<DestinoTarea>, Href> = {
+  examenes: '/examenes',
+  fisicas: '/fisicas',
   repaso: '/repaso',
-  estudio: '/estudiar',
+  estudiar: '/estudiar',
 };
 
 /** Detalle de un día del calendario, en una hoja inferior. */
@@ -22,12 +24,13 @@ export default function Dia() {
   const t = useTema();
   const col = useColoresCalendario();
   const { fecha: param } = useLocalSearchParams<{ fecha?: string }>();
-  const { cuerpo, estado, reglas } = useCuerpoActual();
+  const { estado, reglas } = useCuerpoActual();
+  const { plan } = usePlan();
   const fechaHoy = hoy();
   const fecha = param && esFechaISO(param) ? param : fechaHoy;
   const r = resumenDia(estado, fecha);
-  const tarea = tareaDelDia(cuerpo, fecha, estado.fechaExamen);
-  const cat = categoriaTarea(tarea);
+  const dia = plan(fecha);
+  const futuroOHoy = fecha >= fechaHoy;
   const esHoy = fecha === fechaHoy;
   const faltan = estado.fechaExamen ? diasHasta(estado.fechaExamen, fecha) : null;
   const titulo = deISO(fecha).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -49,13 +52,32 @@ export default function Dia() {
         {faltan != null && faltan > 0 ? <Text style={{ color: t.suave, marginTop: 2 }}>Faltarán {faltan} días para el examen</Text> : null}
       </View>
 
-      <View style={{ backgroundColor: t.tarjeta, borderRadius: 16, padding: 14, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-        <View style={{ width: 6, alignSelf: 'stretch', borderRadius: 3, backgroundColor: cat ? col.categoria[cat] : t.linea }} />
-        <View style={{ flex: 1 }}>
-          <Text style={{ fontSize: 12, color: t.suave }}>{cat ? col.nombreCategoria[cat] : 'Plan'}</Text>
-          <Text style={{ fontSize: 18, fontWeight: '700', color: cat === 'examen' ? t.mal : t.texto }}>{tarea ?? 'Examen ya celebrado'}</Text>
-        </View>
-      </View>
+      {futuroOHoy ? (
+        <>
+          <Text style={{ fontSize: 13, color: t.suave, fontWeight: '600' }}>
+            {esHoy ? 'Tu plan de hoy' : 'Plan previsto'} · fase {NOMBRE_FASE[dia.fase].toLowerCase()}
+          </Text>
+          {dia.tareas.map((ta, i) => (
+            <View key={i} style={{ backgroundColor: t.tarjeta, borderRadius: 16, padding: 14, flexDirection: 'row', gap: 12 }}>
+              <View style={{ width: 6, alignSelf: 'stretch', borderRadius: 3, backgroundColor: col.categoria[ta.tipo] }} />
+              <View style={{ flex: 1, gap: 4 }}>
+                <Text style={{ fontSize: 12, color: t.suave }}>{col.nombreCategoria[ta.tipo]}</Text>
+                <Text style={{ fontSize: 18, fontWeight: '700', color: ta.tipo === 'examen' ? t.mal : t.texto }}>{ta.titulo}</Text>
+                <Text style={{ fontSize: 14, color: t.suave, lineHeight: 20 }}>
+                  <Text style={{ fontWeight: '700' }}>Por qué: </Text>
+                  {ta.motivo}
+                </Text>
+                {esHoy && ta.destino ? (
+                  <View style={{ marginTop: 6 }}>
+                    <Boton titulo="Empezar" onPress={() => ir(DESTINO[ta.destino!])} />
+                  </View>
+                ) : null}
+              </View>
+            </View>
+          ))}
+          {!esHoy ? <Text style={{ fontSize: 12, color: t.suave }}>El plan de días futuros puede cambiar según tus resultados.</Text> : null}
+        </>
+      ) : null}
 
       {huboActividad(r) ? (
         <>
@@ -88,7 +110,6 @@ export default function Dia() {
         <Text style={{ color: t.suave }}>{fecha <= fechaHoy ? 'Sin actividad registrada este día.' : 'Todavía no ha llegado este día.'}</Text>
       )}
 
-      {esHoy && cat && DESTINO[cat] ? <Boton titulo={`Empezar: ${tarea}`} onPress={() => ir(DESTINO[cat])} /> : null}
     </ScrollView>
   );
 }

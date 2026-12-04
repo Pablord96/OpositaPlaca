@@ -89,4 +89,13 @@ export interface EstadoCuerpo {
   ortografia: { fecha: FechaISO; errores: number }[];
   /** Preguntas respondidas por día en este cuerpo. */
   actividad: Record<FechaISO, ActividadDia>;
+  /** Pruebas de este cuerpo que el opositor ya ha superado en la convocatoria actual. */
+  superadas: PruebasSuperadas;
+}
+
+export interface PruebasSuperadas {
+  /** Test de conocimientos (y ortografía, gramática e idioma en GC). */
+  teorica: boolean;
+  /** Pruebas físicas. */
+  fisicas: boolean;
 }
