@@ -2,6 +2,7 @@ import { Link, router } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 
 import { GraficoSimulacros } from '@/components/grafico-simulacros';
+import { CabeceraPestana } from '@/components/cabecera';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
 import { Barra, Boton, Etiqueta, Fila, Nota, Subtitulo, Tarjeta, Texto } from '@/components/ui';
@@ -31,14 +32,7 @@ export default function Inicio() {
 
   return (
     <Pantalla>
-      <Fila style={{ marginBottom: 12 }}>
-        <Text style={{ fontSize: 22, fontWeight: '800', color: t.texto }}>{reglas.nombre}</Text>
-        <Link href="/perfil" asChild>
-          <Pressable accessibilityRole="button" hitSlop={10} style={{ borderWidth: 1.5, borderColor: t.linea, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 6 }}>
-            <Text style={{ color: t.acento, fontWeight: '700' }}>Perfil</Text>
-          </Pressable>
-        </Link>
-      </Fila>
+      <CabeceraPestana subtitulo={reglas.escala} titulo={reglas.nombre} />
       <SelectorCuerpo />
 
       <Tarjeta destacada>

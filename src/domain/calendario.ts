@@ -75,3 +75,57 @@ export function moverMes(anio: number, mes: number, delta: number): { anio: numb
   const d = new Date(anio, mes + delta, 1);
   return { anio: d.getFullYear(), mes: d.getMonth() };
 }
+
+export type CategoriaPlan = 'estudio' | 'simulacro' | 'fisico' | 'repaso' | 'descanso' | 'examen';
+
+/** Tipo de tarea del plan, para colorear el día. */
+export function categoriaTarea(tarea: string | null): CategoriaPlan | null {
+  if (!tarea) return null;
+  if (tarea === 'Examen') return 'examen';
+  if (/simulacro/i.test(tarea)) return 'simulacro';
+  if (/carrera|fuerza|circuito/i.test(tarea)) return 'fisico';
+  if (/repaso/i.test(tarea)) return 'repaso';
+  if (/descanso/i.test(tarea)) return 'descanso';
+  return 'estudio';
+}
+
+/** Intensidad de 0 a 4 según lo que se hizo el día, para el mapa de calor. */
+export function intensidad(r: ResumenDia): 0 | 1 | 2 | 3 | 4 {
+  if (r.simulacros.length) return 4;
+  const puntos = r.preguntas + r.marcas * 10 + r.ortografia * 10;
+  if (puntos === 0) return 0;
+  if (puntos < 20) return 1;
+  if (puntos < 50) return 2;
+  return 3;
+}
+
+/** Días seguidos con actividad que terminan hoy (o ayer, si hoy aún no hay nada). */
+export function rachaActual(estado: EstadoCuerpo, hoyISO: FechaISO): number {
+  const activo = (f: FechaISO) => huboActividad(resumenDia(estado, f));
+  const d = deISO(hoyISO);
+  if (!activo(hoyISO)) d.setDate(d.getDate() - 1);
+  let n = 0;
+  while (activo(aISO(d))) {
+    n++;
+    d.setDate(d.getDate() - 1);
+  }
+  return n;
+}
+
+export interface ResumenMes {
+  diasActivos: number;
+  preguntas: number;
+  simulacros: number;
+}
+
+export function resumenMes(estado: EstadoCuerpo, anio: number, mes: number): ResumenMes {
+  const r: ResumenMes = { diasActivos: 0, preguntas: 0, simulacros: 0 };
+  for (const f of semanasDelMes(anio, mes).flat()) {
+    if (!f) continue;
+    const d = resumenDia(estado, f);
+    if (huboActividad(d)) r.diasActivos++;
+    r.preguntas += d.preguntas;
+    r.simulacros += d.simulacros.length;
+  }
+  return r;
+}

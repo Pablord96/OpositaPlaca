@@ -1,9 +1,10 @@
 import { router } from 'expo-router';
 import { Text, View } from 'react-native';
 
+import { CabeceraPestana } from '@/components/cabecera';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
-import { Boton, Nota, Subtitulo, Tarjeta, Titulo } from '@/components/ui';
+import { Boton, Nota, Subtitulo, Tarjeta } from '@/components/ui';
 import { buscarPregunta, esPreguntaCuerpo } from '@/data/banco';
 import { formatoFechaCorta, hoy } from '@/domain/fechas';
 import { ACIERTOS_PARA_SALIR, pendientes } from '@/domain/repaso';
@@ -47,8 +48,8 @@ export default function Repaso() {
 
   return (
     <Pantalla>
+      <CabeceraPestana titulo="Repaso de fallos" />
       <SelectorCuerpo />
-      <Titulo>Repaso de fallos</Titulo>
       <Tarjeta destacada style={{ flexDirection: 'row' }}>
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 36, fontWeight: '800', color: t.acento }}>{deHoy.length}</Text>

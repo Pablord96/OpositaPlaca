@@ -1,9 +1,10 @@
 import { router } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 
+import { CabeceraPestana } from '@/components/cabecera';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
-import { Boton, Etiqueta, Fila, Nota, Subtitulo, Tarjeta, Texto, Titulo } from '@/components/ui';
+import { Boton, Etiqueta, Fila, Nota, Subtitulo, Tarjeta, Texto } from '@/components/ui';
 import { examenesDe } from '@/data/banco';
 import { preguntasQuePuntuan, type ExamenOficial } from '@/domain/examenes';
 import { deISO, formatoNumero } from '@/domain/fechas';
@@ -33,8 +34,8 @@ export default function Examenes() {
 
   return (
     <Pantalla>
+      <CabeceraPestana subtitulo="Oficiales" titulo="Exámenes" />
       <SelectorCuerpo />
-      <Titulo>Exámenes oficiales</Titulo>
       <Tarjeta destacada>
         <Texto>
           Haz un examen oficial de {reglas.nombre} completo: las mismas preguntas y en el mismo orden, con {reglas.opciones} opciones,

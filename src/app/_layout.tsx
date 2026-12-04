@@ -3,6 +3,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, useSyncExternalStore } from 'react';
 import { useColorScheme } from 'react-native';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { iniciarCompras } from '@/lib/compras';
 import { useAppStore } from '@/store/app-store';
@@ -33,20 +34,32 @@ export default function RootLayout() {
   if (!hidratado) return null;
 
   return (
-    <ThemeProvider value={oscuro ? DarkTheme : DefaultTheme}>
-      <StatusBar style="auto" />
-      <Stack screenOptions={{ headerBackButtonDisplayMode: 'minimal' }}>
-        <Stack.Protected guard={!altaCompletada}>
-          <Stack.Screen name="alta" options={{ headerShown: false }} />
-        </Stack.Protected>
-        <Stack.Protected guard={altaCompletada}>
-          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-          <Stack.Screen name="test" options={{ headerShown: false, presentation: 'fullScreenModal', gestureEnabled: false }} />
-          <Stack.Screen name="suscripcion" options={{ title: 'Suscripción', presentation: 'modal' }} />
-          <Stack.Screen name="calendario" options={{ title: 'Calendario' }} />
-          <Stack.Screen name="perfil" options={{ title: 'Perfil' }} />
-        </Stack.Protected>
-      </Stack>
-    </ThemeProvider>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <ThemeProvider value={oscuro ? DarkTheme : DefaultTheme}>
+        <StatusBar style="auto" />
+        <Stack screenOptions={{ headerBackButtonDisplayMode: 'minimal' }}>
+          <Stack.Protected guard={!altaCompletada}>
+            <Stack.Screen name="alta" options={{ headerShown: false }} />
+          </Stack.Protected>
+          <Stack.Protected guard={altaCompletada}>
+            <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+            <Stack.Screen name="test" options={{ headerShown: false, presentation: 'fullScreenModal', gestureEnabled: false }} />
+            <Stack.Screen name="suscripcion" options={{ title: 'Suscripción', presentation: 'modal' }} />
+            <Stack.Screen name="calendario" options={{ title: 'Calendario' }} />
+            <Stack.Screen name="perfil" options={{ title: 'Perfil' }} />
+            <Stack.Screen
+              name="dia"
+              options={{
+                headerShown: false,
+                presentation: 'formSheet',
+                sheetAllowedDetents: [0.5, 0.9],
+                sheetGrabberVisible: true,
+                sheetCornerRadius: 24,
+              }}
+            />
+          </Stack.Protected>
+        </Stack>
+      </ThemeProvider>
+    </GestureHandlerRootView>
   );
 }

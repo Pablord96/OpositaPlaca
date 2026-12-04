@@ -1,250 +1,323 @@
+import * as Haptics from 'expo-haptics';
+import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
+import { Gesture, GestureDetector } from 'react-native-gesture-handler';
+import Animated, { FadeIn, FadeOut, SlideInLeft, SlideInRight } from 'react-native-reanimated';
 
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
-import { Fila, Nota, Subtitulo, Tarjeta, Texto } from '@/components/ui';
-import { buscarExamen } from '@/data/banco';
 import {
+  categoriaTarea,
   DIAS_SEMANA,
-  huboActividad,
+  intensidad,
   MESES,
   moverMes,
+  rachaActual,
   resumenDia,
+  resumenMes,
   semanasDelMes,
   tareaDelDia,
+  type CategoriaPlan,
 } from '@/domain/calendario';
-import { tituloExamen } from '@/domain/examenes';
-import { deISO, diasHasta, formatoNumero, hoy } from '@/domain/fechas';
-import { ESPACIO, useTema } from '@/hooks/use-tema';
+import { deISO, diasHasta, hoy } from '@/domain/fechas';
+import { useColoresCalendario } from '@/hooks/use-colores-calendario';
+import { ESPACIO, RADIO, useTema } from '@/hooks/use-tema';
 import { useCuerpoActual } from '@/store/app-store';
 
 type Vista = 'mes' | 'anio';
+const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export default function Calendario() {
   const t = useTema();
+  const col = useColoresCalendario();
   const { cuerpo, estado, reglas } = useCuerpoActual();
   const fechaHoy = hoy();
   const [vista, setVista] = useState<Vista>('mes');
   const [{ anio, mes }, setMes] = useState(() => ({ anio: deISO(fechaHoy).getFullYear(), mes: deISO(fechaHoy).getMonth() }));
-  const [seleccion, setSeleccion] = useState(fechaHoy);
+  const [direccion, setDireccion] = useState<1 | -1>(1);
 
   const examen = estado.fechaExamen;
   const dias = examen ? diasHasta(examen, fechaHoy) : null;
-  const resumen = resumenDia(estado, seleccion);
-  const tarea = tareaDelDia(cuerpo, seleccion, examen);
+  const racha = rachaActual(estado, fechaHoy);
+  const delMes = resumenMes(estado, anio, mes);
 
-  const irAExamen = () => {
-    if (!examen) return;
-    const d = deISO(examen);
+  const cambiarMes = (delta: 1 | -1) => {
+    setDireccion(delta);
+    setMes((m) => (vista === 'mes' ? moverMes(m.anio, m.mes, delta) : { anio: m.anio + delta, mes: m.mes }));
+    Haptics.selectionAsync().catch(() => {});
+  };
+  const irA = (fecha: string) => {
+    const d = deISO(fecha);
+    setDireccion(fecha >= `${anio}-${String(mes + 1).padStart(2, '0')}-01` ? 1 : -1);
     setMes({ anio: d.getFullYear(), mes: d.getMonth() });
-    setSeleccion(examen);
     setVista('mes');
   };
+  const abrirDia = (fecha: string) => {
+    Haptics.selectionAsync().catch(() => {});
+    router.push({ pathname: '/dia', params: { fecha } });
+  };
 
-  const pestana = (v: Vista, texto: string) => (
-    <Pressable
-      accessibilityRole="tab"
-      accessibilityState={{ selected: vista === v }}
-      onPress={() => setVista(v)}
-      style={{ flex: 1, paddingVertical: 8, borderRadius: 999, alignItems: 'center', backgroundColor: vista === v ? t.tarjeta : 'transparent' }}>
-      <Text style={{ fontWeight: '700', color: vista === v ? t.acento : t.suave }}>{texto}</Text>
-    </Pressable>
-  );
+  // Deslizar a izquierda o derecha cambia de mes (o de año).
+  const deslizar = Gesture.Pan()
+    .runOnJS(true)
+    .activeOffsetX([-25, 25])
+    .failOffsetY([-15, 15])
+    .onEnd((e) => {
+      if (e.translationX < -50 || e.velocityX < -500) cambiarMes(1);
+      else if (e.translationX > 50 || e.velocityX > 500) cambiarMes(-1);
+    });
 
   return (
-    <ScrollView style={{ flex: 1, backgroundColor: t.fondo }} contentContainerStyle={{ padding: ESPACIO.l, paddingBottom: 48 }}>
+    <ScrollView style={{ flex: 1, backgroundColor: t.fondo }} contentContainerStyle={{ padding: ESPACIO.l, paddingBottom: 56 }}>
       <SelectorCuerpo />
 
-      <Tarjeta destacada>
-        <Fila>
-          <View style={{ flex: 1 }}>
-            <Text style={{ fontWeight: '700', color: t.texto }}>Examen de {reglas.nombre}</Text>
-            <Nota>
-              {examen
-                ? deISO(examen).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
-                : 'Sin fecha. Añádela en Perfil.'}
-            </Nota>
-          </View>
-          {dias != null ? (
-            <Pressable onPress={irAExamen} accessibilityRole="button" accessibilityLabel="Ir al día del examen" style={{ alignItems: 'center' }}>
-              <Text style={{ fontSize: 26, fontWeight: '800', color: t.acento }}>{dias >= 0 ? dias : '–'}</Text>
-              <Nota>días</Nota>
-            </Pressable>
-          ) : null}
-        </Fila>
-      </Tarjeta>
+      {/* Cuenta atrás */}
+      <Pressable
+        onPress={() => examen && irA(examen)}
+        accessibilityRole="button"
+        accessibilityLabel={examen ? `Faltan ${dias} días para el examen. Toca para verlo en el calendario` : 'Sin fecha de examen'}
+        style={({ pressed }) => ({
+          backgroundColor: t.cabecera,
+          borderRadius: RADIO.l,
+          padding: ESPACIO.l,
+          marginBottom: ESPACIO.m,
+          opacity: pressed ? 0.9 : 1,
+          borderCurve: 'continuous',
+        })}>
+        <Text style={{ color: 'rgba(255,255,255,0.8)', fontWeight: '600', fontSize: 13, textTransform: 'uppercase', letterSpacing: 0.6 }}>
+          Examen de {reglas.nombre}
+        </Text>
+        {examen && dias != null ? (
+          <>
+            <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 8, marginTop: 4 }}>
+              <Text style={{ color: '#fff', fontSize: 56, fontWeight: '800', fontVariant: ['tabular-nums'], lineHeight: 60 }}>
+                {Math.max(0, dias)}
+              </Text>
+              <Text style={{ color: '#fff', fontSize: 18, fontWeight: '600', marginBottom: 8 }}>{dias === 1 ? 'día' : 'días'}</Text>
+            </View>
+            <Text style={{ color: 'rgba(255,255,255,0.85)', fontSize: 15 }}>
+              {capital(deISO(examen).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))}
+            </Text>
+            <View style={{ flexDirection: 'row', gap: 8, marginTop: 14 }}>
+              {[
+                { v: Math.max(0, Math.ceil(dias / 7)), l: 'semanas' },
+                { v: racha, l: racha === 1 ? 'día de racha' : 'días de racha' },
+                { v: estado.simulacros.length, l: 'simulacros' },
+              ].map((x) => (
+                <View key={x.l} style={{ flex: 1, backgroundColor: 'rgba(255,255,255,0.14)', borderRadius: 12, paddingVertical: 8, alignItems: 'center' }}>
+                  <Text style={{ color: '#fff', fontSize: 20, fontWeight: '800' }}>{x.v}</Text>
+                  <Text style={{ color: 'rgba(255,255,255,0.8)', fontSize: 11 }}>{x.l}</Text>
+                </View>
+              ))}
+            </View>
+          </>
+        ) : (
+          <Pressable onPress={() => router.push('/perfil')} accessibilityRole="button">
+            <Text style={{ color: '#fff', fontSize: 20, fontWeight: '700', marginTop: 6 }}>Añade la fecha del examen</Text>
+            <Text style={{ color: 'rgba(255,255,255,0.85)', marginTop: 2 }}>Toca para ir a Perfil</Text>
+          </Pressable>
+        )}
+      </Pressable>
 
+      {/* Mes / Año */}
       <View style={{ flexDirection: 'row', backgroundColor: t.linea, borderRadius: 999, padding: 3, marginBottom: ESPACIO.m }} accessibilityRole="tablist">
-        {pestana('mes', 'Mes')}
-        {pestana('anio', 'Año')}
+        {(['mes', 'anio'] as const).map((v) => (
+          <Pressable
+            key={v}
+            accessibilityRole="tab"
+            accessibilityState={{ selected: vista === v }}
+            onPress={() => setVista(v)}
+            style={{ flex: 1, paddingVertical: 9, borderRadius: 999, alignItems: 'center', backgroundColor: vista === v ? t.tarjeta : 'transparent' }}>
+            <Text style={{ fontWeight: '700', color: vista === v ? t.acento : t.suave }}>{v === 'mes' ? 'Mes' : 'Año'}</Text>
+          </Pressable>
+        ))}
       </View>
 
-      <Fila style={{ marginBottom: ESPACIO.s }}>
+      {/* Navegación */}
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: ESPACIO.s }}>
+        <Text style={{ flex: 1, fontSize: 22, fontWeight: '800', color: t.texto }}>
+          {vista === 'mes' ? `${capital(MESES[mes])} ${anio}` : anio}
+        </Text>
         <Pressable
+          onPress={() => irA(fechaHoy)}
           accessibilityRole="button"
-          accessibilityLabel={vista === 'mes' ? 'Mes anterior' : 'Año anterior'}
-          hitSlop={12}
-          onPress={() => setMes(vista === 'mes' ? moverMes(anio, mes, -1) : { anio: anio - 1, mes })}>
-          <Text style={{ fontSize: 26, color: t.acento, paddingHorizontal: 8 }}>‹</Text>
+          style={{ paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999, backgroundColor: t.acentoSuave, marginRight: 8 }}>
+          <Text style={{ color: t.acento, fontWeight: '700' }}>Hoy</Text>
         </Pressable>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityHint="Vuelve a hoy"
-          onPress={() => {
-            const d = deISO(fechaHoy);
-            setMes({ anio: d.getFullYear(), mes: d.getMonth() });
-            setSeleccion(fechaHoy);
-          }}>
-          <Text style={{ fontSize: 18, fontWeight: '700', color: t.texto }}>
-            {vista === 'mes' ? `${MESES[mes].charAt(0).toUpperCase()}${MESES[mes].slice(1)} ${anio}` : anio}
-          </Text>
-        </Pressable>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={vista === 'mes' ? 'Mes siguiente' : 'Año siguiente'}
-          hitSlop={12}
-          onPress={() => setMes(vista === 'mes' ? moverMes(anio, mes, 1) : { anio: anio + 1, mes })}>
-          <Text style={{ fontSize: 26, color: t.acento, paddingHorizontal: 8 }}>›</Text>
-        </Pressable>
-      </Fila>
+        {([-1, 1] as const).map((d) => (
+          <Pressable
+            key={d}
+            onPress={() => cambiarMes(d)}
+            accessibilityRole="button"
+            accessibilityLabel={d < 0 ? 'Anterior' : 'Siguiente'}
+            hitSlop={8}
+            style={{ width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: t.tarjeta, marginLeft: 6 }}>
+            <Text style={{ fontSize: 22, color: t.acento, marginTop: -2 }}>{d < 0 ? '‹' : '›'}</Text>
+          </Pressable>
+        ))}
+      </View>
 
-      {vista === 'mes' ? (
-        <Tarjeta style={{ padding: ESPACIO.s }}>
-          <View style={{ flexDirection: 'row' }}>
-            {DIAS_SEMANA.map((d) => (
-              <Text key={d} style={{ flex: 1, textAlign: 'center', color: t.suave, fontWeight: '700', marginBottom: 4 }}>
-                {d}
-              </Text>
-            ))}
-          </View>
-          {semanasDelMes(anio, mes).map((semana, i) => (
-            <View key={i} style={{ flexDirection: 'row' }}>
-              {semana.map((f, j) => {
-                if (!f) return <View key={j} style={{ flex: 1, aspectRatio: 1 }} />;
-                const esExamen = f === examen;
-                const esHoy = f === fechaHoy;
-                const sel = f === seleccion;
-                const r = resumenDia(estado, f);
+      <GestureDetector gesture={deslizar}>
+        <View>
+          {vista === 'mes' ? (
+            <Animated.View
+              key={`${anio}-${mes}`}
+              entering={(direccion > 0 ? SlideInRight : SlideInLeft).duration(240)}
+              exiting={FadeOut.duration(120)}
+              style={{ backgroundColor: t.tarjeta, borderRadius: RADIO.l, padding: ESPACIO.s, borderCurve: 'continuous' }}>
+              <View style={{ flexDirection: 'row', marginBottom: 4 }}>
+                {DIAS_SEMANA.map((d, i) => (
+                  <Text key={d} style={{ flex: 1, textAlign: 'center', color: i >= 5 ? t.suave : t.texto, fontWeight: '700', fontSize: 12, opacity: 0.7 }}>
+                    {d}
+                  </Text>
+                ))}
+              </View>
+              {semanasDelMes(anio, mes).map((semana, i) => (
+                <View key={i} style={{ flexDirection: 'row' }}>
+                  {semana.map((f, j) => {
+                    if (!f) return <View key={j} style={{ flex: 1, aspectRatio: 0.9, margin: 2 }} />;
+                    const r = resumenDia(estado, f);
+                    const nivel = intensidad(r);
+                    const esExamen = f === examen;
+                    const esHoy = f === fechaHoy;
+                    const futuro = f > fechaHoy;
+                    const cat = categoriaTarea(tareaDelDia(cuerpo, f, examen));
+                    return (
+                      <Pressable
+                        key={f}
+                        onPress={() => abrirDia(f)}
+                        accessibilityRole="button"
+                        accessibilityLabel={`${deISO(f).getDate()} de ${MESES[mes]}${esExamen ? ', día del examen' : ''}${nivel ? ', con actividad' : ''}`}
+                        style={({ pressed }) => ({
+                          flex: 1,
+                          aspectRatio: 0.9,
+                          margin: 2,
+                          borderRadius: 12,
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          backgroundColor: esExamen ? t.mal : col.calor(nivel),
+                          borderWidth: esHoy ? 2 : 0,
+                          borderColor: t.texto,
+                          transform: [{ scale: pressed ? 0.92 : 1 }],
+                          borderCurve: 'continuous',
+                        })}>
+                        <Text
+                          style={{
+                            fontSize: 15,
+                            fontWeight: esHoy || esExamen ? '800' : '600',
+                            color: esExamen ? '#fff' : nivel ? col.textoSobreCalor(nivel) : futuro ? t.texto : t.suave,
+                            fontVariant: ['tabular-nums'],
+                          }}>
+                          {deISO(f).getDate()}
+                        </Text>
+                        {esExamen ? (
+                          <Text style={{ fontSize: 8, fontWeight: '800', color: '#fff', letterSpacing: 0.3 }}>EXAMEN</Text>
+                        ) : futuro && cat ? (
+                          <View style={{ width: 14, height: 3, borderRadius: 2, marginTop: 3, backgroundColor: col.categoria[cat] }} />
+                        ) : (
+                          <View style={{ height: 6 }} />
+                        )}
+                      </Pressable>
+                    );
+                  })}
+                </View>
+              ))}
+            </Animated.View>
+          ) : (
+            <Animated.View key={`anio-${anio}`} entering={FadeIn.duration(220)} style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
+              {MESES.map((nombre, m) => {
+                const rm = resumenMes(estado, anio, m);
+                const actual = anio === deISO(fechaHoy).getFullYear() && m === deISO(fechaHoy).getMonth();
                 return (
                   <Pressable
-                    key={f}
-                    onPress={() => setSeleccion(f)}
+                    key={nombre}
                     accessibilityRole="button"
-                    accessibilityState={{ selected: sel }}
-                    accessibilityLabel={`${deISO(f).getDate()} de ${MESES[mes]}${esExamen ? ', examen' : ''}${huboActividad(r) ? ', con actividad' : ''}`}
-                    style={{
-                      flex: 1,
-                      aspectRatio: 1,
-                      margin: 2,
-                      borderRadius: 10,
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      backgroundColor: esExamen ? t.cabecera : sel ? t.acentoSuave : 'transparent',
-                      borderWidth: esHoy ? 2 : 0,
+                    accessibilityLabel={`${nombre} de ${anio}: ${rm.diasActivos} días con actividad`}
+                    onPress={() => {
+                      setDireccion(1);
+                      setMes({ anio, mes: m });
+                      setVista('mes');
+                    }}
+                    style={({ pressed }) => ({
+                      width: '31.8%',
+                      backgroundColor: t.tarjeta,
+                      borderRadius: 14,
+                      padding: 8,
+                      marginBottom: 8,
+                      borderWidth: actual ? 1.5 : 0,
                       borderColor: t.acento,
-                    }}>
-                    <Text style={{ fontWeight: esHoy || esExamen ? '800' : '500', color: esExamen ? '#fff' : f < fechaHoy ? t.suave : t.texto }}>
-                      {deISO(f).getDate()}
-                    </Text>
-                    <View style={{ flexDirection: 'row', gap: 2, height: 6, marginTop: 2 }}>
-                      {r.simulacros.length ? <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: esExamen ? '#fff' : t.acento }} /> : null}
-                      {r.preguntas && !r.simulacros.length ? <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: t.suave }} /> : null}
-                      {r.marcas ? <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: t.ok }} /> : null}
+                      opacity: pressed ? 0.75 : 1,
+                    })}>
+                    <Text style={{ fontWeight: '800', color: actual ? t.acento : t.texto, fontSize: 13 }}>{capital(nombre.slice(0, 3))}</Text>
+                    <View style={{ marginVertical: 4 }}>
+                      {semanasDelMes(anio, m).map((s, i) => (
+                        <View key={i} style={{ flexDirection: 'row' }}>
+                          {s.map((f, j) => (
+                            <View key={j} style={{ flex: 1, aspectRatio: 1, padding: 0.8 }}>
+                              {f ? (
+                                <View
+                                  style={{
+                                    flex: 1,
+                                    borderRadius: 2,
+                                    backgroundColor: f === examen ? t.mal : intensidad(resumenDia(estado, f)) ? col.calor(intensidad(resumenDia(estado, f))) : t.linea,
+                                    borderWidth: f === fechaHoy ? 1 : 0,
+                                    borderColor: t.texto,
+                                  }}
+                                />
+                              ) : null}
+                            </View>
+                          ))}
+                        </View>
+                      ))}
                     </View>
+                    <Text style={{ fontSize: 11, color: t.suave }}>{rm.diasActivos ? `${rm.diasActivos} días activos` : ' '}</Text>
                   </Pressable>
                 );
               })}
+            </Animated.View>
+          )}
+        </View>
+      </GestureDetector>
+
+      {/* Resumen del mes */}
+      {vista === 'mes' ? (
+        <View style={{ flexDirection: 'row', gap: 8, marginTop: ESPACIO.m }}>
+          {[
+            { v: delMes.diasActivos, l: 'días activos' },
+            { v: delMes.preguntas, l: 'preguntas' },
+            { v: delMes.simulacros, l: 'simulacros' },
+          ].map((x) => (
+            <View key={x.l} style={{ flex: 1, backgroundColor: t.tarjeta, borderRadius: 14, padding: 10, alignItems: 'center' }}>
+              <Text style={{ fontSize: 20, fontWeight: '800', color: t.texto }}>{x.v}</Text>
+              <Text style={{ fontSize: 12, color: t.suave }}>{x.l}</Text>
             </View>
           ))}
-          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12, marginTop: 8, paddingHorizontal: 4 }}>
-            {[
-              { c: t.acento, l: 'Simulacro' },
-              { c: t.suave, l: 'Test' },
-              { c: t.ok, l: 'Marca física' },
-            ].map((x) => (
-              <View key={x.l} style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
-                <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: x.c }} />
-                <Text style={{ fontSize: 12, color: t.suave }}>{x.l}</Text>
+        </View>
+      ) : null}
+
+      {/* Leyenda */}
+      <View style={{ backgroundColor: t.tarjeta, borderRadius: 14, padding: 12, marginTop: ESPACIO.m, gap: 10 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+          <Text style={{ fontSize: 12, color: t.suave, width: 64 }}>Actividad</Text>
+          <Text style={{ fontSize: 11, color: t.suave }}>Menos</Text>
+          {[0, 1, 2, 3, 4].map((n) => (
+            <View key={n} style={{ width: 16, height: 16, borderRadius: 4, backgroundColor: n ? col.calor(n) : t.linea }} />
+          ))}
+          <Text style={{ fontSize: 11, color: t.suave }}>Más</Text>
+        </View>
+        <View style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 6 }}>
+          <Text style={{ fontSize: 12, color: t.suave, width: 64 }}>Plan</Text>
+          <View style={{ flex: 1, flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
+            {(Object.keys(col.categoria) as CategoriaPlan[]).map((c) => (
+              <View key={c} style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
+                <View style={{ width: 14, height: c === 'examen' ? 10 : 3, borderRadius: 2, backgroundColor: col.categoria[c] }} />
+                <Text style={{ fontSize: 12, color: t.texto }}>{col.nombreCategoria[c]}</Text>
               </View>
             ))}
           </View>
-        </Tarjeta>
-      ) : (
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
-          {MESES.map((nombre, m) => {
-            const semanas = semanasDelMes(anio, m);
-            return (
-              <Pressable
-                key={nombre}
-                accessibilityRole="button"
-                accessibilityLabel={`Ver ${nombre} de ${anio}`}
-                onPress={() => {
-                  setMes({ anio, mes: m });
-                  setVista('mes');
-                }}
-                style={{ width: '31.5%', backgroundColor: t.tarjeta, borderRadius: 12, padding: 6, marginBottom: 8 }}>
-                <Text style={{ fontWeight: '700', color: t.texto, fontSize: 12, marginBottom: 2 }}>{nombre}</Text>
-                {semanas.map((s, i) => (
-                  <View key={i} style={{ flexDirection: 'row' }}>
-                    {s.map((f, j) => {
-                      if (!f) return <View key={j} style={{ flex: 1, height: 9 }} />;
-                      const esExamen = f === examen;
-                      const activo = huboActividad(resumenDia(estado, f));
-                      return (
-                        <View key={j} style={{ flex: 1, height: 9, alignItems: 'center', justifyContent: 'center' }}>
-                          <View
-                            style={{
-                              width: esExamen ? 8 : 5,
-                              height: esExamen ? 8 : 5,
-                              borderRadius: 4,
-                              backgroundColor: esExamen ? t.mal : activo ? t.acento : f === fechaHoy ? t.texto : t.linea,
-                            }}
-                          />
-                        </View>
-                      );
-                    })}
-                  </View>
-                ))}
-              </Pressable>
-            );
-          })}
-          <Nota>Rojo: examen. Color del cuerpo: días con actividad.</Nota>
         </View>
-      )}
-
-      {vista === 'mes' ? (
-        <>
-          <Subtitulo>{deISO(seleccion).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' })}</Subtitulo>
-          <Tarjeta>
-            <Fila>
-              <Texto suave>Plan</Texto>
-              <Text style={{ fontWeight: '700', color: tarea === 'Examen' ? t.mal : t.texto }}>{tarea ?? 'Examen ya celebrado'}</Text>
-            </Fila>
-            {huboActividad(resumen) ? (
-              <View style={{ marginTop: 8, gap: 4 }}>
-                {resumen.preguntas ? (
-                  <Texto>
-                    {resumen.preguntas} preguntas respondidas, {resumen.aciertos} acertadas
-                  </Texto>
-                ) : null}
-                {resumen.simulacros.map((s, i) => {
-                  const ex = s.examen ? buscarExamen(s.examen) : undefined;
-                  return (
-                    <Texto key={i}>
-                      Simulacro{ex ? ` ${tituloExamen(ex)}` : ''}: {formatoNumero(s.nota)} / {reglas.escalaNota}
-                    </Texto>
-                  );
-                })}
-                {resumen.marcas ? <Texto>{resumen.marcas} marcas físicas registradas</Texto> : null}
-                {resumen.ortografia ? <Texto>{resumen.ortografia} prácticas de ortografía</Texto> : null}
-              </View>
-            ) : seleccion <= fechaHoy ? (
-              <Nota>Sin actividad registrada este día.</Nota>
-            ) : null}
-          </Tarjeta>
-          <Nota>El calendario muestra solo {reglas.nombre}. Cada cuerpo tiene su propio calendario y su fecha de examen.</Nota>
-        </>
-      ) : null}
+        <Text style={{ fontSize: 12, color: t.suave }}>Toca un día para ver su detalle. Desliza para cambiar de {vista === 'mes' ? 'mes' : 'año'}.</Text>
+      </View>
     </ScrollView>
   );
 }

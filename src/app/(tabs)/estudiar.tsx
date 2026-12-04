@@ -1,8 +1,9 @@
 import { router } from 'expo-router';
 
+import { CabeceraPestana } from '@/components/cabecera';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
-import { Boton, Nota, Opcion, Subtitulo, Tarjeta, Texto, Titulo } from '@/components/ui';
+import { Boton, Nota, Opcion, Subtitulo, Tarjeta, Texto } from '@/components/ui';
 import { examenesDe, preguntasDe, preguntasDeBloque } from '@/data/banco';
 import { LIMITES_GRATIS } from '@/domain/acceso';
 import { useAcceso } from '@/hooks/use-acceso';
@@ -27,8 +28,8 @@ export default function Estudiar() {
 
   return (
     <Pantalla>
+      <CabeceraPestana titulo="Estudiar" />
       <SelectorCuerpo />
-      <Titulo>Estudiar</Titulo>
 
       {!acceso.premium ? (
         <Tarjeta>
