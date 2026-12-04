@@ -1,0 +1,664 @@
+{
+ "id": "GC-T18",
+ "cuerpo": "GC",
+ "numero": 18,
+ "bloque": 2,
+ "titulo": "Topografía",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Instituto Geográfico Nacional (IGN): recursos educativos de cartografía y topografía",
+   "url": "https://www.ign.es"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Elementos geográficos",
+   "puntos": [
+    "Eje terrestre: línea imaginaria de giro que corta la superficie en los polos norte y sur.",
+    "Meridianos: semicírculos máximos de polo a polo; el de Greenwich es el origen (0°). Paralelos: círculos perpendiculares al eje; el ecuador es el mayor y divide la Tierra en hemisferio norte y sur.",
+    "Puntos cardinales (N, S, E, O) y colaterales (NE, SE, SO, NO).",
+    "Coordenadas geográficas: latitud (distancia angular al ecuador, de 0° a 90° N o S) y longitud (distancia angular al meridiano de Greenwich, de 0° a 180° E u O).",
+    "Acimut: ángulo con el norte medido en el sentido de las agujas del reloj, de 0° a 360°. Rumbo: ángulo menor de 90° contado desde el norte o el sur hacia el este o el oeste (por ejemplo, S 60° E equivale a un acimut de 120°). Declinación magnética: ángulo entre el norte geográfico y el magnético."
+   ]
+  },
+  {
+   "titulo": "Unidades de medida y escalas",
+   "puntos": [
+    "Unidades lineales: el metro y sus múltiplos; la milla náutica mide 1.852 m.",
+    "Unidades angulares: sexagesimal (360°, con 60′ por grado y 60″ por minuto), centesimal (400 grados, con 100 minutos por grado) y milésima artillera (6.400 por circunferencia). El ángulo recto es 90° o 100 grados centesimales.",
+    "Escala: relación entre la distancia en el plano y la real. Numérica (1:50.000: 1 cm son 500 m) o gráfica (segmento graduado). A menor denominador, mayor escala y más detalle.",
+    "Para convertir: distancia real = distancia en el plano × denominador; distancia en el plano = distancia real / denominador (trabajando en la misma unidad)."
+   ]
+  },
+  {
+   "titulo": "Representación del terreno",
+   "puntos": [
+    "Planimetría: representación en proyección horizontal sin el relieve. Altimetría: representación del relieve mediante cotas, curvas de nivel y perfiles.",
+    "Sistema de planos acotados: cada punto se representa por su proyección horizontal y su cota. En España las altitudes se refieren al nivel medio del mar en Alicante.",
+    "Curvas de nivel: unen puntos de igual altitud; la equidistancia es la diferencia de altitud entre dos consecutivas. Curvas juntas indican pendiente fuerte y separadas, suave.",
+    "Pendiente = desnivel / distancia horizontal × 100. Una pendiente del 100 % equivale a 45°.",
+    "Accidentes: cima o cerro (curvas cerradas con cota creciente hacia dentro), depresión u hondonada (cota decreciente hacia dentro), divisoria (línea de cumbres), vaguada (línea de unión de aguas, con las uves de las curvas apuntando a cotas mayores), espolón (saliente lateral, con uves hacia cotas menores) y collado (punto bajo entre dos elevaciones)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T18-001",
+   "enunciado": "La línea imaginaria alrededor de la cual gira la Tierra y que corta su superficie en los polos se llama:",
+   "opciones": [
+    "Ecuador.",
+    "Eje terrestre.",
+    "Meridiano origen.",
+    "Eclíptica."
+   ],
+   "correcta": 1,
+   "explicacion": "El eje terrestre une el polo norte y el polo sur.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-002",
+   "enunciado": "Los semicírculos máximos imaginarios que van de polo a polo se denominan:",
+   "opciones": [
+    "Meridianos.",
+    "Paralelos.",
+    "Trópicos.",
+    "Curvas de nivel."
+   ],
+   "correcta": 0,
+   "explicacion": "Todos los meridianos pasan por ambos polos.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-003",
+   "enunciado": "Los círculos imaginarios perpendiculares al eje terrestre se denominan:",
+   "opciones": [
+    "Meridianos.",
+    "Acimutes.",
+    "Husos horarios.",
+    "Paralelos."
+   ],
+   "correcta": 3,
+   "explicacion": "El mayor de ellos es el ecuador.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-004",
+   "enunciado": "El ecuador divide la Tierra en:",
+   "opciones": [
+    "Hemisferio este y hemisferio oeste.",
+    "Zona tórrida y zona templada.",
+    "Hemisferio norte y hemisferio sur.",
+    "Husos de quince grados."
+   ],
+   "correcta": 2,
+   "explicacion": "El ecuador es el paralelo de latitud 0°.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-005",
+   "enunciado": "¿Qué meridiano se toma internacionalmente como origen de las longitudes (0°)?",
+   "opciones": [
+    "El de Madrid.",
+    "El de Greenwich.",
+    "El de París.",
+    "El de Cádiz."
+   ],
+   "correcta": 1,
+   "explicacion": "Las longitudes se cuentan hacia el este y el oeste del meridiano de Greenwich.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-006",
+   "enunciado": "La latitud de un punto es:",
+   "opciones": [
+    "Su distancia angular al ecuador, medida sobre su meridiano.",
+    "Su distancia angular al meridiano de Greenwich.",
+    "Su altitud sobre el nivel del mar.",
+    "El ángulo que forma su dirección con el norte."
+   ],
+   "correcta": 0,
+   "explicacion": "Se expresa de 0° a 90° norte o sur.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-007",
+   "enunciado": "La longitud geográfica de un punto puede valer, como máximo:",
+   "opciones": [
+    "90° este u oeste.",
+    "360° este.",
+    "400 grados centesimales.",
+    "180° este u oeste."
+   ],
+   "correcta": 3,
+   "explicacion": "Se mide desde el meridiano de Greenwich hacia el este o hacia el oeste.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-008",
+   "enunciado": "La latitud de un punto situado en el polo norte es:",
+   "opciones": [
+    "0°.",
+    "180° N.",
+    "90° N.",
+    "45° N."
+   ],
+   "correcta": 2,
+   "explicacion": "La latitud máxima es 90°, en los polos.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-009",
+   "enunciado": "¿Cuál es la latitud de cualquier punto situado sobre el ecuador?",
+   "opciones": [
+    "90°.",
+    "0°.",
+    "180°.",
+    "Depende de su longitud."
+   ],
+   "correcta": 1,
+   "explicacion": "El ecuador es el paralelo de origen de las latitudes.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-010",
+   "enunciado": "Las direcciones noreste, sureste, suroeste y noroeste son puntos:",
+   "opciones": [
+    "Colaterales.",
+    "Cardinales.",
+    "Equinocciales.",
+    "Polares."
+   ],
+   "correcta": 0,
+   "explicacion": "Los cardinales son norte, sur, este y oeste; los colaterales están entre ellos.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-011",
+   "enunciado": "El acimut de una dirección es el ángulo que forma con el norte, medido:",
+   "opciones": [
+    "En sentido contrario a las agujas del reloj, de 0° a 90°.",
+    "Desde el este hacia el sur, de 0° a 180°.",
+    "Desde el ecuador hacia el polo.",
+    "En el sentido de las agujas del reloj, de 0° a 360°."
+   ],
+   "correcta": 3,
+   "explicacion": "Un acimut de 90° corresponde al este y uno de 180° al sur.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-012",
+   "enunciado": "Una dirección con acimut de 270° apunta hacia el:",
+   "opciones": [
+    "Este.",
+    "Sur.",
+    "Oeste.",
+    "Noroeste."
+   ],
+   "correcta": 2,
+   "explicacion": "0° norte, 90° este, 180° sur y 270° oeste.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-013",
+   "enunciado": "El rumbo de una dirección se expresa como un ángulo:",
+   "opciones": [
+    "De 0° a 360° contado siempre desde el norte.",
+    "Menor de 90°, contado desde el norte o el sur hacia el este o el oeste.",
+    "Contado desde el ecuador hacia los polos.",
+    "De 0° a 400° contado desde el oeste."
+   ],
+   "correcta": 1,
+   "explicacion": "Por ejemplo, N 30° E o S 45° O.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-014",
+   "enunciado": "Una dirección con acimut de 120° tiene un rumbo de:",
+   "opciones": [
+    "S 60° E.",
+    "N 60° E.",
+    "S 30° E.",
+    "N 120° E."
+   ],
+   "correcta": 0,
+   "explicacion": "180° − 120° = 60°, medidos desde el sur hacia el este.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T18-015",
+   "enunciado": "El ángulo que forman el norte geográfico y el norte magnético en un lugar se llama:",
+   "opciones": [
+    "Latitud.",
+    "Convergencia de meridianos.",
+    "Equidistancia.",
+    "Declinación magnética."
+   ],
+   "correcta": 3,
+   "explicacion": "La brújula señala el norte magnético, no el geográfico.",
+   "referencia": "Topografía: elementos geográficos",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-016",
+   "enunciado": "En el sistema sexagesimal, la circunferencia se divide en:",
+   "opciones": [
+    "400 grados.",
+    "6.400 milésimas.",
+    "360 grados.",
+    "100 grados."
+   ],
+   "correcta": 2,
+   "explicacion": "Cada grado tiene 60 minutos y cada minuto 60 segundos.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-017",
+   "enunciado": "En el sistema centesimal, la circunferencia completa mide:",
+   "opciones": [
+    "360 grados.",
+    "400 grados centesimales.",
+    "200 grados centesimales.",
+    "6.400 grados centesimales."
+   ],
+   "correcta": 1,
+   "explicacion": "Cada grado centesimal tiene 100 minutos centesimales.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-018",
+   "enunciado": "Un ángulo recto equivale a:",
+   "opciones": [
+    "90° sexagesimales o 100 grados centesimales.",
+    "100° sexagesimales o 90 grados centesimales.",
+    "180° sexagesimales.",
+    "400 grados centesimales."
+   ],
+   "correcta": 0,
+   "explicacion": "Un cuarto de circunferencia: 360/4 o 400/4.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-019",
+   "enunciado": "¿En cuántas milésimas artilleras se divide la circunferencia en el sistema empleado por las fuerzas de la OTAN?",
+   "opciones": [
+    "4.000.",
+    "3.600.",
+    "1.000.",
+    "6.400."
+   ],
+   "correcta": 3,
+   "explicacion": "La milésima artillera divide la circunferencia en 6.400 partes.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T18-020",
+   "enunciado": "¿Cuántos minutos tiene un grado sexagesimal?",
+   "opciones": [
+    "100.",
+    "30.",
+    "60.",
+    "3.600."
+   ],
+   "correcta": 2,
+   "explicacion": "1° = 60′ y 1′ = 60″.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-021",
+   "enunciado": "La milla náutica equivale a:",
+   "opciones": [
+    "1.609 metros.",
+    "1.852 metros.",
+    "1.000 metros.",
+    "2.000 metros."
+   ],
+   "correcta": 1,
+   "explicacion": "Corresponde aproximadamente a un minuto de arco de latitud.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-022",
+   "enunciado": "La escala de un mapa expresa:",
+   "opciones": [
+    "La relación entre una distancia en el plano y su correspondiente en el terreno.",
+    "La altitud media del terreno representado.",
+    "La diferencia de altitud entre curvas de nivel.",
+    "El ángulo con el norte magnético."
+   ],
+   "correcta": 0,
+   "explicacion": "Se expresa de forma numérica (1:50.000) o gráfica.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-023",
+   "enunciado": "En un mapa a escala 1:50.000, 1 cm del plano equivale en el terreno a:",
+   "opciones": [
+    "50 metros.",
+    "5 kilómetros.",
+    "5.000 metros.",
+    "500 metros."
+   ],
+   "correcta": 3,
+   "explicacion": "50.000 cm = 500 m.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-024",
+   "enunciado": "En un mapa a escala 1:25.000, dos puntos separados 4 cm en el plano están en el terreno a:",
+   "opciones": [
+    "100 metros.",
+    "10 kilómetros.",
+    "1 kilómetro.",
+    "4 kilómetros."
+   ],
+   "correcta": 2,
+   "explicacion": "4 × 25.000 = 100.000 cm = 1 km.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-025",
+   "enunciado": "¿Cuál de estas escalas es mayor, es decir, representa el terreno con más detalle?",
+   "opciones": [
+    "1:50.000.",
+    "1:10.000.",
+    "1:200.000.",
+    "1:1.000.000."
+   ],
+   "correcta": 1,
+   "explicacion": "Cuanto menor es el denominador, mayor es la escala.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-026",
+   "enunciado": "Una distancia real de 3 km se representa a escala 1:100.000 con:",
+   "opciones": [
+    "3 centímetros.",
+    "30 centímetros.",
+    "3 milímetros.",
+    "0,3 centímetros."
+   ],
+   "correcta": 0,
+   "explicacion": "300.000 cm / 100.000 = 3 cm.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-027",
+   "enunciado": "La escala gráfica consiste en:",
+   "opciones": [
+    "Una fracción con numerador 1.",
+    "Un listado de altitudes.",
+    "Una rosa de los vientos.",
+    "Un segmento dividido en partes que indican su equivalencia en el terreno."
+   ],
+   "correcta": 3,
+   "explicacion": "Permite medir directamente sobre el mapa aunque este se amplíe o reduzca.",
+   "referencia": "Topografía: unidades y escalas",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-028",
+   "enunciado": "La planimetría representa el terreno:",
+   "opciones": [
+    "Solo por sus altitudes.",
+    "Mediante perfiles verticales exclusivamente.",
+    "En proyección horizontal, sin tener en cuenta el relieve.",
+    "En tres dimensiones a escala real."
+   ],
+   "correcta": 2,
+   "explicacion": "La altimetría se ocupa, en cambio, de representar el relieve.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-029",
+   "enunciado": "La parte de la topografía que estudia y representa el relieve y las altitudes del terreno es la:",
+   "opciones": [
+    "Planimetría.",
+    "Altimetría.",
+    "Cartografía náutica.",
+    "Fotointerpretación."
+   ],
+   "correcta": 1,
+   "explicacion": "Utiliza cotas, curvas de nivel y perfiles.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-030",
+   "enunciado": "Las curvas de nivel son líneas que unen puntos:",
+   "opciones": [
+    "De igual altitud.",
+    "De igual latitud.",
+    "De igual pendiente.",
+    "Situados a igual distancia del mar."
+   ],
+   "correcta": 0,
+   "explicacion": "Resultan de cortar el terreno con planos horizontales equidistantes.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-031",
+   "enunciado": "La diferencia de altitud entre dos curvas de nivel consecutivas se denomina:",
+   "opciones": [
+    "Escala.",
+    "Cota.",
+    "Pendiente.",
+    "Equidistancia."
+   ],
+   "correcta": 3,
+   "explicacion": "Es constante en un mismo mapa.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-032",
+   "enunciado": "Cuando las curvas de nivel aparecen muy juntas en el mapa, el terreno tiene:",
+   "opciones": [
+    "Una pendiente suave.",
+    "Una zona llana.",
+    "Una pendiente fuerte.",
+    "Una depresión cerrada en todo caso."
+   ],
+   "correcta": 2,
+   "explicacion": "A igual equidistancia, menos separación horizontal implica más pendiente.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-033",
+   "enunciado": "En España, las altitudes se refieren al nivel medio del mar en:",
+   "opciones": [
+    "Cádiz.",
+    "Alicante.",
+    "Santander.",
+    "Barcelona."
+   ],
+   "correcta": 1,
+   "explicacion": "Es el origen de la red de nivelación española.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-034",
+   "enunciado": "El sistema de planos acotados representa cada punto del terreno mediante:",
+   "opciones": [
+    "Su proyección horizontal y un número que indica su altura (cota).",
+    "Su latitud y longitud exclusivamente.",
+    "Un color según su temperatura.",
+    "Una vista en perspectiva."
+   ],
+   "correcta": 0,
+   "explicacion": "Es la base de la representación del relieve con curvas de nivel.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-035",
+   "enunciado": "La pendiente entre dos puntos se calcula dividiendo:",
+   "opciones": [
+    "La distancia horizontal por el desnivel.",
+    "La altitud del punto más alto por la escala.",
+    "La distancia en el mapa por la equidistancia.",
+    "El desnivel entre ellos por la distancia horizontal que los separa."
+   ],
+   "correcta": 3,
+   "explicacion": "Multiplicada por 100 se expresa en porcentaje.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-036",
+   "enunciado": "Dos puntos separados 800 m en horizontal tienen un desnivel de 40 m. La pendiente es del:",
+   "opciones": [
+    "20 %.",
+    "0,5 %.",
+    "5 %.",
+    "40 %."
+   ],
+   "correcta": 2,
+   "explicacion": "40 / 800 × 100 = 5 %.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-037",
+   "enunciado": "Una pendiente del 100 % equivale a un ángulo de:",
+   "opciones": [
+    "90°.",
+    "45°.",
+    "100°.",
+    "60°."
+   ],
+   "correcta": 1,
+   "explicacion": "El desnivel es igual a la distancia horizontal.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T18-038",
+   "enunciado": "En un mapa a escala 1:50.000 con equidistancia de 20 m, dos curvas consecutivas están separadas 2 mm. La pendiente entre ellas es del:",
+   "opciones": [
+    "20 %.",
+    "2 %.",
+    "10 %.",
+    "40 %."
+   ],
+   "correcta": 0,
+   "explicacion": "2 mm × 50.000 = 100 m; 20 / 100 × 100 = 20 %.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T18-039",
+   "enunciado": "La línea que une los puntos más bajos de un valle, por donde corren las aguas, se llama:",
+   "opciones": [
+    "Divisoria.",
+    "Collado.",
+    "Espolón.",
+    "Vaguada."
+   ],
+   "correcta": 3,
+   "explicacion": "También se llama línea de unión de aguas o thalweg.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-040",
+   "enunciado": "La línea de cumbres que separa dos vertientes se llama:",
+   "opciones": [
+    "Vaguada.",
+    "Hondonada.",
+    "Divisoria de aguas.",
+    "Curva maestra."
+   ],
+   "correcta": 2,
+   "explicacion": "Separa las aguas que corren hacia una u otra vertiente.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T18-041",
+   "enunciado": "El punto más bajo entre dos elevaciones, que suele servir de paso, se denomina:",
+   "opciones": [
+    "Cima.",
+    "Collado.",
+    "Espolón.",
+    "Barranco."
+   ],
+   "correcta": 1,
+   "explicacion": "También se le llama puerto cuando es un paso de montaña.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-042",
+   "enunciado": "En una vaguada, las curvas de nivel forman ángulos o uves cuyo vértice apunta hacia:",
+   "opciones": [
+    "Las cotas mayores.",
+    "Las cotas menores.",
+    "El norte geográfico.",
+    "El mar en todo caso."
+   ],
+   "correcta": 0,
+   "explicacion": "En las divisorias y espolones ocurre lo contrario: el vértice apunta hacia las cotas menores.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T18-043",
+   "enunciado": "Unas curvas de nivel cerradas cuyas cotas aumentan hacia el interior representan:",
+   "opciones": [
+    "Una depresión u hondonada.",
+    "Un collado.",
+    "Una vaguada.",
+    "Una elevación (cerro o cima)."
+   ],
+   "correcta": 3,
+   "explicacion": "Si las cotas disminuyen hacia el interior, se trata de una depresión.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T18-044",
+   "enunciado": "La saliente lateral que se desprende de una montaña y desciende hacia el valle se llama:",
+   "opciones": [
+    "Collado.",
+    "Vaguada.",
+    "Espolón.",
+    "Meseta."
+   ],
+   "correcta": 2,
+   "explicacion": "Sus curvas de nivel forman uves que apuntan hacia las cotas menores.",
+   "referencia": "Topografía: representación del terreno",
+   "dificultad": 2
+  }
+ ]
+}

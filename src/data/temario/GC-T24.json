@@ -1,0 +1,611 @@
+{
+ "id": "GC-T24",
+ "cuerpo": "GC",
+ "numero": 24,
+ "bloque": 1,
+ "titulo": "Inglés",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto 1105/2014, de 26 de diciembre, currículo básico de la ESO y del Bachillerato (referencia del temario)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-37"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Cómo es la prueba",
+   "texto": "El tema 24 se evalúa con un texto en inglés de nivel de ESO sobre el que se plantean preguntas de comprensión escrita y de ortografía. Conviene leer primero las preguntas, localizar en el texto la información literal y desconfiar de las opciones que añaden datos que el texto no dice."
+  },
+  {
+   "titulo": "Estrategias de comprensión",
+   "puntos": [
+    "Identifica quién, qué, dónde, cuándo y por qué en cada párrafo.",
+    "Fíjate en los conectores: because (porque), but (pero), so (así que), although (aunque), however (sin embargo).",
+    "Las cantidades, horas y frecuencias (every hour, twice a week, for six hours) suelen ser objeto de pregunta.",
+    "Deduce el significado de palabras nuevas por el contexto y descarta las opciones que contradicen el texto."
+   ]
+  },
+  {
+   "titulo": "Ortografía inglesa básica",
+   "puntos": [
+    "Dobles consonantes frecuentes: accident, address, necessary, tomorrow, different.",
+    "«i before e, except after c»: believe, but receive.",
+    "Plurales: -s, -es tras s, sh, ch, x (boxes); consonante + y cambia a -ies (cities); muchos en -f/-fe cambian a -ves (knives, wives).",
+    "Pasado regular: se dobla la consonante final en monosílabos consonante-vocal-consonante (stop, stopped) y la y tras consonante pasa a -ied (study, studied)."
+   ]
+  },
+  {
+   "titulo": "Gramática de referencia (nivel ESO)",
+   "puntos": [
+    "Presente simple (he goes) y continuo; pasado simple y continuo (were playing); presente perfecto con for y since.",
+    "Comparativos y superlativos (faster, the fastest; more beautiful).",
+    "Primer condicional (if + presente, will + infinitivo). Modales: must (obligación), mustn't (prohibición), can, might.",
+    "Some en afirmativas, any en negativas e interrogativas; how much (incontables) y how many (contables).",
+    "Pasiva (was arrested) y relativos (who, which, that, whose)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T24-001",
+   "enunciado": "Text: «Last Saturday, two officers found a lost boy in the town market. He was crying because he could not find his mother. The officers gave him some water and waited with him near the fountain. Twenty minutes later, his mother arrived and thanked them.» Where did the officers find the boy?",
+   "opciones": [
+    "Near the school.",
+    "In the town market.",
+    "At the bus station.",
+    "In a park."
+   ],
+   "correcta": 1,
+   "explicacion": "El texto dice «found a lost boy in the town market».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-002",
+   "enunciado": "Text: «Last Saturday, two officers found a lost boy in the town market. He was crying because he could not find his mother. The officers gave him some water and waited with him near the fountain. Twenty minutes later, his mother arrived and thanked them.» Why was the boy crying?",
+   "opciones": [
+    "He could not find his mother.",
+    "He was hungry.",
+    "He had hurt his leg.",
+    "He had lost his money."
+   ],
+   "correcta": 0,
+   "explicacion": "«He was crying because he could not find his mother».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-003",
+   "enunciado": "Text: «Last Saturday, two officers found a lost boy in the town market. He was crying because he could not find his mother. The officers gave him some water and waited with him near the fountain. Twenty minutes later, his mother arrived and thanked them.» How long did they wait before the mother arrived?",
+   "opciones": [
+    "Two hours.",
+    "Ten minutes.",
+    "Half an hour.",
+    "Twenty minutes."
+   ],
+   "correcta": 3,
+   "explicacion": "«Twenty minutes later, his mother arrived».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-004",
+   "enunciado": "Text: «Laura works as a park ranger in the mountains. She starts work at seven in the morning and checks the paths for fallen trees. In summer, she also warns visitors about the risk of fires. She loves her job, but she hates the cold winters.» What does Laura check in the morning?",
+   "opciones": [
+    "The visitors' tickets.",
+    "The weather station.",
+    "The paths, looking for fallen trees.",
+    "The fire engines."
+   ],
+   "correcta": 2,
+   "explicacion": "«checks the paths for fallen trees».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-005",
+   "enunciado": "Text: «Laura works as a park ranger in the mountains. She starts work at seven in the morning and checks the paths for fallen trees. In summer, she also warns visitors about the risk of fires. She loves her job, but she hates the cold winters.» What does Laura do in summer?",
+   "opciones": [
+    "She works in an office.",
+    "She warns visitors about the risk of fires.",
+    "She goes on holiday.",
+    "She teaches skiing."
+   ],
+   "correcta": 1,
+   "explicacion": "«In summer, she also warns visitors about the risk of fires».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-006",
+   "enunciado": "Text: «Laura works as a park ranger in the mountains. She starts work at seven in the morning and checks the paths for fallen trees. In summer, she also warns visitors about the risk of fires. She loves her job, but she hates the cold winters.» Which statement is true according to the text?",
+   "opciones": [
+    "Laura does not like the cold winters.",
+    "Laura starts work at nine.",
+    "Laura hates her job.",
+    "Laura works by the sea."
+   ],
+   "correcta": 0,
+   "explicacion": "«she hates the cold winters».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-007",
+   "enunciado": "Text: «The new bus service will connect the village with the city every hour from Monday to Friday. At weekends, there will be only four buses a day. Tickets are cheaper if you buy them online, and children under six travel free.» How often will the bus run from Monday to Friday?",
+   "opciones": [
+    "Four times a day.",
+    "Every two hours.",
+    "Only in the morning.",
+    "Every hour."
+   ],
+   "correcta": 3,
+   "explicacion": "«every hour from Monday to Friday».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-008",
+   "enunciado": "Text: «The new bus service will connect the village with the city every hour from Monday to Friday. At weekends, there will be only four buses a day. Tickets are cheaper if you buy them online, and children under six travel free.» How many buses will there be on Sundays?",
+   "opciones": [
+    "One every hour.",
+    "Six.",
+    "Four.",
+    "None."
+   ],
+   "correcta": 2,
+   "explicacion": "«At weekends, there will be only four buses a day».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-009",
+   "enunciado": "Text: «The new bus service will connect the village with the city every hour from Monday to Friday. At weekends, there will be only four buses a day. Tickets are cheaper if you buy them online, and children under six travel free.» Who can travel without paying?",
+   "opciones": [
+    "People over sixty-five.",
+    "Children under six.",
+    "Students with a card.",
+    "Anyone who buys online."
+   ],
+   "correcta": 1,
+   "explicacion": "«children under six travel free».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-010",
+   "enunciado": "Text: «Mark wanted to buy a second-hand bike, so he looked at several adverts on the internet. One bike was very cheap, but the seller asked him to pay before seeing it. Mark decided not to buy it because he thought it could be a scam.» What did Mark want to buy?",
+   "opciones": [
+    "A second-hand bike.",
+    "A new car.",
+    "A computer.",
+    "A mobile phone."
+   ],
+   "correcta": 0,
+   "explicacion": "«Mark wanted to buy a second-hand bike».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-011",
+   "enunciado": "Text: «Mark wanted to buy a second-hand bike, so he looked at several adverts on the internet. One bike was very cheap, but the seller asked him to pay before seeing it. Mark decided not to buy it because he thought it could be a scam.» What did the seller ask Mark to do?",
+   "opciones": [
+    "Meet him at the police station.",
+    "Send a photo of his ID.",
+    "Come with a friend.",
+    "Pay before seeing the bike."
+   ],
+   "correcta": 3,
+   "explicacion": "«the seller asked him to pay before seeing it».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-012",
+   "enunciado": "Text: «Mark wanted to buy a second-hand bike, so he looked at several adverts on the internet. One bike was very cheap, but the seller asked him to pay before seeing it. Mark decided not to buy it because he thought it could be a scam.» In the text, the word «scam» means:",
+   "opciones": [
+    "A special discount.",
+    "A type of bicycle.",
+    "A trick to get someone's money dishonestly.",
+    "A legal contract."
+   ],
+   "correcta": 2,
+   "explicacion": "Scam significa estafa o timo.",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-013",
+   "enunciado": "Text: «Yesterday a strong storm hit the coast. Several roads were closed because of flooding, and the electricity was cut in two villages for six hours. Nobody was injured, but some cars were damaged by falling branches.» Why were several roads closed?",
+   "opciones": [
+    "Because of a traffic accident.",
+    "Because of flooding.",
+    "Because of snow.",
+    "Because of road works."
+   ],
+   "correcta": 1,
+   "explicacion": "«Several roads were closed because of flooding».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-014",
+   "enunciado": "Text: «Yesterday a strong storm hit the coast. Several roads were closed because of flooding, and the electricity was cut in two villages for six hours. Nobody was injured, but some cars were damaged by falling branches.» How long was the electricity cut?",
+   "opciones": [
+    "Six hours.",
+    "Two hours.",
+    "Two days.",
+    "Sixteen hours."
+   ],
+   "correcta": 0,
+   "explicacion": "«the electricity was cut in two villages for six hours».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-015",
+   "enunciado": "Text: «Yesterday a strong storm hit the coast. Several roads were closed because of flooding, and the electricity was cut in two villages for six hours. Nobody was injured, but some cars were damaged by falling branches.» Which statement is true according to the text?",
+   "opciones": [
+    "Two people were injured.",
+    "Many houses were destroyed.",
+    "The storm hit the mountains.",
+    "Nobody was injured."
+   ],
+   "correcta": 3,
+   "explicacion": "«Nobody was injured».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-016",
+   "enunciado": "Text: «Ana has been learning English for three years. She practises by watching films with subtitles and reading short stories. Next summer she is going to spend a month in Dublin with a host family to improve her speaking.» How long has Ana been learning English?",
+   "opciones": [
+    "Since last summer.",
+    "For one month.",
+    "For three years.",
+    "For six years."
+   ],
+   "correcta": 2,
+   "explicacion": "«Ana has been learning English for three years».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-017",
+   "enunciado": "Text: «Ana has been learning English for three years. She practises by watching films with subtitles and reading short stories. Next summer she is going to spend a month in Dublin with a host family to improve her speaking.» How does Ana practise English?",
+   "opciones": [
+    "By going to an academy every day.",
+    "By watching films with subtitles and reading short stories.",
+    "By talking to tourists.",
+    "By writing letters to friends."
+   ],
+   "correcta": 1,
+   "explicacion": "El texto menciona películas con subtítulos y relatos cortos.",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-018",
+   "enunciado": "Text: «Ana has been learning English for three years. She practises by watching films with subtitles and reading short stories. Next summer she is going to spend a month in Dublin with a host family to improve her speaking.» What is Ana going to do next summer?",
+   "opciones": [
+    "Spend a month in Dublin with a host family.",
+    "Study in London for a year.",
+    "Work in a hotel in Dublin.",
+    "Travel around Ireland by bike."
+   ],
+   "correcta": 0,
+   "explicacion": "«is going to spend a month in Dublin with a host family».",
+   "referencia": "Comprensión escrita (inglés, nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-019",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Goverment.",
+    "Govermment.",
+    "Guvernment.",
+    "Government."
+   ],
+   "correcta": 3,
+   "explicacion": "Government lleva n antes de la m: govern + ment.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-020",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Neccesary.",
+    "Necesary.",
+    "Necessary.",
+    "Neccessary."
+   ],
+   "correcta": 2,
+   "explicacion": "Necessary: una c y dos s.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-021",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Recieve.",
+    "Receive.",
+    "Receeve.",
+    "Resieve."
+   ],
+   "correcta": 1,
+   "explicacion": "Regla «i before e, except after c»: receive.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-022",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Accident.",
+    "Acident.",
+    "Accsident.",
+    "Akcident."
+   ],
+   "correcta": 0,
+   "explicacion": "Accident se escribe con doble c.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-023",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Adress.",
+    "Addres.",
+    "Adres.",
+    "Address."
+   ],
+   "correcta": 3,
+   "explicacion": "Address: doble d y doble s.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-024",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Neighbur.",
+    "Nieghbour.",
+    "Neighbour.",
+    "Neigbour."
+   ],
+   "correcta": 2,
+   "explicacion": "En inglés británico: neighbour.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-025",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Tommorow.",
+    "Tomorrow.",
+    "Tomorow.",
+    "Tommorrow."
+   ],
+   "correcta": 1,
+   "explicacion": "Tomorrow: una m y doble r.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-026",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Beautiful.",
+    "Beatiful.",
+    "Beutiful.",
+    "Beautifull."
+   ],
+   "correcta": 0,
+   "explicacion": "Beautiful: eau y una sola l final.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-027",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Diferent.",
+    "Differant.",
+    "Diffrent.",
+    "Different."
+   ],
+   "correcta": 3,
+   "explicacion": "Different: doble f y terminación -ent.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-028",
+   "enunciado": "Choose the correctly spelled word:",
+   "opciones": [
+    "Buisness.",
+    "Bussiness.",
+    "Business.",
+    "Busness."
+   ],
+   "correcta": 2,
+   "explicacion": "Business: busi + ness.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-029",
+   "enunciado": "Choose the correctly spelled plural:",
+   "opciones": [
+    "Knifes.",
+    "Knives.",
+    "Knive.",
+    "Knifs."
+   ],
+   "correcta": 1,
+   "explicacion": "Los sustantivos en -fe cambian a -ves en plural: knife, knives.",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-030",
+   "enunciado": "Choose the correctly spelled past simple:",
+   "opciones": [
+    "Stopped.",
+    "Stoped.",
+    "Stopt.",
+    "Stopd."
+   ],
+   "correcta": 0,
+   "explicacion": "Verbo monosílabo terminado en consonante-vocal-consonante: se dobla la consonante (stop, stopped).",
+   "referencia": "Ortografía inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-031",
+   "enunciado": "Choose the correct option: «She ___ to work by bus every day.»",
+   "opciones": [
+    "go",
+    "going",
+    "is go",
+    "goes"
+   ],
+   "correcta": 3,
+   "explicacion": "Presente simple, tercera persona del singular: goes.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-032",
+   "enunciado": "Choose the correct option: «They ___ football when it started to rain.»",
+   "opciones": [
+    "was playing",
+    "are playing",
+    "were playing",
+    "played to"
+   ],
+   "correcta": 2,
+   "explicacion": "Pasado continuo con sujeto plural: were playing.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-033",
+   "enunciado": "Choose the correct option: «I have lived here ___ 2015.»",
+   "opciones": [
+    "for",
+    "since",
+    "during",
+    "from ago"
+   ],
+   "correcta": 1,
+   "explicacion": "Since con un punto de inicio en el tiempo; for con un periodo.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-034",
+   "enunciado": "Choose the correct option: «This car is ___ than mine.»",
+   "opciones": [
+    "faster",
+    "more fast",
+    "fastest",
+    "the faster"
+   ],
+   "correcta": 0,
+   "explicacion": "Comparativo de adjetivo corto: fast, faster.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-035",
+   "enunciado": "Choose the correct option: «If it rains, we ___ at home.»",
+   "opciones": [
+    "would stay",
+    "stayed",
+    "will staying",
+    "will stay"
+   ],
+   "correcta": 3,
+   "explicacion": "Primer condicional: if + presente, will + infinitivo.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-036",
+   "enunciado": "Choose the correct option: «There isn't ___ milk in the fridge.»",
+   "opciones": [
+    "some",
+    "many",
+    "any",
+    "a"
+   ],
+   "correcta": 2,
+   "explicacion": "En oraciones negativas se usa any con incontables.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-037",
+   "enunciado": "Choose the correct option: «The thief ___ by the police yesterday.»",
+   "opciones": [
+    "arrested",
+    "was arrested",
+    "is arrested",
+    "has arrest"
+   ],
+   "correcta": 1,
+   "explicacion": "Pasiva en pasado simple: was + participio.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T24-038",
+   "enunciado": "Choose the correct option: «You ___ wear a seat belt. It's the law.»",
+   "opciones": [
+    "must",
+    "mustn't",
+    "might",
+    "can't"
+   ],
+   "correcta": 0,
+   "explicacion": "Must expresa obligación.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-039",
+   "enunciado": "Choose the correct option: «How ___ people were at the meeting?»",
+   "opciones": [
+    "much",
+    "lot",
+    "often",
+    "many"
+   ],
+   "correcta": 3,
+   "explicacion": "How many con sustantivos contables en plural.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T24-040",
+   "enunciado": "Choose the correct option: «He is the man ___ car was stolen.»",
+   "opciones": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "correcta": 2,
+   "explicacion": "Whose expresa posesión en oraciones de relativo.",
+   "referencia": "Gramática inglesa (nivel ESO)",
+   "dificultad": 3
+  }
+ ]
+}

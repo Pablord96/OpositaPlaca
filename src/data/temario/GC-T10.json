@@ -1,0 +1,1243 @@
+{
+ "id": "GC-T10",
+ "cuerpo": "GC",
+ "numero": 10,
+ "bloque": 0,
+ "titulo": "Derecho administrativo",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+   "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+   "titulo": "Ley 50/1997, de 27 de noviembre, del Gobierno (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Ley 39/2015: interesados y actividad de las Administraciones (títulos preliminar a II)",
+   "texto": "La Ley 39/2015 regula los requisitos de validez y eficacia de los actos administrativos, el procedimiento administrativo común, la revisión de oficio, los recursos y la iniciativa legislativa y potestad reglamentaria.",
+   "puntos": [
+    "Capacidad de obrar: personas con capacidad civil y menores para lo que el ordenamiento les permita sin asistencia (art. 3). Interesados: quienes promueven el procedimiento, quienes tengan derechos afectados y quienes tengan intereses legítimos afectados y se personen (art. 4). Representación (art. 5).",
+    "Derechos de las personas, como ser asistidas en el uso de medios electrónicos (art. 13). Las personas físicas eligen si se relacionan electrónicamente, salvo obligación (art. 14). Registro Electrónico General en cada Administración (art. 16).",
+    "Obligación de resolver y notificar; plazo máximo de seis meses salvo ley o Derecho de la UE, y de tres meses si no se fija (art. 21). Silencio estimatorio como regla en procedimientos a solicitud, con excepciones (derecho de petición, dominio público, medio ambiente, responsabilidad patrimonial, impugnaciones) (art. 24).",
+    "Plazos por horas hábiles, nunca más de veinticuatro horas; por días hábiles excluyendo sábados, domingos y festivos, desde el día siguiente a la notificación (art. 30). Ampliación hasta la mitad (art. 32)."
+   ]
+  },
+  {
+   "titulo": "Ley 39/2015: actos administrativos (título III)",
+   "puntos": [
+    "Motivación de los actos que limitan derechos y otros (art. 35). Los actos se presumen válidos y producen efectos desde que se dictan (art. 39).",
+    "Notificación en diez días con el texto íntegro y los recursos (art. 40), preferentemente electrónica (arts. 41 y 43); si es infructuosa, anuncio en el BOE (art. 44).",
+    "Nulidad de pleno derecho: lesión de derechos susceptibles de amparo, órgano manifiestamente incompetente por materia o territorio, contenido imposible, infracción penal, ausencia total de procedimiento, entre otros (art. 47). Anulabilidad: cualquier otra infracción, incluida la desviación de poder; el defecto de forma solo si impide el fin o causa indefensión (art. 48)."
+   ]
+  },
+  {
+   "titulo": "Ley 39/2015: procedimiento, revisión y recursos (títulos IV a VI)",
+   "puntos": [
+    "Iniciación de oficio o a solicitud (art. 54). Subsanación en diez días con advertencia de desistimiento (art. 68). Trámites en diez días (art. 73). Alegaciones en cualquier momento antes de la audiencia (art. 76). Informes facultativos y no vinculantes salvo disposición contraria, en diez días (art. 80). Audiencia antes de la propuesta de resolución (art. 82).",
+    "Terminación: resolución, desistimiento, renuncia, caducidad e imposibilidad material sobrevenida (art. 84).",
+    "Revisión de oficio de actos nulos previo dictamen favorable del Consejo de Estado u órgano autonómico (art. 106).",
+    "Alzada ante el superior jerárquico contra actos que no agotan la vía: un mes si el acto es expreso; resolución en tres meses (arts. 121 y 122). Reposición potestativa ante el mismo órgano contra actos que agotan la vía: un mes; resolución en un mes; no cabe reposición contra reposición (arts. 123 y 124). Extraordinario de revisión contra actos firmes: cuatro años por error de hecho y tres meses en los demás casos (art. 125).",
+    "Título VI: iniciativa legislativa y potestad reglamentaria del Gobierno (arts. 127 y siguientes)."
+   ]
+  },
+  {
+   "titulo": "Ley 40/2015: disposiciones generales y órganos (título preliminar)",
+   "puntos": [
+    "Principios: servicio efectivo, simplicidad, participación, buena fe, confianza legítima y lealtad institucional, entre otros; cada Administración actúa con personalidad jurídica única (art. 3).",
+    "Órganos administrativos: unidades con funciones de efectos jurídicos frente a terceros o actuación preceptiva (art. 5). Delegación de competencias (art. 9), avocación por el superior (art. 10) y encomienda de gestión de actividades materiales o técnicas (art. 11).",
+    "Órganos colegiados, que pueden reunirse presencialmente o a distancia (arts. 15 a 22). Abstención por interés personal, parentesco de consanguinidad hasta el cuarto grado o afinidad hasta el segundo, amistad íntima o enemistad manifiesta, entre otros (art. 23); recusación en cualquier momento (art. 24)."
+   ]
+  },
+  {
+   "titulo": "Ley 40/2015: Administración General del Estado (título I)",
+   "puntos": [
+    "Principios de descentralización funcional y desconcentración funcional y territorial (art. 54). Organización central, territorial y en el exterior; órganos superiores (Ministros y Secretarios de Estado) y directivos (Subsecretarios, Secretarios generales, Secretarios generales técnicos, Directores generales y Subdirectores generales); Delegados del Gobierno con rango de Subsecretario y Subdelegados con nivel de Subdirector general (art. 55).",
+    "Los Ministerios se determinan por Real Decreto del Presidente del Gobierno; en cada uno hay una Subsecretaría y una Secretaría General Técnica (arts. 57 y 58). Direcciones Generales por Real Decreto del Consejo de Ministros; órganos inferiores a Subdirección General por orden ministerial (art. 59).",
+    "El Subsecretario ostenta la representación ordinaria del Ministerio (art. 63); el Secretario general técnico, la producción normativa y la asistencia jurídica (art. 65). Directores generales entre funcionarios del subgrupo A1, salvo excepción (art. 66).",
+    "Delegaciones del Gobierno con sede donde radique el Consejo de Gobierno de la comunidad (art. 69); Directores Insulares nombrados por el Delegado (art. 70); los Delegados dependen orgánicamente del Presidente del Gobierno (art. 72); los Subdelegados los nombra el Delegado (art. 73)."
+   ]
+  },
+  {
+   "titulo": "Ley 40/2015: relaciones interadministrativas (título III) y Ley 50/1997",
+   "puntos": [
+    "Principios: lealtad institucional, adecuación al orden de competencias, colaboración, cooperación, coordinación, eficiencia, responsabilidad, garantía e igualdad en el ejercicio de derechos, entre otros (art. 140). Órganos de cooperación: Conferencia de Presidentes, Conferencias Sectoriales y Comisiones Bilaterales, entre otros (arts. 145 a 154).",
+    "Ley 50/1997 del Gobierno (modificada por la disposición final tercera de la Ley 40/2015): el Gobierno lo componen el Presidente, los Vicepresidentes y los Ministros (art. 1). El Consejo de Ministros aprueba reales decretos-leyes y declara el estado de alarma, y sus deliberaciones son secretas (art. 5).",
+    "Comisión General de Secretarios de Estado y Subsecretarios sin capacidad de decisión (art. 8); Secretariado del Gobierno (art. 9); Gabinetes de confianza (art. 10). Requisitos para ser miembro del Gobierno: español, mayor de edad, con derecho de sufragio y sin inhabilitación (art. 11).",
+    "Gobierno en funciones: despacho ordinario; el Presidente no puede plantear la cuestión de confianza ni proponer la disolución, y no se pueden presentar proyectos de ley ni presupuestos (art. 21)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T10-001",
+   "enunciado": "Según el art. 3.1 de la Ley 40/2015, las Administraciones deben respetar en su actuación el principio de:",
+   "opciones": [
+    "Rentabilidad económica.",
+    "Buena fe, confianza legítima y lealtad institucional.",
+    "Secreto de la actuación administrativa.",
+    "Máximo beneficio recaudatorio."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3.1.e) Ley 40/2015.",
+   "referencia": "art. 3.1 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-002",
+   "enunciado": "Cada una de las Administraciones Públicas actúa para el cumplimiento de sus fines con:",
+   "opciones": [
+    "Personalidad jurídica única.",
+    "Personalidad jurídica múltiple, una por órgano.",
+    "La personalidad jurídica del Estado.",
+    "Sin personalidad jurídica propia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.4 Ley 40/2015.",
+   "referencia": "art. 3.4 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-003",
+   "enunciado": "Además de los principios del art. 3, la Administración General del Estado se organiza según los principios de:",
+   "opciones": [
+    "Autonomía local y subsidiariedad.",
+    "Centralización y concentración.",
+    "Unidad de caja y centralización.",
+    "Descentralización funcional y desconcentración funcional y territorial."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 54.1 Ley 40/2015.",
+   "referencia": "art. 54.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-004",
+   "enunciado": "En el ámbito de cada departamento ministerial, las personas de cada sexo entre los titulares de Secretarías de Estado y órganos directivos no deben ser menos del:",
+   "opciones": [
+    "Treinta por ciento.",
+    "Cincuenta por ciento.",
+    "Cuarenta por ciento.",
+    "Veinte por ciento."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 55 bis Ley 40/2015: ni más del 60 % ni menos del 40 %.",
+   "referencia": "art. 55 bis Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-005",
+   "enunciado": "Es un derecho de las personas en sus relaciones con las Administraciones Públicas:",
+   "opciones": [
+    "Elegir al funcionario que tramita su expediente.",
+    "Ser asistidas en el uso de medios electrónicos.",
+    "No identificarse nunca.",
+    "Obtener la resolución en el plazo que elijan."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 13.b) Ley 39/2015.",
+   "referencia": "art. 13 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-006",
+   "enunciado": "La organización de la Administración General del Estado responde a los principios de división funcional en departamentos ministeriales y de:",
+   "opciones": [
+    "Gestión territorial integrada en Delegaciones del Gobierno.",
+    "Gestión municipal delegada.",
+    "Gestión autonómica exclusiva.",
+    "Gestión exclusivamente central."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 55.1 Ley 40/2015.",
+   "referencia": "art. 55.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-007",
+   "enunciado": "¿Qué comprende la Administración General del Estado según el art. 55.2 de la Ley 40/2015?",
+   "opciones": [
+    "Los Ministerios y las comunidades autónomas.",
+    "El Gobierno y las Cortes Generales.",
+    "Las Diputaciones provinciales.",
+    "La Organización Central, la Organización Territorial y la Administración en el exterior."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 55.2.",
+   "referencia": "art. 55.2 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-008",
+   "enunciado": "¿Cuáles son los órganos superiores en la organización central de la Administración General del Estado?",
+   "opciones": [
+    "Los Ministros y los Subsecretarios.",
+    "Los Secretarios de Estado y los Directores generales.",
+    "Los Ministros y los Secretarios de Estado.",
+    "Los Directores generales y los Subdirectores generales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 55.3.a).",
+   "referencia": "art. 55.3 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-009",
+   "enunciado": "En la organización central, el Subsecretario es un órgano:",
+   "opciones": [
+    "Superior.",
+    "Directivo.",
+    "Consultivo.",
+    "Colegiado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 55.3.b).",
+   "referencia": "art. 55.3 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-010",
+   "enunciado": "¿Qué rango tienen los Delegados del Gobierno en las comunidades autónomas?",
+   "opciones": [
+    "Rango de Subsecretario.",
+    "Rango de Secretario de Estado.",
+    "Rango de Director general.",
+    "Rango de Ministro."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 55.4 y art. 72.3.",
+   "referencia": "art. 55.4 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-011",
+   "enunciado": "Los Subdelegados del Gobierno en las provincias tienen nivel de:",
+   "opciones": [
+    "Director general.",
+    "Subsecretario.",
+    "Secretario de Estado.",
+    "Subdirector general."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 55.4.",
+   "referencia": "art. 55.4 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-012",
+   "enunciado": "¿Qué órganos superiores y directivos no tienen la condición de alto cargo?",
+   "opciones": [
+    "Los Directores generales.",
+    "Los Secretarios generales técnicos.",
+    "Los Subdirectores generales y asimilados.",
+    "Los Subsecretarios."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 55.6.",
+   "referencia": "art. 55.6 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-013",
+   "enunciado": "Los elementos organizativos básicos de las estructuras orgánicas son:",
+   "opciones": [
+    "Las Subdirecciones Generales.",
+    "Las unidades administrativas.",
+    "Los Gabinetes.",
+    "Los Ministerios."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 56.1.",
+   "referencia": "art. 56.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-014",
+   "enunciado": "El número, denominación y ámbito de competencia de los Ministerios se establecen mediante:",
+   "opciones": [
+    "Real Decreto del Presidente del Gobierno.",
+    "Ley de las Cortes Generales.",
+    "Orden del Ministro de la Presidencia.",
+    "Resolución del Congreso de los Diputados."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 57.3 Ley 40/2015 y art. 2.2.j) Ley 50/1997.",
+   "referencia": "art. 57.3 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-015",
+   "enunciado": "¿Qué órganos existen en todo caso en cada Ministerio?",
+   "opciones": [
+    "Una Secretaría de Estado y una Secretaría General.",
+    "Una Dirección General de Personal.",
+    "Una Delegación del Gobierno.",
+    "Una Subsecretaría y, dependiendo de ella, una Secretaría General Técnica."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 58.2.",
+   "referencia": "art. 58.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-016",
+   "enunciado": "Las Direcciones Generales se crean, modifican y suprimen por:",
+   "opciones": [
+    "Orden del Ministro respectivo.",
+    "Resolución del Subsecretario.",
+    "Real Decreto del Consejo de Ministros.",
+    "Ley orgánica."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 59.1.",
+   "referencia": "art. 59.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-017",
+   "enunciado": "Los órganos de nivel inferior a Subdirección General se crean, modifican y suprimen por:",
+   "opciones": [
+    "Real Decreto del Consejo de Ministros.",
+    "Orden del Ministro respectivo.",
+    "Ley.",
+    "Acuerdo del Consejo de Ministros con forma de ley."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 59.2.",
+   "referencia": "art. 59.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-018",
+   "enunciado": "Según el art. 60 de la Ley 40/2015, los Secretarios generales técnicos tienen categoría de:",
+   "opciones": [
+    "Director general.",
+    "Subsecretario.",
+    "Subdirector general.",
+    "Secretario de Estado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 60.2 y art. 65.2.",
+   "referencia": "art. 60.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-019",
+   "enunciado": "Los Secretarios generales tienen categoría de:",
+   "opciones": [
+    "Secretario de Estado.",
+    "Director general.",
+    "Subdirector general.",
+    "Subsecretario."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 60.2 y art. 64.3.",
+   "referencia": "art. 60.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-020",
+   "enunciado": "Los Ministros son superiores jerárquicos directos de:",
+   "opciones": [
+    "Los Delegados del Gobierno exclusivamente.",
+    "Los Subdirectores generales exclusivamente.",
+    "Los Secretarios de Estado y los Subsecretarios.",
+    "Los Alcaldes de los municipios."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 60.1.",
+   "referencia": "art. 60.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-021",
+   "enunciado": "¿Quién ostenta la representación ordinaria del Ministerio y la jefatura superior de todo su personal?",
+   "opciones": [
+    "El Secretario general técnico.",
+    "El Subsecretario.",
+    "El Ministro.",
+    "El Director general de mayor antigüedad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 63.1 y 63.1.f).",
+   "referencia": "art. 63 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-022",
+   "enunciado": "Las competencias relativas a producción normativa, asistencia jurídica y publicaciones corresponden, en todo caso, al:",
+   "opciones": [
+    "Secretario general técnico.",
+    "Director general.",
+    "Secretario de Estado.",
+    "Subsecretario."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 65.1.",
+   "referencia": "art. 65.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-023",
+   "enunciado": "¿Quién nombra y separa a los Subdirectores generales de una Secretaría de Estado?",
+   "opciones": [
+    "El Consejo de Ministros.",
+    "El Presidente del Gobierno.",
+    "El Ministro de Hacienda.",
+    "El Secretario de Estado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 62.2.c) y art. 67.2.",
+   "referencia": "art. 62.2 Ley 40/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T10-024",
+   "enunciado": "Los Directores generales se nombran, como regla general, entre funcionarios de carrera del:",
+   "opciones": [
+    "Subgrupo A2.",
+    "Grupo C.",
+    "Subgrupo A1.",
+    "Cualquier grupo, sin requisito de titulación."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 66.2.",
+   "referencia": "art. 66.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-025",
+   "enunciado": "¿Dónde tienen su sede las Delegaciones del Gobierno, como regla general?",
+   "opciones": [
+    "En la capital de la provincia más poblada.",
+    "En la localidad donde radica el Consejo de Gobierno de la comunidad autónoma.",
+    "En Madrid.",
+    "En la capital del Estado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 69.2.",
+   "referencia": "art. 69.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-026",
+   "enunciado": "¿Quién nombra a los Directores Insulares de la Administración General del Estado?",
+   "opciones": [
+    "El Delegado del Gobierno, por libre designación.",
+    "El Consejo de Ministros.",
+    "El Cabildo insular.",
+    "El Ministro del Interior."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 70.",
+   "referencia": "art. 70 Ley 40/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T10-027",
+   "enunciado": "Los Delegados del Gobierno dependen orgánicamente de:",
+   "opciones": [
+    "El Ministro del Interior.",
+    "El Presidente de la comunidad autónoma.",
+    "El Ministro de Hacienda.",
+    "El Presidente del Gobierno."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 72.3: orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente por la materia.",
+   "referencia": "art. 72.3 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-028",
+   "enunciado": "¿Quién nombra a los Subdelegados del Gobierno en las provincias?",
+   "opciones": [
+    "El Consejo de Ministros.",
+    "El Ministro de la Presidencia.",
+    "El Delegado del Gobierno en la comunidad autónoma.",
+    "El Presidente del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 73.1.a).2.º.",
+   "referencia": "art. 73.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-029",
+   "enunciado": "En ausencia del Delegado del Gobierno, le suple:",
+   "opciones": [
+    "El Presidente de la comunidad autónoma.",
+    "El Subdelegado del Gobierno que el Delegado designe.",
+    "El Secretario de Estado de Seguridad.",
+    "El alcalde de la capital."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 72.5. En su defecto, el de la provincia donde está la sede.",
+   "referencia": "art. 72.5 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-030",
+   "enunciado": "Según la Ley 50/1997, el Gobierno se compone de:",
+   "opciones": [
+    "El Presidente, el Vicepresidente o Vicepresidentes, en su caso, y los Ministros.",
+    "El Presidente, los Ministros y los Secretarios de Estado.",
+    "El Rey, el Presidente y los Ministros.",
+    "El Presidente y los Delegados del Gobierno."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.2 Ley 50/1997.",
+   "referencia": "art. 1.2 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-031",
+   "enunciado": "¿A quién corresponde interponer el recurso de inconstitucionalidad en nombre del Gobierno, según la Ley 50/1997?",
+   "opciones": [
+    "Al Consejo de Ministros.",
+    "Al Ministro de Justicia.",
+    "Al Vicepresidente primero.",
+    "Al Presidente del Gobierno."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.2.i) Ley 50/1997.",
+   "referencia": "art. 2.2 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-032",
+   "enunciado": "¿Quién propone al Rey la disolución del Congreso, del Senado o de las Cortes Generales?",
+   "opciones": [
+    "El Consejo de Ministros por mayoría.",
+    "El Presidente del Congreso.",
+    "El Presidente del Gobierno, previa deliberación del Consejo de Ministros.",
+    "El Ministro de Justicia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.2.c) Ley 50/1997.",
+   "referencia": "art. 2.2 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-033",
+   "enunciado": "Para proponer al Rey la convocatoria de un referéndum consultivo, el Presidente del Gobierno necesita:",
+   "opciones": [
+    "La autorización del Senado.",
+    "La autorización previa del Congreso de los Diputados.",
+    "El dictamen del Consejo de Estado.",
+    "El dictamen del Tribunal Constitucional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.2.e) Ley 50/1997.",
+   "referencia": "art. 2.2 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-034",
+   "enunciado": "El Vicepresidente que asume la titularidad de un departamento ministerial:",
+   "opciones": [
+    "Ostenta además la condición de Ministro.",
+    "Pierde la condición de Vicepresidente.",
+    "Pasa a ser Ministro sin cartera.",
+    "Debe dimitir como Vicepresidente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.2 Ley 50/1997.",
+   "referencia": "art. 3.2 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-035",
+   "enunciado": "¿Qué órgano aprueba los Reales Decretos-leyes?",
+   "opciones": [
+    "El Presidente del Gobierno.",
+    "Las Cortes Generales.",
+    "El Ministro de Hacienda.",
+    "El Consejo de Ministros."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 5.1.c) Ley 50/1997.",
+   "referencia": "art. 5.1 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-036",
+   "enunciado": "¿Quién declara el estado de alarma según la Ley 50/1997?",
+   "opciones": [
+    "El Congreso de los Diputados.",
+    "El Ministro del Interior.",
+    "El Consejo de Ministros.",
+    "El Presidente del Senado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.1.f): declara los estados de alarma y de excepción y propone al Congreso el de sitio.",
+   "referencia": "art. 5.1 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-037",
+   "enunciado": "Las deliberaciones del Consejo de Ministros son:",
+   "opciones": [
+    "Públicas.",
+    "Secretas.",
+    "Reservadas solo para los Secretarios de Estado.",
+    "Retransmitidas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.3 Ley 50/1997.",
+   "referencia": "art. 5.3 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-038",
+   "enunciado": "Las Comisiones Delegadas del Gobierno se crean por:",
+   "opciones": [
+    "Real Decreto acordado por el Consejo de Ministros, a propuesta del Presidente.",
+    "Ley orgánica.",
+    "Orden del Ministro de la Presidencia.",
+    "Ley ordinaria."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.1 Ley 50/1997.",
+   "referencia": "art. 6.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-039",
+   "enunciado": "¿Puede la Comisión General de Secretarios de Estado y Subsecretarios adoptar acuerdos por delegación del Gobierno?",
+   "opciones": [
+    "Sí, en asuntos de trámite.",
+    "Sí, si lo autoriza el Presidente.",
+    "Solo en materia presupuestaria.",
+    "No, en ningún caso."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 8.4 Ley 50/1997.",
+   "referencia": "art. 8.4 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-040",
+   "enunciado": "¿Qué órgano vela por la correcta publicación en el BOE de las disposiciones del Gobierno?",
+   "opciones": [
+    "La Comisión General de Secretarios de Estado y Subsecretarios.",
+    "El Gabinete de la Presidencia.",
+    "El Secretariado del Gobierno.",
+    "El Consejo de Estado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.1.f) Ley 50/1997.",
+   "referencia": "art. 9.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-041",
+   "enunciado": "¿Pueden los miembros de los Gabinetes adoptar actos o resoluciones que correspondan legalmente a los órganos de la Administración?",
+   "opciones": [
+    "Sí, por delegación del Ministro.",
+    "No, realizan tareas de confianza y asesoramiento especial.",
+    "Sí, en ausencia del titular del órgano.",
+    "Solo en materia de personal."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 10.1 Ley 50/1997.",
+   "referencia": "art. 10.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-042",
+   "enunciado": "¿Cuál de estos es requisito para ser miembro del Gobierno?",
+   "opciones": [
+    "Ser español y mayor de edad.",
+    "Ser diputado o senador.",
+    "Ser funcionario de carrera.",
+    "Tener la condición de funcionario del subgrupo A1."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 11 Ley 50/1997.",
+   "referencia": "art. 11 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-043",
+   "enunciado": "En caso de vacante, ausencia o enfermedad del Presidente del Gobierno, asumen sus funciones:",
+   "opciones": [
+    "El Presidente del Congreso.",
+    "El Ministro de la Presidencia en todo caso.",
+    "El Ministro más antiguo, en todo caso.",
+    "Los Vicepresidentes por su orden y, en su defecto, los Ministros según el orden de precedencia."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 13.1 Ley 50/1997.",
+   "referencia": "art. 13.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-044",
+   "enunciado": "Los Secretarios de Estado son nombrados y separados por:",
+   "opciones": [
+    "El Rey, a propuesta del Congreso.",
+    "Orden del Ministro del departamento.",
+    "Real Decreto del Consejo de Ministros.",
+    "El Presidente del Congreso."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15.1 Ley 50/1997.",
+   "referencia": "art. 15.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-045",
+   "enunciado": "¿Quién actúa como Secretario del Consejo de Ministros?",
+   "opciones": [
+    "El Subsecretario de la Presidencia.",
+    "El Ministro de la Presidencia.",
+    "El Vicepresidente primero.",
+    "El Ministro de Hacienda."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 18.1 Ley 50/1997.",
+   "referencia": "art. 18.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-046",
+   "enunciado": "No son delegables, en ningún caso, las competencias:",
+   "opciones": [
+    "Atribuidas directamente por la Constitución.",
+    "De los Ministros en los Secretarios de Estado.",
+    "Administrativas del Consejo de Ministros en las Comisiones Delegadas.",
+    "De los Secretarios de Estado en los Directores generales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 20.3.a) Ley 50/1997.",
+   "referencia": "art. 20.3 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-047",
+   "enunciado": "¿Cuándo cesa el Gobierno según la Ley 50/1997?",
+   "opciones": [
+    "Cada cuatro años de forma automática, aunque no haya elecciones.",
+    "Cuando lo acuerda el Senado.",
+    "Cuando el Rey lo decide libremente.",
+    "Tras las elecciones generales, por pérdida de la confianza parlamentaria o por dimisión o fallecimiento de su Presidente."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 21.1 Ley 50/1997 y art. 101.1 CE.",
+   "referencia": "art. 21.1 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-048",
+   "enunciado": "El Gobierno en funciones limita su gestión, salvo urgencia o interés general acreditados, a:",
+   "opciones": [
+    "La aprobación de los Presupuestos.",
+    "La firma de tratados internacionales.",
+    "El despacho ordinario de los asuntos públicos.",
+    "La aprobación de reales decretos-leyes en todo caso."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 21.3 Ley 50/1997.",
+   "referencia": "art. 21.3 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-049",
+   "enunciado": "¿Cuál de estas facultades no puede ejercer el Presidente del Gobierno en funciones?",
+   "opciones": [
+    "Convocar el Consejo de Ministros.",
+    "Plantear la cuestión de confianza.",
+    "Representar al Gobierno.",
+    "Presidir el Consejo de Ministros."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 21.4.b) Ley 50/1997.",
+   "referencia": "art. 21.4 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-050",
+   "enunciado": "El Gobierno en funciones no puede:",
+   "opciones": [
+    "Presentar proyectos de ley al Congreso de los Diputados o al Senado.",
+    "Aprobar reales decretos de trámite.",
+    "Reunirse en Consejo de Ministros.",
+    "Despachar asuntos ordinarios."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.5.b) Ley 50/1997.",
+   "referencia": "art. 21.5 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-051",
+   "enunciado": "Mientras el Gobierno está en funciones tras unas elecciones generales, las delegaciones legislativas otorgadas por las Cortes:",
+   "opciones": [
+    "Se mantienen plenamente.",
+    "Se extinguen definitivamente.",
+    "Se transfieren al Senado.",
+    "Quedan en suspenso."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 21.6 Ley 50/1997.",
+   "referencia": "art. 21.6 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-052",
+   "enunciado": "Según el art. 3 de la Ley 39/2015, los menores de edad tienen capacidad de obrar ante las Administraciones:",
+   "opciones": [
+    "Nunca.",
+    "Solo a partir de los dieciséis años en todo caso.",
+    "Para los derechos e intereses cuya actuación permita el ordenamiento sin asistencia de quien ejerza la patria potestad, tutela o curatela.",
+    "En cualquier procedimiento sin limitación."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.b) Ley 39/2015.",
+   "referencia": "art. 3 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-053",
+   "enunciado": "Según el art. 4 de la Ley 39/2015, son interesados en el procedimiento, entre otros:",
+   "opciones": [
+    "Solo quienes paguen la tasa.",
+    "Quienes lo promuevan como titulares de derechos o intereses legítimos individuales o colectivos.",
+    "Cualquier ciudadano por el mero hecho de serlo.",
+    "Solo las personas jurídicas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.1.a) Ley 39/2015.",
+   "referencia": "art. 4 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-054",
+   "enunciado": "Según el art. 14.1 de la Ley 39/2015, las personas físicas:",
+   "opciones": [
+    "Pueden elegir en todo momento si se comunican con la Administración por medios electrónicos o no, salvo que estén obligadas.",
+    "Deben relacionarse siempre electrónicamente.",
+    "Solo pueden relacionarse en papel.",
+    "Necesitan autorización para usar medios electrónicos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.1 Ley 39/2015.",
+   "referencia": "art. 14 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-055",
+   "enunciado": "Cuando la norma reguladora del procedimiento no fija el plazo máximo para resolver, este será de:",
+   "opciones": [
+    "Seis meses.",
+    "Un mes.",
+    "Diez días.",
+    "Tres meses."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 21.3 Ley 39/2015.",
+   "referencia": "art. 21 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-056",
+   "enunciado": "El plazo máximo para resolver fijado por la norma reguladora no puede exceder, salvo norma con rango de ley o Derecho de la UE, de:",
+   "opciones": [
+    "Un año.",
+    "Tres meses.",
+    "Seis meses.",
+    "Dos años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 21.2 Ley 39/2015.",
+   "referencia": "art. 21 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-057",
+   "enunciado": "En los procedimientos iniciados a solicitud del interesado, el vencimiento del plazo sin resolución expresa, como regla general:",
+   "opciones": [
+    "Supone la desestimación en todo caso.",
+    "Legitima al interesado para entenderla estimada por silencio administrativo.",
+    "Archiva el procedimiento.",
+    "Obliga a presentar una nueva solicitud."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 24.1 Ley 39/2015.",
+   "referencia": "art. 24 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-058",
+   "enunciado": "¿Qué efecto tiene el silencio en los procedimientos de responsabilidad patrimonial de las Administraciones públicas?",
+   "opciones": [
+    "Desestimatorio.",
+    "Estimatorio.",
+    "Suspensivo.",
+    "No produce ningún efecto."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 24.1 Ley 39/2015.",
+   "referencia": "art. 24 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-059",
+   "enunciado": "Cuando los plazos se señalan por días, salvo que una ley o el Derecho de la UE disponga otra cosa, se entiende que son:",
+   "opciones": [
+    "Naturales.",
+    "Hábiles, excluyéndose solo domingos y festivos.",
+    "Laborables según el calendario de cada interesado.",
+    "Hábiles, excluyéndose sábados, domingos y festivos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 30.2 Ley 39/2015.",
+   "referencia": "art. 30 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-060",
+   "enunciado": "Los plazos expresados por horas, según el art. 30 de la Ley 39/2015, no pueden tener una duración superior a:",
+   "opciones": [
+    "Cuarenta y ocho horas.",
+    "Setenta y dos horas.",
+    "Veinticuatro horas; si la superan, se expresan en días.",
+    "Doce horas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 30.1 Ley 39/2015.",
+   "referencia": "art. 30 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-061",
+   "enunciado": "La ampliación de plazos que puede conceder la Administración no puede exceder de:",
+   "opciones": [
+    "El doble de los plazos.",
+    "La mitad de los plazos establecidos.",
+    "Un tercio de los plazos.",
+    "Diez días en todo caso."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 32.1 Ley 39/2015.",
+   "referencia": "art. 32 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-062",
+   "enunciado": "Según el art. 39 de la Ley 39/2015, los actos administrativos se presumen válidos y producen efectos:",
+   "opciones": [
+    "Desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa.",
+    "Desde su publicación en el BOE, en todo caso.",
+    "Desde que adquieren firmeza.",
+    "Desde que el interesado los acepta."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 39.1 Ley 39/2015.",
+   "referencia": "art. 39 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-063",
+   "enunciado": "¿En qué plazo debe cursarse toda notificación desde que se dicta el acto?",
+   "opciones": [
+    "Un mes.",
+    "Quince días.",
+    "Tres días.",
+    "Diez días."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 40.2 Ley 39/2015.",
+   "referencia": "art. 40 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-064",
+   "enunciado": "Cuando el interesado es desconocido o no se ha podido practicar la notificación, esta se hace mediante anuncio en:",
+   "opciones": [
+    "El tablón del ayuntamiento únicamente.",
+    "Un periódico de tirada nacional.",
+    "El Boletín Oficial del Estado.",
+    "La sede del Ministerio Fiscal."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 44 Ley 39/2015.",
+   "referencia": "art. 44 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-065",
+   "enunciado": "¿Cuál de estos actos es nulo de pleno derecho según el art. 47 de la Ley 39/2015?",
+   "opciones": [
+    "El que incurre en desviación de poder.",
+    "El dictado por órgano manifiestamente incompetente por razón de la materia o del territorio.",
+    "El que tiene un defecto de forma sin indefensión.",
+    "El dictado fuera de plazo sin que lo imponga la naturaleza del término."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 47.1.b) Ley 39/2015.",
+   "referencia": "art. 47 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-066",
+   "enunciado": "Los actos que incurren en cualquier infracción del ordenamiento jurídico, incluida la desviación de poder, son:",
+   "opciones": [
+    "Anulables.",
+    "Nulos de pleno derecho.",
+    "Inexistentes.",
+    "Válidos en todo caso."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 48.1 Ley 39/2015.",
+   "referencia": "art. 48 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-067",
+   "enunciado": "Si la solicitud no reúne los requisitos legales, se requiere al interesado para que la subsane en un plazo de:",
+   "opciones": [
+    "Quince días, con archivo automático.",
+    "Un mes.",
+    "Tres días hábiles sin consecuencias.",
+    "Diez días, con indicación de que, si no lo hace, se le tendrá por desistido."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 68.1 Ley 39/2015.",
+   "referencia": "art. 68 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-068",
+   "enunciado": "Salvo disposición en contrario, los informes en el procedimiento administrativo son:",
+   "opciones": [
+    "Preceptivos y vinculantes.",
+    "Preceptivos y no vinculantes.",
+    "Facultativos y no vinculantes.",
+    "Facultativos y vinculantes."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 80.1 Ley 39/2015.",
+   "referencia": "art. 80 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-069",
+   "enunciado": "¿Cuál de estas NO pone fin al procedimiento según el art. 84 de la Ley 39/2015?",
+   "opciones": [
+    "El desistimiento.",
+    "La presentación de alegaciones.",
+    "La declaración de caducidad.",
+    "La renuncia al derecho, si no está prohibida."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 84.1 Ley 39/2015: resolución, desistimiento, renuncia y caducidad.",
+   "referencia": "art. 84 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-070",
+   "enunciado": "El plazo para interponer el recurso de alzada contra un acto expreso es de:",
+   "opciones": [
+    "Un mes.",
+    "Dos meses.",
+    "Quince días.",
+    "Tres meses."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 122.1 Ley 39/2015.",
+   "referencia": "art. 122 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-071",
+   "enunciado": "El plazo máximo para resolver y notificar el recurso de alzada es de:",
+   "opciones": [
+    "Un mes.",
+    "Seis meses.",
+    "Quince días.",
+    "Tres meses; transcurrido, puede entenderse desestimado salvo excepciones."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 122.2 Ley 39/2015.",
+   "referencia": "art. 122 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-072",
+   "enunciado": "El recurso potestativo de reposición se interpone ante:",
+   "opciones": [
+    "El órgano superior jerárquico.",
+    "El Defensor del Pueblo.",
+    "El mismo órgano que dictó el acto.",
+    "El juzgado de lo contencioso."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 123.1 Ley 39/2015.",
+   "referencia": "art. 123 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-073",
+   "enunciado": "¿Puede interponerse recurso de reposición contra la resolución de un recurso de reposición?",
+   "opciones": [
+    "Sí, una sola vez más.",
+    "No.",
+    "Sí, si lo autoriza el órgano.",
+    "Solo si el acto es presunto."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 124.3 Ley 39/2015.",
+   "referencia": "art. 124 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-074",
+   "enunciado": "El plazo máximo para resolver el recurso de reposición es de:",
+   "opciones": [
+    "Un mes.",
+    "Tres meses.",
+    "Quince días.",
+    "Dos meses."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 124.2 Ley 39/2015.",
+   "referencia": "art. 124 Ley 39/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-075",
+   "enunciado": "El recurso extraordinario de revisión por error de hecho que resulte de los documentos del expediente se interpone dentro de:",
+   "opciones": [
+    "Tres meses.",
+    "Un mes.",
+    "Un año.",
+    "Cuatro años desde la notificación de la resolución."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 125.2 Ley 39/2015.",
+   "referencia": "art. 125 Ley 39/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T10-076",
+   "enunciado": "Según el art. 5 de la Ley 40/2015, son órganos administrativos:",
+   "opciones": [
+    "Cualquier oficina abierta al público.",
+    "Solo los Ministerios.",
+    "Las unidades a las que se atribuyen funciones con efectos jurídicos frente a terceros o cuya actuación tiene carácter preceptivo.",
+    "Cualquier unidad sin funciones atribuidas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.1 Ley 40/2015.",
+   "referencia": "art. 5 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-077",
+   "enunciado": "La facultad de los órganos superiores de asumir el conocimiento de asuntos que corresponden a sus órganos dependientes se denomina:",
+   "opciones": [
+    "Delegación.",
+    "Avocación.",
+    "Encomienda de gestión.",
+    "Delegación de firma."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 10 Ley 40/2015.",
+   "referencia": "art. 10 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-078",
+   "enunciado": "La realización de actividades de carácter material o técnico encargada a otro órgano por razones de eficacia es:",
+   "opciones": [
+    "Una encomienda de gestión.",
+    "Una avocación.",
+    "Una suplencia.",
+    "Una delegación de competencias."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 11 Ley 40/2015.",
+   "referencia": "art. 11 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-079",
+   "enunciado": "Es motivo de abstención, según el art. 23 de la Ley 40/2015, tener parentesco de consanguinidad con un interesado dentro del:",
+   "opciones": [
+    "Segundo grado.",
+    "Tercer grado.",
+    "Sexto grado.",
+    "Cuarto grado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 23.2.b) Ley 40/2015: afinidad dentro del segundo grado.",
+   "referencia": "art. 23 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-080",
+   "enunciado": "La recusación, según el art. 24 de la Ley 40/2015, puede promoverse por los interesados:",
+   "opciones": [
+    "Solo antes de iniciarse el procedimiento.",
+    "Solo tras la resolución.",
+    "En cualquier momento de la tramitación del procedimiento.",
+    "Solo en el trámite de audiencia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 24.1 Ley 40/2015.",
+   "referencia": "art. 24 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-081",
+   "enunciado": "¿Cuál de estos es un principio de las relaciones interadministrativas según el art. 140 de la Ley 40/2015?",
+   "opciones": [
+    "La jerarquía entre Administraciones.",
+    "La lealtad institucional.",
+    "La competencia económica.",
+    "La tutela del Estado sobre las CCAA."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 140.1.a) Ley 40/2015.",
+   "referencia": "art. 140 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T10-082",
+   "enunciado": "El órgano de cooperación multilateral entre el Gobierno de la Nación y los Gobiernos de las Comunidades Autónomas y de Ceuta y Melilla es:",
+   "opciones": [
+    "La Conferencia de Presidentes.",
+    "El Consejo de Estado.",
+    "La Comisión General de Secretarios de Estado y Subsecretarios.",
+    "El Senado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 146.1 Ley 40/2015.",
+   "referencia": "art. 146 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T10-083",
+   "enunciado": "La Conferencia Sectorial es un órgano de cooperación de composición multilateral que preside:",
+   "opciones": [
+    "El Presidente de la comunidad autónoma más poblada.",
+    "El Presidente del Senado.",
+    "El Defensor del Pueblo.",
+    "El miembro del Gobierno competente por razón de la materia."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 147.1 Ley 40/2015.",
+   "referencia": "art. 147 Ley 40/2015",
+   "dificultad": 2
+  }
+ ]
+}

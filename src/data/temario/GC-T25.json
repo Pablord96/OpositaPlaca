@@ -1,0 +1,874 @@
+{
+ "id": "GC-T25",
+ "cuerpo": "GC",
+ "numero": 25,
+ "bloque": 1,
+ "titulo": "Lengua española",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Real Academia Española: Ortografía de la lengua española (2010)",
+   "url": "https://www.rae.es/ortograf%C3%ADa"
+  },
+  {
+   "titulo": "Real Academia Española y ASALE: Nueva gramática de la lengua española",
+   "url": "https://www.rae.es/gram%C3%A1tica"
+  },
+  {
+   "titulo": "Diccionario panhispánico de dudas",
+   "url": "https://www.rae.es/dpd/"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Cómo es la prueba",
+   "texto": "El tema 25 se evalúa con dos pruebas: una de ortografía, en la que hay que distinguir formas correctas e incorrectas de palabras y expresiones, y otra de gramática, sobre aspectos morfológicos y sintácticos."
+  },
+  {
+   "titulo": "Acentuación",
+   "puntos": [
+    "Agudas: llevan tilde si terminan en vocal, -n o -s (negó, disposición, jamás). Llanas: llevan tilde si no terminan en vocal, -n o -s (ámbar, lápiz). Esdrújulas y sobresdrújulas: siempre (vehículo, matrícula).",
+    "Hiato de vocal cerrada tónica con abierta: lleva tilde aunque contradiga las reglas generales (día, policía, oír).",
+    "Monosílabos sin tilde salvo la diacrítica (sé de saber, más adverbio, tú, él, mí, sí, té, dé). Vio, fue, dio y fui no llevan tilde.",
+    "Interrogativos y exclamativos llevan tilde también en estilo indirecto (no sé dónde está, le preguntó cómo). Los adverbios en -mente conservan la tilde del adjetivo (rápidamente)."
+   ]
+  },
+  {
+   "titulo": "Grafías que más se confunden",
+   "puntos": [
+    "B: imperfecto de los verbos en -ar (iba, esperaba), formas de haber y de tener con b o v según el verbo (hubo, había; tuvo), y palabras como debajo o abalanzarse. V: después de n (conveniente, invierno) y en revolver, avisar o valla (cerca).",
+    "H: echar y sus formas no llevan h; haber sí (ha abierto, hubo). Exhibir y exhibición llevan h intercalada.",
+    "G y J: acoger y sus formas con g (acogió); los verbos en -jear con j. X y S: expediente, exhibición; acceso con cc.",
+    "Homófonos: a ver (ver) / haber; vaya (ir) / valla (cerca) / baya (fruto); hayan (haber) / hallan (hallar); tubo / tuvo; echo (echar) / hecho (hacer); por qué / porque / porqué / por que."
+   ]
+  },
+  {
+   "titulo": "Errores gramaticales frecuentes",
+   "puntos": [
+    "Haber impersonal en singular: había muchas personas, hubo incidentes, hace dos años (no habían, hubieron, hacen).",
+    "Dequeísmo y queísmo: pienso que (no pienso de que); me di cuenta de que, me alegro de que, informó de que (no se omite la preposición que pide el verbo).",
+    "Condicional en la oración con si: si tuviera tiempo, iría (no si tendría). Hubiera ido si me lo hubieras dicho.",
+    "Leísmo, laísmo y concordancia del pronombre: le dije a María; les dije a mis compañeros; le escribí a mi hermano.",
+    "Adverbio y posesivo: detrás de mí, cerca de nosotros, delante de ella (no detrás mío, cerca nuestro, delante suya).",
+    "Relativo cuyo concuerda con lo poseído y no lleva artículo: cuya arma, cuyo padre (no cuyo el arma, que su padre).",
+    "Verbos irregulares: anduve, conduje, satisficieron, previó; imperativo de ir: ve (no ves); segunda persona del pretérito sin -s final: volviste.",
+    "Se vende/se venden: en la pasiva refleja el verbo concuerda con el sujeto (se venden pisos)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T25-001",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Ayer hechó la carta al buzón antes de que cerraran la oficina»?",
+   "opciones": [
+    "buzón",
+    "hechó",
+    "cerraran",
+    "oficina"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «echó». El verbo echar se escribe sin h.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-002",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El agente tubo que intervenir porque el conductor se negó a soplar en el etilómetro»?",
+   "opciones": [
+    "tubo",
+    "intervenir",
+    "negó",
+    "etilómetro"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «tuvo». Pretérito de tener: se escribe con v. Tubo es una pieza hueca y cilíndrica.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-003",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Hay que valorar si el vehículo havía sido revisado antes del accidente»?",
+   "opciones": [
+    "valorar",
+    "vehículo",
+    "accidente",
+    "havía"
+   ],
+   "correcta": 3,
+   "explicacion": "Debe escribirse «había». Las formas del verbo haber terminadas en -aba/-ía se escriben con b: había.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-004",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La víctima declaró que no sabía porqué el agresor la había seguido hasta su casa»?",
+   "opciones": [
+    "víctima",
+    "agresor",
+    "porqué",
+    "había"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «por qué». En interrogativas indirectas se escribe por qué, separado y con tilde. Porqué es un sustantivo (el motivo).",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-005",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Se a abierto una investigación para esclarecer los hechos ocurridos el sábado»?",
+   "opciones": [
+    "investigación",
+    "a abierto",
+    "esclarecer",
+    "sábado"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «ha abierto». El auxiliar del pretérito perfecto es el verbo haber: ha abierto.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-006",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El detenido se nego a firmar el acta y exigió la presencia de su abogado»?",
+   "opciones": [
+    "nego",
+    "acta",
+    "exigió",
+    "abogado"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «negó». Aguda terminada en vocal: debe llevar tilde.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-007",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Encontraron una navaja escondida devajo del asiento del copiloto»?",
+   "opciones": [
+    "navaja",
+    "escondida",
+    "copiloto",
+    "devajo"
+   ],
+   "correcta": 3,
+   "explicacion": "Debe escribirse «debajo». Debajo se escribe con b.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-008",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Es imprecindible que el informe se entregue antes del viernes»?",
+   "opciones": [
+    "informe",
+    "entregue",
+    "imprecindible",
+    "viernes"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «imprescindible». Se escribe con sc: imprescindible, de prescindir.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-009",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La patrulla acudió rápidamente al lugar del sinestro»?",
+   "opciones": [
+    "acudió",
+    "sinestro",
+    "rápidamente",
+    "lugar"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «siniestro». La palabra correcta es siniestro.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-010",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El juez ordenó la excarcelación del preso tras revisar su espediente»?",
+   "opciones": [
+    "espediente",
+    "juez",
+    "excarcelación",
+    "revisar"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «expediente». Se escribe con x: expediente.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-011",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Vamos a haber si conseguimos abrir la puerta sin romper la cerradura»?",
+   "opciones": [
+    "conseguimos",
+    "romper",
+    "cerradura",
+    "a haber si"
+   ],
+   "correcta": 3,
+   "explicacion": "Debe escribirse «a ver si». Se trata del verbo ver: a ver si.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-012",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El conductor iva a más de ciento veinte kilómetros por hora»?",
+   "opciones": [
+    "más",
+    "ciento veinte",
+    "iva",
+    "kilómetros"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «iba». El pretérito imperfecto de ir se escribe con b: iba.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-013",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El atracador huyó en un ciclomotor sin matricula y con el casco puesto»?",
+   "opciones": [
+    "huyó",
+    "matricula",
+    "ciclomotor",
+    "casco"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «matrícula». El sustantivo es esdrújulo y lleva tilde: matrícula.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-014",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La aglomeración de gente dificultó el aceso de la ambulancia»?",
+   "opciones": [
+    "aceso",
+    "aglomeración",
+    "dificultó",
+    "ambulancia"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «acceso». Se escribe con cc: acceso.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-015",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «No se si el sospechoso volverá a la escena del crimen»?",
+   "opciones": [
+    "sospechoso",
+    "volverá",
+    "escena",
+    "No se si"
+   ],
+   "correcta": 3,
+   "explicacion": "Debe escribirse «No sé si». Sé, del verbo saber, lleva tilde diacrítica.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-016",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El vigilante ojeó el periodico mientras esperaba el relevo»?",
+   "opciones": [
+    "ojeó",
+    "esperaba",
+    "periodico",
+    "relevo"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «periódico». Esdrújula: debe llevar tilde.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-017",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Huvo varios heridos leves y uno grave que fue trasladado al hospital»?",
+   "opciones": [
+    "heridos",
+    "Huvo",
+    "trasladado",
+    "hospital"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «Hubo». El pretérito de haber se escribe con b: hubo.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-018",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Los vecinos oyeron gritos y abisaron a la policía de inmediato»?",
+   "opciones": [
+    "abisaron",
+    "oyeron",
+    "policía",
+    "inmediato"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «avisaron». Avisar se escribe con v.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-019",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El presunto autor fue puesto a disposicion judicial en el plazo legal»?",
+   "opciones": [
+    "presunto",
+    "judicial",
+    "plazo",
+    "disposicion"
+   ],
+   "correcta": 3,
+   "explicacion": "Debe escribirse «disposición». Aguda terminada en n: debe llevar tilde.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-020",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Tenía la absoluta certeza de que alguien había forsado la ventana»?",
+   "opciones": [
+    "Tenía",
+    "certeza",
+    "forsado",
+    "alguien"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «forzado». Forzar se escribe con z.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-021",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La exibición de fuegos artificiales se suspendió por el viento»?",
+   "opciones": [
+    "artificiales",
+    "exibición",
+    "suspendió",
+    "viento"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «exhibición». Se escribe con h intercalada: exhibición.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-022",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El sospechoso se avalanzó sobre el agente y le arrebató la porra»?",
+   "opciones": [
+    "avalanzó",
+    "agente",
+    "arrebató",
+    "porra"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «abalanzó». Abalanzarse se escribe con b.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-023",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Al llegar, comprobaron que la puerta estaba entreabierta y el piso rebuelto»?",
+   "opciones": [
+    "llegar",
+    "comprobaron",
+    "entreabierta",
+    "rebuelto"
+   ],
+   "correcta": 3,
+   "explicacion": "Debe escribirse «revuelto». Revolver y revuelto se escriben con v.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-024",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Es necesario que vallas a la comisaría a ratificar la denuncia»?",
+   "opciones": [
+    "comisaría",
+    "ratificar",
+    "vallas",
+    "denuncia"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «vayas». Del verbo ir: vayas. Valla es una cerca.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-025",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El portavoz explico el motivo por el que se había retrasado la operación»?",
+   "opciones": [
+    "portavoz",
+    "explico",
+    "por el que",
+    "retrasado"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «explicó». Pretérito en tercera persona: aguda terminada en vocal, con tilde.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-026",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Hoy en dia, la ciberdelincuencia es una de las mayores amenazas»?",
+   "opciones": [
+    "dia",
+    "ciberdelincuencia",
+    "mayores",
+    "amenazas"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «día». Lleva tilde para marcar el hiato: día.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-027",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Hecharon al alborotador del local porque estaba molestando a los clientes»?",
+   "opciones": [
+    "alborotador",
+    "porque",
+    "molestando",
+    "Hecharon"
+   ],
+   "correcta": 3,
+   "explicacion": "Debe escribirse «Echaron». El verbo echar se escribe sin h.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-028",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Iremos a la reunión aunque no nos hallan invitado formalmente»?",
+   "opciones": [
+    "reunión",
+    "aunque",
+    "hallan",
+    "formalmente"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «hayan». Del verbo haber: hayan. Hallan es del verbo hallar.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-029",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El acusado se acojió a su derecho a no declarar ante el tribunal»?",
+   "opciones": [
+    "derecho",
+    "acojió",
+    "declarar",
+    "tribunal"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «acogió». Acoger se escribe con g.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-030",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La declaración del testigo fue decisiba para resolver el caso»?",
+   "opciones": [
+    "decisiba",
+    "declaración",
+    "testigo",
+    "resolver"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «decisiva». Los adjetivos terminados en -ivo/-iva se escriben con v.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-031",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Informó de que la carretera estaba cortada.",
+    "Estoy seguro de que lo conseguirá.",
+    "Ve a buscar el coche, por favor.",
+    "Habían muchas personas esperando en la puerta."
+   ],
+   "correcta": 3,
+   "explicacion": "Haber, como verbo impersonal, se usa en singular. Forma correcta: «Había muchas personas esperando en la puerta».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-032",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Es mejor que esperemos a la patrulla.",
+    "Me alegro de que hayas venido.",
+    "Pienso de que deberíamos esperar al juez.",
+    "Estoy seguro de que lo conseguirá."
+   ],
+   "correcta": 2,
+   "explicacion": "Dequeísmo: pensar no rige la preposición de. Forma correcta: «Pienso que deberíamos esperar al juez».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-033",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Anduvo durante horas hasta encontrar ayuda.",
+    "Me di cuenta que había olvidado las llaves.",
+    "Estoy seguro de que lo conseguirá.",
+    "Es mejor que esperemos a la patrulla."
+   ],
+   "correcta": 1,
+   "explicacion": "Queísmo: darse cuenta exige la preposición de. Forma correcta: «Me di cuenta de que había olvidado las llaves».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-034",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Si tendría tiempo, iría contigo.",
+    "Se venden pisos en el centro.",
+    "Informó de que la carretera estaba cortada.",
+    "Les entregué los documentos a los testigos."
+   ],
+   "correcta": 0,
+   "explicacion": "En la condicional con si se usa el pretérito imperfecto de subjuntivo, no el condicional. Forma correcta: «Si tuviera tiempo, iría contigo».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-035",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Se venden pisos en el centro.",
+    "Les entregué los documentos a los testigos.",
+    "Cuanto más lo pienso, menos lo entiendo.",
+    "Le dije a mis compañeros que vinieran pronto."
+   ],
+   "correcta": 3,
+   "explicacion": "El pronombre debe concordar en número con el complemento indirecto: les. Forma correcta: «Les dije a mis compañeros que vinieran pronto».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-036",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Hay que tener en cuenta las circunstancias del caso.",
+    "El inspector previó las consecuencias de la operación.",
+    "Detrás mío había un hombre con gorra.",
+    "Cuanto más lo pienso, menos lo entiendo."
+   ],
+   "correcta": 2,
+   "explicacion": "Con adverbios de lugar se usa de más pronombre personal, no el posesivo. Forma correcta: «Detrás de mí había un hombre con gorra».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-037",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Hay que tener en cuenta las circunstancias del caso.",
+    "Hubieron varios incidentes durante el partido.",
+    "El inspector previó las consecuencias de la operación.",
+    "Lo vi salir del portal a las tres."
+   ],
+   "correcta": 1,
+   "explicacion": "Haber impersonal: siempre en singular. Forma correcta: «Hubo varios incidentes durante el partido».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-038",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Contra más corras, antes llegarás.",
+    "Me alegro de que hayas venido.",
+    "Lo vi salir del portal a las tres.",
+    "Les entregué los documentos a los testigos."
+   ],
+   "correcta": 0,
+   "explicacion": "La forma culta de la correlación es cuanto más. Forma correcta: «Cuanto más corras, antes llegarás».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-039",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Les entregué los documentos a los testigos.",
+    "Se venden pisos en el centro.",
+    "El inspector previó las consecuencias de la operación.",
+    "La dije a María que no viniera."
+   ],
+   "correcta": 3,
+   "explicacion": "Laísmo: para el complemento indirecto se usa le, también en femenino. Forma correcta: «Le dije a María que no viniera».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-040",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Insistió en que lo acompañáramos.",
+    "Me acuerdo de aquel caso.",
+    "Ves a buscar el coche, por favor.",
+    "Cuanto más lo pienso, menos lo entiendo."
+   ],
+   "correcta": 2,
+   "explicacion": "El imperativo de ir en segunda persona del singular es ve. Forma correcta: «Ve a buscar el coche, por favor».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-041",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Ha habido varios heridos en el accidente.",
+    "Andó durante horas hasta encontrar ayuda.",
+    "Me alegro de que hayas venido.",
+    "Si tuviera tiempo, te ayudaría."
+   ],
+   "correcta": 1,
+   "explicacion": "El pretérito perfecto simple de andar es anduvo. Forma correcta: «Anduvo durante horas hasta encontrar ayuda».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-042",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Es más mejor esperar a que llegue la patrulla.",
+    "Si tuviera tiempo, te ayudaría.",
+    "Me acuerdo de aquel caso.",
+    "Ojalá que no llueva mañana."
+   ],
+   "correcta": 0,
+   "explicacion": "Mejor ya es comparativo: no admite más. Forma correcta: «Es mejor esperar a que llegue la patrulla».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-043",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Lo vi salir del portal a las tres.",
+    "Detrás de mí había un hombre con gorra.",
+    "Estoy seguro de que lo conseguirá.",
+    "Volvistes muy tarde anoche."
+   ],
+   "correcta": 3,
+   "explicacion": "La segunda persona del singular del pretérito perfecto simple no lleva s final. Forma correcta: «Volviste muy tarde anoche».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-044",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Hay que tener en cuenta las circunstancias del caso.",
+    "Ha habido varios heridos en el accidente.",
+    "El agente, cuyo el arma estaba descargada, pidió refuerzos.",
+    "Si tuviera tiempo, te ayudaría."
+   ],
+   "correcta": 2,
+   "explicacion": "Cuyo concuerda con lo poseído y no admite artículo detrás. Forma correcta: «El agente, cuya arma estaba descargada, pidió refuerzos».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-045",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Se venden pisos en el centro.",
+    "Este es el chico que su padre es policía.",
+    "Ve a buscar el coche, por favor.",
+    "Informó de que la carretera estaba cortada."
+   ],
+   "correcta": 1,
+   "explicacion": "Quesuismo: debe usarse el relativo posesivo cuyo. Forma correcta: «Este es el chico cuyo padre es policía».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-046",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Hubiera ido si me lo habrías dicho.",
+    "Hay que tener en cuenta las circunstancias del caso.",
+    "Insistió en que lo acompañáramos.",
+    "Informó de que la carretera estaba cortada."
+   ],
+   "correcta": 0,
+   "explicacion": "En la prótasis con si no se usa el condicional. Forma correcta: «Hubiera ido si me lo hubieras dicho».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-047",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Me alegro de que hayas venido.",
+    "Lo vi salir del portal a las tres.",
+    "Ojalá que no llueva mañana.",
+    "Les escribí una carta a mi hermano."
+   ],
+   "correcta": 3,
+   "explicacion": "El pronombre debe ir en singular, como el complemento indirecto. Forma correcta: «Le escribí una carta a mi hermano».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-048",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Insistió en que lo acompañáramos.",
+    "Estoy seguro de que lo conseguirá.",
+    "Cerca nuestro hay una comisaría.",
+    "Me alegro de que hayas venido."
+   ],
+   "correcta": 2,
+   "explicacion": "Con adverbios de lugar no se usa el posesivo. Forma correcta: «Cerca de nosotros hay una comisaría».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-049",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Es mejor que esperemos a la patrulla.",
+    "Satisfacieron las demandas de los vecinos.",
+    "Ha habido varios heridos en el accidente.",
+    "Estoy seguro de que lo conseguirá."
+   ],
+   "correcta": 1,
+   "explicacion": "Satisfacer se conjuga como hacer: satisficieron. Forma correcta: «Satisficieron las demandas de los vecinos».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-050",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "El inspector preveyó las consecuencias de la operación.",
+    "Insistió en que lo acompañáramos.",
+    "Informó de que la carretera estaba cortada.",
+    "Me alegro de que hayas venido."
+   ],
+   "correcta": 0,
+   "explicacion": "Prever se conjuga como ver, no como proveer. Forma correcta: «El inspector previó las consecuencias de la operación».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-051",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Había muchas personas esperando en la puerta.",
+    "Me alegro de que hayas venido.",
+    "Ve a buscar el coche, por favor.",
+    "Habemos muchos interesados en el puesto."
+   ],
+   "correcta": 3,
+   "explicacion": "Habemos con el sentido de somos o estamos no es propio de la lengua culta. Forma correcta: «Somos muchos los interesados en el puesto».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-052",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Informó de que la carretera estaba cortada.",
+    "Se venden pisos en el centro.",
+    "Delante suya se encontraba el detenido.",
+    "El inspector previó las consecuencias de la operación."
+   ],
+   "correcta": 2,
+   "explicacion": "Con adverbios de lugar se usa de más pronombre personal. Forma correcta: «Delante de ella se encontraba el detenido».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-053",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Si tuviera tiempo, te ayudaría.",
+    "Conducí durante toda la noche.",
+    "Detrás de mí había un hombre con gorra.",
+    "Les entregué los documentos a los testigos."
+   ],
+   "correcta": 1,
+   "explicacion": "El pretérito de conducir es conduje. Forma correcta: «Conduje durante toda la noche».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-054",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Hacen dos años que ingresó en la academia.",
+    "Si tuviera tiempo, te ayudaría.",
+    "Ve a buscar el coche, por favor.",
+    "Ha habido varios heridos en el accidente."
+   ],
+   "correcta": 0,
+   "explicacion": "Hacer, con expresiones de tiempo, es impersonal y va en singular. Forma correcta: «Hace dos años que ingresó en la academia».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-055",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Detrás de mí había un hombre con gorra.",
+    "Ve a buscar el coche, por favor.",
+    "Ojalá que no llueva mañana.",
+    "Me recuerdo de aquel caso."
+   ],
+   "correcta": 3,
+   "explicacion": "Recordar no es pronominal con de; se dice recuerdo aquel caso o me acuerdo de aquel caso. Forma correcta: «Me acuerdo de aquel caso».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-056",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "El inspector previó las consecuencias de la operación.",
+    "Cuanto más lo pienso, menos lo entiendo.",
+    "El jefe ordenó de que nadie saliera.",
+    "Ha habido varios heridos en el accidente."
+   ],
+   "correcta": 2,
+   "explicacion": "Dequeísmo: ordenar no rige la preposición de. Forma correcta: «El jefe ordenó que nadie saliera».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-057",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Ojalá que no llueva mañana.",
+    "Me alegro que hayas venido.",
+    "Se venden pisos en el centro.",
+    "Hay que tener en cuenta las circunstancias del caso."
+   ],
+   "correcta": 1,
+   "explicacion": "Queísmo: alegrarse, como pronominal, exige de. Forma correcta: «Me alegro de que hayas venido».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T25-058",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Se vende pisos en el centro.",
+    "Insistió en que lo acompañáramos.",
+    "El inspector previó las consecuencias de la operación.",
+    "Es mejor que esperemos a la patrulla."
+   ],
+   "correcta": 0,
+   "explicacion": "En la pasiva refleja el verbo concuerda con el sujeto: pisos. Forma correcta: «Se venden pisos en el centro».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  }
+ ]
+}

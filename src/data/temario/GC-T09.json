@@ -1,0 +1,1459 @@
+{
+ "id": "GC-T09",
+ "cuerpo": "GC",
+ "numero": 9,
+ "bloque": 0,
+ "titulo": "Derecho procesal penal",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto de 14 de septiembre de 1882, aprobatorio de la Ley de Enjuiciamiento Criminal (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036"
+  },
+  {
+   "titulo": "Ley Orgánica 6/1984, de 24 de mayo, reguladora del procedimiento de Habeas Corpus",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-11376"
+  },
+  {
+   "titulo": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666"
+  },
+  {
+   "titulo": "Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-4606"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Disposiciones generales de la LECrim",
+   "texto": "No se impone pena sino en virtud de sentencia dictada por juez competente (art. 1). La instrucción corresponde, en general, a la Sección de Instrucción del Tribunal de Instancia, y la Sección de lo Penal enjuicia delitos con pena privativa de libertad no superior a cinco años, entre otros (art. 14).",
+   "puntos": [
+    "La acción penal es pública: todos los ciudadanos españoles pueden ejercitarla (art. 101). El Fiscal ejercita todas las acciones procedentes salvo las reservadas a querella privada (art. 105). La renuncia del ofendido no extingue la acción por delito perseguible de oficio (art. 106). Ejercitada la acción penal se entiende ejercitada la civil salvo renuncia o reserva (art. 112).",
+    "Derecho de defensa desde que se comunica el hecho, se detiene, se adopta otra medida cautelar o se procesa (art. 118). Intérprete y traducción para quien no entienda el idioma (art. 123)."
+   ]
+  },
+  {
+   "titulo": "Denuncia y querella (libro II, títulos I y II)",
+   "puntos": [
+    "Quien presencia un delito público debe ponerlo en conocimiento de la autoridad (art. 259). No están obligados los impúberes y quienes no gozan de pleno uso de razón (art. 260), ni el cónyuge y ciertos parientes del autor (art. 261). Obligación reforzada por razón de cargo, profesión u oficio (art. 262).",
+    "El denunciante no tiene que probar los hechos ni formalizar querella (art. 264). La denuncia puede hacerse por escrito o de palabra (art. 265) y, en ciertos casos, por vía telemática, nunca para hechos con violencia o intimidación (art. 266).",
+    "Querella: pueden interponerla todos los ciudadanos españoles (acción popular) y los extranjeros por delitos contra sus personas o bienes (art. 270); ante el juez de instrucción competente (art. 272); con procurador y letrado (art. 277); el particular presta fianza (art. 280)."
+   ]
+  },
+  {
+   "titulo": "Policía Judicial y atestado (libro II, título III)",
+   "puntos": [
+    "Averigua los delitos públicos, practica las diligencias para comprobarlos, descubre a los delincuentes y recoge los efectos del delito (art. 282). Lo comunica a la autoridad judicial o al Fiscal (art. 284.1); si no hay autor conocido conserva el atestado a su disposición (art. 284.2).",
+    "Atestado firmado por quien lo extiende y, en lo que les afecte, por presentes, peritos y testigos (arts. 292 y 293). Nunca más de veinticuatro horas sin dar cuenta, salvo fuerza mayor o falta de autor conocido (art. 295). Los atestados valen como denuncia (art. 297)."
+   ]
+  },
+  {
+   "titulo": "Detención y derechos del detenido (libro II, título VI)",
+   "puntos": [
+    "Nadie puede ser detenido sino en los casos y forma previstos (art. 489). Cualquier persona puede detener al delincuente in fraganti, entre otros supuestos (art. 490). Por delito leve solo se detiene si el autor no tiene domicilio conocido ni da fianza (art. 495).",
+    "El detenido se pone en libertad o a disposición judicial en veinticuatro horas (art. 496), con el límite constitucional de setenta y dos horas (art. 17.2 CE); el juez resuelve en setenta y dos horas (art. 497); prórroga de cuarenta y ocho horas en terrorismo (art. 520 bis).",
+    "Derechos del detenido: información escrita en lenguaje sencillo, guardar silencio, abogado (que debe acudir en tres horas), intérprete, médico, comunicación con un tercero en presencia policial, entre otros; el agente no puede recomendar abogado; menores a disposición de la Sección de Menores (art. 520)."
+   ]
+  },
+  {
+   "titulo": "Entrada y registro y correspondencia (libro II, título VIII)",
+   "puntos": [
+    "Nadie puede entrar en domicilio sin consentimiento salvo los casos legales (art. 545). Sin consentimiento, el juez lo acuerda por auto motivado (art. 550), que debe concretar el lugar, si será solo de día y quién lo practicará (art. 558).",
+    "La policía puede entrar de propia autoridad con mandamiento de prisión, en flagrante delito, en persecución inmediata o en casos urgentes de terrorismo (art. 553). Registro en presencia del interesado, de un familiar mayor de edad o de dos testigos vecinos, y del letrado de la Administración de Justicia (art. 569).",
+    "Detención y apertura de la correspondencia por el juez en delitos dolosos con pena máxima de al menos tres años, organización criminal o terrorismo (art. 579); la apertura la hace el propio juez (art. 586)."
+   ]
+  },
+  {
+   "titulo": "Habeas corpus, Poder Judicial y Ministerio Fiscal",
+   "puntos": [
+    "Habeas corpus (LO 6/1984): puesta inmediata a disposición judicial de quien está ilegalmente detenido; competente el juez de instrucción del lugar donde se encuentre; pueden instarlo el privado de libertad y sus allegados, el Fiscal y el Defensor del Pueblo; sin abogado ni procurador; resolución en veinticuatro horas.",
+    "El Ministerio Fiscal actúa por unidad de actuación y dependencia jerárquica, con sujeción a la legalidad e imparcialidad; el Fiscal General lo nombra el Rey a propuesta del Gobierno, oído el CGPJ (art. 124 CE).",
+    "La Policía Judicial depende de jueces, tribunales y Fiscal (art. 126 CE); compete a todos los miembros de las FCS cuando sean requeridos (art. 547 LOPJ), y las unidades adscritas no pueden ser apartadas de una investigación hasta que finalice (art. 550 LOPJ)."
+   ]
+  },
+  {
+   "titulo": "Estatuto de la víctima del delito (Ley 4/2015)",
+   "puntos": [
+    "Se aplica a las víctimas de delitos cometidos en España o perseguibles en España, cualquiera que sea su nacionalidad (art. 1). Víctima directa e indirecta (art. 2); no lo son el responsable de los hechos ni los terceros perjudicados (art. 2).",
+    "Derechos desde el primer contacto con las autoridades: información, copia de la denuncia, traducción gratuita, notificación de resoluciones relevantes, intérprete y asistencia gratuita y confidencial de las Oficinas de Asistencia a las Víctimas (arts. 5 a 10, 27 y 28).",
+    "Participación: puede recurrir el sobreseimiento sin estar personada (art. 12); justicia restaurativa con reconocimiento de los hechos y confidencialidad, vedada en violencia sexual y de género (arts. 3 y 15).",
+    "Protección: evitar contacto con el infractor, declarar el menor número de veces, acompañamiento, evaluación individual (que en la fase inicial puede hacer la policía), grabación de declaraciones de menores y medidas en juicio (arts. 19 a 26)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T09-001",
+   "enunciado": "Según el art. 1 LECrim, no se impondrá pena alguna sino:",
+   "opciones": [
+    "En virtud de resolución del Ministerio Fiscal.",
+    "En virtud de sentencia dictada por juez competente.",
+    "En virtud de atestado policial firme.",
+    "En virtud de resolución gubernativa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1 LECrim.",
+   "referencia": "art. 1 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-002",
+   "enunciado": "¿Qué orden jurisdiccional conoce de las causas y juicios criminales, salvo los atribuidos a la jurisdicción militar?",
+   "opciones": [
+    "El orden penal.",
+    "El orden contencioso-administrativo.",
+    "El orden civil.",
+    "El orden social."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 9.3 LOPJ.",
+   "referencia": "art. 9.3 LOPJ",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-003",
+   "enunciado": "La instrucción de las causas corresponde, con carácter general, a:",
+   "opciones": [
+    "La Audiencia Provincial.",
+    "La Sección de lo Penal del lugar de residencia del investigado.",
+    "La Sala de lo Penal del Tribunal Supremo.",
+    "La Sección de Instrucción del Tribunal de Instancia del partido en que se cometió el delito."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 14.2 LECrim.",
+   "referencia": "art. 14.2 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-004",
+   "enunciado": "La Sección de lo Penal del Tribunal de Instancia enjuicia los delitos castigados con pena privativa de libertad:",
+   "opciones": [
+    "No superior a nueve años.",
+    "Superior a cinco años.",
+    "No superior a cinco años.",
+    "No superior a un año."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14.3 LECrim.",
+   "referencia": "art. 14.3 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-005",
+   "enunciado": "Según la LECrim, la acción penal es:",
+   "opciones": [
+    "Exclusiva del Ministerio Fiscal.",
+    "Pública: todos los ciudadanos españoles pueden ejercitarla con arreglo a la ley.",
+    "Exclusiva del ofendido por el delito.",
+    "Exclusiva de la Policía Judicial."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 101 LECrim.",
+   "referencia": "art. 101 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-006",
+   "enunciado": "Quien presencia la perpetración de un delito público está obligado a:",
+   "opciones": [
+    "Ponerlo inmediatamente en conocimiento del juez o funcionario fiscal más próximo.",
+    "Detener en todo caso al autor.",
+    "Formalizar una querella en el plazo de diez días.",
+    "Esperar a que le citen como testigo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 259 LECrim.",
+   "referencia": "art. 259 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-007",
+   "enunciado": "¿Quiénes NO están obligados a denunciar según el art. 260 LECrim?",
+   "opciones": [
+    "Los extranjeros.",
+    "Los funcionarios públicos.",
+    "Los ciudadanos mayores de edad que presencien un delito público.",
+    "Los impúberes y quienes no gocen del pleno uso de su razón."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 260 LECrim.",
+   "referencia": "art. 260 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-008",
+   "enunciado": "El hermano del autor de un hurto, ¿está obligado a denunciarlo?",
+   "opciones": [
+    "Sí, siempre.",
+    "Solo si el hurto supera 400 euros.",
+    "No, los colaterales hasta el segundo grado están dispensados.",
+    "Solo si el hermano es menor de edad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 261.2.º LECrim; la dispensa no rige en ciertos delitos graves contra menores o personas con discapacidad.",
+   "referencia": "art. 261 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-009",
+   "enunciado": "Quienes por razón de su cargo, profesión u oficio tengan noticia de un delito público:",
+   "opciones": [
+    "Solo deben denunciarlo si son funcionarios.",
+    "Están obligados a denunciarlo inmediatamente.",
+    "Pueden elegir no hacerlo por secreto profesional en todo caso.",
+    "Deben esperar a que se lo pida el juez."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 262 LECrim.",
+   "referencia": "art. 262 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-010",
+   "enunciado": "El denunciante, ¿está obligado a probar los hechos denunciados?",
+   "opciones": [
+    "No, ni a probarlos ni a formalizar querella.",
+    "Sí, debe aportar pruebas.",
+    "Solo si el delito es grave.",
+    "Sí, en el plazo de diez días."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 264 LECrim.",
+   "referencia": "art. 264 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-011",
+   "enunciado": "¿Cómo puede presentarse una denuncia según el art. 265 LECrim?",
+   "opciones": [
+    "Solo por escrito y con firma de abogado.",
+    "Solo de palabra ante la policía.",
+    "Solo por correo certificado.",
+    "Por escrito o de palabra, personalmente o por medio de mandatario con poder especial."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 265.1 LECrim.",
+   "referencia": "art. 265.1 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-012",
+   "enunciado": "Cuando la denuncia es verbal:",
+   "opciones": [
+    "No tiene validez hasta que se presente por escrito.",
+    "Basta con una anotación en el libro de servicio.",
+    "Se extiende un acta que firman el denunciante y quien la recibe.",
+    "Se graba en vídeo sin firma."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 267 LECrim.",
+   "referencia": "art. 267 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-013",
+   "enunciado": "Según el art. 489 LECrim, ningún español ni extranjero podrá ser detenido:",
+   "opciones": [
+    "Sin orden judicial escrita en todo caso.",
+    "Sino en los casos y en la forma que las leyes prescriban.",
+    "Por más de veinticuatro horas.",
+    "Salvo que lo ordene cualquier agente sin motivo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 489 LECrim.",
+   "referencia": "art. 489 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-014",
+   "enunciado": "¿Puede un particular detener al delincuente in fraganti?",
+   "opciones": [
+    "Sí, cualquier persona puede detenerlo.",
+    "No, solo los agentes de la autoridad.",
+    "Solo si es vigilante de seguridad.",
+    "Solo con autorización previa del juez."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 490.2.º LECrim.",
+   "referencia": "art. 490 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-015",
+   "enunciado": "El particular que detiene a otro debe justificar, si el detenido lo exige:",
+   "opciones": [
+    "Que tiene licencia de armas.",
+    "Que ha presentado denuncia previa.",
+    "Que tiene antecedentes de detenciones.",
+    "Que obró con motivos racionalmente suficientes para creer que estaba en alguno de los casos del art. 490."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 491 LECrim.",
+   "referencia": "art. 491 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-016",
+   "enunciado": "Para detener a una persona aún no procesada, el art. 492.4.º exige que el agente tenga motivos racionalmente bastantes para creer:",
+   "opciones": [
+    "Que la persona es extranjera.",
+    "Que la persona tiene antecedentes policiales.",
+    "En la existencia de un hecho con caracteres de delito y en la participación de esa persona.",
+    "Que el agente lo considere sospechoso por su aspecto."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 492.4.º LECrim.",
+   "referencia": "art. 492 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-017",
+   "enunciado": "¿Se puede detener por la presunta comisión de un delito leve?",
+   "opciones": [
+    "Sí, siempre.",
+    "No, salvo que el presunto reo no tenga domicilio conocido ni dé fianza bastante.",
+    "No, en ningún caso.",
+    "Solo si el autor es reincidente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 495 LECrim.",
+   "referencia": "art. 495 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-018",
+   "enunciado": "El particular o agente que detiene a una persona debe ponerla en libertad o entregarla al juez más próximo, según el art. 496 LECrim, dentro de:",
+   "opciones": [
+    "Las veinticuatro horas siguientes.",
+    "Las setenta y dos horas siguientes.",
+    "Las cuarenta y ocho horas siguientes.",
+    "Las doce horas siguientes."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 496 LECrim. El límite constitucional máximo de la detención preventiva es de 72 horas (art. 17.2 CE).",
+   "referencia": "art. 496 LECrim",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T09-019",
+   "enunciado": "¿Cuál es el plazo máximo de la detención preventiva según la Constitución?",
+   "opciones": [
+    "Cuarenta y ocho horas.",
+    "Veinticuatro horas.",
+    "Noventa y seis horas.",
+    "Setenta y dos horas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 17.2 CE y art. 520.1 LECrim.",
+   "referencia": "art. 17.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-020",
+   "enunciado": "El juez debe elevar la detención a prisión o dejarla sin efecto, según el art. 497 LECrim, en el término de:",
+   "opciones": [
+    "Veinticuatro horas desde la detención.",
+    "Cinco días.",
+    "Setenta y dos horas desde que el detenido le fue entregado.",
+    "Diez días."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 497 LECrim.",
+   "referencia": "art. 497 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-021",
+   "enunciado": "En los delitos del art. 384 bis LECrim (bandas armadas y terrorismo), la detención puede prorrogarse:",
+   "opciones": [
+    "Hasta otras setenta y dos horas, por decisión policial.",
+    "Hasta otras cuarenta y ocho horas, si lo autoriza el juez.",
+    "No puede prorrogarse.",
+    "Hasta otros quince días."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 520 bis.1 LECrim: la prórroga se solicita en las primeras 48 horas y el juez resuelve en 24.",
+   "referencia": "art. 520 bis LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-022",
+   "enunciado": "¿Qué debe reflejarse en el atestado según el art. 520.1 LECrim?",
+   "opciones": [
+    "El lugar y la hora de la detención y de la puesta a disposición judicial o en libertad.",
+    "La opinión del agente sobre la culpabilidad.",
+    "Los antecedentes penales del detenido.",
+    "La declaración de los testigos de descargo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 520.1 LECrim.",
+   "referencia": "art. 520.1 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-023",
+   "enunciado": "La información de derechos al detenido debe darse:",
+   "opciones": [
+    "Verbalmente, en castellano, antes de pasar a disposición judicial.",
+    "Solo cuando llegue su abogado.",
+    "Solo en el momento de la lectura de cargos ante el juez.",
+    "Por escrito, en lenguaje sencillo y accesible, en una lengua que comprenda y de forma inmediata."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 520.2 LECrim.",
+   "referencia": "art. 520.2 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-024",
+   "enunciado": "¿Cuál de los siguientes NO es un derecho del detenido según el art. 520.2 LECrim?",
+   "opciones": [
+    "Ser asistido gratuitamente por un intérprete.",
+    "Ser reconocido por el médico forense.",
+    "Elegir el centro de custodia donde permanecerá.",
+    "Designar libremente abogado."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 520.2 LECrim no recoge ese derecho.",
+   "referencia": "art. 520.2 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-025",
+   "enunciado": "La comunicación telefónica del detenido con un tercero de su elección se celebra:",
+   "opciones": [
+    "En privado, sin presencia policial.",
+    "En presencia de un funcionario de policía o del que designen el juez o el fiscal.",
+    "Solo con autorización judicial previa.",
+    "Solo por escrito."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 520.2.f) LECrim.",
+   "referencia": "art. 520.2 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-026",
+   "enunciado": "Si el detenido es menor de edad:",
+   "opciones": [
+    "Se pone a disposición de la Sección de Menores de la Fiscalía y se avisa a quienes ejerzan la patria potestad, tutela o guarda.",
+    "Se le pone en libertad inmediatamente.",
+    "Se le traslada a un centro penitenciario de jóvenes.",
+    "Se le traslada siempre a un centro de acogida."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 520.4 LECrim.",
+   "referencia": "art. 520.4 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-027",
+   "enunciado": "¿Puede el agente recomendar al detenido un abogado concreto?",
+   "opciones": [
+    "Sí, si el detenido lo solicita.",
+    "Sí, entre los del turno de oficio.",
+    "Sí, si es un abogado de confianza del agente.",
+    "No, solo debe informarle de su derecho a designarlo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 520.5 LECrim.",
+   "referencia": "art. 520.5 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-028",
+   "enunciado": "El abogado designado debe acudir al centro de detención en un plazo máximo de:",
+   "opciones": [
+    "Ocho horas.",
+    "Una hora.",
+    "Tres horas desde la recepción del encargo.",
+    "Veinticuatro horas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 520.5 LECrim.",
+   "referencia": "art. 520.5 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-029",
+   "enunciado": "La finalidad del procedimiento de habeas corpus es:",
+   "opciones": [
+    "Revisar la sentencia condenatoria firme.",
+    "Obtener la inmediata puesta a disposición judicial de cualquier persona detenida ilegalmente.",
+    "Obtener la libertad provisional bajo fianza.",
+    "Obtener una indemnización."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1 LO 6/1984 y art. 17.4 CE.",
+   "referencia": "art. 1 LO 6/1984",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-030",
+   "enunciado": "¿Cuál de las siguientes personas se considera ilegalmente detenida a efectos del habeas corpus?",
+   "opciones": [
+    "La que no es puesta en libertad ni entregada al juez tras transcurrir el plazo legal.",
+    "La que está cumpliendo una condena firme.",
+    "La que está en prisión provisional acordada por el juez.",
+    "La que está detenida legalmente dentro de plazo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.c) LO 6/1984.",
+   "referencia": "art. 1 LO 6/1984",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-031",
+   "enunciado": "Es competente para conocer la solicitud de habeas corpus, en primer lugar:",
+   "opciones": [
+    "El Juez del domicilio del detenido.",
+    "La Audiencia Provincial.",
+    "El Tribunal Supremo.",
+    "El Juez de Instrucción del lugar en que se encuentre la persona privada de libertad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2 LO 6/1984.",
+   "referencia": "art. 2 LO 6/1984",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-032",
+   "enunciado": "¿Quién NO está legitimado para instar el habeas corpus según el art. 3 LO 6/1984?",
+   "opciones": [
+    "El Defensor del Pueblo.",
+    "El Ministerio Fiscal.",
+    "Cualquier ciudadano sin relación con el detenido.",
+    "El propio privado de libertad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3 LO 6/1984; también puede iniciarlo de oficio el juez.",
+   "referencia": "art. 3 LO 6/1984",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-033",
+   "enunciado": "Para solicitar el habeas corpus, ¿es preceptiva la intervención de abogado y procurador?",
+   "opciones": [
+    "Sí, de ambos.",
+    "No.",
+    "Solo de abogado.",
+    "Solo de procurador."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4 LO 6/1984.",
+   "referencia": "art. 4 LO 6/1984",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-034",
+   "enunciado": "Si un detenido bajo custodia policial solicita el habeas corpus, el agente debe:",
+   "opciones": [
+    "Ponerlo inmediatamente en conocimiento del juez competente.",
+    "Valorar si procede y, en su caso, tramitarlo.",
+    "Esperar a la llegada del abogado.",
+    "Rechazarlo si lo considera infundado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 5 LO 6/1984; si no lo hace, será apercibido por el juez sin perjuicio de otras responsabilidades.",
+   "referencia": "art. 5 LO 6/1984",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-035",
+   "enunciado": "Contra el auto que acuerda la incoación o deniega la solicitud de habeas corpus:",
+   "opciones": [
+    "Cabe recurso de apelación.",
+    "Cabe recurso de reforma en tres días.",
+    "Cabe recurso de casación.",
+    "No cabe recurso alguno."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 6 LO 6/1984.",
+   "referencia": "art. 6 LO 6/1984",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-036",
+   "enunciado": "¿En qué plazo debe el juez practicar las actuaciones y resolver el habeas corpus?",
+   "opciones": [
+    "Setenta y dos horas.",
+    "Cuarenta y ocho horas desde la solicitud.",
+    "Veinticuatro horas desde el auto de incoación.",
+    "Cinco días."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7 LO 6/1984.",
+   "referencia": "art. 7 LO 6/1984",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-037",
+   "enunciado": "Si el juez aprecia la detención ilegal en el habeas corpus puede acordar, entre otras medidas:",
+   "opciones": [
+    "La condena de los agentes en el mismo auto.",
+    "Que la privación de libertad continúe en un establecimiento distinto o bajo otra custodia.",
+    "La imposición de una multa al detenido.",
+    "La libertad sin poder volver a investigar los hechos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 8.2.b) LO 6/1984.",
+   "referencia": "art. 8 LO 6/1984",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T09-038",
+   "enunciado": "Según el art. 124 CE, el Ministerio Fiscal actúa conforme a los principios de:",
+   "opciones": [
+    "Unidad de actuación y dependencia jerárquica, con sujeción a los de legalidad e imparcialidad.",
+    "Independencia judicial e inamovilidad.",
+    "Oportunidad y jerarquía administrativa.",
+    "Libre designación y discrecionalidad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 124.2 CE.",
+   "referencia": "art. 124.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-039",
+   "enunciado": "El Fiscal General del Estado es nombrado por:",
+   "opciones": [
+    "El Congreso de los Diputados.",
+    "El Consejo General del Poder Judicial.",
+    "El Senado.",
+    "El Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 124.4 CE.",
+   "referencia": "art. 124.4 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-040",
+   "enunciado": "Según el art. 126 CE, la Policía Judicial depende de:",
+   "opciones": [
+    "El Ministerio de Justicia.",
+    "Exclusivamente del Ministerio Fiscal.",
+    "Los jueces, los tribunales y el Ministerio Fiscal en sus funciones de averiguación del delito y aseguramiento del delincuente.",
+    "El Ministerio del Interior en exclusiva."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 126 CE.",
+   "referencia": "art. 126 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-041",
+   "enunciado": "Según el art. 547 LOPJ, la función de Policía Judicial compete, cuando sean requeridos:",
+   "opciones": [
+    "Solo al Cuerpo Nacional de Policía.",
+    "A todos los miembros de las Fuerzas y Cuerpos de Seguridad, estatales, autonómicos o locales.",
+    "Solo a las unidades adscritas a juzgados.",
+    "Solo a la Guardia Civil."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 547 LOPJ.",
+   "referencia": "art. 547 LOPJ",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-042",
+   "enunciado": "Los funcionarios de Policía Judicial a quienes se ha encomendado una investigación concreta:",
+   "opciones": [
+    "No pueden ser apartados hasta que finalice, salvo decisión o autorización del juez o fiscal competente.",
+    "Pueden ser removidos libremente por sus mandos.",
+    "Solo pueden ser apartados por el Ministro del Interior.",
+    "Pueden ser apartados por el alcalde."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 550.2 LOPJ.",
+   "referencia": "art. 550.2 LOPJ",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-043",
+   "enunciado": "Cuando no existe autor conocido del delito, la Policía Judicial, como regla general:",
+   "opciones": [
+    "Archiva definitivamente el atestado.",
+    "Lo remite siempre al juzgado en 24 horas.",
+    "Lo publica en el BOE.",
+    "Conserva el atestado a disposición del Ministerio Fiscal y de la autoridad judicial, sin enviarlo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 284.2 LECrim, salvo delitos contra la vida, integridad, libertad sexual o corrupción, entre otras excepciones.",
+   "referencia": "art. 284.2 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-044",
+   "enunciado": "El Estatuto de la víctima se aplica a las víctimas de delitos cometidos en España:",
+   "opciones": [
+    "Solo si son españolas o residentes legales.",
+    "Solo si son mayores de edad.",
+    "Con independencia de su nacionalidad, de su edad y de que tengan o no residencia legal.",
+    "Solo si el delito se cometió fuera de la UE."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 1 Ley 4/2015.",
+   "referencia": "art. 1 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-045",
+   "enunciado": "Según la Ley 4/2015, es víctima directa:",
+   "opciones": [
+    "Cualquier persona física o jurídica perjudicada por un delito.",
+    "Toda persona física que haya sufrido un daño o perjuicio sobre su persona o patrimonio causado directamente por un delito.",
+    "Solo quien haya sufrido lesiones físicas.",
+    "Solo la persona jurídica perjudicada."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.a) Ley 4/2015.",
+   "referencia": "art. 2.a) Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-046",
+   "enunciado": "¿En qué casos existen víctimas indirectas según el Estatuto?",
+   "opciones": [
+    "En los casos de muerte o desaparición de una persona causada directamente por un delito.",
+    "En cualquier delito contra el patrimonio.",
+    "Cuando la víctima directa es menor de edad.",
+    "En los delitos leves."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.b) Ley 4/2015.",
+   "referencia": "art. 2.b) Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-047",
+   "enunciado": "¿Puede ser víctima indirecta el responsable de los hechos aunque sea cónyuge de la víctima?",
+   "opciones": [
+    "Sí, si no estaba separado.",
+    "Sí, a efectos de información únicamente.",
+    "Sí, siempre.",
+    "No."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.b) Ley 4/2015: se excluye a los responsables de los hechos.",
+   "referencia": "art. 2.b) Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-048",
+   "enunciado": "¿Se aplica el Estatuto a terceros que hayan sufrido perjuicios derivados del delito?",
+   "opciones": [
+    "Sí, como víctimas indirectas.",
+    "Sí, si reclaman indemnización.",
+    "No.",
+    "Sí, como víctimas directas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2, último párrafo, Ley 4/2015.",
+   "referencia": "art. 2 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-049",
+   "enunciado": "Los derechos de la víctima se reconocen:",
+   "opciones": [
+    "Solo cuando el infractor está identificado.",
+    "Con independencia de que se conozca o no la identidad del infractor y del resultado del proceso.",
+    "Solo si hay sentencia condenatoria.",
+    "Solo si el infractor es mayor de edad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3.1 Ley 4/2015.",
+   "referencia": "art. 3.1 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-050",
+   "enunciado": "Según el art. 3 de la Ley 4/2015, está vedada en todo caso la mediación y la conciliación en supuestos de:",
+   "opciones": [
+    "Violencia sexual y violencia de género.",
+    "Delitos leves contra el patrimonio.",
+    "Delitos cometidos por menores.",
+    "Delitos contra la seguridad vial."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.1, último inciso, Ley 4/2015.",
+   "referencia": "art. 3.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-051",
+   "enunciado": "Si la víctima es menor de edad, las comunicaciones del proceso se dirigen:",
+   "opciones": [
+    "Solo al propio menor.",
+    "Al Ministerio Fiscal exclusivamente.",
+    "A sus profesores.",
+    "A su representante o a la persona que le asista."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.a) Ley 4/2015.",
+   "referencia": "art. 4 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-052",
+   "enunciado": "¿Desde qué momento tiene la víctima derecho a recibir información según el art. 5?",
+   "opciones": [
+    "Desde que se admite a trámite la denuncia.",
+    "Desde que se abre juicio oral.",
+    "Desde el primer contacto con las autoridades, incluido el momento previo a la denuncia.",
+    "Desde que se dicta sentencia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.1 Ley 4/2015.",
+   "referencia": "art. 5.1 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-053",
+   "enunciado": "Al presentar la denuncia, la víctima tiene derecho a:",
+   "opciones": [
+    "Que se detenga de inmediato al denunciado.",
+    "Obtener una copia de la denuncia debidamente certificada.",
+    "Elegir el juzgado que instruirá la causa.",
+    "Que se le asigne escolta permanente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 6.a) Ley 4/2015.",
+   "referencia": "art. 6 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-054",
+   "enunciado": "Una víctima que no habla ninguna lengua oficial del lugar donde denuncia tiene derecho a:",
+   "opciones": [
+    "Asistencia lingüística gratuita y traducción escrita de la copia de la denuncia.",
+    "Presentar la denuncia solo por escrito en su idioma.",
+    "Que la denuncia se tramite en su embajada.",
+    "Esperar a que se le asigne abogado para denunciar."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.b) Ley 4/2015.",
+   "referencia": "art. 6.b) Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-055",
+   "enunciado": "¿Cuál de las siguientes resoluciones debe notificarse a la víctima según el art. 7?",
+   "opciones": [
+    "Las providencias de mero trámite.",
+    "Las resoluciones sobre la situación laboral del infractor.",
+    "Las diligencias de citación de peritos.",
+    "La que acuerda la prisión o la posterior puesta en libertad del infractor."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 7.1.c) Ley 4/2015.",
+   "referencia": "art. 7.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-056",
+   "enunciado": "El derecho a intérprete gratuito de la víctima se aplica, entre otros casos, cuando declara:",
+   "opciones": [
+    "Solo en el juicio oral.",
+    "Solo ante el juez.",
+    "Ante el juez, el fiscal o funcionarios de policía en la fase de investigación.",
+    "Solo en el extranjero."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.1.a) Ley 4/2015; también se aplica a personas con limitaciones auditivas o de expresión oral.",
+   "referencia": "art. 9.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-057",
+   "enunciado": "El acceso de la víctima a los servicios de asistencia y apoyo es:",
+   "opciones": [
+    "Gratuito solo si carece de recursos.",
+    "Gratuito y confidencial.",
+    "Confidencial pero sujeto a tasa.",
+    "De pago, con reembolso posterior."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 10 Ley 4/2015.",
+   "referencia": "art. 10 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-058",
+   "enunciado": "¿Cuándo deben las autoridades derivar a la víctima a las Oficinas de Asistencia a las Víctimas?",
+   "opciones": [
+    "Cuando resulte necesario por la gravedad del delito o cuando la víctima lo solicite.",
+    "Siempre, en todos los delitos.",
+    "Solo por orden judicial.",
+    "Solo si la víctima tiene más de sesenta y cinco años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 10, tercer párrafo, Ley 4/2015.",
+   "referencia": "art. 10 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-059",
+   "enunciado": "¿Puede la víctima recurrir el sobreseimiento sin haberse personado antes en el proceso?",
+   "opciones": [
+    "No, debe haberse personado como acusación.",
+    "Solo con autorización del fiscal.",
+    "Solo si es menor de edad.",
+    "Sí."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 12.2 Ley 4/2015.",
+   "referencia": "art. 12.2 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-060",
+   "enunciado": "¿Cuál de estos es requisito para acceder a los servicios de justicia restaurativa?",
+   "opciones": [
+    "Que el delito sea de violencia de género.",
+    "Que exista sentencia firme.",
+    "Que el infractor haya reconocido los hechos esenciales de los que deriva su responsabilidad.",
+    "Que el delito sea leve."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15.1.a) Ley 4/2015.",
+   "referencia": "art. 15.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-061",
+   "enunciado": "Los debates desarrollados en el procedimiento de mediación son:",
+   "opciones": [
+    "Públicos.",
+    "Confidenciales y no pueden difundirse sin el consentimiento de ambas partes.",
+    "Incorporados automáticamente al juicio oral.",
+    "Publicados en la sede judicial."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15.2 Ley 4/2015.",
+   "referencia": "art. 15.2 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-062",
+   "enunciado": "Una víctima residente en España que sufrió un delito en otro país de la UE:",
+   "opciones": [
+    "Puede denunciarlo ante las autoridades españolas.",
+    "Solo puede denunciarlo en el país donde ocurrió.",
+    "Solo puede denunciarlo a través de Europol.",
+    "Solo a través del consulado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 17 Ley 4/2015; si España no tiene jurisdicción, remite la denuncia al Estado competente.",
+   "referencia": "art. 17 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-063",
+   "enunciado": "¿Ante quién puede la víctima presentar la solicitud de asistencia jurídica gratuita según el art. 16?",
+   "opciones": [
+    "Solo ante el juzgado de guardia.",
+    "Solo ante el Ministerio de Justicia.",
+    "Solo ante el Colegio de Abogados.",
+    "Ante el funcionario o autoridad que le informe de sus derechos, que la traslada al Colegio de Abogados."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 16 Ley 4/2015; también ante las Oficinas de Asistencia a las Víctimas.",
+   "referencia": "art. 16 Ley 4/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T09-064",
+   "enunciado": "En el caso de víctimas menores de edad, ¿quién vela especialmente por su derecho a la protección?",
+   "opciones": [
+    "El Defensor del Pueblo.",
+    "Los servicios sociales municipales.",
+    "La Fiscalía.",
+    "El Consejo General del Poder Judicial."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 19, segundo párrafo, Ley 4/2015.",
+   "referencia": "art. 19 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-065",
+   "enunciado": "Según el art. 20, las dependencias en las que se desarrollen actos del procedimiento penal deben estar dispuestas para:",
+   "opciones": [
+    "Facilitar careos entre víctima y acusado.",
+    "Evitar el contacto directo entre las víctimas y sus familiares y el sospechoso o acusado.",
+    "Separar a los testigos de los peritos.",
+    "Agrupar a víctimas e investigados."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 20 Ley 4/2015.",
+   "referencia": "art. 20 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-066",
+   "enunciado": "Durante la investigación, a la víctima se le debe tomar declaración:",
+   "opciones": [
+    "El menor número de veces posible y solo cuando sea estrictamente necesario.",
+    "Al menos dos veces para contrastar su versión.",
+    "Siempre en presencia del investigado.",
+    "Tantas veces como lo pida la defensa."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.b) Ley 4/2015.",
+   "referencia": "art. 21 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-067",
+   "enunciado": "En las diligencias en que deba intervenir, la víctima puede estar acompañada:",
+   "opciones": [
+    "Solo por su abogado.",
+    "Por nadie, para no contaminar su declaración.",
+    "Por un agente de la policía elegido por el investigado.",
+    "Además de por su representante procesal, por una persona de su elección, salvo resolución motivada en contrario."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 21.c) Ley 4/2015.",
+   "referencia": "art. 21 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-068",
+   "enunciado": "Los reconocimientos médicos de la víctima deben:",
+   "opciones": [
+    "Repetirse en cada fase del proceso.",
+    "Realizarse siempre por dos médicos forenses.",
+    "Realizarse solo cuando sean imprescindibles y reducirse al mínimo.",
+    "Repetirse por cada perito de parte."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 21.d) Ley 4/2015.",
+   "referencia": "art. 21 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-069",
+   "enunciado": "El art. 22 obliga especialmente a impedir la difusión de información que permita identificar a:",
+   "opciones": [
+    "Los agentes que intervienen en la investigación.",
+    "Las víctimas menores de edad o con discapacidad necesitadas de especial protección.",
+    "Los testigos de cargo.",
+    "Los peritos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 22 Ley 4/2015.",
+   "referencia": "art. 22 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-070",
+   "enunciado": "La evaluación individual de la víctima (art. 23) tiene en cuenta, entre otros factores:",
+   "opciones": [
+    "La naturaleza del delito, la gravedad de los perjuicios y el riesgo de reiteración.",
+    "Los antecedentes penales de la víctima.",
+    "La nacionalidad del infractor.",
+    "El patrimonio de la víctima."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 23.2 Ley 4/2015.",
+   "referencia": "art. 23.2 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-071",
+   "enunciado": "En la fase inicial de la investigación, ¿pueden los funcionarios de policía realizar una evaluación provisional de las necesidades de protección de la víctima?",
+   "opciones": [
+    "No, corresponde solo al juez.",
+    "Solo con autorización del fiscal.",
+    "Solo si lo pide la víctima por escrito.",
+    "Sí."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 24.1.a) Ley 4/2015.",
+   "referencia": "art. 24.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-072",
+   "enunciado": "Durante la fase de enjuiciamiento, la evaluación de las necesidades de la víctima corresponde a:",
+   "opciones": [
+    "La Policía Judicial.",
+    "La Oficina de Asistencia a las Víctimas.",
+    "El juez o tribunal que conozca de la causa.",
+    "El Ministerio Fiscal en exclusiva."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 24.1.b) Ley 4/2015.",
+   "referencia": "art. 24.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-073",
+   "enunciado": "¿Cuál de estas medidas puede adoptarse en la fase de investigación según el art. 25.1?",
+   "opciones": [
+    "Que la víctima declare sin que conste en acta.",
+    "Que las sucesivas declaraciones de una misma víctima las tome la misma persona.",
+    "Que el investigado esté presente en la declaración de la víctima.",
+    "Que la víctima declare en la sede del investigado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 25.1.c) Ley 4/2015.",
+   "referencia": "art. 25.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-074",
+   "enunciado": "¿Cuál de las siguientes es una medida de protección de la víctima en la fase de enjuiciamiento?",
+   "opciones": [
+    "Celebrar la vista oral sin presencia de público.",
+    "Impedir al acusado tener abogado.",
+    "Juzgar al acusado en rebeldía.",
+    "Obligar a la víctima a declarar de espaldas al público."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 25.2.d) Ley 4/2015.",
+   "referencia": "art. 25.2 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-075",
+   "enunciado": "Las medidas para evitar preguntas sobre la vida privada de la víctima sin relevancia con el hecho:",
+   "opciones": [
+    "Solo pueden adoptarse en el juicio oral.",
+    "Solo pueden adoptarse en delitos de terrorismo.",
+    "No pueden adoptarse nunca.",
+    "Pueden adoptarse también durante la fase de investigación."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 25.2, último párrafo, Ley 4/2015 (también la de evitar el contacto visual).",
+   "referencia": "art. 25.2 Ley 4/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T09-076",
+   "enunciado": "En el caso de víctimas menores de edad, las declaraciones recibidas durante la investigación:",
+   "opciones": [
+    "No pueden grabarse en ningún caso.",
+    "Sustituyen siempre a la declaración del acusado.",
+    "Se graban por medios audiovisuales y pueden reproducirse en el juicio en los casos que prevé la LECrim.",
+    "Se transcriben a mano por el agente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 26.1.a) Ley 4/2015.",
+   "referencia": "art. 26.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-077",
+   "enunciado": "¿Quiénes organizan las Oficinas de Asistencia a las Víctimas?",
+   "opciones": [
+    "Los Colegios de Abogados.",
+    "El Gobierno y las Comunidades Autónomas con competencias en materia de Justicia.",
+    "Las Delegaciones del Gobierno exclusivamente.",
+    "Las asociaciones de víctimas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 27.1 Ley 4/2015.",
+   "referencia": "art. 27.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-078",
+   "enunciado": "¿Cuál de estas funciones corresponde a las Oficinas de Asistencia a las Víctimas?",
+   "opciones": [
+    "Prestar apoyo emocional a la víctima.",
+    "Instruir el procedimiento penal.",
+    "Imponer medidas cautelares al investigado.",
+    "Dictar sentencia en delitos leves."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 28.1.c) Ley 4/2015.",
+   "referencia": "art. 28.1 Ley 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-079",
+   "enunciado": "Según el art. 30, la formación en protección de víctimas debe incluirse en los cursos de formación de:",
+   "opciones": [
+    "Solo de jueces y fiscales.",
+    "Solo del personal de las Oficinas de Asistencia.",
+    "Solo de los letrados de la Administración de Justicia.",
+    "Jueces, fiscales, Fuerzas y Cuerpos de Seguridad, médicos forenses y personal de la Administración de Justicia, entre otros."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 30.1 Ley 4/2015.",
+   "referencia": "art. 30.1 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-080",
+   "enunciado": "La víctima que ha participado en el proceso tiene derecho al reembolso de sus gastos cuando, entre otros supuestos:",
+   "opciones": [
+    "El acusado es absuelto.",
+    "La víctima retira la denuncia.",
+    "Se condena al acusado, a instancia de la víctima, por delitos por los que el fiscal no había acusado.",
+    "Lo solicita la víctima sin más requisitos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14 Ley 4/2015.",
+   "referencia": "art. 14 Ley 4/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T09-081",
+   "enunciado": "Según el art. 34, los poderes públicos fomentarán la autorregulación de los medios de comunicación para preservar:",
+   "opciones": [
+    "El secreto de sumario exclusivamente.",
+    "La intimidad, la imagen, la dignidad y los demás derechos de las víctimas.",
+    "La identidad de los agentes.",
+    "El interés económico de los medios."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 34 Ley 4/2015.",
+   "referencia": "art. 34 Ley 4/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-082",
+   "enunciado": "Según el art. 270 LECrim, ¿quiénes pueden querellarse ejercitando la acción popular?",
+   "opciones": [
+    "Todos los ciudadanos españoles, hayan sido o no ofendidos por el delito.",
+    "Solo los ofendidos por el delito.",
+    "Solo el Ministerio Fiscal.",
+    "Cualquier persona, incluidos extranjeros por cualquier delito."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 270 LECrim.",
+   "referencia": "art. 270 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-083",
+   "enunciado": "Según el art. 277 LECrim, la querella se presentará siempre:",
+   "opciones": [
+    "De palabra ante la Policía Judicial.",
+    "Sin necesidad de abogado ni procurador.",
+    "Solo por correo electrónico.",
+    "Por medio de procurador con poder bastante y suscrita por letrado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 277 LECrim.",
+   "referencia": "art. 277 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-084",
+   "enunciado": "El particular querellante debe prestar, según el art. 280 LECrim:",
+   "opciones": [
+    "Juramento de decir verdad ante notario.",
+    "Una tasa fija estatal.",
+    "Fianza en la clase y cuantía que fije el juez o tribunal.",
+    "Aval bancario de 6.000 euros en todo caso."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 280 LECrim.",
+   "referencia": "art. 280 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-085",
+   "enunciado": "Según el art. 282 LECrim, es obligación de la Policía Judicial:",
+   "opciones": [
+    "Dictar sentencia en los delitos leves.",
+    "Averiguar los delitos públicos, practicar las diligencias para comprobarlos y descubrir a los delincuentes y recoger los efectos e instrumentos del delito.",
+    "Acordar la prisión provisional.",
+    "Archivar las denuncias sin autor conocido."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 282 LECrim.",
+   "referencia": "art. 282 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-086",
+   "enunciado": "¿Cuánto tiempo pueden dejar transcurrir, como máximo, los funcionarios de Policía Judicial sin dar conocimiento a la autoridad judicial o al Fiscal de las diligencias practicadas?",
+   "opciones": [
+    "Veinticuatro horas, salvo fuerza mayor o falta de autor conocido.",
+    "Setenta y dos horas.",
+    "Cuarenta y ocho horas.",
+    "Diez días."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 295 LECrim.",
+   "referencia": "art. 295 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-087",
+   "enunciado": "Los atestados y manifestaciones de la Policía Judicial a consecuencia de sus averiguaciones se consideran, a efectos legales:",
+   "opciones": [
+    "Sentencias.",
+    "Prueba plena e indiscutible.",
+    "Querellas.",
+    "Denuncias."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 297 LECrim.",
+   "referencia": "art. 297 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-088",
+   "enunciado": "El atestado, según el art. 293 LECrim, será firmado por:",
+   "opciones": [
+    "Solo el juez de guardia.",
+    "Solo el detenido.",
+    "El que lo haya extendido, invitándose a firmar a las personas presentes, peritos y testigos que intervinieron.",
+    "El fiscal y el abogado defensor."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 293 LECrim.",
+   "referencia": "art. 293 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-089",
+   "enunciado": "Según el art. 545 LECrim, nadie podrá entrar en el domicilio de un español o extranjero residente en España:",
+   "opciones": [
+    "Sin autorización del alcalde.",
+    "Sin su consentimiento, salvo en los casos y forma previstos en las leyes.",
+    "De noche, en ningún caso.",
+    "Sin presencia de un notario."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 545 LECrim.",
+   "referencia": "art. 545 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-090",
+   "enunciado": "A falta de consentimiento del interesado, la entrada y registro en domicilio acordada por el juez requiere:",
+   "opciones": [
+    "Auto motivado.",
+    "Providencia sin motivación.",
+    "Orden verbal del juez.",
+    "Decreto del Ministerio Fiscal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 550 LECrim.",
+   "referencia": "art. 550 LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T09-091",
+   "enunciado": "¿Pueden los agentes de policía entrar en un domicilio de propia autoridad cuando un delincuente inmediatamente perseguido se refugia en él?",
+   "opciones": [
+    "No, nunca sin auto judicial.",
+    "Solo de día.",
+    "Solo con autorización del Delegado del Gobierno.",
+    "Sí, según el art. 553 LECrim."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 553 LECrim.",
+   "referencia": "art. 553 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-092",
+   "enunciado": "El auto de entrada y registro en el domicilio de un particular debe expresar, según el art. 558 LECrim:",
+   "opciones": [
+    "Solo el nombre del investigado.",
+    "El valor de los objetos que se buscan.",
+    "El edificio o lugar cerrado, si tendrá lugar solo de día y la autoridad o funcionario que lo practicará.",
+    "La pena que corresponde al delito."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 558 LECrim.",
+   "referencia": "art. 558 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-093",
+   "enunciado": "Si el interesado no está presente ni nombra representante, el registro se practica en presencia de:",
+   "opciones": [
+    "Solo los agentes actuantes.",
+    "Un individuo de su familia mayor de edad o, en su defecto, dos testigos vecinos del mismo pueblo.",
+    "Un notario.",
+    "El alcalde del municipio."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 569 LECrim.",
+   "referencia": "art. 569 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-094",
+   "enunciado": "La detención y apertura de la correspondencia del investigado puede acordarse por el juez si la investigación tiene por objeto, entre otros:",
+   "opciones": [
+    "Delitos dolosos castigados con pena con límite máximo de al menos tres años de prisión.",
+    "Cualquier delito leve.",
+    "Infracciones administrativas graves.",
+    "Delitos imprudentes con pena de multa."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 579.1 LECrim.",
+   "referencia": "art. 579 LECrim",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T09-095",
+   "enunciado": "Según el art. 586 LECrim, la apertura de la correspondencia la realiza:",
+   "opciones": [
+    "El agente de policía que la intervino.",
+    "El Administrador de Correos.",
+    "El abogado del investigado.",
+    "El juez por sí mismo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 586 LECrim.",
+   "referencia": "art. 586 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-096",
+   "enunciado": "Ejercitada solo la acción penal, se entiende utilizada también la civil:",
+   "opciones": [
+    "Nunca.",
+    "Solo si lo pide el Fiscal.",
+    "Salvo que el perjudicado la renuncie o la reserve expresamente.",
+    "Solo en los delitos patrimoniales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 112 LECrim.",
+   "referencia": "art. 112 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-097",
+   "enunciado": "¿Se extingue por renuncia del ofendido la acción penal por un delito perseguible de oficio?",
+   "opciones": [
+    "Sí, siempre.",
+    "No.",
+    "Sí, si la renuncia es escrita.",
+    "Solo en los delitos leves."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 106 LECrim.",
+   "referencia": "art. 106 LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T09-098",
+   "enunciado": "Según el art. 118 LECrim, toda persona a quien se atribuya un hecho punible puede ejercitar el derecho de defensa:",
+   "opciones": [
+    "Desde que se le comunique su existencia, haya sido detenida u objeto de otra medida cautelar o se haya acordado su procesamiento.",
+    "Solo desde la apertura del juicio oral.",
+    "Solo tras la sentencia de primera instancia.",
+    "Solo si lo autoriza el Fiscal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 118.1 LECrim.",
+   "referencia": "art. 118 LECrim",
+   "dificultad": 2
+  }
+ ]
+}

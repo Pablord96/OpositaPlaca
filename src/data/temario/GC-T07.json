@@ -1,0 +1,1178 @@
+{
+ "id": "GC-T07",
+ "cuerpo": "GC",
+ "numero": 7,
+ "bloque": 0,
+ "titulo": "Derecho civil",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto de 24 de julio de 1889, por el que se publica el Código Civil (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Título preliminar: las normas jurídicas (arts. 1 a 16)",
+   "texto": "Fuentes: la ley, la costumbre y los principios generales del derecho. La norma de rango inferior que contradiga a otra superior carece de validez (art. 1).",
+   "puntos": [
+    "La costumbre rige en defecto de ley aplicable si no es contraria a la moral o al orden público y resulta probada; los principios generales se aplican en defecto de ley o costumbre, sin perjuicio de su carácter informador. Los tratados se aplican directamente cuando se publican íntegramente en el BOE. La jurisprudencia complementa el ordenamiento (art. 1).",
+    "Entrada en vigor a los veinte días de su completa publicación salvo que dispongan otra cosa; la simple derogación no hace revivir la ley derogada; no hay retroactividad salvo disposición en contrario (art. 2).",
+    "Interpretación por el sentido propio de las palabras, contexto, antecedentes y realidad social, atendiendo a su espíritu y finalidad (art. 3). No caben analogía en leyes penales, excepcionales y de ámbito temporal (art. 4).",
+    "Cómputo: se excluye el día inicial y no se excluyen los inhábiles (art. 5). La ignorancia de las leyes no excusa; los actos contrarios a normas imperativas y prohibitivas son nulos; fraude de ley (art. 6). Buena fe y prohibición del abuso del derecho (art. 7).",
+    "Vecindad civil: determina la sujeción al derecho civil común o foral; el matrimonio no la altera; se adquiere por dos años de residencia con declaración o diez sin ella; en duda, la del lugar de nacimiento (art. 14)."
+   ]
+  },
+  {
+   "titulo": "Nacionalidad (título I, arts. 17 a 28)",
+   "puntos": [
+    "Españoles de origen: nacidos de padre o madre españoles, nacidos en España de padres extranjeros si uno nació también en España, entre otros (art. 17); el menor de dieciocho años adoptado por español adquiere la nacionalidad de origen (art. 19). Consolidación por posesión de diez años (art. 18).",
+    "Opción, que caduca en general a los veinte años (art. 20). Carta de naturaleza por Real Decreto discrecional; residencia concedida por el Ministro de Justicia; caducan si no se cumplen los requisitos en ciento ochenta días (art. 21).",
+    "Residencia: diez años en general; cinco para refugiados; dos para nacionales de países iberoamericanos, Andorra, Filipinas, Guinea Ecuatorial, Portugal o sefardíes; un año en casos como el cónyuge de español; siempre legal, continuada e inmediatamente anterior (art. 22).",
+    "Requisitos comunes: jurar o prometer fidelidad al Rey y obediencia a la Constitución (mayores de catorce años), renunciar a la anterior nacionalidad salvo excepciones e inscribir la adquisición en el Registro Civil (art. 23). Pérdida y recuperación (arts. 24 a 26)."
+   ]
+  },
+  {
+   "titulo": "Personalidad y domicilio (títulos II y III, arts. 29 a 41)",
+   "puntos": [
+    "El nacimiento determina la personalidad; el concebido se tiene por nacido para los efectos que le sean favorables si nace con vida (arts. 29 y 30). Se extingue por la muerte; en la duda sobre quién murió antes, se presume que murieron a la vez (arts. 32 y 33).",
+    "Personas jurídicas desde que quedan válidamente constituidas (art. 35). Domicilio de las personas naturales: lugar de su residencia habitual (art. 40)."
+   ]
+  },
+  {
+   "titulo": "Matrimonio (título IV, arts. 42 a 107)",
+   "puntos": [
+    "Mismos requisitos y efectos entre personas del mismo o distinto sexo (art. 44). Sin consentimiento no hay matrimonio, y las condiciones se tienen por no puestas (art. 45).",
+    "Impedimentos: menores no emancipados y ligados por vínculo (art. 46); parientes en línea recta, colaterales hasta el tercer grado y condenados por muerte dolosa del cónyuge (art. 47). Son dispensables la muerte dolosa y el tercer grado colateral (art. 48).",
+    "Forma civil o religiosa legalmente prevista (arts. 49 y 59). Derechos y deberes: igualdad, respeto, ayuda, convivencia, fidelidad, socorro y corresponsabilidad doméstica (arts. 66 a 68).",
+    "Nulidad (art. 73). Separación de mutuo acuerdo tras tres meses (art. 81). Disolución por muerte, declaración de fallecimiento o divorcio (art. 85)."
+   ]
+  },
+  {
+   "titulo": "Filiación, alimentos y relaciones paterno-filiales (títulos V a VII)",
+   "puntos": [
+    "Filiación por naturaleza (matrimonial o no) y por adopción, con los mismos efectos (art. 108).",
+    "Alimentos: sustento, habitación, vestido, asistencia médica y educación; se los deben en toda su extensión cónyuges, ascendientes y descendientes; los hermanos solo los auxilios necesarios para la vida; cuantía proporcional (arts. 142 a 146).",
+    "Patria potestad como responsabilidad parental, en interés de los hijos; la ejercen ambos progenitores; el cambio de residencia del menor exige consentimiento de ambos o autorización judicial (arts. 154 y 156)."
+   ]
+  },
+  {
+   "titulo": "Ausencia, tutela, mayoría de edad y apoyos (títulos VIII a XII)",
+   "puntos": [
+    "Ausencia legal al año sin noticias, o a los tres años si dejó apoderado general (art. 183). Declaración de fallecimiento a los diez años, a los cinco si tenía setenta y cinco, o al año tras un riesgo inminente de muerte por violencia (art. 193).",
+    "Tutela de menores no emancipados en desamparo o sin patria potestad (art. 199); la de los desamparados corresponde por ley a la entidad pública de protección de menores (art. 222).",
+    "Mayoría de edad a los dieciocho años (art. 240). Emancipación por mayor edad, concesión de quienes ejercen la patria potestad o concesión judicial (art. 239); exige dieciséis años y consentimiento del menor, y es irrevocable (arts. 241 y 242); el emancipado necesita consentimiento para gravar o enajenar inmuebles, entre otros actos (art. 247).",
+    "Medidas de apoyo a personas con discapacidad: voluntarias (en escritura pública), guarda de hecho, curatela y defensor judicial, conforme a necesidad, proporcionalidad y respeto a la voluntad de la persona (arts. 249, 250, 255 y 269)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T07-001",
+   "enunciado": "Según el art. 1.1 del Código Civil, las fuentes del ordenamiento jurídico español son:",
+   "opciones": [
+    "La ley, la jurisprudencia y la doctrina.",
+    "La ley, la costumbre y los principios generales del derecho.",
+    "La Constitución, los tratados y la costumbre.",
+    "La ley, el contrato y la equidad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.1 CC.",
+   "referencia": "art. 1.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-002",
+   "enunciado": "Las disposiciones que contradigan otra de rango superior:",
+   "opciones": [
+    "Carecen de validez.",
+    "Son válidas si son posteriores.",
+    "Prevalecen si son especiales.",
+    "Son válidas hasta que un juez las anule."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.2 CC, expresión del principio de jerarquía normativa.",
+   "referencia": "art. 1.2 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-003",
+   "enunciado": "La costumbre solo rige:",
+   "opciones": [
+    "Con preferencia a la ley si es más antigua.",
+    "Si la reconoce expresamente el Tribunal Supremo.",
+    "En todo caso, aunque sea contraria a la moral.",
+    "En defecto de ley aplicable, si no es contraria a la moral o al orden público y resulta probada."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1.3 CC.",
+   "referencia": "art. 1.3 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-004",
+   "enunciado": "Los principios generales del derecho se aplican:",
+   "opciones": [
+    "Antes que la costumbre.",
+    "Solo en materia penal.",
+    "En defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento.",
+    "Solo en materia mercantil."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 1.4 CC.",
+   "referencia": "art. 1.4 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-005",
+   "enunciado": "Las normas de los tratados internacionales son de aplicación directa en España cuando:",
+   "opciones": [
+    "Se firman por el Gobierno.",
+    "Se publican íntegramente en el BOE.",
+    "Las ratifica el Tribunal Constitucional.",
+    "Se aprueban por las Cortes Generales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.5 CC.",
+   "referencia": "art. 1.5 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-006",
+   "enunciado": "Según el Código Civil, la jurisprudencia:",
+   "opciones": [
+    "Complementa el ordenamiento con la doctrina reiterada del Tribunal Supremo.",
+    "Es una fuente directa equiparada a la ley.",
+    "Solo vincula al juez que la dicta.",
+    "Sustituye a la ley cuando esta es oscura."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.6 CC.",
+   "referencia": "art. 1.6 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-007",
+   "enunciado": "Salvo que dispongan otra cosa, las leyes entran en vigor:",
+   "opciones": [
+    "Al día siguiente de su publicación.",
+    "A los tres meses de su aprobación.",
+    "Al mes de su publicación.",
+    "A los veinte días de su completa publicación en el BOE."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.1 CC.",
+   "referencia": "art. 2.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-008",
+   "enunciado": "Por la simple derogación de una ley, las leyes que esta hubiera derogado:",
+   "opciones": [
+    "Recobran vigencia automáticamente.",
+    "Recobran vigencia si son orgánicas.",
+    "No recobran vigencia.",
+    "Recobran vigencia si lo pide el Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.2 CC.",
+   "referencia": "art. 2.2 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-009",
+   "enunciado": "Según el art. 2.3 del Código Civil, las leyes:",
+   "opciones": [
+    "Siempre tienen efecto retroactivo.",
+    "No tienen efecto retroactivo si no disponen lo contrario.",
+    "Nunca pueden tener efecto retroactivo.",
+    "Tienen efecto retroactivo si son favorables a la Administración."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.3 CC.",
+   "referencia": "art. 2.3 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-010",
+   "enunciado": "Al interpretar las normas se atenderá fundamentalmente a:",
+   "opciones": [
+    "Su espíritu y finalidad.",
+    "La opinión de la doctrina.",
+    "La voluntad de las partes.",
+    "El criterio del juez de turno."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.1 CC.",
+   "referencia": "art. 3.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-011",
+   "enunciado": "¿Qué normas no se aplican por analogía, según el art. 4.2 del Código Civil?",
+   "opciones": [
+    "Las leyes civiles y mercantiles.",
+    "Los reglamentos.",
+    "Las normas procesales.",
+    "Las leyes penales, las excepcionales y las de ámbito temporal."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.2 CC.",
+   "referencia": "art. 4.2 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-012",
+   "enunciado": "En el cómputo civil de un plazo señalado por días a contar desde uno determinado:",
+   "opciones": [
+    "Se incluye el día inicial.",
+    "Se excluyen los sábados y domingos.",
+    "Ese día queda excluido y el cómputo empieza al día siguiente.",
+    "El cómputo empieza ese mismo día a las cero horas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.1 CC.",
+   "referencia": "art. 5.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-013",
+   "enunciado": "En el cómputo civil de los plazos, los días inhábiles:",
+   "opciones": [
+    "Se excluyen siempre.",
+    "No se excluyen.",
+    "Se excluyen solo los festivos nacionales.",
+    "Se excluyen los domingos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.2 CC.",
+   "referencia": "art. 5.2 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-014",
+   "enunciado": "¿Qué establece el art. 6.1 del Código Civil sobre la ignorancia de las leyes?",
+   "opciones": [
+    "Que no excusa de su cumplimiento.",
+    "Que excusa si es inevitable.",
+    "Que atenúa la responsabilidad civil.",
+    "Que solo obliga a los juristas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.1 CC.",
+   "referencia": "art. 6.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-015",
+   "enunciado": "Los actos contrarios a las normas imperativas y a las prohibitivas son, salvo que estas dispongan otro efecto:",
+   "opciones": [
+    "Anulables.",
+    "Válidos pero sancionables.",
+    "Válidos salvo que la norma establezca otro efecto en todo caso.",
+    "Nulos de pleno derecho."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 6.3 CC.",
+   "referencia": "art. 6.3 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-016",
+   "enunciado": "Los actos realizados al amparo del texto de una norma que persiguen un resultado prohibido por el ordenamiento se consideran:",
+   "opciones": [
+    "Abuso del derecho.",
+    "Actos de buena fe.",
+    "Ejecutados en fraude de ley.",
+    "Actos de mera tolerancia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 6.4 CC.",
+   "referencia": "art. 6.4 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-017",
+   "enunciado": "Según el art. 7 del Código Civil, los derechos deben ejercitarse conforme a:",
+   "opciones": [
+    "La costumbre del lugar.",
+    "Las exigencias de la buena fe.",
+    "La voluntad del titular sin límites.",
+    "El interés del Estado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 7.1 CC.",
+   "referencia": "art. 7.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-018",
+   "enunciado": "¿Qué determina la personalidad según el art. 29 del Código Civil?",
+   "opciones": [
+    "El nacimiento.",
+    "La concepción.",
+    "La inscripción en el Registro Civil.",
+    "La mayoría de edad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 29 CC.",
+   "referencia": "art. 29 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-019",
+   "enunciado": "El concebido no nacido, según el Código Civil:",
+   "opciones": [
+    "Tiene plena personalidad jurídica.",
+    "No tiene ningún tipo de protección civil.",
+    "Se le considera persona solo si nace en España.",
+    "Se tiene por nacido para todos los efectos favorables, si nace en las condiciones del art. 30."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 29 CC.",
+   "referencia": "art. 29 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-020",
+   "enunciado": "¿Cuándo se adquiere la personalidad según el art. 30 del Código Civil?",
+   "opciones": [
+    "A las veinticuatro horas de vida.",
+    "Cuando se inscribe el nacimiento.",
+    "En el momento del nacimiento con vida, una vez producido el entero desprendimiento del seno materno.",
+    "Al cumplir un mes de vida."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 30 CC.",
+   "referencia": "art. 30 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-021",
+   "enunciado": "La personalidad civil se extingue por:",
+   "opciones": [
+    "La declaración de ausencia.",
+    "La muerte de las personas.",
+    "La pérdida de la nacionalidad.",
+    "La incapacitación judicial."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 32 CC.",
+   "referencia": "art. 32 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-022",
+   "enunciado": "Si se duda cuál de dos personas llamadas a sucederse murió primero y no hay prueba, el Código Civil presume que:",
+   "opciones": [
+    "Murieron al mismo tiempo, sin transmisión de derechos entre ellas.",
+    "Murió primero la de mayor edad.",
+    "Murió primero la de menor edad.",
+    "Murió primero el que tuviera más bienes."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 33 CC.",
+   "referencia": "art. 33 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-023",
+   "enunciado": "¿Desde cuándo empieza la personalidad de las corporaciones, asociaciones y fundaciones de interés público reconocidas por la ley?",
+   "opciones": [
+    "Desde su inscripción en el Registro Mercantil, en todo caso.",
+    "Desde su primera actividad.",
+    "Desde su publicación en el BOE.",
+    "Desde que quedan válidamente constituidas con arreglo a derecho."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 35 CC.",
+   "referencia": "art. 35 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-024",
+   "enunciado": "¿Cuándo empieza la mayoría de edad?",
+   "opciones": [
+    "A los dieciséis años cumplidos.",
+    "A los veintiún años cumplidos.",
+    "A los dieciocho años cumplidos.",
+    "A los diecinueve años cumplidos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 240 CC. Se incluye completo el día del nacimiento.",
+   "referencia": "art. 240 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-025",
+   "enunciado": "¿Cuál de estas no es una forma de emancipación según el art. 239 del Código Civil?",
+   "opciones": [
+    "Por la mayor edad.",
+    "Por matrimonio.",
+    "Por concesión judicial.",
+    "Por concesión de los que ejerzan la patria potestad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 239 CC: mayor edad, concesión de quienes ejercen la patria potestad y concesión judicial.",
+   "referencia": "art. 239 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-026",
+   "enunciado": "Para la emancipación por concesión de quienes ejercen la patria potestad, el menor debe:",
+   "opciones": [
+    "Tener dieciséis años cumplidos y consentirla.",
+    "Tener catorce años cumplidos.",
+    "Tener dieciséis años, aunque no la consienta.",
+    "Tener quince años y autorización notarial."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 241 CC.",
+   "referencia": "art. 241 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-027",
+   "enunciado": "Una vez concedida, la emancipación:",
+   "opciones": [
+    "Puede revocarse por los padres en cualquier momento.",
+    "Se revoca automáticamente si el menor vuelve al domicilio familiar.",
+    "Puede revocarla el juez a petición de los padres.",
+    "No puede ser revocada."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 242 CC.",
+   "referencia": "art. 242 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-028",
+   "enunciado": "El menor emancipado necesita el consentimiento de sus progenitores para:",
+   "opciones": [
+    "Comparecer en juicio.",
+    "Regir su persona.",
+    "Enajenar bienes inmuebles.",
+    "Celebrar contratos de trabajo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 247 CC.",
+   "referencia": "art. 247 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-029",
+   "enunciado": "Son españoles de origen:",
+   "opciones": [
+    "Los nacidos en España de padres extranjeros, en todo caso.",
+    "Los nacidos de padre o madre españoles.",
+    "Los extranjeros casados con español.",
+    "Los residentes en España durante diez años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.1.a) CC.",
+   "referencia": "art. 17.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-030",
+   "enunciado": "Un niño nace en España de padres extranjeros, uno de los cuales también nació en España y no es diplomático. Ese niño es:",
+   "opciones": [
+    "Español de origen.",
+    "Extranjero hasta los dieciocho años.",
+    "Español por residencia.",
+    "Extranjero con residencia permanente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 17.1.b) CC.",
+   "referencia": "art. 17.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-031",
+   "enunciado": "El extranjero menor de dieciocho años adoptado por un español:",
+   "opciones": [
+    "Puede optar a los dieciocho años.",
+    "Debe residir diez años en España.",
+    "Solo obtiene residencia legal.",
+    "Adquiere desde la adopción la nacionalidad española de origen."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 19.1 CC.",
+   "referencia": "art. 19.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-032",
+   "enunciado": "¿Qué plazo de posesión y utilización continuada de la nacionalidad, con buena fe y título inscrito, consolida la nacionalidad española?",
+   "opciones": [
+    "Cinco años.",
+    "Veinte años.",
+    "Diez años.",
+    "Tres años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 18 CC.",
+   "referencia": "art. 18 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-033",
+   "enunciado": "¿Cuándo caduca, con carácter general, el derecho a optar por la nacionalidad española?",
+   "opciones": [
+    "A los dieciocho años.",
+    "A los veinte años de edad.",
+    "A los veinticinco años.",
+    "A los treinta años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 20.2.c) CC, salvo la opción del art. 20.1.b), que no tiene límite de edad.",
+   "referencia": "art. 20.2 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-034",
+   "enunciado": "La nacionalidad por carta de naturaleza se otorga:",
+   "opciones": [
+    "Discrecionalmente mediante Real Decreto cuando concurren circunstancias excepcionales.",
+    "Por el Ministro de Justicia tras diez años de residencia.",
+    "Por el encargado del Registro Civil.",
+    "Por resolución del Ministerio del Interior."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.1 CC.",
+   "referencia": "art. 21.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-035",
+   "enunciado": "¿Quién concede la nacionalidad española por residencia?",
+   "opciones": [
+    "El Consejo de Ministros.",
+    "El Ministro del Interior.",
+    "El Rey, mediante Real Decreto.",
+    "El Ministro de Justicia."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 21.2 CC.",
+   "referencia": "art. 21.2 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-036",
+   "enunciado": "Las concesiones de nacionalidad por carta de naturaleza o por residencia caducan si el interesado no comparece para cumplir los requisitos del art. 23 en:",
+   "opciones": [
+    "Un año.",
+    "Treinta días.",
+    "Ciento ochenta días desde la notificación.",
+    "Seis meses."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 21.4 CC.",
+   "referencia": "art. 21.4 CC",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T07-037",
+   "enunciado": "¿Qué tiempo de residencia se exige con carácter general para la nacionalidad por residencia?",
+   "opciones": [
+    "Cinco años.",
+    "Diez años.",
+    "Quince años.",
+    "Tres años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 22.1 CC.",
+   "referencia": "art. 22.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-038",
+   "enunciado": "¿Qué tiempo de residencia se exige a quien ha obtenido la condición de refugiado?",
+   "opciones": [
+    "Cinco años.",
+    "Dos años.",
+    "Un año.",
+    "Diez años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 22.1 CC.",
+   "referencia": "art. 22.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-039",
+   "enunciado": "A un nacional de origen de Portugal le bastan, para la nacionalidad por residencia:",
+   "opciones": [
+    "Cinco años.",
+    "Un año.",
+    "Diez años de residencia.",
+    "Dos años de residencia."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 22.1 CC.",
+   "referencia": "art. 22.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-040",
+   "enunciado": "Basta un año de residencia para obtener la nacionalidad española a:",
+   "opciones": [
+    "Cualquier ciudadano de la Unión Europea.",
+    "Quien tenga un contrato de trabajo indefinido.",
+    "Quien lleve un año casado con español y no esté separado legalmente o de hecho.",
+    "Quien haya residido un año en cualquier país de la UE."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 22.2.d) CC.",
+   "referencia": "art. 22.2 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-041",
+   "enunciado": "La residencia exigida para la nacionalidad debe ser:",
+   "opciones": [
+    "Legal o ilegal, si es continuada.",
+    "Legal, continuada e inmediatamente anterior a la petición.",
+    "Discontinua, pero sumando el plazo.",
+    "Acreditada solo mediante empadronamiento histórico."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 22.3 CC.",
+   "referencia": "art. 22.3 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-042",
+   "enunciado": "¿Cuál es un requisito común para la validez de la adquisición de la nacionalidad por opción, carta de naturaleza o residencia?",
+   "opciones": [
+    "Que la adquisición se inscriba en el Registro Civil español.",
+    "Que se publique en el BOE.",
+    "Que se apruebe un examen de idiomas extranjeros.",
+    "Que se renuncie siempre a cualquier otra nacionalidad, sin excepciones."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 23.c) CC.",
+   "referencia": "art. 23 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-043",
+   "enunciado": "¿Quiénes deben jurar o prometer fidelidad al Rey y obediencia a la Constitución y a las leyes al adquirir la nacionalidad?",
+   "opciones": [
+    "Todos, incluidos los recién nacidos por medio de sus padres.",
+    "Solo los mayores de dieciocho años.",
+    "Solo los mayores de veinticinco años.",
+    "Los mayores de catorce años capaces de declarar por sí."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 23.a) CC.",
+   "referencia": "art. 23 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-044",
+   "enunciado": "Un español emancipado que reside habitualmente en el extranjero y adquiere voluntariamente otra nacionalidad pierde la española:",
+   "opciones": [
+    "De forma inmediata.",
+    "Transcurridos diez años.",
+    "Transcurridos tres años, salvo que declare su voluntad de conservarla.",
+    "Transcurrido un año."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 24.1 CC.",
+   "referencia": "art. 24.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-045",
+   "enunciado": "¿Se pierde la nacionalidad española por las causas del art. 24 si España se halla en guerra?",
+   "opciones": [
+    "Sí, de forma inmediata.",
+    "No.",
+    "Solo si se reside en el país enemigo.",
+    "Sí, pero se recupera al acabar el conflicto."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 24.4 CC.",
+   "referencia": "art. 24.4 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-046",
+   "enunciado": "Un español que no lo es de origen pierde la nacionalidad cuando:",
+   "opciones": [
+    "Entra voluntariamente al servicio de las armas de un Estado extranjero contra la prohibición expresa del Gobierno.",
+    "Viaja al extranjero más de seis meses.",
+    "Se casa con un extranjero.",
+    "Cambia de domicilio dentro de España."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 25.1.b) CC.",
+   "referencia": "art. 25.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-047",
+   "enunciado": "¿Quién ejercita la acción de nulidad de la adquisición de la nacionalidad por falsedad, ocultación o fraude, y en qué plazo?",
+   "opciones": [
+    "El Ministro de Justicia, dentro de cinco años.",
+    "Cualquier ciudadano, sin plazo.",
+    "El Defensor del Pueblo, dentro de un año.",
+    "El Ministerio Fiscal, dentro de quince años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 25.2 CC.",
+   "referencia": "art. 25.2 CC",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T07-048",
+   "enunciado": "Para recuperar la nacionalidad española hay que declarar la voluntad de recuperarla ante:",
+   "opciones": [
+    "El Ministro del Interior.",
+    "El Juez de Primera Instancia.",
+    "El encargado del Registro Civil.",
+    "El Delegado del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 26.1.b) CC.",
+   "referencia": "art. 26.1 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-049",
+   "enunciado": "¿Cuál es el domicilio de las personas naturales a efectos civiles?",
+   "opciones": [
+    "El lugar de nacimiento.",
+    "El lugar de su residencia habitual.",
+    "El lugar donde trabajan.",
+    "El lugar donde está empadronado su cónyuge."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 40 CC.",
+   "referencia": "art. 40 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-050",
+   "enunciado": "¿Qué determina la sujeción al derecho civil común o al especial o foral?",
+   "opciones": [
+    "La vecindad civil.",
+    "La nacionalidad.",
+    "El domicilio fiscal.",
+    "El lugar de trabajo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.1 CC.",
+   "referencia": "art. 14.1 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-051",
+   "enunciado": "Según el Código Civil, el matrimonio:",
+   "opciones": [
+    "Hace adquirir al cónyuge la vecindad del marido.",
+    "Atribuye la vecindad de derecho común a ambos.",
+    "Obliga a ambos a adoptar la vecindad común.",
+    "No altera la vecindad civil, aunque cada cónyuge puede optar por la del otro."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 14.4 CC.",
+   "referencia": "art. 14.4 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-052",
+   "enunciado": "La vecindad civil se adquiere por residencia continuada de dos años siempre que:",
+   "opciones": [
+    "Lo autorice el Ayuntamiento.",
+    "Se tenga trabajo en ese territorio.",
+    "El interesado manifieste ser esa su voluntad.",
+    "Se acredite un empleo fijo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14.5.1.º CC. Sin declaración, hacen falta diez años.",
+   "referencia": "art. 14.5 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-053",
+   "enunciado": "En caso de duda sobre la vecindad civil, prevalece:",
+   "opciones": [
+    "La de derecho común.",
+    "La que corresponda al lugar de nacimiento.",
+    "La del último domicilio.",
+    "La del domicilio del padre."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 14.6 CC.",
+   "referencia": "art. 14.6 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-054",
+   "enunciado": "Según el art. 44 CC, el matrimonio tiene los mismos requisitos y efectos:",
+   "opciones": [
+    "Cuando ambos contrayentes sean del mismo o de diferente sexo.",
+    "Solo cuando los contrayentes sean de diferente sexo.",
+    "Solo si se celebra en forma civil.",
+    "Solo si los contrayentes son españoles."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 44 CC.",
+   "referencia": "art. 44 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-055",
+   "enunciado": "Según el art. 45 CC, la condición, término o modo puestos al consentimiento matrimonial:",
+   "opciones": [
+    "Hacen nulo el matrimonio.",
+    "Lo hacen anulable durante un año.",
+    "Son válidos si constan por escrito.",
+    "Se tienen por no puestos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 45 CC.",
+   "referencia": "art. 45 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-056",
+   "enunciado": "¿Quiénes no pueden contraer matrimonio según el art. 46 CC?",
+   "opciones": [
+    "Los mayores de setenta y cinco años.",
+    "Los extranjeros sin residencia legal.",
+    "Los menores de edad no emancipados y los que estén ligados con vínculo matrimonial.",
+    "Los funcionarios públicos en activo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 46 CC.",
+   "referencia": "art. 46 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-057",
+   "enunciado": "Según el art. 47 CC, no pueden casarse entre sí los colaterales por consanguinidad:",
+   "opciones": [
+    "Hasta el cuarto grado.",
+    "Hasta el tercer grado.",
+    "Hasta el segundo grado.",
+    "Hasta el sexto grado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 47.2 CC.",
+   "referencia": "art. 47 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-058",
+   "enunciado": "¿Qué impedimentos puede dispensar el juez según el art. 48 CC?",
+   "opciones": [
+    "El de muerte dolosa del cónyuge o pareja y el de parentesco de tercer grado entre colaterales.",
+    "El de vínculo matrimonial previo.",
+    "El de parentesco en línea recta.",
+    "El de minoría de edad no emancipada."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 48 CC.",
+   "referencia": "art. 48 CC",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T07-059",
+   "enunciado": "Según el art. 49 CC, un español puede contraer matrimonio dentro o fuera de España:",
+   "opciones": [
+    "Solo en forma civil ante el juez.",
+    "Solo en la forma religiosa de su confesión.",
+    "Solo ante notario español.",
+    "En la forma regulada en el Código Civil o en la forma religiosa legalmente prevista."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 49 CC.",
+   "referencia": "art. 49 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-060",
+   "enunciado": "Según los arts. 67 y 68 CC, los cónyuges están obligados a:",
+   "opciones": [
+    "Tener la misma vecindad civil.",
+    "Adoptar el apellido del otro.",
+    "Vivir juntos, guardarse fidelidad y socorrerse mutuamente.",
+    "Mantener cuentas bancarias comunes."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 68 CC.",
+   "referencia": "art. 68 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-061",
+   "enunciado": "¿Es nulo el matrimonio celebrado sin consentimiento matrimonial?",
+   "opciones": [
+    "Solo si es religioso.",
+    "Sí, cualquiera que sea la forma de su celebración.",
+    "No, es anulable a instancia del Fiscal.",
+    "Solo si así lo declara el Registro Civil."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 73.1.º CC.",
+   "referencia": "art. 73 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-062",
+   "enunciado": "Para pedir la separación de mutuo acuerdo, el art. 81 CC exige que hayan transcurrido desde la celebración del matrimonio:",
+   "opciones": [
+    "Tres meses.",
+    "Seis meses.",
+    "Un año.",
+    "Dos años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 81.1.º CC.",
+   "referencia": "art. 81 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-063",
+   "enunciado": "Según el art. 85 CC, el matrimonio se disuelve por:",
+   "opciones": [
+    "La separación judicial.",
+    "La declaración de ausencia.",
+    "El cese de la convivencia durante un año.",
+    "La muerte o la declaración de fallecimiento de uno de los cónyuges y por el divorcio."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 85 CC.",
+   "referencia": "art. 85 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-064",
+   "enunciado": "Según el art. 108 CC, la filiación matrimonial, la no matrimonial y la adoptiva:",
+   "opciones": [
+    "Tienen efectos distintos en la herencia.",
+    "Solo la matrimonial da derecho a alimentos.",
+    "Surten los mismos efectos.",
+    "La adoptiva no determina los apellidos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 108 CC.",
+   "referencia": "art. 108 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-065",
+   "enunciado": "Según el art. 142 CC, los alimentos comprenden:",
+   "opciones": [
+    "Solo el sustento diario.",
+    "Todo lo indispensable para el sustento, habitación, vestido y asistencia médica, y la educación del alimentista menor.",
+    "Solo los gastos de vivienda.",
+    "Cualquier gasto de ocio del alimentista."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 142 CC.",
+   "referencia": "art. 142 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-066",
+   "enunciado": "¿Qué deben darse los hermanos según el art. 143 CC?",
+   "opciones": [
+    "Solo los auxilios necesarios para la vida, cuando los necesiten por causa no imputable al alimentista.",
+    "Alimentos en toda su extensión, como los cónyuges.",
+    "Nada, no están obligados.",
+    "Una pensión fija fijada por ley."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 143 CC.",
+   "referencia": "art. 143 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-067",
+   "enunciado": "La cuantía de los alimentos, según el art. 146 CC, será proporcionada a:",
+   "opciones": [
+    "El salario mínimo interprofesional.",
+    "La edad del alimentista exclusivamente.",
+    "Lo que fije el Ministerio de Justicia cada año.",
+    "El caudal o medios de quien los da y las necesidades de quien los recibe."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 146 CC.",
+   "referencia": "art. 146 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-068",
+   "enunciado": "Según el art. 154 CC, la patria potestad se ejercerá siempre:",
+   "opciones": [
+    "En interés de los progenitores.",
+    "Según decida el padre en caso de desacuerdo.",
+    "En interés de los hijos, de acuerdo con su personalidad y con respeto a sus derechos y a su integridad.",
+    "Bajo control permanente del Ministerio Fiscal."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 154 CC.",
+   "referencia": "art. 154 CC",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T07-069",
+   "enunciado": "El lugar de residencia habitual del menor, según el art. 154 CC, solo puede modificarse:",
+   "opciones": [
+    "Por decisión del progenitor que tenga más ingresos.",
+    "Con el consentimiento de ambos progenitores o, en su defecto, por autorización judicial.",
+    "Por decisión del menor a partir de los doce años.",
+    "Por acuerdo del ayuntamiento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 154.3.º CC.",
+   "referencia": "art. 154 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-070",
+   "enunciado": "¿Quiénes están obligados a promover la declaración de ausencia legal, sin orden de preferencia, según el art. 182 CC?",
+   "opciones": [
+    "El cónyuge no separado legalmente, los parientes consanguíneos hasta el cuarto grado y el Ministerio Fiscal.",
+    "Solo el Ministerio Fiscal.",
+    "Solo los hijos mayores de edad.",
+    "El alcalde del último domicilio."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 182 CC.",
+   "referencia": "art. 182 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-071",
+   "enunciado": "Si el desaparecido no dejó apoderado con facultades de administración de todos sus bienes, se le considera en ausencia legal pasado:",
+   "opciones": [
+    "Tres años.",
+    "Seis meses.",
+    "Diez años.",
+    "Un año desde las últimas noticias o desde su desaparición."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 183 CC: tres años si dejó apoderado.",
+   "referencia": "art. 183 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-072",
+   "enunciado": "Con carácter general, procede la declaración de fallecimiento transcurridos desde las últimas noticias del ausente:",
+   "opciones": [
+    "Cinco años.",
+    "Un año.",
+    "Diez años.",
+    "Veinte años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 193.1.º CC: cinco años si el ausente ha cumplido setenta y cinco.",
+   "referencia": "art. 193 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-073",
+   "enunciado": "Tras un riesgo inminente de muerte por violencia contra la vida, sin noticias del desaparecido, la declaración de fallecimiento procede cumplido:",
+   "opciones": [
+    "Tres meses.",
+    "Un año, contado de fecha a fecha.",
+    "Cinco años.",
+    "Diez años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 193.3.º CC.",
+   "referencia": "art. 193 CC",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T07-074",
+   "enunciado": "¿Quiénes quedan sujetos a tutela según el art. 199 CC?",
+   "opciones": [
+    "Los menores no emancipados en situación de desamparo o no sujetos a patria potestad.",
+    "Los mayores de edad con discapacidad, en todo caso.",
+    "Los menores emancipados.",
+    "Los pródigos declarados judicialmente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 199 CC.",
+   "referencia": "art. 199 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-075",
+   "enunciado": "La tutela de los menores en situación de desamparo corresponde por ministerio de la ley a:",
+   "opciones": [
+    "El Ministerio Fiscal.",
+    "El abuelo de mayor edad.",
+    "El juez de primera instancia.",
+    "La entidad pública encargada de la protección de menores en el territorio."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 222 CC.",
+   "referencia": "art. 222 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-076",
+   "enunciado": "¿Cuáles son las medidas de apoyo para el ejercicio de la capacidad jurídica según el art. 250 CC, además de las voluntarias?",
+   "opciones": [
+    "La tutela de mayores, la prodigalidad y la incapacitación.",
+    "La patria potestad prorrogada y la rehabilitada.",
+    "La guarda de hecho, la curatela y el defensor judicial.",
+    "La interdicción civil y la curatela."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 250 CC.",
+   "referencia": "art. 250 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-077",
+   "enunciado": "Las medidas de apoyo de origen legal o judicial, según el art. 249 CC, solo proceden:",
+   "opciones": [
+    "Siempre con preferencia a las voluntarias.",
+    "En defecto o insuficiencia de la voluntad de la persona de que se trate.",
+    "Cuando lo pidan los familiares.",
+    "Cuando la persona supere los sesenta y cinco años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 249 CC; deben ajustarse a necesidad y proporcionalidad.",
+   "referencia": "art. 249 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-078",
+   "enunciado": "¿En qué forma puede una persona mayor de edad prever medidas de apoyo para el futuro según el art. 255 CC?",
+   "opciones": [
+    "En escritura pública.",
+    "En documento privado sin firma.",
+    "Mediante declaración ante la Policía.",
+    "Por comunicación verbal a sus familiares."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 255 CC.",
+   "referencia": "art. 255 CC",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T07-079",
+   "enunciado": "La curatela la constituye la autoridad judicial, según el art. 269 CC:",
+   "opciones": [
+    "De oficio en todos los casos de discapacidad.",
+    "A petición de cualquier vecino.",
+    "Por acuerdo del Registro Civil.",
+    "Mediante resolución motivada, cuando no exista otra medida de apoyo suficiente."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 269 CC.",
+   "referencia": "art. 269 CC",
+   "dificultad": 2
+  }
+ ]
+}
