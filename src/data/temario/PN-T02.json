@@ -1,0 +1,599 @@
+{
+  "id": "PN-T02",
+  "cuerpo": "PN",
+  "numero": 2,
+  "bloque": 0,
+  "titulo": "La Constitución Española (I): estructura y caracteres de la Constitución Española de 1978. Los valores de la Constitución. Los principios del régimen constitucional: Estado democrático, Estado de derecho, Estado social, Monarquía parlamentaria y Estado autonomista. Los derechos y deberes fundamentales establecidos en la Constitución: especial referencia a los derechos fundamentales y libertades públicas, así como, a las garantías de los mismos y a la suspensión de los derechos y libertades. El Defensor del Pueblo.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Constitución Española (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "Estructura y caracteres",
+      "texto": "La Constitución de 1978 consta de un preámbulo, 169 artículos repartidos en un Título Preliminar y diez Títulos (I a X), cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final.",
+      "puntos": [
+        "Es una constitución escrita, extensa, rígida (su reforma exige procedimientos reforzados, Título X) y de consenso.",
+        "Los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico (art. 9.1).",
+        "El art. 9.3 garantiza legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad."
+      ]
+    },
+    {
+      "titulo": "Valores y principios del régimen constitucional",
+      "puntos": [
+        "Valores superiores: libertad, justicia, igualdad y pluralismo político (art. 1.1).",
+        "Estado social y democrático de Derecho (art. 1.1); la soberanía nacional reside en el pueblo español (art. 1.2); la forma política es la Monarquía parlamentaria (art. 1.3).",
+        "Estado autonómico: unidad de la Nación, derecho a la autonomía de nacionalidades y regiones y solidaridad entre ellas (art. 2).",
+        "Partidos políticos (art. 6) y sindicatos y asociaciones empresariales (art. 7): creación libre y funcionamiento democrático.",
+        "El art. 9.2 encarga a los poderes públicos hacer reales y efectivas la libertad y la igualdad (Estado social)."
+      ]
+    },
+    {
+      "titulo": "Derechos y deberes fundamentales (Título I)",
+      "texto": "El Título I se abre con el art. 10 y se divide en cinco capítulos.",
+      "puntos": [
+        "Art. 10: la dignidad de la persona es fundamento del orden político; los derechos se interpretan conforme a la Declaración Universal de Derechos Humanos y los tratados ratificados.",
+        "Capítulo I (arts. 11-13): nacionalidad, mayoría de edad a los 18 años y derechos de los extranjeros.",
+        "Capítulo II: art. 14 (igualdad), Sección 1.ª (arts. 15-29, derechos fundamentales y libertades públicas) y Sección 2.ª (arts. 30-38, derechos y deberes de los ciudadanos).",
+        "Capítulo III (arts. 39-52): principios rectores de la política social y económica.",
+        "Capítulo IV (arts. 53-54): garantías. Capítulo V (art. 55): suspensión."
+      ]
+    },
+    {
+      "titulo": "Derechos de especial interés policial",
+      "puntos": [
+        "Detención preventiva: el tiempo estrictamente necesario y, como máximo, 72 horas; información inmediata y comprensible de derechos y razones; no obligación de declarar; asistencia de abogado; habeas corpus (art. 17).",
+        "Domicilio inviolable: entrada solo con consentimiento del titular, resolución judicial o flagrante delito (art. 18.2). Secreto de las comunicaciones salvo resolución judicial (art. 18.3).",
+        "Reunión pacífica y sin armas sin autorización previa; en lugares de tránsito público y manifestaciones, comunicación previa (art. 21).",
+        "Asociación: inscripción a efectos de publicidad; disolución o suspensión solo por resolución judicial motivada; prohibidas las secretas y paramilitares (art. 22).",
+        "Tutela judicial efectiva sin indefensión y garantías procesales, incluida la presunción de inocencia (art. 24).",
+        "La Administración civil no puede imponer sanciones que impliquen privación de libertad (art. 25.3).",
+        "Sindicación limitable para Fuerzas o Institutos armados (art. 28.1); el derecho de petición solo individual para los cuerpos sometidos a disciplina militar (art. 29.2)."
+      ]
+    },
+    {
+      "titulo": "Garantías (arts. 53 y 54)",
+      "puntos": [
+        "Los derechos del Capítulo II vinculan a todos los poderes públicos; solo por ley, que respete su contenido esencial, puede regularse su ejercicio (art. 53.1).",
+        "Art. 14 y Sección 1.ª: tutela ante los tribunales ordinarios por un procedimiento preferente y sumario y, en su caso, recurso de amparo ante el Tribunal Constitucional; el amparo también protege la objeción de conciencia del art. 30 (art. 53.2).",
+        "Principios rectores: informan la legislación, la práctica judicial y la actuación de los poderes públicos, y solo pueden alegarse ante la jurisdicción ordinaria según las leyes que los desarrollen (art. 53.3).",
+        "Defensor del Pueblo: alto comisionado de las Cortes Generales, regulado por ley orgánica, que puede supervisar la actividad de la Administración dando cuenta a las Cortes (art. 54). Está legitimado para el recurso de inconstitucionalidad y el de amparo (art. 162.1)."
+      ]
+    },
+    {
+      "titulo": "Suspensión de derechos (art. 55)",
+      "puntos": [
+        "Suspensión general en los estados de excepción o de sitio: arts. 17, 18.2 y 18.3, 19, 20.1.a) y d) y 20.5, 21, 28.2 y 37.2 (art. 55.1).",
+        "En el estado de excepción no puede suspenderse el art. 17.3 (derechos del detenido) (art. 55.1).",
+        "Suspensión individual, por ley orgánica, con intervención judicial y control parlamentario, de los arts. 17.2 y 18.2 y 18.3 para investigaciones sobre bandas armadas o elementos terroristas (art. 55.2).",
+        "Estado de alarma: lo declara el Gobierno por un máximo de 15 días, dando cuenta al Congreso. Estado de excepción: Gobierno, previa autorización del Congreso, hasta 30 días prorrogables por otros 30. Estado de sitio: mayoría absoluta del Congreso a propuesta exclusiva del Gobierno (art. 116)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T02-001",
+      "enunciado": "¿Cuántos artículos tiene la Constitución Española de 1978?",
+      "opciones": [
+        "169.",
+        "196.",
+        "159."
+      ],
+      "correcta": 0,
+      "explicacion": "El articulado de la Constitución termina en el art. 169, dentro del Título X (reforma constitucional).",
+      "referencia": "arts. 1 a 169 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-002",
+      "enunciado": "¿Cuántas disposiciones transitorias contiene la Constitución Española?",
+      "opciones": [
+        "Cuatro.",
+        "Nueve.",
+        "Seis."
+      ],
+      "correcta": 1,
+      "explicacion": "La Constitución tiene cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final.",
+      "referencia": "disposiciones transitorias primera a novena CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-003",
+      "enunciado": "¿Cuál de los siguientes NO es un valor superior del ordenamiento jurídico según el artículo 1.1 de la Constitución?",
+      "opciones": [
+        "El pluralismo político.",
+        "La justicia.",
+        "La seguridad."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 1.1 propugna como valores superiores la libertad, la justicia, la igualdad y el pluralismo político.",
+      "referencia": "art. 1.1 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-004",
+      "enunciado": "Según la Constitución, la soberanía nacional reside en:",
+      "opciones": [
+        "El pueblo español.",
+        "Las Cortes Generales.",
+        "La Corona."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 1.2 dispone que la soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.",
+      "referencia": "art. 1.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-005",
+      "enunciado": "¿Cuál es la forma política del Estado español?",
+      "opciones": [
+        "La Monarquía constitucional.",
+        "La Monarquía parlamentaria.",
+        "El Estado autonómico."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 1.3 establece que la forma política del Estado español es la Monarquía parlamentaria.",
+      "referencia": "art. 1.3 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-006",
+      "enunciado": "¿Qué exige la Constitución a la estructura interna y al funcionamiento de los partidos políticos?",
+      "opciones": [
+        "Que estén inscritos en el Ministerio del Interior.",
+        "Que tengan implantación en todo el territorio nacional.",
+        "Que sean democráticos."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 6 dispone que su estructura interna y funcionamiento deberán ser democráticos.",
+      "referencia": "art. 6 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-007",
+      "enunciado": "¿Cuál de los siguientes principios NO aparece expresamente garantizado en el artículo 9.3 de la Constitución?",
+      "opciones": [
+        "La presunción de inocencia.",
+        "La interdicción de la arbitrariedad de los poderes públicos.",
+        "La publicidad de las normas."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 9.3 garantiza legalidad, jerarquía normativa, publicidad, irretroactividad de las disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad. La presunción de inocencia está en el art. 24.2.",
+      "referencia": "arts. 9.3 y 24.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-008",
+      "enunciado": "Según el artículo 10.2, las normas relativas a los derechos fundamentales se interpretarán de conformidad con:",
+      "opciones": [
+        "La jurisprudencia del Tribunal Supremo.",
+        "La Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales ratificados por España.",
+        "Las leyes orgánicas que los desarrollen."
+      ],
+      "correcta": 1,
+      "explicacion": "Así lo establece el art. 10.2.",
+      "referencia": "art. 10.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-009",
+      "enunciado": "Según la Constitución, ningún español de origen podrá ser:",
+      "opciones": [
+        "Extraditado a otro país.",
+        "Titular de doble nacionalidad.",
+        "Privado de su nacionalidad."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 11.2 dispone que ningún español de origen podrá ser privado de su nacionalidad.",
+      "referencia": "art. 11.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-010",
+      "enunciado": "¿A qué edad son mayores de edad los españoles según la Constitución?",
+      "opciones": [
+        "A los dieciocho años.",
+        "A los dieciséis años.",
+        "A los veintiún años."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 12 fija la mayoría de edad a los dieciocho años.",
+      "referencia": "art. 12 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-011",
+      "enunciado": "¿Qué delitos quedan excluidos de la extradición según el artículo 13.3?",
+      "opciones": [
+        "Los delitos castigados con pena inferior a un año.",
+        "Los delitos políticos, sin considerar como tales los actos de terrorismo.",
+        "Todos los delitos cometidos por españoles."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 13.3 excluye los delitos políticos y aclara que los actos de terrorismo no se consideran como tales.",
+      "referencia": "art. 13.3 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-012",
+      "enunciado": "El derecho a la igualdad ante la ley y a no ser discriminado se recoge en el artículo:",
+      "opciones": [
+        "9.2.",
+        "23.",
+        "14."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 14 recoge la igualdad ante la ley sin discriminación por nacimiento, raza, sexo, religión, opinión o cualquier otra condición.",
+      "referencia": "art. 14 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-013",
+      "enunciado": "Según el artículo 15, la pena de muerte:",
+      "opciones": [
+        "Queda abolida, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.",
+        "Queda abolida en todo caso y sin excepciones en el texto constitucional.",
+        "Puede imponerse por delitos de terrorismo."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 15 abolió la pena de muerte con esa salvedad, que se mantiene en su redacción literal.",
+      "referencia": "art. 15 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-014",
+      "enunciado": "¿Cuál es el plazo máximo de la detención preventiva según la Constitución?",
+      "opciones": [
+        "Cuarenta y ocho horas.",
+        "Setenta y dos horas.",
+        "Veinticuatro horas."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 17.2 fija el plazo máximo de setenta y dos horas para poner al detenido en libertad o a disposición judicial.",
+      "referencia": "art. 17.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-015",
+      "enunciado": "Según el artículo 17.3, toda persona detenida debe ser informada de sus derechos y de las razones de su detención:",
+      "opciones": [
+        "En el plazo de veinticuatro horas y por escrito.",
+        "Cuando sea puesta a disposición judicial.",
+        "De forma inmediata y de modo que le sea comprensible."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 17.3 exige informar de forma inmediata y de modo que le sea comprensible.",
+      "referencia": "art. 17.3 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-016",
+      "enunciado": "¿Qué procedimiento prevé la Constitución para la inmediata puesta a disposición judicial de toda persona detenida ilegalmente?",
+      "opciones": [
+        "El habeas corpus.",
+        "El recurso de amparo.",
+        "El procedimiento preferente y sumario."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 17.4 ordena que la ley regule un procedimiento de habeas corpus con esa finalidad.",
+      "referencia": "art. 17.4 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-017",
+      "enunciado": "Según el artículo 18.2, se puede entrar o registrar un domicilio sin consentimiento del titular:",
+      "opciones": [
+        "Con autorización del Ministerio Fiscal.",
+        "Con resolución judicial o en caso de flagrante delito.",
+        "Con orden del jefe de la unidad policial."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 18.2 solo permite la entrada o registro con consentimiento del titular, resolución judicial o flagrante delito.",
+      "referencia": "art. 18.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-018",
+      "enunciado": "¿Qué exige la Constitución para el ejercicio del derecho de reunión pacífica y sin armas?",
+      "opciones": [
+        "Autorización previa de la Delegación del Gobierno.",
+        "Autorización judicial si hay más de veinte personas.",
+        "No necesita autorización previa."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 21.1 dispone que el ejercicio de este derecho no necesitará autorización previa.",
+      "referencia": "art. 21.1 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-019",
+      "enunciado": "En el caso de reuniones en lugares de tránsito público y manifestaciones, la Constitución exige:",
+      "opciones": [
+        "Comunicación previa a la autoridad.",
+        "Autorización previa de la autoridad.",
+        "Comunicación posterior en el plazo de 24 horas."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 21.2 exige comunicación previa; la autoridad solo puede prohibirlas por razones fundadas de alteración del orden público con peligro para personas o bienes.",
+      "referencia": "art. 21.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-020",
+      "enunciado": "¿Quién puede disolver o suspender las actividades de una asociación?",
+      "opciones": [
+        "El Ministerio del Interior.",
+        "Un juez, mediante resolución judicial motivada.",
+        "El registro en el que esté inscrita."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 22.4 dispone que solo podrán ser disueltas o suspendidas en virtud de resolución judicial motivada.",
+      "referencia": "art. 22.4 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-021",
+      "enunciado": "¿Qué asociaciones prohíbe expresamente el artículo 22.5 de la Constitución?",
+      "opciones": [
+        "Las que no estén inscritas en un registro.",
+        "Las que tengan fines políticos.",
+        "Las secretas y las de carácter paramilitar."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 22.5 prohíbe las asociaciones secretas y las de carácter paramilitar. La inscripción en registro es solo a efectos de publicidad (art. 22.3).",
+      "referencia": "art. 22.5 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-022",
+      "enunciado": "¿Cuál de estos derechos se recoge en el artículo 24.2 de la Constitución?",
+      "opciones": [
+        "La presunción de inocencia.",
+        "El derecho a la propia imagen.",
+        "La libertad de circulación."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 24.2 incluye, entre otros, el derecho a no declarar contra sí mismo, a no confesarse culpable y a la presunción de inocencia.",
+      "referencia": "art. 24.2 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-023",
+      "enunciado": "Según el artículo 25.3, la Administración civil:",
+      "opciones": [
+        "Puede imponer arresto domiciliario por infracciones graves.",
+        "No puede imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
+        "Puede imponer privación de libertad de hasta 72 horas."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 25.3 lo prohíbe expresamente.",
+      "referencia": "art. 25.3 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-024",
+      "enunciado": "La Constitución prohíbe los Tribunales de Honor:",
+      "opciones": [
+        "En todos los ámbitos, incluido el militar.",
+        "Únicamente en las Fuerzas Armadas.",
+        "En el ámbito de la Administración civil y de las organizaciones profesionales."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 26 los prohíbe en el ámbito de la Administración civil y de las organizaciones profesionales.",
+      "referencia": "art. 26 CE",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T02-025",
+      "enunciado": "Según el artículo 28.1, la ley podrá limitar o exceptuar el derecho de sindicación a:",
+      "opciones": [
+        "Las Fuerzas o Institutos armados y los demás Cuerpos sometidos a disciplina militar.",
+        "Todos los funcionarios públicos.",
+        "Los trabajadores de servicios esenciales."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 28.1 permite esa limitación o excepción para las Fuerzas o Institutos armados y Cuerpos sometidos a disciplina militar.",
+      "referencia": "art. 28.1 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-026",
+      "enunciado": "¿Cómo pueden ejercer el derecho de petición los miembros de los Cuerpos sometidos a disciplina militar?",
+      "opciones": [
+        "Individual y colectivamente, como el resto de españoles.",
+        "Solo individualmente y con arreglo a su legislación específica.",
+        "No pueden ejercerlo."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 29.2 limita su ejercicio a la forma individual y con arreglo a su legislación específica.",
+      "referencia": "art. 29.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-027",
+      "enunciado": "La Sección 1.ª del Capítulo II del Título I, de los derechos fundamentales y libertades públicas, comprende los artículos:",
+      "opciones": [
+        "14 a 38.",
+        "10 a 29.",
+        "15 a 29."
+      ],
+      "correcta": 2,
+      "explicacion": "La Sección 1.ª va del art. 15 al 29; la Sección 2.ª, del 30 al 38. El art. 14 está al inicio del Capítulo II, fuera de ambas secciones.",
+      "referencia": "arts. 14 a 38 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-028",
+      "enunciado": "Los principios rectores de la política social y económica se encuentran en el:",
+      "opciones": [
+        "Capítulo III del Título I.",
+        "Capítulo II del Título I.",
+        "Título VII."
+      ],
+      "correcta": 0,
+      "explicacion": "El Capítulo III del Título I (arts. 39 a 52) recoge los principios rectores de la política social y económica.",
+      "referencia": "Título I, Capítulo III CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-029",
+      "enunciado": "¿Qué derechos pueden protegerse mediante recurso de amparo ante el Tribunal Constitucional?",
+      "opciones": [
+        "Todos los derechos del Título I.",
+        "El art. 14, los de la Sección 1.ª del Capítulo II y la objeción de conciencia del art. 30.",
+        "Solo los derechos de la Sección 2.ª del Capítulo II."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 53.2 los enumera.",
+      "referencia": "art. 53.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-030",
+      "enunciado": "Los principios reconocidos en el Capítulo III del Título I:",
+      "opciones": [
+        "Pueden alegarse directamente mediante recurso de amparo.",
+        "Vinculan a los poderes públicos solo si se desarrollan por ley orgánica.",
+        "Solo pueden alegarse ante la jurisdicción ordinaria de acuerdo con las leyes que los desarrollen."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 53.3 lo dispone así.",
+      "referencia": "art. 53.3 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-031",
+      "enunciado": "¿Qué exige la Constitución a la ley que regule el ejercicio de los derechos del Capítulo II del Título I?",
+      "opciones": [
+        "Que respete en todo caso su contenido esencial.",
+        "Que sea aprobada por mayoría de tres quintos.",
+        "Que se someta a referéndum."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 53.1 establece que solo por ley, que deberá respetar su contenido esencial, podrá regularse su ejercicio.",
+      "referencia": "art. 53.1 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-032",
+      "enunciado": "¿Cómo define la Constitución al Defensor del Pueblo?",
+      "opciones": [
+        "Como órgano del Poder Judicial para la defensa de los ciudadanos.",
+        "Como alto comisionado de las Cortes Generales para la defensa de los derechos del Título I.",
+        "Como órgano consultivo del Gobierno."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 54 lo define como alto comisionado de las Cortes Generales, designado por estas.",
+      "referencia": "art. 54 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-033",
+      "enunciado": "¿Qué norma debe regular la institución del Defensor del Pueblo según el artículo 54?",
+      "opciones": [
+        "Una ley ordinaria.",
+        "Un real decreto.",
+        "Una ley orgánica."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 54 remite a una ley orgánica.",
+      "referencia": "art. 54 CE",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T02-034",
+      "enunciado": "¿Puede interponer el Defensor del Pueblo un recurso de amparo?",
+      "opciones": [
+        "Sí, el artículo 162 le legitima tanto para el recurso de amparo como para el de inconstitucionalidad.",
+        "No, solo puede interponer recurso de inconstitucionalidad.",
+        "Solo si se lo piden las Cortes Generales."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 162.1 legitima al Defensor del Pueblo para el recurso de inconstitucionalidad (letra a) y para el de amparo (letra b).",
+      "referencia": "art. 162.1 CE",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T02-035",
+      "enunciado": "¿Cuál de estos derechos NO puede suspenderse con la declaración del estado de excepción?",
+      "opciones": [
+        "La libertad de circulación del artículo 19.",
+        "Los derechos del detenido del artículo 17.3.",
+        "El derecho de reunión del artículo 21."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 55.1 permite suspender, entre otros, los arts. 19 y 21, pero exceptúa el art. 17.3 en el estado de excepción.",
+      "referencia": "art. 55.1 CE",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T02-036",
+      "enunciado": "¿Cuál de los siguientes derechos NO figura entre los que pueden suspenderse en los estados de excepción o de sitio?",
+      "opciones": [
+        "La inviolabilidad del domicilio del artículo 18.2.",
+        "El derecho de huelga del artículo 28.2.",
+        "La libertad ideológica y religiosa del artículo 16."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 55.1 no incluye el art. 16 entre los derechos suspendibles.",
+      "referencia": "art. 55.1 CE",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T02-037",
+      "enunciado": "¿Qué derechos pueden suspenderse de forma individual en investigaciones sobre bandas armadas o elementos terroristas?",
+      "opciones": [
+        "Los de los artículos 17.2 y 18.2 y 18.3.",
+        "Los de los artículos 20 y 21.",
+        "Los de los artículos 24 y 25."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 55.2 permite la suspensión individual del plazo de detención (17.2), la inviolabilidad del domicilio (18.2) y el secreto de las comunicaciones (18.3), con intervención judicial y control parlamentario.",
+      "referencia": "art. 55.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-038",
+      "enunciado": "¿Quién declara el estado de alarma y por qué plazo máximo inicial?",
+      "opciones": [
+        "El Congreso de los Diputados, por un máximo de treinta días.",
+        "El Gobierno, por un máximo de quince días, dando cuenta al Congreso.",
+        "El Rey, a propuesta del Gobierno, por un máximo de un mes."
+      ],
+      "correcta": 1,
+      "explicacion": "El art. 116.2 atribuye la declaración al Gobierno por un plazo máximo de quince días; su prórroga requiere autorización del Congreso.",
+      "referencia": "art. 116.2 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-039",
+      "enunciado": "¿Quién declara el estado de sitio?",
+      "opciones": [
+        "El Gobierno, previa autorización del Congreso.",
+        "El Senado por mayoría absoluta.",
+        "El Congreso de los Diputados por mayoría absoluta, a propuesta exclusiva del Gobierno."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 116.4 lo atribuye a la mayoría absoluta del Congreso a propuesta exclusiva del Gobierno.",
+      "referencia": "art. 116.4 CE",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T02-040",
+      "enunciado": "¿Cuál es la duración máxima del estado de excepción?",
+      "opciones": [
+        "Treinta días, prorrogables por otro plazo igual.",
+        "Quince días, prorrogables con autorización del Congreso.",
+        "Sesenta días improrrogables."
+      ],
+      "correcta": 0,
+      "explicacion": "El art. 116.3 fija una duración que no puede exceder de treinta días, prorrogables por otro plazo igual.",
+      "referencia": "art. 116.3 CE",
+      "dificultad": 2
+    }
+  ]
+}

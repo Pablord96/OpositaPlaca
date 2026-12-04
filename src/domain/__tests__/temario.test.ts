@@ -88,3 +88,14 @@ describe('selección de preguntas', () => {
     expect(s.objetivo).toBe(100);
   });
 });
+
+describe('índice del temario', () => {
+  it('muestra todos los temas de la convocatoria de PN y marca los que ya tienen contenido', () => {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const { indiceTemario, hayTemario } = require('@/data/banco') as typeof import('@/data/banco');
+    if (!hayTemario('PN')) return;
+    const indice = indiceTemario('PN');
+    expect(indice).toHaveLength(45);
+    expect(indice.filter((e) => e.tema).length).toBe(TEMARIO.filter((t) => t.cuerpo === 'PN').length);
+  });
+});

@@ -4,6 +4,7 @@ import type { CuerpoId, Pregunta, PreguntaOrtografia } from '@/domain/tipos';
 
 import { ORTOGRAFIA_EJEMPLO, PREGUNTAS_EJEMPLO } from './preguntas-ejemplo';
 import { TEMARIO } from './temario';
+import CONVOCATORIA_PN from './temario/convocatoria-PN.json';
 
 /**
  * Acceso al banco de preguntas.
@@ -55,6 +56,33 @@ export const hayTemario = (cuerpo: CuerpoId) => reales(cuerpo).length > 0;
 export function temasDe(cuerpo: CuerpoId): Tema[] {
   const r = reales(cuerpo);
   return r.length ? r : temasEjemplo(cuerpo);
+}
+
+/** Temas de la convocatoria vigente, por cuerpo (número, bloque y título literal). */
+const CONVOCATORIA: Record<CuerpoId, { numero: number; bloque: number; titulo: string }[]> = {
+  PN: CONVOCATORIA_PN,
+  GC: [],
+};
+
+export interface EntradaTemario {
+  numero: number;
+  bloque: number;
+  titulo: string;
+  /** El tema con su contenido, o undefined si aún no está preparado. */
+  tema?: Tema;
+}
+
+/**
+ * Índice completo del temario: todos los temas de la convocatoria, con o sin
+ * contenido. Sin temario cargado, solo los temas de ejemplo.
+ */
+export function indiceTemario(cuerpo: CuerpoId): EntradaTemario[] {
+  const temas = temasDe(cuerpo);
+  if (!hayTemario(cuerpo)) return temas.map((t) => ({ numero: t.numero, bloque: t.bloque, titulo: t.titulo, tema: t }));
+  const conv = CONVOCATORIA[cuerpo];
+  const lista: EntradaTemario[] = conv.map((c) => ({ ...c, tema: temas.find((t) => t.numero === c.numero) }));
+  for (const t of temas) if (!conv.some((c) => c.numero === t.numero)) lista.push({ numero: t.numero, bloque: t.bloque, titulo: t.titulo, tema: t });
+  return lista.sort((a, b) => a.numero - b.numero);
 }
 
 export const buscarTema = (cuerpo: CuerpoId, id: string) => temasDe(cuerpo).find((t) => t.id === id);

@@ -5,7 +5,7 @@ import { CabeceraPestana } from '@/components/cabecera';
 import { Pantalla } from '@/components/pantalla';
 import { SelectorCuerpo } from '@/components/selector-cuerpo';
 import { Barra, Boton, Fila, Nota, Opcion, Subtitulo, Tarjeta, Texto } from '@/components/ui';
-import { hayTemario, preguntasDe, temasDe } from '@/data/banco';
+import { hayTemario, indiceTemario, preguntasDe, temasDe } from '@/data/banco';
 import { LIMITES_GRATIS } from '@/domain/acceso';
 import { hoy } from '@/domain/fechas';
 import { porcentaje } from '@/domain/nota';
@@ -23,6 +23,7 @@ export default function Estudiar() {
   const ultimaOrto = estado.ortografia.at(-1);
   const sinPreguntas = acceso.preguntasRestantes <= 0;
   const temas = temasDe(cuerpo);
+  const indice = indiceTemario(cuerpo);
   const real = hayTemario(cuerpo);
   const totalPreguntas = preguntasDe(cuerpo).length;
 
@@ -76,14 +77,33 @@ export default function Estudiar() {
         <Nota>El temario se está preparando. Mientras tanto ves temas de ejemplo para probar la app; sus preguntas no son definitivas.</Nota>
       ) : null}
       {reglas.bloques.map((nombreBloque, b) => {
-        const delBloque = temas.filter((x) => x.bloque === b);
+        const delBloque = indice.filter((x) => x.bloque === b);
         if (!delBloque.length) return null;
+        const listos = delBloque.filter((x) => x.tema).length;
         return (
           <View key={nombreBloque} style={{ marginBottom: 8 }}>
             <Text style={{ fontSize: 13, fontWeight: '700', color: t.suave, textTransform: 'uppercase', letterSpacing: 0.5, marginBottom: 6 }}>
               {nombreBloque}
+              {real ? ` · ${listos} de ${delBloque.length} temas listos` : ''}
             </Text>
-            {delBloque.map((tema) => {
+            {delBloque.map(({ tema, numero, titulo }) => {
+              if (!tema) {
+                return (
+                  <Tarjeta key={numero} style={{ paddingVertical: 12, opacity: 0.55 }}>
+                    <Fila style={{ alignItems: 'flex-start', gap: 10 }}>
+                      <View style={{ width: 34, height: 34, borderRadius: 10, backgroundColor: t.linea, alignItems: 'center', justifyContent: 'center' }}>
+                        <Text style={{ color: t.suave, fontWeight: '800' }}>{numero}</Text>
+                      </View>
+                      <View style={{ flex: 1 }}>
+                        <Text style={{ fontSize: 15, fontWeight: '600', color: t.texto }} numberOfLines={2}>
+                          {titulo}
+                        </Text>
+                        <Nota>Próximamente</Nota>
+                      </View>
+                    </Fila>
+                  </Tarjeta>
+                );
+              }
               const a = estado.temas?.[tema.id];
               const pct = a && a.total ? porcentaje(a.aciertos, a.total) : null;
               return (
