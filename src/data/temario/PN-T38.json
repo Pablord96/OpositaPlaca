@@ -1,0 +1,506 @@
+{
+ "id": "PN-T38",
+ "cuerpo": "PN",
+ "numero": 38,
+ "bloque": 2,
+ "titulo": "Fundamentos de sistemas operativos: Funciones de un sistema operativo. Tipologías: MS/DOS; UNIX; Linux; Windows; MAC OS. Sistemas operativos móviles: iOS, Android. Sistemas de almacenamiento. Sistemas de archivos.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "Microsoft Learn. Información general de los sistemas de archivos (NTFS, FAT32, exFAT)",
+   "url": "https://learn.microsoft.com/es-es/windows-server/storage/file-server/ntfs-overview"
+  },
+  {
+   "titulo": "Apple. Guía de Utilidad de Discos: sistemas de archivos (APFS)",
+   "url": "https://support.apple.com/es-es/guide/disk-utility/dsku19ed921c/mac"
+  },
+  {
+   "titulo": "Android Open Source Project. Arquitectura de Android",
+   "url": "https://source.android.com/docs/core/architecture"
+  },
+  {
+   "titulo": "The Linux Kernel Archives",
+   "url": "https://www.kernel.org/"
+  },
+  {
+   "titulo": "The Open Group. The UNIX System",
+   "url": "https://www.opengroup.org/membership/forums/platform/unix"
+  },
+  {
+   "titulo": "CCN-CERT. Guías CCN-STIC de seguridad de sistemas operativos",
+   "url": "https://www.ccn-cert.cni.es/es/guias.html"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Funciones de un sistema operativo",
+   "puntos": [
+    "Programa base que gestiona el hardware y ofrece servicios a las aplicaciones y al usuario. Su núcleo se llama kernel.",
+    "Gestión de procesos: crea, planifica y finaliza los programas en ejecución y reparte el procesador.",
+    "Gestión de memoria: asigna y libera memoria RAM y usa memoria virtual.",
+    "Gestión de archivos y almacenamiento, gestión de dispositivos de entrada y salida mediante controladores (drivers), interfaz de usuario (línea de comandos o gráfica) y seguridad (usuarios, permisos).",
+    "Clasificación: monousuario o multiusuario, monotarea o multitarea, y de tiempo real."
+   ]
+  },
+  {
+   "titulo": "Tipologías",
+   "puntos": [
+    "MS-DOS: de Microsoft (1981), monousuario y monotarea, con interfaz de línea de comandos y sistema de archivos FAT.",
+    "UNIX: creado en 1969 en los Laboratorios Bell de AT&T (Ken Thompson y Dennis Ritchie), reescrito en lenguaje C; multiusuario y multitarea. La marca UNIX pertenece a The Open Group.",
+    "Linux: núcleo creado por Linus Torvalds en 1991, libre bajo licencia GPL; se distribuye en distribuciones como Debian, Ubuntu, Red Hat o Fedora.",
+    "Windows: de Microsoft, con interfaz gráfica de ventanas; su sistema de archivos principal es NTFS.",
+    "macOS: de Apple, basado en el núcleo Darwin, de tipo UNIX; usa el sistema de archivos APFS."
+   ]
+  },
+  {
+   "titulo": "Sistemas operativos móviles",
+   "puntos": [
+    "iOS: de Apple, lanzado en 2007 con el iPhone; código cerrado y aplicaciones desde la App Store.",
+    "Android: desarrollado por Google sobre el núcleo Linux, de código abierto (Android Open Source Project); aplicaciones en formato APK, distribuidas sobre todo por Google Play.",
+    "Ambos aíslan las aplicaciones (sandbox) y gestionan permisos de acceso a cámara, ubicación o contactos."
+   ]
+  },
+  {
+   "titulo": "Almacenamiento y sistemas de archivos",
+   "puntos": [
+    "Almacenamiento: discos duros magnéticos (HDD), unidades de estado sólido (SSD, memoria flash sin partes móviles), memorias USB y tarjetas SD, discos ópticos (CD, DVD, Blu-ray), NAS (almacenamiento en red), SAN y nube.",
+    "RAID: combina discos. RAID 0 reparte datos sin redundancia, RAID 1 hace espejo y RAID 5 distribuye paridad.",
+    "FAT32: muy compatible, pero no admite archivos de más de 4 GB. exFAT: pensado para memorias extraíbles, sin ese límite.",
+    "NTFS: sistema de Windows, con permisos, cifrado, compresión y registro de transacciones (journaling).",
+    "ext4: habitual en Linux. APFS: Apple, optimizado para SSD, sustituyó a HFS+."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T38-001",
+   "enunciado": "El núcleo de un sistema operativo, que gestiona directamente el hardware, se denomina:",
+   "opciones": [
+    "Kernel.",
+    "Shell.",
+    "BIOS."
+   ],
+   "correcta": 0,
+   "explicacion": "La shell es la interfaz de órdenes; la BIOS es firmware de arranque.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-002",
+   "enunciado": "¿Cuál de estas es una función del sistema operativo?",
+   "opciones": [
+    "Fabricar los componentes físicos del equipo.",
+    "Gestionar los procesos y repartir el procesador.",
+    "Diseñar las páginas web que se visitan."
+   ],
+   "correcta": 1,
+   "explicacion": "También gestiona memoria, archivos, dispositivos y seguridad.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-003",
+   "enunciado": "Los programas que permiten al sistema operativo comunicarse con un dispositivo concreto se llaman:",
+   "opciones": [
+    "Compiladores.",
+    "Macros.",
+    "Controladores (drivers)."
+   ],
+   "correcta": 2,
+   "explicacion": "Forman parte de la gestión de entrada y salida.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-004",
+   "enunciado": "Un sistema operativo que permite ejecutar varios programas a la vez es:",
+   "opciones": [
+    "Multitarea.",
+    "Monotarea.",
+    "Monousuario."
+   ],
+   "correcta": 0,
+   "explicacion": "MS-DOS era monotarea; Windows, Linux o macOS son multitarea.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-005",
+   "enunciado": "La técnica que usa espacio en disco como extensión de la RAM se llama:",
+   "opciones": [
+    "Memoria caché.",
+    "Memoria virtual.",
+    "Memoria ROM."
+   ],
+   "correcta": 1,
+   "explicacion": "Forma parte de la gestión de memoria.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-006",
+   "enunciado": "MS-DOS se caracteriza por ser:",
+   "opciones": [
+    "Multiusuario y con interfaz gráfica.",
+    "Un sistema operativo móvil.",
+    "Monousuario, monotarea y de línea de comandos."
+   ],
+   "correcta": 2,
+   "explicacion": "Microsoft lo lanzó en 1981.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-007",
+   "enunciado": "¿En qué año y dónde se creó UNIX?",
+   "opciones": [
+    "En 1969, en los Laboratorios Bell de AT&T.",
+    "En 1991, en la Universidad de Helsinki.",
+    "En 1981, en Microsoft."
+   ],
+   "correcta": 0,
+   "explicacion": "Lo crearon Ken Thompson y Dennis Ritchie.",
+   "referencia": "The Open Group, UNIX",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-008",
+   "enunciado": "¿En qué lenguaje de programación se reescribió UNIX, lo que favoreció su portabilidad?",
+   "opciones": [
+    "Java.",
+    "C.",
+    "Python."
+   ],
+   "correcta": 1,
+   "explicacion": "Dennis Ritchie creó el lenguaje C.",
+   "referencia": "The Open Group, UNIX",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-009",
+   "enunciado": "¿Quién posee actualmente la marca registrada UNIX?",
+   "opciones": [
+    "Microsoft.",
+    "Google.",
+    "The Open Group."
+   ],
+   "correcta": 2,
+   "explicacion": "Certifica los sistemas que cumplen la especificación UNIX.",
+   "referencia": "The Open Group, UNIX",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T38-010",
+   "enunciado": "¿Quién creó el núcleo Linux y en qué año?",
+   "opciones": [
+    "Linus Torvalds, en 1991.",
+    "Bill Gates, en 1981.",
+    "Steve Jobs, en 1984."
+   ],
+   "correcta": 0,
+   "explicacion": "kernel.org mantiene el núcleo.",
+   "referencia": "kernel.org",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-011",
+   "enunciado": "¿Bajo qué licencia se distribuye el núcleo Linux?",
+   "opciones": [
+    "Licencia propietaria de pago.",
+    "GPL (General Public License).",
+    "Licencia exclusiva de Apple."
+   ],
+   "correcta": 1,
+   "explicacion": "Es software libre.",
+   "referencia": "kernel.org",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-012",
+   "enunciado": "Debian, Ubuntu, Red Hat y Fedora son:",
+   "opciones": [
+    "Versiones de Windows.",
+    "Sistemas operativos de Apple.",
+    "Distribuciones de Linux."
+   ],
+   "correcta": 2,
+   "explicacion": "Combinan el núcleo Linux con herramientas y aplicaciones.",
+   "referencia": "kernel.org",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-013",
+   "enunciado": "¿Cuál es el sistema de archivos principal de Windows?",
+   "opciones": [
+    "NTFS.",
+    "ext4.",
+    "APFS."
+   ],
+   "correcta": 0,
+   "explicacion": "ext4 es de Linux y APFS de Apple.",
+   "referencia": "Microsoft Learn, sistemas de archivos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-014",
+   "enunciado": "macOS está basado en un núcleo de tipo:",
+   "opciones": [
+    "MS-DOS.",
+    "UNIX (Darwin).",
+    "Android."
+   ],
+   "correcta": 1,
+   "explicacion": "Darwin es el núcleo de los sistemas de Apple.",
+   "referencia": "Apple, APFS",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-015",
+   "enunciado": "¿Qué sistema de archivos usa macOS actualmente por defecto?",
+   "opciones": [
+    "NTFS.",
+    "FAT16.",
+    "APFS (Apple File System)."
+   ],
+   "correcta": 2,
+   "explicacion": "Optimizado para SSD; sustituyó a HFS+.",
+   "referencia": "Apple, APFS",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-016",
+   "enunciado": "Android está desarrollado sobre el núcleo:",
+   "opciones": [
+    "Linux.",
+    "Windows NT.",
+    "Darwin."
+   ],
+   "correcta": 0,
+   "explicacion": "AOSP, arquitectura de Android.",
+   "referencia": "AOSP, arquitectura de Android",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-017",
+   "enunciado": "¿Qué empresa desarrolla iOS?",
+   "opciones": [
+    "Google.",
+    "Apple.",
+    "Microsoft."
+   ],
+   "correcta": 1,
+   "explicacion": "Se lanzó en 2007 con el primer iPhone.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-018",
+   "enunciado": "El formato de los paquetes de aplicaciones de Android es:",
+   "opciones": [
+    "EXE.",
+    "DMG.",
+    "APK."
+   ],
+   "correcta": 2,
+   "explicacion": "EXE es de Windows y DMG de macOS.",
+   "referencia": "AOSP, arquitectura de Android",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-019",
+   "enunciado": "¿Cuál de estos sistemas operativos móviles es de código abierto?",
+   "opciones": [
+    "Android.",
+    "iOS.",
+    "Windows 11."
+   ],
+   "correcta": 0,
+   "explicacion": "Su código se publica en el Android Open Source Project.",
+   "referencia": "AOSP, arquitectura de Android",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-020",
+   "enunciado": "El aislamiento de cada aplicación para que no acceda a los datos de las demás se denomina:",
+   "opciones": [
+    "Overclocking.",
+    "Sandbox.",
+    "Desfragmentación."
+   ],
+   "correcta": 1,
+   "explicacion": "Lo aplican iOS y Android.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-021",
+   "enunciado": "Una unidad de almacenamiento sin partes móviles, basada en memoria flash, es un:",
+   "opciones": [
+    "HDD.",
+    "Disquete.",
+    "SSD."
+   ],
+   "correcta": 2,
+   "explicacion": "El HDD es magnético con platos giratorios.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-022",
+   "enunciado": "Un almacenamiento conectado a la red local para compartir archivos se denomina:",
+   "opciones": [
+    "NAS.",
+    "RAM.",
+    "BIOS."
+   ],
+   "correcta": 0,
+   "explicacion": "Network Attached Storage.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-023",
+   "enunciado": "La configuración RAID que duplica los datos en dos discos (espejo) es:",
+   "opciones": [
+    "RAID 0.",
+    "RAID 1.",
+    "RAID 5."
+   ],
+   "correcta": 1,
+   "explicacion": "RAID 0 reparte sin redundancia; RAID 5 usa paridad distribuida.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-024",
+   "enunciado": "La configuración RAID 0 se caracteriza por:",
+   "opciones": [
+    "Hacer una copia espejo exacta.",
+    "Guardar la paridad en todos los discos.",
+    "Repartir los datos entre discos sin redundancia."
+   ],
+   "correcta": 2,
+   "explicacion": "Mejora el rendimiento, pero si falla un disco se pierde todo.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T38-025",
+   "enunciado": "¿Qué limitación tiene el sistema de archivos FAT32?",
+   "opciones": [
+    "No admite archivos individuales de más de 4 GB.",
+    "Solo funciona en Linux.",
+    "No puede usarse en memorias USB."
+   ],
+   "correcta": 0,
+   "explicacion": "Microsoft Learn. exFAT elimina ese límite.",
+   "referencia": "Microsoft Learn, sistemas de archivos",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-026",
+   "enunciado": "El sistema de archivos de Microsoft pensado para memorias extraíbles grandes y sin el límite de 4 GB es:",
+   "opciones": [
+    "FAT12.",
+    "exFAT.",
+    "ext2."
+   ],
+   "correcta": 1,
+   "explicacion": "Microsoft Learn.",
+   "referencia": "Microsoft Learn, sistemas de archivos",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-027",
+   "enunciado": "¿Qué característica ofrece NTFS frente a FAT32?",
+   "opciones": [
+    "Compatibilidad con cualquier sistema sin controladores.",
+    "Límite de 4 GB por archivo.",
+    "Permisos de seguridad sobre archivos y carpetas y registro de transacciones."
+   ],
+   "correcta": 2,
+   "explicacion": "También cifrado y compresión.",
+   "referencia": "Microsoft Learn, sistemas de archivos",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-028",
+   "enunciado": "El sistema de archivos más habitual en las distribuciones Linux es:",
+   "opciones": [
+    "ext4.",
+    "NTFS.",
+    "APFS."
+   ],
+   "correcta": 0,
+   "explicacion": "Cuarta versión del extended file system.",
+   "referencia": "kernel.org",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-029",
+   "enunciado": "La interfaz en la que el usuario escribe órdenes de texto se llama:",
+   "opciones": [
+    "Interfaz gráfica (GUI).",
+    "Interfaz de línea de comandos (CLI).",
+    "Interfaz táctil."
+   ],
+   "correcta": 1,
+   "explicacion": "MS-DOS usaba solo línea de comandos.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-030",
+   "enunciado": "Un sistema operativo que permite trabajar a varios usuarios a la vez con sus propias cuentas es:",
+   "opciones": [
+    "Monousuario.",
+    "Monotarea.",
+    "Multiusuario."
+   ],
+   "correcta": 2,
+   "explicacion": "UNIX fue multiusuario desde su origen.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T38-031",
+   "enunciado": "El sistema operativo diseñado para responder en un tiempo garantizado, como en los airbags, es de:",
+   "opciones": [
+    "Tiempo real.",
+    "Tiempo compartido.",
+    "Proceso por lotes."
+   ],
+   "correcta": 0,
+   "explicacion": "Se usa en sistemas críticos y embebidos.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T38-032",
+   "enunciado": "¿Qué organismo publica las guías CCN-STIC para configurar de forma segura sistemas operativos en la Administración?",
+   "opciones": [
+    "La Dirección General de Tráfico.",
+    "El Centro Criptológico Nacional (CCN-CERT).",
+    "El Instituto Nacional de Estadística."
+   ],
+   "correcta": 1,
+   "explicacion": "Dependiente del CNI.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T38-033",
+   "enunciado": "El disco óptico de mayor capacidad de estos es:",
+   "opciones": [
+    "CD.",
+    "DVD.",
+    "Blu-ray."
+   ],
+   "correcta": 2,
+   "explicacion": "CD unos 700 MB, DVD 4,7 GB y Blu-ray 25 GB por capa.",
+   "referencia": "Fundamentos de sistemas operativos",
+   "dificultad": 2
+  }
+ ]
+}

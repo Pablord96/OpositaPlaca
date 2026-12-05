@@ -1,0 +1,528 @@
+{
+ "id": "PN-T39",
+ "cuerpo": "PN",
+ "numero": 39,
+ "bloque": 2,
+ "titulo": "Redes informáticas: Modelo OSI. Modelo TCP/IP. Dispositivos de red: Concentradores (hubs); conmutadores (switches); encaminadores (routers); cortafuegos (firewall); servidores DHCP; servidores DNS; servidores proxy. Direccionamiento IP: clase de redes; IPv4; IPv6.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "INCIBE. Glosario de términos de ciberseguridad (2021)",
+   "url": "https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_glosario_ciberseguridad_2021.pdf"
+  },
+  {
+   "titulo": "UIT-T X.200 / ISO/IEC 7498-1. Modelo de referencia OSI",
+   "url": "https://www.itu.int/rec/T-REC-X.200"
+  },
+  {
+   "titulo": "IETF RFC 1122. Requisitos de los hosts de Internet (arquitectura TCP/IP)",
+   "url": "https://www.rfc-editor.org/rfc/rfc1122"
+  },
+  {
+   "titulo": "IETF RFC 791. Internet Protocol (IPv4)",
+   "url": "https://www.rfc-editor.org/rfc/rfc791"
+  },
+  {
+   "titulo": "IETF RFC 8200. Internet Protocol, Version 6 (IPv6)",
+   "url": "https://www.rfc-editor.org/rfc/rfc8200"
+  },
+  {
+   "titulo": "IETF RFC 1918. Direcciones IPv4 privadas",
+   "url": "https://www.rfc-editor.org/rfc/rfc1918"
+  },
+  {
+   "titulo": "IETF RFC 2131. DHCP",
+   "url": "https://www.rfc-editor.org/rfc/rfc2131"
+  },
+  {
+   "titulo": "IETF RFC 1034. Domain Name System",
+   "url": "https://www.rfc-editor.org/rfc/rfc1034"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Modelo OSI (7 capas)",
+   "puntos": [
+    "Modelo de referencia de ISO y UIT-T (ISO/IEC 7498-1, X.200) que divide la comunicación en 7 capas.",
+    "1 Física (bits y medio de transmisión), 2 Enlace de datos (tramas y direcciones MAC; switch), 3 Red (paquetes, direccionamiento IP y encaminamiento; router), 4 Transporte (segmentos, TCP y UDP, puertos).",
+    "5 Sesión (diálogo entre aplicaciones), 6 Presentación (formato, cifrado y compresión), 7 Aplicación (servicios al usuario: HTTP, SMTP, DNS, FTP).",
+    "Regla para recordarlas de abajo arriba: Física, Enlace, Red, Transporte, Sesión, Presentación, Aplicación."
+   ]
+  },
+  {
+   "titulo": "Modelo TCP/IP",
+   "puntos": [
+    "Arquitectura real de Internet (RFC 1122), de 4 capas: acceso a la red o enlace, Internet (IP, ICMP), transporte (TCP, UDP) y aplicación.",
+    "TCP es orientado a conexión y fiable (establece la conexión en tres pasos y confirma la entrega). UDP no es orientado a conexión: es más rápido y se usa en voz, vídeo y DNS.",
+    "Puertos conocidos: 80 HTTP, 443 HTTPS, 53 DNS, 25 SMTP, 22 SSH, 21 FTP, 67/68 DHCP."
+   ]
+  },
+  {
+   "titulo": "Dispositivos de red",
+   "puntos": [
+    "Concentrador (hub): capa 1; repite lo que recibe por todos sus puertos.",
+    "Conmutador (switch): capa 2; reenvía cada trama solo al puerto del destino según su tabla de direcciones MAC.",
+    "Encaminador (router): capa 3; interconecta redes distintas y elige la ruta de los paquetes por la dirección IP.",
+    "Cortafuegos (firewall): sistema hardware o software que permite o bloquea el tráfico según una política de seguridad.",
+    "Servidor DHCP: asigna automáticamente la IP, la máscara, la puerta de enlace y el DNS a los equipos (RFC 2131).",
+    "Servidor DNS: traduce nombres de dominio en direcciones IP (RFC 1034).",
+    "Servidor proxy: intermediario entre los clientes y otros servidores; puede filtrar, guardar en caché y ocultar la IP del cliente."
+   ]
+  },
+  {
+   "titulo": "Direccionamiento IP",
+   "puntos": [
+    "IPv4 (RFC 791): 32 bits, cuatro números de 0 a 255 separados por puntos; unos 4.300 millones de direcciones.",
+    "Clases IPv4: A (primer octeto 1-126, máscara /8), B (128-191, /16), C (192-223, /24), D (224-239, multidifusión) y E (240-255, experimental). La 127.x.x.x es de bucle local (loopback).",
+    "Rangos privados (RFC 1918): 10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16.",
+    "IPv6 (RFC 8200): 128 bits, en 8 grupos de 4 dígitos hexadecimales separados por dos puntos; los ceros consecutivos se abrevian con «::» una sola vez. Loopback ::1.",
+    "Una IP puede ser pública (única en Internet) o privada (solo en la red local, sale a Internet mediante NAT)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T39-001",
+   "enunciado": "¿Cuántas capas tiene el modelo OSI?",
+   "opciones": [
+    "Siete.",
+    "Cuatro.",
+    "Cinco."
+   ],
+   "correcta": 0,
+   "explicacion": "Física, enlace, red, transporte, sesión, presentación y aplicación.",
+   "referencia": "Modelo OSI (ISO/IEC 7498-1)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-002",
+   "enunciado": "¿Cuántas capas tiene el modelo TCP/IP?",
+   "opciones": [
+    "Siete.",
+    "Cuatro.",
+    "Tres."
+   ],
+   "correcta": 1,
+   "explicacion": "Acceso a la red, Internet, transporte y aplicación.",
+   "referencia": "RFC 1122 (TCP/IP)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-003",
+   "enunciado": "¿En qué capa del modelo OSI trabaja el direccionamiento IP y el encaminamiento?",
+   "opciones": [
+    "Capa 2, enlace de datos.",
+    "Capa 4, transporte.",
+    "Capa 3, red."
+   ],
+   "correcta": 2,
+   "explicacion": "El router opera en la capa de red.",
+   "referencia": "Modelo OSI (ISO/IEC 7498-1)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-004",
+   "enunciado": "Las direcciones MAC se utilizan en la capa OSI de:",
+   "opciones": [
+    "Enlace de datos.",
+    "Red.",
+    "Sesión."
+   ],
+   "correcta": 0,
+   "explicacion": "Capa 2; el switch se basa en ellas.",
+   "referencia": "Modelo OSI (ISO/IEC 7498-1)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-005",
+   "enunciado": "¿Qué capa del modelo OSI se encarga del cifrado, la compresión y el formato de los datos?",
+   "opciones": [
+    "Sesión.",
+    "Presentación.",
+    "Física."
+   ],
+   "correcta": 1,
+   "explicacion": "Capa 6.",
+   "referencia": "Modelo OSI (ISO/IEC 7498-1)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-006",
+   "enunciado": "TCP y UDP pertenecen a la capa de:",
+   "opciones": [
+    "Red.",
+    "Aplicación.",
+    "Transporte."
+   ],
+   "correcta": 2,
+   "explicacion": "Capa 4 OSI y capa de transporte TCP/IP.",
+   "referencia": "Modelo OSI (ISO/IEC 7498-1)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-007",
+   "enunciado": "La capa más baja del modelo OSI, que transmite bits por el medio, es la:",
+   "opciones": [
+    "Física.",
+    "Enlace de datos.",
+    "Red."
+   ],
+   "correcta": 0,
+   "explicacion": "Capa 1: cables, señales, conectores.",
+   "referencia": "Modelo OSI (ISO/IEC 7498-1)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-008",
+   "enunciado": "HTTP, SMTP y DNS son protocolos de la capa de:",
+   "opciones": [
+    "Transporte.",
+    "Aplicación.",
+    "Red."
+   ],
+   "correcta": 1,
+   "explicacion": "Capa 7 OSI.",
+   "referencia": "Modelo OSI (ISO/IEC 7498-1)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-009",
+   "enunciado": "¿Qué protocolo de transporte es orientado a conexión y garantiza la entrega?",
+   "opciones": [
+    "UDP.",
+    "IP.",
+    "TCP."
+   ],
+   "correcta": 2,
+   "explicacion": "UDP no establece conexión ni confirma la entrega.",
+   "referencia": "RFC 1122 (TCP/IP)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-010",
+   "enunciado": "¿Qué protocolo de transporte es más ligero y se usa para voz o vídeo en tiempo real?",
+   "opciones": [
+    "UDP.",
+    "TCP.",
+    "ARP."
+   ],
+   "correcta": 0,
+   "explicacion": "Prioriza la rapidez frente a la fiabilidad.",
+   "referencia": "RFC 1122 (TCP/IP)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-011",
+   "enunciado": "El puerto estándar de HTTPS es el:",
+   "opciones": [
+    "80.",
+    "443.",
+    "21."
+   ],
+   "correcta": 1,
+   "explicacion": "El 80 es HTTP y el 21 FTP.",
+   "referencia": "RFC 1122 (TCP/IP)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-012",
+   "enunciado": "El servicio DNS utiliza por defecto el puerto:",
+   "opciones": [
+    "25.",
+    "110.",
+    "53."
+   ],
+   "correcta": 2,
+   "explicacion": "El 25 es SMTP.",
+   "referencia": "RFC 1122 (TCP/IP)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-013",
+   "enunciado": "El dispositivo de capa 1 que reenvía lo que recibe por todos sus puertos es el:",
+   "opciones": [
+    "Concentrador (hub).",
+    "Conmutador (switch).",
+    "Encaminador (router)."
+   ],
+   "correcta": 0,
+   "explicacion": "No distingue destinatarios, lo que genera colisiones.",
+   "referencia": "INCIBE, Glosario",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-014",
+   "enunciado": "El dispositivo que reenvía las tramas solo al puerto del destinatario según su dirección MAC es el:",
+   "opciones": [
+    "Concentrador (hub).",
+    "Conmutador (switch).",
+    "Módem."
+   ],
+   "correcta": 1,
+   "explicacion": "Mantiene una tabla de direcciones MAC.",
+   "referencia": "INCIBE, Glosario",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-015",
+   "enunciado": "El dispositivo que interconecta redes distintas y decide la ruta de los paquetes es el:",
+   "opciones": [
+    "Concentrador (hub).",
+    "Repetidor.",
+    "Encaminador (router)."
+   ],
+   "correcta": 2,
+   "explicacion": "Trabaja en la capa 3 con direcciones IP.",
+   "referencia": "INCIBE, Glosario",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-016",
+   "enunciado": "Según INCIBE, el sistema que permite o bloquea el tráfico de red según una política de seguridad es el:",
+   "opciones": [
+    "Cortafuegos (firewall).",
+    "Servidor DHCP.",
+    "Concentrador."
+   ],
+   "correcta": 0,
+   "explicacion": "Puede ser hardware o software.",
+   "referencia": "INCIBE, Glosario",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-017",
+   "enunciado": "¿Qué servidor asigna automáticamente la dirección IP a los equipos de una red?",
+   "opciones": [
+    "El servidor DNS.",
+    "El servidor DHCP.",
+    "El servidor proxy."
+   ],
+   "correcta": 1,
+   "explicacion": "RFC 2131. También entrega máscara, puerta de enlace y DNS.",
+   "referencia": "RFC 2131 (DHCP)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-018",
+   "enunciado": "Según INCIBE, ¿qué servicio traduce los nombres de dominio en direcciones IP?",
+   "opciones": [
+    "DHCP.",
+    "NAT.",
+    "DNS."
+   ],
+   "correcta": 2,
+   "explicacion": "Domain Name System.",
+   "referencia": "RFC 1034 (DNS)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-019",
+   "enunciado": "El servidor que actúa como intermediario entre los clientes y otros servidores, pudiendo filtrar y guardar en caché, es el:",
+   "opciones": [
+    "Proxy.",
+    "DHCP.",
+    "Hub."
+   ],
+   "correcta": 0,
+   "explicacion": "También puede ocultar la IP del cliente.",
+   "referencia": "INCIBE, Glosario",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-020",
+   "enunciado": "¿Cuántos bits tiene una dirección IPv4?",
+   "opciones": [
+    "64.",
+    "32.",
+    "128."
+   ],
+   "correcta": 1,
+   "explicacion": "RFC 791.",
+   "referencia": "RFC 791 (IPv4)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-021",
+   "enunciado": "¿Cuántos bits tiene una dirección IPv6?",
+   "opciones": [
+    "32.",
+    "48.",
+    "128."
+   ],
+   "correcta": 2,
+   "explicacion": "RFC 8200.",
+   "referencia": "RFC 8200 (IPv6)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-022",
+   "enunciado": "Una dirección IPv4 se escribe como:",
+   "opciones": [
+    "Cuatro números de 0 a 255 separados por puntos.",
+    "Ocho grupos hexadecimales separados por dos puntos.",
+    "Seis pares hexadecimales separados por guiones."
+   ],
+   "correcta": 0,
+   "explicacion": "Lo segundo es IPv6 y lo tercero una MAC.",
+   "referencia": "RFC 791 (IPv4)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-023",
+   "enunciado": "Una dirección IPv6 se escribe como:",
+   "opciones": [
+    "Cuatro números decimales separados por puntos.",
+    "Ocho grupos de cuatro dígitos hexadecimales separados por dos puntos.",
+    "Doce dígitos decimales seguidos."
+   ],
+   "correcta": 1,
+   "explicacion": "RFC 8200.",
+   "referencia": "RFC 8200 (IPv6)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-024",
+   "enunciado": "En IPv6, la abreviatura «::» para sustituir grupos de ceros consecutivos puede usarse:",
+   "opciones": [
+    "Tantas veces como se quiera.",
+    "Nunca.",
+    "Una sola vez en cada dirección."
+   ],
+   "correcta": 2,
+   "explicacion": "Si se usara más de una vez, la dirección sería ambigua.",
+   "referencia": "RFC 8200 (IPv6)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T39-025",
+   "enunciado": "La dirección de bucle local (loopback) en IPv6 es:",
+   "opciones": [
+    "::1",
+    "127.0.0.1",
+    "FF::FF"
+   ],
+   "correcta": 0,
+   "explicacion": "En IPv4 es 127.0.0.1.",
+   "referencia": "RFC 8200 (IPv6)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-026",
+   "enunciado": "¿Qué rango pertenece a las direcciones IPv4 privadas según el RFC 1918?",
+   "opciones": [
+    "8.8.0.0/16",
+    "192.168.0.0/16",
+    "200.1.0.0/16"
+   ],
+   "correcta": 1,
+   "explicacion": "También 10.0.0.0/8 y 172.16.0.0/12.",
+   "referencia": "RFC 1918",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T39-027",
+   "enunciado": "¿Cuál de estas direcciones es privada?",
+   "opciones": [
+    "80.58.0.33",
+    "1.1.1.1",
+    "10.20.30.40"
+   ],
+   "correcta": 2,
+   "explicacion": "El bloque 10.0.0.0/8 es privado (RFC 1918).",
+   "referencia": "RFC 1918",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-028",
+   "enunciado": "La dirección 172.20.5.1 es:",
+   "opciones": [
+    "Privada, del bloque 172.16.0.0/12.",
+    "Pública de clase A.",
+    "De multidifusión."
+   ],
+   "correcta": 0,
+   "explicacion": "El bloque privado va de 172.16.0.0 a 172.31.255.255.",
+   "referencia": "RFC 1918",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T39-029",
+   "enunciado": "Una dirección IPv4 cuyo primer octeto es 150 pertenece a la clase:",
+   "opciones": [
+    "A.",
+    "B.",
+    "C."
+   ],
+   "correcta": 1,
+   "explicacion": "Clase B: primer octeto de 128 a 191.",
+   "referencia": "RFC 791 (IPv4)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-030",
+   "enunciado": "La máscara por defecto de una red de clase C es:",
+   "opciones": [
+    "255.0.0.0 (/8).",
+    "255.255.0.0 (/16).",
+    "255.255.255.0 (/24)."
+   ],
+   "correcta": 2,
+   "explicacion": "A es /8 y B es /16.",
+   "referencia": "RFC 791 (IPv4)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-031",
+   "enunciado": "Las direcciones IPv4 de clase D (224 a 239) se reservan para:",
+   "opciones": [
+    "Multidifusión (multicast).",
+    "Redes privadas domésticas.",
+    "Bucle local."
+   ],
+   "correcta": 0,
+   "explicacion": "La clase E (240-255) es experimental.",
+   "referencia": "RFC 791 (IPv4)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-032",
+   "enunciado": "La dirección 127.0.0.1 corresponde a:",
+   "opciones": [
+    "La puerta de enlace por defecto.",
+    "El bucle local (loopback) del propio equipo.",
+    "El servidor DNS público."
+   ],
+   "correcta": 1,
+   "explicacion": "Todo el bloque 127.0.0.0/8 se reserva para loopback.",
+   "referencia": "RFC 791 (IPv4)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-033",
+   "enunciado": "¿Qué técnica permite que equipos con IP privada salgan a Internet con una IP pública?",
+   "opciones": [
+    "DHCP.",
+    "DNS inverso.",
+    "NAT (traducción de direcciones de red)."
+   ],
+   "correcta": 2,
+   "explicacion": "El router sustituye la IP privada por la pública.",
+   "referencia": "RFC 1918",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T39-034",
+   "enunciado": "Según INCIBE, una dirección IP es:",
+   "opciones": [
+    "Un identificador único de cada dispositivo dentro de una red.",
+    "La dirección física grabada en la tarjeta de red.",
+    "El nombre de dominio de una web."
+   ],
+   "correcta": 0,
+   "explicacion": "La dirección física es la MAC; el nombre de dominio lo resuelve el DNS.",
+   "referencia": "INCIBE, Glosario",
+   "dificultad": 1
+  }
+ ]
+}
