@@ -1,0 +1,618 @@
+{
+ "id": "PN-T42",
+ "cuerpo": "PN",
+ "numero": 42,
+ "bloque": 2,
+ "titulo": "Origen de las armas de fuego. Definición, clasificación, categorías y funcionamiento de las armas de fuego: especial referencia al reglamento de armas. Cartucho: definición y componentes. Armas prohibidas. Documentación que ampara la tenencia y porte de armas. Balística forense.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto 137/1993, de 29 de enero, por el que se aprueba el Reglamento de Armas (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-6202"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Reglamento de Armas: ámbito, categorías y armas prohibidas",
+   "puntos": [
+    "Regula fabricación, comercio, circulación, tenencia y uso de armas para salvaguardar la seguridad pública. Quedan fuera las armas de las Fuerzas Armadas, las Fuerzas y Cuerpos de Seguridad y el CNI (art. 1).",
+    "Categorías (art. 3): 1.ª pistolas y revólveres; 2.ª armas largas de vigilancia y guardería, y rayadas de caza mayor; 3.ª rayadas del .22 deportivas, escopetas y aire comprimido de más de 24,2 julios; 4.ª carabinas y pistolas de aire comprimido; 5.ª armas blancas no prohibidas; 6.ª armas antiguas e históricas y de avancarga; 7.ª ballestas, arcos, Flobert, lanzacabos, alarma y señales; 8.ª acústicas y de salvas; 9.ª inutilizadas.",
+    "Prohibidas (art. 4): armas de fabricación ilícita, ocultas o simuladas, bastones-estoque, puñales (hoja de menos de 11 cm, dos filos y punta), navajas automáticas, defensas de alambre o plomo, llaves de pugilato, etc.",
+    "Prohibidas salvo funcionarios habilitados (art. 5): cortas semiautomáticas de más de 21 cartuchos, largas de más de 11, cañones recortados, sprays no autorizados. Armas de guerra (art. 6): calibre igual o superior a 20 mm, automáticas, bombas, granadas…",
+    "Interviene el Ministerio del Interior a través de la Dirección General de la Guardia Civil y, en tenencia y uso, la de la Policía (art. 7)."
+   ]
+  },
+  {
+   "titulo": "Licencias y tarjetas",
+   "puntos": [
+    "Las categorías 1.ª, 2.ª y 3.ª requieren licencia (art. 96): A (miembros de FAS, FCS y Vigilancia Aduanera, con eficacia de B, D y E); B (armas cortas de particulares); C (vigilancia y seguridad); D (rifle de caza mayor); E (escopetas y 3.ª y 7.ª 2 y 3); F (tiro deportivo federado).",
+    "Solicitud en la Intervención de Armas de la Guardia Civil del domicilio, con antecedentes penales, documento de identidad e informe psicofísico (art. 97). Solo mayores de edad españoles o extranjeros residentes (art. 102).",
+    "Licencia B: la concede la Dirección General de la Guardia Civil, es restrictiva (la defensa por sí sola no la justifica), ampara un arma y dura cinco años (art. 99). Licencia D: hasta cinco armas, cinco años, la concede el Jefe de Comandancia (art. 100). Licencia E: hasta seis escopetas o seis rifles deportivos y doce armas en total, cinco años (art. 101).",
+    "Mayores de 67 años: visado a los tres años (art. 104). Categoría 4.ª: tarjetas del Alcalde, A (cinco años, seis armas) y B (permanente) (art. 105). Viajes en la UE: Tarjeta Europea de Armas de Fuego (art. 112)."
+   ]
+  },
+  {
+   "titulo": "Uso de las armas",
+   "puntos": [
+    "Prohibido portarlas sin necesidad, con auriculares o bajo efectos de alcohol o drogas (art. 147).",
+    "Los agentes pueden comprobar y ocupar temporalmente armas, aunque tengan licencia, depositándolas en la Intervención de Armas (art. 148).",
+    "En vías urbanas solo se llevan desmontadas o enfundadas en el trayecto al lugar de uso autorizado (art. 149)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T42-001",
+   "enunciado": "¿Quiénes quedan excluidos del ámbito del Reglamento de Armas en cuanto a la adquisición, tenencia y uso de armas?",
+   "opciones": [
+    "Las Fuerzas Armadas, las Fuerzas y Cuerpos de Seguridad y el Centro Nacional de Inteligencia.",
+    "Los vigilantes de seguridad privada.",
+    "Los cazadores federados."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.4 RA: se rigen por su normativa especial.",
+   "referencia": "art. 1.4 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-002",
+   "enunciado": "Según el Reglamento de Armas, son componentes esenciales de un arma de fuego corta:",
+   "opciones": [
+    "La empuñadura, el guardamonte y el gatillo.",
+    "El armazón, el cañón, el tambor y la corredera o el cerrojo.",
+    "La mira, el alza y el punto de mira."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.2.a) RA. Tienen el mismo régimen jurídico que el arma de la que forman parte.",
+   "referencia": "art. 1.2 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-003",
+   "enunciado": "¿Qué se entiende por arma antigua según el art. 2 RA?",
+   "opciones": [
+    "El arma con más de cincuenta años de antigüedad.",
+    "El arma fabricada antes de 1950.",
+    "El arma de fuego cuyo modelo o año de fabricación es anterior al 1 de enero de 1890."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.2 RA.",
+   "referencia": "art. 2.2 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-004",
+   "enunciado": "El arma de fuego que recarga automáticamente tras cada disparo y permite varios disparos sucesivos mientras se mantenga accionado el disparador es:",
+   "opciones": [
+    "Un arma automática.",
+    "Un arma semiautomática.",
+    "Un arma de repetición."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.5 RA.",
+   "referencia": "art. 2.5 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-005",
+   "enunciado": "¿Qué categoría de armas comprende las pistolas y revólveres?",
+   "opciones": [
+    "2.ª categoría.",
+    "1.ª categoría.",
+    "3.ª categoría."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3 RA: armas de fuego cortas.",
+   "referencia": "art. 3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-006",
+   "enunciado": "Las armas de fuego largas rayadas utilizables para caza mayor pertenecen a la categoría:",
+   "opciones": [
+    "1.ª",
+    "3.ª, 1.",
+    "2.ª, 2."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3 RA.",
+   "referencia": "art. 3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-007",
+   "enunciado": "Las escopetas de ánima lisa marcadas con punzón de escopeta de caza pertenecen a la categoría:",
+   "opciones": [
+    "3.ª, 2.",
+    "2.ª, 2.",
+    "3.ª, 1."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3 RA.",
+   "referencia": "art. 3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-008",
+   "enunciado": "Las armas de aire comprimido se incluyen en la 3.ª categoría cuando la energía cinética del proyectil en boca excede de:",
+   "opciones": [
+    "10 julios.",
+    "24,2 julios.",
+    "7,5 julios."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3, 3.ª categoría.3 RA.",
+   "referencia": "art. 3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T42-009",
+   "enunciado": "Las armas blancas no prohibidas se clasifican en la categoría:",
+   "opciones": [
+    "4.ª",
+    "6.ª",
+    "5.ª"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3 RA.",
+   "referencia": "art. 3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-010",
+   "enunciado": "Las armas de avancarga se incluyen, en general, en la categoría:",
+   "opciones": [
+    "6.ª",
+    "5.ª",
+    "7.ª"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3, 6.ª categoría.4 RA.",
+   "referencia": "art. 3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-011",
+   "enunciado": "Las ballestas pertenecen a la categoría:",
+   "opciones": [
+    "5.ª",
+    "7.ª",
+    "6.ª"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3, 7.ª categoría.2 RA.",
+   "referencia": "art. 3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-012",
+   "enunciado": "Las armas acústicas y de salvas constituyen la categoría:",
+   "opciones": [
+    "7.ª",
+    "9.ª",
+    "8.ª"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3 RA: la 9.ª categoría son las armas inutilizadas.",
+   "referencia": "art. 3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-013",
+   "enunciado": "¿Cuál de estas armas está prohibida por el art. 4 RA?",
+   "opciones": [
+    "Las navajas llamadas automáticas.",
+    "Las escopetas de caza.",
+    "Los arcos de tiro deportivo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.1.f) RA: también los bastones-estoque y los puñales.",
+   "referencia": "art. 4.1.f) Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-014",
+   "enunciado": "A efectos del art. 4 RA, se considera puñal el arma blanca de hoja:",
+   "opciones": [
+    "Mayor de 11 centímetros y de un filo.",
+    "Menor de 11 centímetros, de dos filos y puntiaguda.",
+    "De cualquier longitud con un solo filo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.1.f) RA.",
+   "referencia": "art. 4.1.f) Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-015",
+   "enunciado": "¿Pueden tener armas prohibidas del art. 4 RA los museos y coleccionistas?",
+   "opciones": [
+    "No, en ningún caso.",
+    "Solo si son armas de guerra.",
+    "Sí, con los requisitos y condiciones del art. 107."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.2 RA.",
+   "referencia": "art. 4.2 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-016",
+   "enunciado": "Salvo funcionarios especialmente habilitados, está prohibida la tenencia de armas cortas semiautomáticas de percusión central con capacidad superior a:",
+   "opciones": [
+    "Veintiún cartuchos, incluido el de la recámara.",
+    "Once cartuchos, incluido el de la recámara.",
+    "Quince cartuchos, sin contar el de la recámara."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 5.1.a) RA.",
+   "referencia": "art. 5.1.a) Reglamento de Armas (RD 137/1993)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T42-017",
+   "enunciado": "Las armas de fuego largas de cañones recortados están:",
+   "opciones": [
+    "Permitidas con licencia E.",
+    "Prohibidas salvo para funcionarios especialmente habilitados.",
+    "Permitidas con licencia D."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.1.c) RA.",
+   "referencia": "art. 5.1.c) Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-018",
+   "enunciado": "Se consideran armas de guerra las armas de fuego de calibre igual o superior a:",
+   "opciones": [
+    "12 milímetros.",
+    "9 milímetros.",
+    "20 milímetros."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 6.1.a) RA; también las automáticas.",
+   "referencia": "art. 6.1.a) Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-019",
+   "enunciado": "¿Pueden los particulares adquirir armas de fuego automáticas?",
+   "opciones": [
+    "No, son armas de guerra.",
+    "Sí, con licencia A.",
+    "Sí, con licencia F."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.1.c) RA.",
+   "referencia": "art. 6.1.c) Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-020",
+   "enunciado": "¿A través de qué órgano interviene el Ministerio del Interior en todas las funciones derivadas de la legislación sobre armas, especialmente fabricación, comercio, tenencia y uso?",
+   "opciones": [
+    "La Dirección General de la Policía en exclusiva.",
+    "La Dirección General de la Guardia Civil.",
+    "La Secretaría de Estado de Seguridad directamente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 7.a) RA; la Dirección General de la Policía interviene en la tenencia y uso.",
+   "referencia": "art. 7.a) Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-021",
+   "enunciado": "¿Qué categorías de armas precisan licencia de armas para su tenencia y uso?",
+   "opciones": [
+    "Solo la 1.ª",
+    "4.ª y 5.ª",
+    "1.ª, 2.ª y 3.ª"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 96.2 RA.",
+   "referencia": "art. 96.2 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-022",
+   "enunciado": "La licencia A documenta las armas de propiedad privada de:",
+   "opciones": [
+    "Personal de las Fuerzas Armadas, de las Fuerzas y Cuerpos de Seguridad y del Servicio de Vigilancia Aduanera.",
+    "Vigilantes de seguridad privada.",
+    "Deportistas federados de tiro."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 96.3 RA: tiene la eficacia de las licencias B, D y E.",
+   "referencia": "art. 96.3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-023",
+   "enunciado": "¿Qué licencia se exige a los particulares para armas de fuego cortas?",
+   "opciones": [
+    "Licencia C.",
+    "Licencia B.",
+    "Licencia D."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 96.4.a) RA.",
+   "referencia": "art. 96.4 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-024",
+   "enunciado": "La licencia C documenta:",
+   "opciones": [
+    "Las armas de caza mayor.",
+    "Las escopetas.",
+    "Las armas de dotación del personal de vigilancia y seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 96.4.b) RA.",
+   "referencia": "art. 96.4 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-025",
+   "enunciado": "La licencia D se exige para:",
+   "opciones": [
+    "El arma larga rayada para caza mayor.",
+    "Las armas cortas de particulares.",
+    "Las escopetas de caza menor."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 96.4.c) y 100 RA.",
+   "referencia": "art. 96.4 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-026",
+   "enunciado": "La licencia F documenta:",
+   "opciones": [
+    "Las armas de los funcionarios en activo.",
+    "Las armas de concurso de tiro deportivo de afiliados a federaciones deportivas.",
+    "Las armas históricas de museos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 96.5 RA.",
+   "referencia": "art. 96.5 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-027",
+   "enunciado": "¿Dónde se presenta la solicitud de expedición de las licencias de armas?",
+   "opciones": [
+    "En la comisaría de Policía Nacional más próxima.",
+    "En el ayuntamiento del domicilio.",
+    "En la Intervención de Armas de la Guardia Civil correspondiente al domicilio del interesado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 97.1 RA.",
+   "referencia": "art. 97.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-028",
+   "enunciado": "¿Qué documentación se acompaña a la solicitud de licencia de armas según el art. 97.1 RA?",
+   "opciones": [
+    "Certificado de antecedentes penales, documento de identidad e informe de aptitudes psicofísicas.",
+    "Declaración de la renta y certificado de empadronamiento.",
+    "Título de bachillerato y certificado médico de familia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 97.1 RA.",
+   "referencia": "art. 97.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-029",
+   "enunciado": "Según el art. 98.1 RA, la condena por un delito doloso violento se considera:",
+   "opciones": [
+    "Irrelevante si han pasado dos años.",
+    "Indicativa del riesgo que impide tener armas.",
+    "Causa de licencia condicionada."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 98.1 RA.",
+   "referencia": "art. 98.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-030",
+   "enunciado": "¿Qué órgano concede la licencia B?",
+   "opciones": [
+    "El Jefe de la Comandancia.",
+    "El Alcalde.",
+    "La Dirección General de la Guardia Civil."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 99.1 RA.",
+   "referencia": "art. 99.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-031",
+   "enunciado": "Según el art. 99.2 RA, la razón de defensa de personas o bienes, por sí sola:",
+   "opciones": [
+    "No justifica la concesión de la licencia B.",
+    "Basta para conceder la licencia B.",
+    "Da derecho a la licencia C."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 99.2 RA: la expedición es restrictiva, limitada a riesgo especial y necesidad.",
+   "referencia": "art. 99.2 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-032",
+   "enunciado": "¿Cuántas armas ampara cada licencia B?",
+   "opciones": [
+    "Dos.",
+    "Una.",
+    "Cinco."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 99.6 RA: nadie puede poseer más de una licencia B.",
+   "referencia": "art. 99.6 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-033",
+   "enunciado": "¿Cuál es la validez de la licencia B?",
+   "opciones": [
+    "Tres años.",
+    "Diez años.",
+    "Cinco años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 99.6 RA.",
+   "referencia": "art. 99.6 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-034",
+   "enunciado": "La licencia D autoriza a llevar y usar hasta:",
+   "opciones": [
+    "Cinco armas de la categoría 2.ª, 2.",
+    "Una arma de la categoría 2.ª, 2.",
+    "Seis escopetas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 100.2 RA.",
+   "referencia": "art. 100.2 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-035",
+   "enunciado": "¿Quién concede la licencia D?",
+   "opciones": [
+    "La Dirección General de la Guardia Civil.",
+    "El Jefe de la Comandancia de la Guardia Civil de la provincia de residencia.",
+    "El Subdelegado del Gobierno."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 100.3 RA.",
+   "referencia": "art. 100.3 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-036",
+   "enunciado": "Con la licencia E se pueden poseer, como máximo:",
+   "opciones": [
+    "Cinco armas de caza mayor.",
+    "Una sola escopeta.",
+    "Seis escopetas o seis armas largas rayadas de tiro deportivo, sin superar doce armas en total."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 101.1 RA.",
+   "referencia": "art. 101.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T42-037",
+   "enunciado": "Las licencias para armas de las categorías 1.ª, 2.ª y 3.ª solo pueden expedirse a:",
+   "opciones": [
+    "Españoles y extranjeros residentes en España mayores de edad.",
+    "Españoles mayores de dieciséis años.",
+    "Cualquier persona con pasaporte en vigor."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 102.1 RA.",
+   "referencia": "art. 102.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-038",
+   "enunciado": "Las licencias de armas expedidas a mayores de sesenta y siete años deben visarse:",
+   "opciones": [
+    "Cada año.",
+    "A los tres años de su expedición, con informe de aptitud favorable.",
+    "A los cinco años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 104.1 RA.",
+   "referencia": "art. 104.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T42-039",
+   "enunciado": "¿Quién concede las tarjetas de armas para la categoría 4.ª?",
+   "opciones": [
+    "La Intervención de Armas de la Guardia Civil.",
+    "La Dirección General de la Policía.",
+    "El Alcalde del municipio de residencia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 105.1 RA: su validez se limita al término municipal.",
+   "referencia": "art. 105.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-040",
+   "enunciado": "La tarjeta B para armas de la categoría 4.ª, 2 tiene una validez:",
+   "opciones": [
+    "Permanente.",
+    "De cinco años.",
+    "De un año."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 105.2 RA; la tarjeta A (4.ª, 1) dura cinco años y ampara un máximo de seis armas.",
+   "referencia": "art. 105.2 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T42-041",
+   "enunciado": "¿Qué documento necesita un residente de otro Estado de la UE para viajar por España con su arma de fuego reglamentada?",
+   "opciones": [
+    "La licencia C.",
+    "La Tarjeta Europea de Armas de Fuego.",
+    "El pasaporte con visado especial."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 112.1 RA.",
+   "referencia": "art. 112.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-042",
+   "enunciado": "¿Está permitido portar armas bajo los efectos de bebidas alcohólicas?",
+   "opciones": [
+    "Sí, si se tiene licencia.",
+    "Sí, en cotos de caza.",
+    "No, está prohibido."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 147.2.c) RA.",
+   "referencia": "art. 147.2 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T42-043",
+   "enunciado": "Por vías y lugares públicos urbanos las armas reglamentadas solo pueden llevarse:",
+   "opciones": [
+    "Desmontadas o en sus cajas o fundas, durante el trayecto hacia el lugar de uso autorizado.",
+    "Cargadas y en bandolera.",
+    "En cualquier caso si se tiene licencia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 149.1 RA.",
+   "referencia": "art. 149.1 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T42-044",
+   "enunciado": "¿Pueden los agentes de la autoridad ocupar temporalmente armas que se lleven con licencia?",
+   "opciones": [
+    "No, nunca si hay licencia.",
+    "Sí, para prevenir delitos o garantizar la seguridad, depositándolas en una Intervención de Armas.",
+    "Solo con orden judicial previa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 148.2 RA.",
+   "referencia": "art. 148.2 Reglamento de Armas (RD 137/1993)",
+   "dificultad": 2
+  }
+ ]
+}

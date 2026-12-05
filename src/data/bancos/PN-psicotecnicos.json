@@ -1,0 +1,1707 @@
+{
+ "id": "PN-PSI",
+ "cuerpo": "PN",
+ "actualizado": "2026-12-05",
+ "preguntas": [
+  {
+   "id": "PN-PSI-0001",
+   "tipo": "verbal",
+   "enunciado": "Señale el sinónimo de SOSLAYAR:",
+   "opciones": [
+    "afrontar",
+    "subrayar",
+    "resolver",
+    "eludir"
+   ],
+   "correcta": 3,
+   "explicacion": "Soslayar significa «eludir».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0002",
+   "tipo": "series",
+   "enunciado": "¿Qué letra continúa la serie? (alfabeto español con Ñ) C, E, G, I, K, …",
+   "opciones": [
+    "N",
+    "Ñ",
+    "L",
+    "M"
+   ],
+   "correcta": 3,
+   "explicacion": "Se avanza 2 posiciones en el alfabeto cada vez (contando la Ñ). El siguiente es M.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0003",
+   "tipo": "espacial",
+   "enunciado": "Un reloj analógico marca exactamente las 11:00 y se refleja en un espejo vertical. ¿Qué hora parece marcar el reflejo?",
+   "opciones": [
+    "11:00",
+    "5:00",
+    "2:00",
+    "1:00"
+   ],
+   "correcta": 3,
+   "explicacion": "En el espejo la aguja horaria queda simétrica respecto al eje 12-6: 12 − 11 = 1.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0004",
+   "tipo": "verbal",
+   "enunciado": "Grano es a granero como agua es a…",
+   "opciones": [
+    "embalse",
+    "sed",
+    "lluvia",
+    "río"
+   ],
+   "correcta": 0,
+   "explicacion": "Se establece la misma relación: la respuesta es «embalse».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 30
+  },
+  {
+   "id": "PN-PSI-0005",
+   "tipo": "verbal",
+   "enunciado": "Señale el antónimo de AFABLE:",
+   "opciones": [
+    "arisco",
+    "cordial",
+    "amable",
+    "atento"
+   ],
+   "correcta": 0,
+   "explicacion": "Afable se opone a «arisco».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0006",
+   "tipo": "espacial",
+   "enunciado": "Un reloj analógico marca exactamente las 2:00 y se refleja en un espejo vertical. ¿Qué hora parece marcar el reflejo?",
+   "opciones": [
+    "10:00",
+    "11:00",
+    "8:00",
+    "2:00"
+   ],
+   "correcta": 0,
+   "explicacion": "En el espejo la aguja horaria queda simétrica respecto al eje 12-6: 12 − 2 = 10.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0007",
+   "tipo": "series",
+   "enunciado": "¿Qué letra continúa la serie? (alfabeto español con Ñ) I, M, P, T, X, …",
+   "opciones": [
+    "D",
+    "A",
+    "B",
+    "C"
+   ],
+   "correcta": 2,
+   "explicacion": "Se avanza 4 posiciones en el alfabeto cada vez (contando la Ñ). El siguiente es B.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0008",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas de estas parejas de números son exactamente iguales? 78073608 – 78073608; 24385469 – 24385469; 98281953 – 98881953; 61166033 – 61166033",
+   "opciones": [
+    "3",
+    "0",
+    "2",
+    "1"
+   ],
+   "correcta": 0,
+   "explicacion": "Son iguales 3 de las 4 parejas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0009",
+   "tipo": "numerico",
+   "enunciado": "Si 4 agentes tardan 15 horas en revisar un archivo, ¿cuántas horas tardarían 12 agentes trabajando al mismo ritmo?",
+   "opciones": [
+    "5",
+    "7",
+    "2",
+    "8"
+   ],
+   "correcta": 0,
+   "explicacion": "Proporción inversa: 4 × 15 / 12 = 5 horas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0010",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 25, 36, 49, 64, 81, …",
+   "opciones": [
+    "100",
+    "94",
+    "82",
+    "106"
+   ],
+   "correcta": 0,
+   "explicacion": "Son cuadrados consecutivos: 5², 6², … El siguiente es 100.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0011",
+   "tipo": "numerico",
+   "enunciado": "Si 3 agentes tardan 6 horas en revisar un archivo, ¿cuántas horas tardarían 2 agentes trabajando al mismo ritmo?",
+   "opciones": [
+    "9",
+    "6",
+    "10",
+    "8"
+   ],
+   "correcta": 0,
+   "explicacion": "Proporción inversa: 3 × 6 / 2 = 9 horas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0012",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 1, 4, 9, 16, 25, …",
+   "opciones": [
+    "48",
+    "36",
+    "33",
+    "30"
+   ],
+   "correcta": 1,
+   "explicacion": "Son cuadrados consecutivos: 1², 2², … El siguiente es 36.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0013",
+   "tipo": "numerico",
+   "enunciado": "Un opositor obtiene estas notas: 2, 5, 8, 9. ¿Cuál es su nota media?",
+   "opciones": [
+    "4",
+    "9",
+    "10",
+    "6"
+   ],
+   "correcta": 3,
+   "explicacion": "(2 + 5 + 8 + 9) / 4 = 6.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0014",
+   "tipo": "numerico",
+   "enunciado": "Si 6 agentes tardan 15 horas en revisar un archivo, ¿cuántas horas tardarían 3 agentes trabajando al mismo ritmo?",
+   "opciones": [
+    "21",
+    "30",
+    "27",
+    "36"
+   ],
+   "correcta": 1,
+   "explicacion": "Proporción inversa: 6 × 15 / 3 = 30 horas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0015",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas de estas parejas de números son exactamente iguales? 47354864 – 47354864; 06188479 – 06188479; 88957555 – 88957555; 82488619 – 72488619",
+   "opciones": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "correcta": 2,
+   "explicacion": "Son iguales 3 de las 4 parejas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0016",
+   "tipo": "espacial",
+   "enunciado": "Una persona mira hacia el este. Después da media vuelta, luego gira a la izquierda, luego da media vuelta. ¿Hacia dónde mira ahora?",
+   "opciones": [
+    "sur",
+    "norte",
+    "este",
+    "oeste"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada giro a la derecha avanza un punto cardinal en el sentido de las agujas del reloj (norte, este, sur, oeste); a la izquierda, al revés; media vuelta, dos puntos. Resultado: norte.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0017",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 9, 16, 25, 36, 49, …",
+   "opciones": [
+    "84",
+    "64",
+    "54",
+    "79"
+   ],
+   "correcta": 1,
+   "explicacion": "Son cuadrados consecutivos: 3², 4², … El siguiente es 64.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0018",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 2, 4, 8, 16, 32, …",
+   "opciones": [
+    "54",
+    "84",
+    "64",
+    "74"
+   ],
+   "correcta": 2,
+   "explicacion": "Cada término se multiplica por 2. El siguiente es 64.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0019",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas de estas parejas de números son exactamente iguales? 26079113 – 26079111; 64774479 – 64774479; 45219803 – 45219803; 46352136 – 46352136",
+   "opciones": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correcta": 3,
+   "explicacion": "Son iguales 3 de las 4 parejas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0020",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 5, 15, 45, 135, 405, …",
+   "opciones": [
+    "405",
+    "945",
+    "1755",
+    "1215"
+   ],
+   "correcta": 3,
+   "explicacion": "Cada término se multiplica por 3. El siguiente es 1215.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0021",
+   "tipo": "verbal",
+   "enunciado": "Señale la palabra que no pertenece al grupo:",
+   "opciones": [
+    "triángulo",
+    "cuadrado",
+    "círculo",
+    "pentágono"
+   ],
+   "correcta": 2,
+   "explicacion": "Es la única figura que no es un polígono.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0022",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 11, 20, 29, 38, 47, …",
+   "opciones": [
+    "56",
+    "62",
+    "59",
+    "47"
+   ],
+   "correcta": 0,
+   "explicacion": "Serie aritmética: se suma 9 cada vez. El siguiente es 56.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0023",
+   "tipo": "numerico",
+   "enunciado": "Si 3 agentes tardan 8 horas en revisar un archivo, ¿cuántas horas tardarían 8 agentes trabajando al mismo ritmo?",
+   "opciones": [
+    "1",
+    "0",
+    "3",
+    "4"
+   ],
+   "correcta": 2,
+   "explicacion": "Proporción inversa: 3 × 8 / 8 = 3 horas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0024",
+   "tipo": "verbal",
+   "enunciado": "Pez es a agua como ave es a…",
+   "opciones": [
+    "aire",
+    "pluma",
+    "nido",
+    "árbol"
+   ],
+   "correcta": 0,
+   "explicacion": "Se establece la misma relación: la respuesta es «aire».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 30
+  },
+  {
+   "id": "PN-PSI-0025",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 8, 12, 17, 23, 30, …",
+   "opciones": [
+    "46",
+    "40",
+    "38",
+    "42"
+   ],
+   "correcta": 2,
+   "explicacion": "Las diferencias aumentan de uno en uno: +4, +5, +6… El siguiente es 38.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0026",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas veces aparece la letra «d» en la siguiente secuencia? dddpq pdqbb pbddq dpdqb dbqbq qppbb",
+   "opciones": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "correcta": 1,
+   "explicacion": "La letra «d» aparece 9 veces.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0027",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 20, 22, 25, 29, 34, …",
+   "opciones": [
+    "34",
+    "42",
+    "40",
+    "46"
+   ],
+   "correcta": 2,
+   "explicacion": "Las diferencias aumentan de uno en uno: +2, +3, +4… El siguiente es 40.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0028",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 16, 25, 36, 49, 64, …",
+   "opciones": [
+    "81",
+    "86",
+    "76",
+    "101"
+   ],
+   "correcta": 0,
+   "explicacion": "Son cuadrados consecutivos: 4², 5², … El siguiente es 81.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0029",
+   "tipo": "verbal",
+   "enunciado": "Señale la palabra que no pertenece al grupo:",
+   "opciones": [
+    "flauta",
+    "arpa",
+    "guitarra",
+    "violín"
+   ],
+   "correcta": 0,
+   "explicacion": "Es el único instrumento de viento; los demás son de cuerda.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0030",
+   "tipo": "verbal",
+   "enunciado": "Juez es a juzgado como médico es a…",
+   "opciones": [
+    "hospital",
+    "paciente",
+    "receta",
+    "enfermedad"
+   ],
+   "correcta": 0,
+   "explicacion": "Se establece la misma relación: la respuesta es «hospital».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 30
+  },
+  {
+   "id": "PN-PSI-0031",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 4, 9, 16, 25, 36, …",
+   "opciones": [
+    "61",
+    "45",
+    "49",
+    "53"
+   ],
+   "correcta": 2,
+   "explicacion": "Son cuadrados consecutivos: 2², 3², … El siguiente es 49.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0032",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 4, 6, 10, 16, 26, …",
+   "opciones": [
+    "62",
+    "42",
+    "32",
+    "27"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada término es la suma de los dos anteriores. El siguiente es 42.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0033",
+   "tipo": "numerico",
+   "enunciado": "Un opositor obtiene estas notas: 4, 8, 4, 8. ¿Cuál es su nota media?",
+   "opciones": [
+    "10",
+    "5",
+    "6",
+    "9"
+   ],
+   "correcta": 2,
+   "explicacion": "(4 + 8 + 4 + 8) / 4 = 6.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0034",
+   "tipo": "numerico",
+   "enunciado": "Si 2 agentes tardan 10 horas en revisar un archivo, ¿cuántas horas tardarían 10 agentes trabajando al mismo ritmo?",
+   "opciones": [
+    "-1",
+    "6",
+    "1",
+    "2"
+   ],
+   "correcta": 3,
+   "explicacion": "Proporción inversa: 2 × 10 / 10 = 2 horas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0035",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 6, 2, -2, -6, -10, …",
+   "opciones": [
+    "-15",
+    "-14",
+    "-13",
+    "-16"
+   ],
+   "correcta": 1,
+   "explicacion": "Serie aritmética: se resta 4 cada vez. El siguiente es -14.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0036",
+   "tipo": "series",
+   "enunciado": "¿Qué letra continúa la serie? (alfabeto español con Ñ) A, C, E, G, I, …",
+   "opciones": [
+    "J",
+    "K",
+    "M",
+    "L"
+   ],
+   "correcta": 1,
+   "explicacion": "Se avanza 2 posiciones en el alfabeto cada vez (contando la Ñ). El siguiente es K.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0037",
+   "tipo": "series",
+   "enunciado": "¿Qué letra continúa la serie? (alfabeto español con Ñ) H, K, N, P, S, …",
+   "opciones": [
+    "V",
+    "U",
+    "X",
+    "W"
+   ],
+   "correcta": 0,
+   "explicacion": "Se avanza 3 posiciones en el alfabeto cada vez (contando la Ñ). El siguiente es V.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0038",
+   "tipo": "series",
+   "enunciado": "¿Qué letra continúa la serie? (alfabeto español con Ñ) H, J, L, N, O, …",
+   "opciones": [
+    "R",
+    "Q",
+    "S",
+    "P"
+   ],
+   "correcta": 1,
+   "explicacion": "Se avanza 2 posiciones en el alfabeto cada vez (contando la Ñ). El siguiente es Q.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0039",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 24, 20, 16, 12, 8, …",
+   "opciones": [
+    "4",
+    "7",
+    "5",
+    "6"
+   ],
+   "correcta": 0,
+   "explicacion": "Serie aritmética: se resta 4 cada vez. El siguiente es 4.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0040",
+   "tipo": "verbal",
+   "enunciado": "Señale el sinónimo de PERSPICAZ:",
+   "opciones": [
+    "torpe",
+    "agudo",
+    "tímido",
+    "ingenuo"
+   ],
+   "correcta": 1,
+   "explicacion": "Perspicaz significa «agudo».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0041",
+   "tipo": "verbal",
+   "enunciado": "Señale el sinónimo de DILIGENTE:",
+   "opciones": [
+    "indeciso",
+    "cuidadoso y rápido",
+    "distraído",
+    "perezoso"
+   ],
+   "correcta": 1,
+   "explicacion": "Diligente significa «cuidadoso y rápido».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0042",
+   "tipo": "espacial",
+   "enunciado": "En un dado convencional, las caras opuestas suman siempre 7. Si la cara superior muestra un 4, ¿qué número queda en la cara inferior?",
+   "opciones": [
+    "1",
+    "3",
+    "5",
+    "2"
+   ],
+   "correcta": 1,
+   "explicacion": "7 − 4 = 3.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 20
+  },
+  {
+   "id": "PN-PSI-0043",
+   "tipo": "espacial",
+   "enunciado": "Un reloj analógico marca exactamente las 4:00 y se refleja en un espejo vertical. ¿Qué hora parece marcar el reflejo?",
+   "opciones": [
+    "4:00",
+    "8:00",
+    "9:00",
+    "10:00"
+   ],
+   "correcta": 1,
+   "explicacion": "En el espejo la aguja horaria queda simétrica respecto al eje 12-6: 12 − 4 = 8.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0044",
+   "tipo": "numerico",
+   "enunciado": "Un artículo cuesta 40 euros y se le aplica un descuento del 20 %. ¿Cuál es el precio final?",
+   "opciones": [
+    "23",
+    "32",
+    "44",
+    "35"
+   ],
+   "correcta": 1,
+   "explicacion": "40 − 40 × 20/100 = 32 euros.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0045",
+   "tipo": "verbal",
+   "enunciado": "Escritor es a novela como compositor es a…",
+   "opciones": [
+    "piano",
+    "sinfonía",
+    "orquesta",
+    "nota"
+   ],
+   "correcta": 1,
+   "explicacion": "Se establece la misma relación: la respuesta es «sinfonía».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 30
+  },
+  {
+   "id": "PN-PSI-0046",
+   "tipo": "verbal",
+   "enunciado": "Señale el antónimo de LOCUAZ:",
+   "opciones": [
+    "parlanchín",
+    "elocuente",
+    "hablador",
+    "callado"
+   ],
+   "correcta": 3,
+   "explicacion": "Locuaz se opone a «callado».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0047",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas de estas parejas de números son exactamente iguales? 18841330 – 18841336; 68205258 – 68225258; 94893949 – 94893949; 82141621 – 82141221",
+   "opciones": [
+    "0",
+    "3",
+    "1",
+    "2"
+   ],
+   "correcta": 2,
+   "explicacion": "Son iguales 1 de las 4 parejas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0048",
+   "tipo": "espacial",
+   "enunciado": "Una persona mira hacia el oeste. Después gira a la derecha, luego gira a la izquierda, luego gira a la derecha. ¿Hacia dónde mira ahora?",
+   "opciones": [
+    "oeste",
+    "norte",
+    "sur",
+    "este"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada giro a la derecha avanza un punto cardinal en el sentido de las agujas del reloj (norte, este, sur, oeste); a la izquierda, al revés; media vuelta, dos puntos. Resultado: norte.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0049",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas veces aparece la letra «d» en la siguiente secuencia? dbbpd bddqd qbdpp pqbqq ppqdb ddpqq",
+   "opciones": [
+    "9",
+    "8",
+    "11",
+    "10"
+   ],
+   "correcta": 0,
+   "explicacion": "La letra «d» aparece 9 veces.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0050",
+   "tipo": "verbal",
+   "enunciado": "Señale el sinónimo de EXIGUO:",
+   "opciones": [
+    "escaso",
+    "exacto",
+    "abundante",
+    "exigente"
+   ],
+   "correcta": 0,
+   "explicacion": "Exiguo significa «escaso».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0051",
+   "tipo": "numerico",
+   "enunciado": "Entre dos patrullas suman 24 detenidos. Una tiene 2 más que la otra. ¿Cuántos tiene la que menos?",
+   "opciones": [
+    "11",
+    "10",
+    "15",
+    "8"
+   ],
+   "correcta": 0,
+   "explicacion": "(Total − diferencia) / 2 = (24 − 2) / 2 = 11.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0052",
+   "tipo": "verbal",
+   "enunciado": "Señale el antónimo de OSTENTOSO:",
+   "opciones": [
+    "vistoso",
+    "lujoso",
+    "aparatoso",
+    "sencillo"
+   ],
+   "correcta": 3,
+   "explicacion": "Ostentoso se opone a «sencillo».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0053",
+   "tipo": "memoria",
+   "estimulo": {
+    "texto": "Aviso: a las 7:20, Javier denuncia el robo de un turismo de color blanco, matrícula 3943 MXB, estacionado en la calle Real, número 88.",
+    "segundos": 15
+   },
+   "enunciado": "¿En qué calle estaba estacionado?",
+   "opciones": [
+    "Mayor",
+    "Alcalá",
+    "del Pino",
+    "Real"
+   ],
+   "correcta": 3,
+   "explicacion": "El aviso decía: a las 7:20, Javier denuncia el robo de un turismo de color blanco, matrícula 3943 MXB, estacionado en la calle Real, número 88.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 20
+  },
+  {
+   "id": "PN-PSI-0054",
+   "tipo": "verbal",
+   "enunciado": "Señale la palabra que no pertenece al grupo:",
+   "opciones": [
+    "búho",
+    "halcón",
+    "águila",
+    "murciélago"
+   ],
+   "correcta": 3,
+   "explicacion": "Es un mamífero; los demás son aves.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0055",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas de estas parejas de números son exactamente iguales? 87680457 – 88680457; 84726714 – 84726114; 36270107 – 33270107; 31908452 – 31908452",
+   "opciones": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "correcta": 1,
+   "explicacion": "Son iguales 1 de las 4 parejas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0056",
+   "tipo": "espacial",
+   "enunciado": "Una persona mira hacia el oeste. Después gira a la izquierda, luego da media vuelta. ¿Hacia dónde mira ahora?",
+   "opciones": [
+    "norte",
+    "este",
+    "sur",
+    "oeste"
+   ],
+   "correcta": 0,
+   "explicacion": "Cada giro a la derecha avanza un punto cardinal en el sentido de las agujas del reloj (norte, este, sur, oeste); a la izquierda, al revés; media vuelta, dos puntos. Resultado: norte.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0057",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas de estas parejas de números son exactamente iguales? 07751062 – 07751062; 14883615 – 34883615; 99446135 – 96446135; 19945699 – 19945699",
+   "opciones": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correcta": 2,
+   "explicacion": "Son iguales 2 de las 4 parejas.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0058",
+   "tipo": "numerico",
+   "enunciado": "Un artículo cuesta 120 euros y se le aplica un descuento del 10 %. ¿Cuál es el precio final?",
+   "opciones": [
+    "88",
+    "78",
+    "148",
+    "108"
+   ],
+   "correcta": 3,
+   "explicacion": "120 − 120 × 10/100 = 108 euros.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0059",
+   "tipo": "numerico",
+   "enunciado": "Entre dos patrullas suman 20 detenidos. Una tiene 4 más que la otra. ¿Cuántos tiene la que menos?",
+   "opciones": [
+    "9",
+    "8",
+    "10",
+    "7"
+   ],
+   "correcta": 1,
+   "explicacion": "(Total − diferencia) / 2 = (20 − 4) / 2 = 8.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0060",
+   "tipo": "espacial",
+   "enunciado": "Un reloj analógico marca exactamente las 10:00 y se refleja en un espejo vertical. ¿Qué hora parece marcar el reflejo?",
+   "opciones": [
+    "4:00",
+    "3:00",
+    "10:00",
+    "2:00"
+   ],
+   "correcta": 3,
+   "explicacion": "En el espejo la aguja horaria queda simétrica respecto al eje 12-6: 12 − 10 = 2.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0061",
+   "tipo": "verbal",
+   "enunciado": "Señale la palabra que no pertenece al grupo:",
+   "opciones": [
+    "cobre",
+    "hierro",
+    "plástico",
+    "plata"
+   ],
+   "correcta": 2,
+   "explicacion": "Es el único que no es un metal.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0062",
+   "tipo": "verbal",
+   "enunciado": "Señale el antónimo de DIÁFANO:",
+   "opciones": [
+    "claro",
+    "turbio",
+    "transparente",
+    "limpio"
+   ],
+   "correcta": 1,
+   "explicacion": "Diáfano se opone a «turbio».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0063",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas veces aparece la letra «b» en la siguiente secuencia? qpdpd qbbqq qqdbp bdqdp qddpd pbbdq",
+   "opciones": [
+    "8",
+    "5",
+    "7",
+    "6"
+   ],
+   "correcta": 3,
+   "explicacion": "La letra «b» aparece 6 veces.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0064",
+   "tipo": "memoria",
+   "estimulo": {
+    "texto": "Aviso: a las 22:30, Marcos denuncia el robo de un turismo de color negro, matrícula 6637 HLT, estacionado en la calle del Pino, número 25.",
+    "segundos": 15
+   },
+   "enunciado": "¿En qué número de la calle estaba estacionado?",
+   "opciones": [
+    "35",
+    "24",
+    "26",
+    "25"
+   ],
+   "correcta": 3,
+   "explicacion": "El aviso decía: a las 22:30, Marcos denuncia el robo de un turismo de color negro, matrícula 6637 HLT, estacionado en la calle del Pino, número 25.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 20
+  },
+  {
+   "id": "PN-PSI-0065",
+   "tipo": "verbal",
+   "enunciado": "Pie es a zapato como mano es a…",
+   "opciones": [
+    "guante",
+    "brazo",
+    "anillo",
+    "dedo"
+   ],
+   "correcta": 0,
+   "explicacion": "Se establece la misma relación: la respuesta es «guante».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 30
+  },
+  {
+   "id": "PN-PSI-0066",
+   "tipo": "series",
+   "enunciado": "¿Qué letra continúa la serie? (alfabeto español con Ñ) F, J, N, Q, U, …",
+   "opciones": [
+    "Z",
+    "X",
+    "Y",
+    "A"
+   ],
+   "correcta": 2,
+   "explicacion": "Se avanza 4 posiciones en el alfabeto cada vez (contando la Ñ). El siguiente es Y.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0067",
+   "tipo": "numerico",
+   "enunciado": "Un opositor obtiene estas notas: 2, 6, 9, 7. ¿Cuál es su nota media?",
+   "opciones": [
+    "8",
+    "9",
+    "4",
+    "6"
+   ],
+   "correcta": 3,
+   "explicacion": "(2 + 6 + 9 + 7) / 4 = 6.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0068",
+   "tipo": "espacial",
+   "enunciado": "En un dado convencional, las caras opuestas suman siempre 7. Si la cara superior muestra un 1, ¿qué número queda en la cara inferior?",
+   "opciones": [
+    "3",
+    "6",
+    "4",
+    "2"
+   ],
+   "correcta": 1,
+   "explicacion": "7 − 1 = 6.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 20
+  },
+  {
+   "id": "PN-PSI-0069",
+   "tipo": "memoria",
+   "estimulo": {
+    "texto": "Aviso: a las 15:40, Raúl denuncia el robo de un turismo de color azul, matrícula 2999 TVX, estacionado en la calle de la Paz, número 31.",
+    "segundos": 15
+   },
+   "enunciado": "¿A qué hora se presentó la denuncia?",
+   "opciones": [
+    "16:40",
+    "15:45",
+    "15:40",
+    "14:40"
+   ],
+   "correcta": 2,
+   "explicacion": "El aviso decía: a las 15:40, Raúl denuncia el robo de un turismo de color azul, matrícula 2999 TVX, estacionado en la calle de la Paz, número 31.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 20
+  },
+  {
+   "id": "PN-PSI-0070",
+   "tipo": "espacial",
+   "enunciado": "Una persona mira hacia el sur. Después gira a la derecha, luego da media vuelta, luego gira a la derecha. ¿Hacia dónde mira ahora?",
+   "opciones": [
+    "sur",
+    "oeste",
+    "norte",
+    "este"
+   ],
+   "correcta": 0,
+   "explicacion": "Cada giro a la derecha avanza un punto cardinal en el sentido de las agujas del reloj (norte, este, sur, oeste); a la izquierda, al revés; media vuelta, dos puntos. Resultado: sur.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0071",
+   "tipo": "verbal",
+   "enunciado": "Señale el sinónimo de DISUADIR:",
+   "opciones": [
+    "persuadir",
+    "desaconsejar",
+    "animar",
+    "convencer"
+   ],
+   "correcta": 1,
+   "explicacion": "Disuadir significa «desaconsejar».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0072",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas veces aparece la letra «p» en la siguiente secuencia? qbdqb pbdbp dbpbq pbddq bpdqq bdbbq",
+   "opciones": [
+    "4",
+    "6",
+    "7",
+    "5"
+   ],
+   "correcta": 3,
+   "explicacion": "La letra «p» aparece 5 veces.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0073",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas veces aparece la letra «d» en la siguiente secuencia? dqpdp pdppq qqpdd qdqbp qbdbp ppdbb",
+   "opciones": [
+    "9",
+    "8",
+    "10",
+    "7"
+   ],
+   "correcta": 1,
+   "explicacion": "La letra «d» aparece 8 veces.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0074",
+   "tipo": "series",
+   "enunciado": "¿Qué número continúa la serie? 28, 36, 44, 52, 60, …",
+   "opciones": [
+    "66",
+    "68",
+    "72",
+    "70"
+   ],
+   "correcta": 1,
+   "explicacion": "Serie aritmética: se suma 8 cada vez. El siguiente es 68.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0075",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas veces aparece la letra «q» en la siguiente secuencia? ppbpp qpdpd pdbpp qqqbp qpbqd qppbq",
+   "opciones": [
+    "10",
+    "8",
+    "9",
+    "7"
+   ],
+   "correcta": 1,
+   "explicacion": "La letra «q» aparece 8 veces.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0076",
+   "tipo": "numerico",
+   "enunciado": "Un opositor obtiene estas notas: 6, 10, 10, 6. ¿Cuál es su nota media?",
+   "opciones": [
+    "10",
+    "8",
+    "5",
+    "9"
+   ],
+   "correcta": 1,
+   "explicacion": "(6 + 10 + 10 + 6) / 4 = 8.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0077",
+   "tipo": "verbal",
+   "enunciado": "Señale el antónimo de SUMISO:",
+   "opciones": [
+    "rebelde",
+    "obediente",
+    "dócil",
+    "manso"
+   ],
+   "correcta": 0,
+   "explicacion": "Sumiso se opone a «rebelde».",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 25
+  },
+  {
+   "id": "PN-PSI-0078",
+   "tipo": "atencion",
+   "enunciado": "¿Cuántas veces aparece la letra «q» en la siguiente secuencia? dpbbb bdqbq pbqdp pbbbp dqqbb dqpdb",
+   "opciones": [
+    "8",
+    "6",
+    "5",
+    "7"
+   ],
+   "correcta": 1,
+   "explicacion": "La letra «q» aparece 6 veces.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 45
+  },
+  {
+   "id": "PN-PSI-0079",
+   "tipo": "numerico",
+   "enunciado": "¿Cuál es el 20 % de 80?",
+   "opciones": [
+    "17",
+    "14",
+    "15",
+    "16"
+   ],
+   "correcta": 3,
+   "explicacion": "80 × 20 / 100 = 16.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 60
+  },
+  {
+   "id": "PN-PSI-0080",
+   "tipo": "espacial",
+   "enunciado": "Una persona mira hacia el este. Después gira a la izquierda, luego gira a la izquierda. ¿Hacia dónde mira ahora?",
+   "opciones": [
+    "este",
+    "oeste",
+    "sur",
+    "norte"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada giro a la derecha avanza un punto cardinal en el sentido de las agujas del reloj (norte, este, sur, oeste); a la izquierda, al revés; media vuelta, dos puntos. Resultado: oeste.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40
+  },
+  {
+   "id": "PN-PSI-0081",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 2,
+   "explicacion": "Cada polígono tiene un lado más que el anterior: el siguiente tiene 8 lados.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,20.0 47.3,40.0 30.0,50.0 12.7,40.0 12.7,20.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 45.6,17.5 49.5,34.5 38.7,48.0 21.3,48.0 10.5,34.5 14.4,17.5\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 42.9,14.7 49.7,26.5 47.3,40.0 36.8,48.8 23.2,48.8 12.7,40.0 10.3,26.5 17.1,14.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 44.1,15.9 50.0,30.0 44.1,44.1 30.0,50.0 15.9,44.1 10.0,30.0 15.9,15.9\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,20.0 47.3,40.0 30.0,50.0 12.7,40.0 12.7,20.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0082",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 3,
+   "explicacion": "La flecha gira 90° en sentido contrario a las agujas del reloj en cada paso. Además, alterna relleno y vacío: la quinta figura va rellena.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(270 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0083",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 3,
+   "explicacion": "Cada polígono tiene un lado más que el anterior: el siguiente tiene 8 lados.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,20.0 47.3,40.0 30.0,50.0 12.7,40.0 12.7,20.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 45.6,17.5 49.5,34.5 38.7,48.0 21.3,48.0 10.5,34.5 14.4,17.5\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,40.0 12.7,40.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 42.9,14.7 49.7,26.5 47.3,40.0 36.8,48.8 23.2,48.8 12.7,40.0 10.3,26.5 17.1,14.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 44.1,15.9 50.0,30.0 44.1,44.1 30.0,50.0 15.9,44.1 10.0,30.0 15.9,15.9\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0084",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada figura tiene 1 punto más que la anterior: la quinta tiene 5.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"45\" r=\"5\" fill=\"#222\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0085",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada polígono tiene un lado más que el anterior: el siguiente tiene 7 lados.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,40.0 12.7,40.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,20.0 47.3,40.0 30.0,50.0 12.7,40.0 12.7,20.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 42.9,14.7 49.7,26.5 47.3,40.0 36.8,48.8 23.2,48.8 12.7,40.0 10.3,26.5 17.1,14.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 45.6,17.5 49.5,34.5 38.7,48.0 21.3,48.0 10.5,34.5 14.4,17.5\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0086",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 2,
+   "explicacion": "Cada polígono tiene un lado más que el anterior: el siguiente tiene 7 lados.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,40.0 12.7,40.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,20.0 47.3,40.0 30.0,50.0 12.7,40.0 12.7,20.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 44.1,15.9 50.0,30.0 44.1,44.1 30.0,50.0 15.9,44.1 10.0,30.0 15.9,15.9\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 45.6,17.5 49.5,34.5 38.7,48.0 21.3,48.0 10.5,34.5 14.4,17.5\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,40.0 12.7,40.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0087",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 1,
+   "explicacion": "La flecha gira 90° en sentido contrario a las agujas del reloj en cada paso. Además, alterna relleno y vacío: la quinta figura va rellena.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0088",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 3,
+   "explicacion": "La flecha gira 45° en sentido contrario a las agujas del reloj en cada paso. Además, alterna relleno y vacío: la quinta figura va rellena.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(180 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0089",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 0,
+   "explicacion": "La flecha gira 45° en sentido contrario a las agujas del reloj en cada paso. Además, alterna relleno y vacío: la quinta figura va rellena.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(270 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0090",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 0,
+   "explicacion": "La flecha gira 45° en sentido contrario a las agujas del reloj en cada paso.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(270 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(180 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0091",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 2,
+   "explicacion": "La flecha gira 45° en el sentido de las agujas del reloj en cada paso.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(270 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(180 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0092",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 3,
+   "explicacion": "La casilla negra avanza 1 posición por el borde en sentido contrario a las agujas del reloj.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0093",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 2,
+   "explicacion": "La casilla negra avanza 1 posición por el borde en sentido contrario a las agujas del reloj.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0094",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 3,
+   "explicacion": "La flecha gira 90° en sentido contrario a las agujas del reloj en cada paso.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(180 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0095",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 0,
+   "explicacion": "Cada polígono tiene un lado más que el anterior: el siguiente tiene 8 lados.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,20.0 47.3,40.0 30.0,50.0 12.7,40.0 12.7,20.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 45.6,17.5 49.5,34.5 38.7,48.0 21.3,48.0 10.5,34.5 14.4,17.5\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 44.1,15.9 50.0,30.0 44.1,44.1 30.0,50.0 15.9,44.1 10.0,30.0 15.9,15.9\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 47.3,40.0 12.7,40.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0096",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 1,
+   "explicacion": "La flecha gira 90° en sentido contrario a las agujas del reloj en cada paso. Además, alterna relleno y vacío: la quinta figura va rellena.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(180 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(180 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0097",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 3,
+   "explicacion": "La flecha gira 45° en sentido contrario a las agujas del reloj en cada paso. Además, alterna relleno y vacío: la quinta figura va rellena.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(270 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0098",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 2,
+   "explicacion": "Cada figura tiene 2 puntos más que la anterior: la quinta tiene 9.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"45\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"45\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"45\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"45\" r=\"5\" fill=\"#222\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0099",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 0,
+   "explicacion": "Cada figura tiene 2 puntos más que la anterior: la quinta tiene 9.",
+   "referencia": "Elaboración propia",
+   "dificultad": 1,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"45\" r=\"5\" fill=\"#222\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"45\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"45\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"45\" r=\"5\" fill=\"#222\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"30\" r=\"5\" fill=\"#222\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"15\" cy=\"30\" r=\"5\" fill=\"#222\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"15\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"30\" cy=\"15\" r=\"5\" fill=\"#222\"/><circle cx=\"45\" cy=\"15\" r=\"5\" fill=\"#222\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0100",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 2,
+   "explicacion": "La flecha gira 45° en el sentido de las agujas del reloj en cada paso.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(180 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0101",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 1,
+   "explicacion": "La flecha gira 45° en el sentido de las agujas del reloj en cada paso. Además, alterna relleno y vacío: la quinta figura va rellena.",
+   "referencia": "Elaboración propia",
+   "dificultad": 3,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(270 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(180 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(90 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(0 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0102",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 1,
+   "explicacion": "La casilla negra avanza 3 posiciones por el borde en el sentido de las agujas del reloj.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0103",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 0,
+   "explicacion": "La flecha gira 90° en sentido contrario a las agujas del reloj en cada paso.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(135 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(315 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(45 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(225 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><g transform=\"rotate(180 30 30)\"><line x1=\"30\" y1=\"48\" x2=\"30\" y2=\"16\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,8 22,20 38,20\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/></g></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  },
+  {
+   "id": "PN-PSI-0104",
+   "tipo": "abstracto",
+   "enunciado": "¿Qué figura (A, B, C o D) continúa la serie?",
+   "opciones": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correcta": 1,
+   "explicacion": "La casilla negra avanza 1 posición por el borde en el sentido de las agujas del reloj.",
+   "referencia": "Elaboración propia",
+   "dificultad": 2,
+   "tiempo_seg": 40,
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\"><g transform=\"translate(10,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(80,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(150,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(220,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><g transform=\"translate(290,10)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\">?</text></g><g transform=\"translate(10,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"40.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><g transform=\"translate(80,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"110.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><g transform=\"translate(150,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"180.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><g transform=\"translate(220,100)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"20\" width=\"20\" height=\"20\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"0\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"20\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1\"/></g><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text></svg>"
+  }
+ ]
+}

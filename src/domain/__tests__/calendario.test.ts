@@ -28,6 +28,8 @@ describe('resumenDia', () => {
     superadas: { teorica: false, fisicas: false },
     temas: {},
     vistas: {},
+    psicotecnicos: {},
+    simulacrosPsico: [],
   };
 
   it('reúne la actividad de un día', () => {
@@ -60,6 +62,8 @@ describe('mapa de calor y rachas', () => {
     superadas: { teorica: false, fisicas: false },
     temas: {},
     vistas: {},
+    psicotecnicos: {},
+    simulacrosPsico: [],
   };
 
   it('da más intensidad a más trabajo y la máxima a un simulacro', () => {

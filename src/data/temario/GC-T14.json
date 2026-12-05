@@ -1,0 +1,668 @@
+{
+ "id": "GC-T14",
+ "cuerpo": "GC",
+ "numero": 14,
+ "bloque": 0,
+ "titulo": "Ministerio del Interior. Ministerio de Defensa",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto 207/2024, de 27 de febrero, estructura orgánica básica del Ministerio del Interior (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-3793"
+  },
+  {
+   "titulo": "Real Decreto 205/2024, de 27 de febrero, estructura orgánica básica del Ministerio de Defensa (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-3791"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Ministerio del Interior (RD 207/2024)",
+   "puntos": [
+    "Competencias: seguridad ciudadana, derechos fundamentales (libertad y seguridad), mando de las FCS del Estado, seguridad privada, extranjería, protección internacional, instituciones penitenciarias, procesos electorales, protección civil y tráfico (art. 1.1). El Ministro tiene el mando superior de las FCS del Estado (art. 1.2).",
+    "Estructura (art. 1.5): Secretaría de Estado de Seguridad (DG de la Policía, DG de la Guardia Civil, DG de Relaciones Internacionales y Extranjería, DG de Coordinación y Estudios); Secretaría General de Instituciones Penitenciarias (DG de Ejecución Penal y Reinserción Social); Secretaría General de Protección Civil y Emergencias (DG de Protección Civil y Emergencias, tras el RD 328/2026); Subsecretaría (Secretaría General Técnica, DG de Política Interior, DG de Tráfico, DG de Apoyo a Víctimas del Terrorismo, DG de Protección Internacional).",
+    "Gabinete con nivel de dirección general y Oficina de Comunicación con nivel de subdirección general (art. 1.3 y 1.4).",
+    "La Secretaría de Estado de Seguridad ejerce el mando de las FCS del Estado y dirige la cooperación policial internacional (EUROPOL, INTERPOL, SIRENE) (art. 2). La DGT gestiona el organismo autónomo Jefatura Central de Tráfico (art. 12)."
+   ]
+  },
+  {
+   "titulo": "Dirección General de la Guardia Civil (art. 4 RD 207/2024)",
+   "puntos": [
+    "Su titular tiene rango de subsecretario y el mando directo del Cuerpo, bajo la Secretaría de Estado de Seguridad, con directrices de Interior y de Defensa.",
+    "Adscritos: Consejo Superior de la Guardia Civil (lo preside el Director General) y Consejo de la Guardia Civil.",
+    "Dependen del Director General: Dirección Adjunta Operativa (primer auxiliar y sustituto, Teniente General), Mando de Personal y Mando de Apoyo, además de un Gabinete Técnico.",
+    "De la Dirección Adjunta Operativa dependen el Mando de Operaciones, el Mando de Fronteras y Policía Marítima y las Jefaturas de Información, Policía Judicial, Cooperación Internacional y Transformación Digital y Ciberseguridad.",
+    "Del Mando de Operaciones dependen el Estado Mayor, Unidades Especiales y de Reserva, Agrupación de Tráfico, Servicio de Protección de la Naturaleza, Armas, Explosivos y Seguridad, y las Zonas. Del Mando de Fronteras y Policía Marítima, la Jefatura Fiscal y de Fronteras y la de Policía Marítima."
+   ]
+  },
+  {
+   "titulo": "Ministerio de Defensa (RD 205/2024)",
+   "puntos": [
+    "Prepara, desarrolla y ejecuta la política de defensa y gestiona la administración militar (art. 1.1). Se estructura en Fuerzas Armadas, Secretaría de Estado de Defensa, Subsecretaría y Secretaría General de Política de Defensa (art. 1.3).",
+    "Adscrito el CNI. La Guardia Civil depende del Ministro de Defensa en los términos de la LO 2/1986, LO 5/2005, LO 12/2007 y Ley 29/2014 (art. 1.4 y 1.5).",
+    "El JEMAD tiene rango de secretario de Estado y la representación militar internacional; los Jefes de Estado Mayor de los Ejércitos y la Armada, de subsecretario. La UME depende orgánicamente del Ministro (art. 2).",
+    "Secretaría de Estado: armamento y material, I+D+i, economía, infraestructura y sistemas de información (art. 3). Subsecretaría: personal, reclutamiento, enseñanza y sanidad (art. 8). Secretaría General de Política de Defensa: política y cultura de defensa y relaciones internacionales (art. 15).",
+    "Precedencia: Ministro, JEMAD, Secretario de Estado, Subsecretario, JEME, AJEMA, JEMA y Secretario General de Política de Defensa (DA 1.ª)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T14-001",
+   "enunciado": "Según el RD 207/2024, ¿a qué Ministerio corresponde la propuesta y ejecución de la política del Gobierno en materia de seguridad ciudadana?",
+   "opciones": [
+    "Al Ministerio de Defensa.",
+    "Al Ministerio del Interior.",
+    "Al Ministerio de la Presidencia.",
+    "Al Ministerio de Justicia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.1 RD 207/2024.",
+   "referencia": "art. 1.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-002",
+   "enunciado": "¿Cuál de estas materias no atribuye el art. 1.1 RD 207/2024 al Ministerio del Interior?",
+   "opciones": [
+    "La política de defensa nacional.",
+    "La administración y régimen de las instituciones penitenciarias.",
+    "El tráfico, la seguridad vial y la movilidad sostenible.",
+    "La protección civil."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1 RD 207/2024: la política de defensa corresponde al Ministerio de Defensa.",
+   "referencia": "art. 1.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-003",
+   "enunciado": "¿Quién ostenta el mando superior de las Fuerzas y Cuerpos de Seguridad del Estado según el RD 207/2024?",
+   "opciones": [
+    "La persona titular de la Secretaría de Estado de Seguridad.",
+    "El Presidente del Gobierno.",
+    "Los Directores Generales de la Policía y de la Guardia Civil.",
+    "La persona titular del Ministerio del Interior."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1.2 RD 207/2024.",
+   "referencia": "art. 1.2 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-004",
+   "enunciado": "¿Qué órgano superior del Ministerio del Interior tiene dependiente la Dirección General de la Guardia Civil?",
+   "opciones": [
+    "La Subsecretaría del Interior.",
+    "La Secretaría General Técnica.",
+    "La Secretaría de Estado de Seguridad.",
+    "La Secretaría General de Protección Civil y Emergencias."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 1.5.a) RD 207/2024.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-005",
+   "enunciado": "¿Cuál de estos órganos directivos depende de la Secretaría de Estado de Seguridad?",
+   "opciones": [
+    "La Dirección General de Tráfico.",
+    "La Dirección General de Coordinación y Estudios.",
+    "La Dirección General de Política Interior.",
+    "La Dirección General de Protección Internacional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.5.a) RD 207/2024: también la DG de la Policía, la DG de la Guardia Civil y la DG de Relaciones Internacionales y Extranjería.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-006",
+   "enunciado": "¿De qué órgano depende la Dirección General de Tráfico?",
+   "opciones": [
+    "De la Subsecretaría del Interior.",
+    "De la Secretaría de Estado de Seguridad.",
+    "De la Dirección General de la Guardia Civil.",
+    "Del Ministerio de Transportes."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.5.d) RD 207/2024.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-007",
+   "enunciado": "La Dirección General de Ejecución Penal y Reinserción Social depende de:",
+   "opciones": [
+    "La Secretaría de Estado de Seguridad.",
+    "La Subsecretaría del Interior.",
+    "El Ministerio de Justicia.",
+    "La Secretaría General de Instituciones Penitenciarias."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1.5.b) RD 207/2024.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-008",
+   "enunciado": "Tras la modificación de 2026 del RD 207/2024, la Dirección General de Protección Civil y Emergencias depende de:",
+   "opciones": [
+    "La Subsecretaría del Interior.",
+    "La Secretaría de Estado de Seguridad.",
+    "La Secretaría General de Protección Civil y Emergencias.",
+    "El Ministerio de Defensa."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 1.5.c) RD 207/2024, en la redacción dada por el RD 328/2026.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T14-009",
+   "enunciado": "¿Qué órgano directivo de la Subsecretaría del Interior se ocupa de la protección internacional?",
+   "opciones": [
+    "La Dirección General de Relaciones Internacionales y Extranjería.",
+    "La Dirección General de Protección Internacional.",
+    "La Dirección General de la Policía.",
+    "La Secretaría General Técnica."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.5.d) RD 207/2024.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-010",
+   "enunciado": "¿Qué nivel orgánico tiene el Gabinete de la persona titular del Ministerio del Interior?",
+   "opciones": [
+    "Dirección general.",
+    "Subdirección general.",
+    "Secretaría de Estado.",
+    "Subsecretaría."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.3 RD 207/2024.",
+   "referencia": "art. 1.3 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-011",
+   "enunciado": "La Oficina de Comunicación del Ministerio del Interior tiene nivel de:",
+   "opciones": [
+    "Dirección general y depende de la Subsecretaría.",
+    "Secretaría general.",
+    "Servicio dependiente de la Secretaría General Técnica.",
+    "Subdirección general y depende directamente de la persona titular del Ministerio."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1.4 RD 207/2024.",
+   "referencia": "art. 1.4 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-012",
+   "enunciado": "¿A qué órgano corresponde el ejercicio del mando de las Fuerzas y Cuerpos de Seguridad del Estado y la coordinación de sus servicios?",
+   "opciones": [
+    "A la Subsecretaría del Interior.",
+    "A la Dirección General de Coordinación y Estudios.",
+    "A la Secretaría de Estado de Seguridad.",
+    "A las Delegaciones del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.1.b) RD 207/2024, bajo la autoridad de la persona titular del Ministerio.",
+   "referencia": "art. 2.1 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-013",
+   "enunciado": "¿Qué órgano dirige y coordina la cooperación policial internacional con EUROPOL, INTERPOL y SIRENE?",
+   "opciones": [
+    "La Dirección General de la Guardia Civil.",
+    "La Secretaría de Estado de Seguridad.",
+    "El Ministerio de Asuntos Exteriores.",
+    "La Subsecretaría del Interior."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.1.d) RD 207/2024.",
+   "referencia": "art. 2.1 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-014",
+   "enunciado": "¿Qué rango tiene la persona titular de la Dirección General de la Guardia Civil?",
+   "opciones": [
+    "Subsecretario.",
+    "Secretario de Estado.",
+    "Director general ordinario.",
+    "Ministro."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.1 RD 207/2024.",
+   "referencia": "art. 4.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-015",
+   "enunciado": "La Dirección General de la Guardia Civil ejecuta las misiones del Cuerpo de acuerdo con las directrices de:",
+   "opciones": [
+    "Solo el Ministerio de Defensa.",
+    "Solo el Ministerio del Interior.",
+    "El Consejo de Ministros directamente.",
+    "Los titulares de los Ministerios del Interior y de Defensa, en sus respectivas competencias."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.1 RD 207/2024.",
+   "referencia": "art. 4.1 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-016",
+   "enunciado": "¿Quién ejerce el mando directo de la Guardia Civil?",
+   "opciones": [
+    "El Jefe de Estado Mayor de la Defensa.",
+    "El Teniente General Jefe del Mando de Operaciones.",
+    "La persona titular de la Dirección General, bajo la dependencia de la Secretaría de Estado de Seguridad.",
+    "El Delegado del Gobierno en cada comunidad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.1 RD 207/2024.",
+   "referencia": "art. 4.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-017",
+   "enunciado": "¿Qué órganos colegiados están adscritos a la Dirección General de la Guardia Civil?",
+   "opciones": [
+    "El Consejo de Policía y el Consejo de Estado.",
+    "El Consejo Superior de la Guardia Civil y el Consejo de la Guardia Civil.",
+    "La Junta de Jefes de Estado Mayor.",
+    "El Consejo de Seguridad Nacional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.2 RD 207/2024.",
+   "referencia": "art. 4.2 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-018",
+   "enunciado": "¿Quién preside el Consejo Superior de la Guardia Civil?",
+   "opciones": [
+    "La persona titular de la Dirección General de la Guardia Civil.",
+    "El Ministro de Defensa.",
+    "El Secretario de Estado de Seguridad.",
+    "El Teniente General más antiguo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.2 RD 207/2024; lo integran los Tenientes Generales y Generales de División en activo.",
+   "referencia": "art. 4.2 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-019",
+   "enunciado": "¿Qué órganos dependen directamente de la persona titular de la Dirección General de la Guardia Civil?",
+   "opciones": [
+    "El Mando de Operaciones y la Jefatura de Información.",
+    "Las Zonas y las Comandancias.",
+    "El Estado Mayor y la Jefatura de Tráfico.",
+    "La Dirección Adjunta Operativa, el Mando de Personal y el Mando de Apoyo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.3 RD 207/2024.",
+   "referencia": "art. 4.3 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-020",
+   "enunciado": "¿Qué órgano es el primer auxiliar de la persona titular de la Dirección General de la Guardia Civil y la sustituye con carácter interino o accidental?",
+   "opciones": [
+    "El Gabinete Técnico.",
+    "El Mando de Apoyo.",
+    "La Dirección Adjunta Operativa.",
+    "La Jefatura de Policía Judicial."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.5 RD 207/2024; está a cargo de un Teniente General en servicio activo.",
+   "referencia": "art. 4.5 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-021",
+   "enunciado": "¿Cuál de estos órganos depende de la Dirección Adjunta Operativa?",
+   "opciones": [
+    "El Mando de Personal.",
+    "El Mando de Fronteras y Policía Marítima.",
+    "El Mando de Apoyo.",
+    "El Consejo de la Guardia Civil."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.6 RD 207/2024: también el Mando de Operaciones y las Jefaturas de Información, Policía Judicial, Cooperación Internacional y Transformación Digital y Ciberseguridad.",
+   "referencia": "art. 4.6 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-022",
+   "enunciado": "¿De qué Mando dependen las Zonas de la Guardia Civil?",
+   "opciones": [
+    "Del Mando de Operaciones.",
+    "Del Mando de Personal.",
+    "Del Mando de Apoyo.",
+    "Del Mando de Fronteras y Policía Marítima."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.7.f) RD 207/2024.",
+   "referencia": "art. 4.7 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-023",
+   "enunciado": "La Jefatura de la Agrupación de Tráfico depende de:",
+   "opciones": [
+    "La Dirección General de Tráfico.",
+    "El Mando de Apoyo.",
+    "La Jefatura de Policía Judicial.",
+    "El Mando de Operaciones."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.7.c) RD 207/2024.",
+   "referencia": "art. 4.7 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-024",
+   "enunciado": "¿Qué Jefatura de la Guardia Civil controla las actividades sobre armas, explosivos, artículos pirotécnicos y cartuchería?",
+   "opciones": [
+    "La Jefatura Fiscal y de Fronteras.",
+    "La Jefatura de Información.",
+    "La Jefatura de Armas, Explosivos y Seguridad.",
+    "La Jefatura de Unidades Especiales y de Reserva."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.7.e) RD 207/2024; depende del Mando de Operaciones.",
+   "referencia": "art. 4.7 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-025",
+   "enunciado": "El SEPRONA depende de la Jefatura del Servicio de Protección de la Naturaleza, que se integra en:",
+   "opciones": [
+    "El Mando de Fronteras y Policía Marítima.",
+    "El Mando de Operaciones.",
+    "El Mando de Apoyo.",
+    "La Jefatura de Policía Judicial."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.7.d) RD 207/2024.",
+   "referencia": "art. 4.7 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-026",
+   "enunciado": "¿Qué Jefatura organiza el resguardo fiscal del Estado y la persecución del contrabando?",
+   "opciones": [
+    "La Jefatura Fiscal y de Fronteras, del Mando de Fronteras y Policía Marítima.",
+    "La Jefatura de Policía Judicial, de la Dirección Adjunta Operativa.",
+    "La Jefatura de Información.",
+    "La Jefatura de Armas, Explosivos y Seguridad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.8.a) RD 207/2024.",
+   "referencia": "art. 4.8 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-027",
+   "enunciado": "La custodia y vigilancia de los espacios marítimos de soberanía española corresponde, en la Guardia Civil, a:",
+   "opciones": [
+    "La Jefatura de Unidades Especiales.",
+    "La Armada en exclusiva.",
+    "La Jefatura de Cooperación Internacional.",
+    "La Jefatura de Policía Marítima."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.8.b) RD 207/2024.",
+   "referencia": "art. 4.8 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-028",
+   "enunciado": "¿Qué rango tiene la persona titular de la Dirección General de la Policía?",
+   "opciones": [
+    "Secretario de Estado.",
+    "Subdirector general.",
+    "Subsecretario.",
+    "Director general sin rango especial."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.1 RD 207/2024.",
+   "referencia": "art. 3.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-029",
+   "enunciado": "¿A qué órgano corresponde la representación ordinaria del Ministerio del Interior y la dirección de sus servicios comunes?",
+   "opciones": [
+    "A la Secretaría de Estado de Seguridad.",
+    "A la Subsecretaría del Interior.",
+    "Al Gabinete del Ministro.",
+    "A la Secretaría General Técnica."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 9.1 RD 207/2024.",
+   "referencia": "art. 9.1 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-030",
+   "enunciado": "A través de la Dirección General de Tráfico, el Ministerio del Interior ejerce sus competencias sobre el organismo autónomo:",
+   "opciones": [
+    "Jefatura Central de Tráfico.",
+    "Agencia Estatal de Seguridad Vial.",
+    "Instituto Nacional de Tráfico.",
+    "Consejo Superior de Tráfico."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 12.1 RD 207/2024.",
+   "referencia": "art. 12.1 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-031",
+   "enunciado": "Según el RD 205/2024, ¿qué corresponde al Ministerio de Defensa?",
+   "opciones": [
+    "La seguridad ciudadana.",
+    "La política exterior del Estado.",
+    "La protección civil.",
+    "La preparación, desarrollo y ejecución de la política de defensa determinada por el Gobierno y la gestión de la administración militar."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1.1 RD 205/2024.",
+   "referencia": "art. 1.1 RD 205/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-032",
+   "enunciado": "¿En qué se estructura el Ministerio de Defensa según el art. 1.3 RD 205/2024?",
+   "opciones": [
+    "Ejército de Tierra, Armada y Guardia Civil.",
+    "Estado Mayor de la Defensa y Guardia Civil.",
+    "Fuerzas Armadas, Secretaría de Estado de Defensa, Subsecretaría de Defensa y Secretaría General de Política de Defensa.",
+    "Secretaría de Estado de Seguridad y Subsecretaría."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 1.3 RD 205/2024.",
+   "referencia": "art. 1.3 RD 205/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-033",
+   "enunciado": "¿Qué organismo está adscrito al Ministerio de Defensa con dependencia directa de su titular?",
+   "opciones": [
+    "La Guardia Civil.",
+    "El Centro Nacional de Inteligencia.",
+    "El Departamento de Seguridad Nacional.",
+    "La Policía Nacional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.4 RD 205/2024.",
+   "referencia": "art. 1.4 RD 205/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-034",
+   "enunciado": "Según el art. 1.5 RD 205/2024, la Guardia Civil depende del titular del Ministerio de Defensa:",
+   "opciones": [
+    "En los términos de la LO 2/1986, la LO 5/2005, la LO 12/2007 y la Ley 29/2014.",
+    "En todo caso y para todas sus funciones.",
+    "Solo en tiempo de guerra declarada.",
+    "En ningún caso."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.5 RD 205/2024.",
+   "referencia": "art. 1.5 RD 205/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-035",
+   "enunciado": "¿Qué rango tiene el Jefe de Estado Mayor de la Defensa (JEMAD)?",
+   "opciones": [
+    "Subsecretario.",
+    "Ministro.",
+    "Director general.",
+    "Secretario de Estado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.2 RD 205/2024.",
+   "referencia": "art. 2.2 RD 205/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T14-036",
+   "enunciado": "¿Quién ostenta la representación militar nacional ante las organizaciones internacionales de seguridad y defensa?",
+   "opciones": [
+    "El Secretario de Estado de Defensa.",
+    "El Jefe de Estado Mayor del Ejército de Tierra.",
+    "El Jefe de Estado Mayor de la Defensa.",
+    "La Secretaría General de Política de Defensa."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.2 RD 205/2024.",
+   "referencia": "art. 2.2 RD 205/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-037",
+   "enunciado": "Los Jefes de Estado Mayor del Ejército de Tierra, de la Armada y del Ejército del Aire y del Espacio tienen rango de:",
+   "opciones": [
+    "Secretario de Estado.",
+    "Subsecretario.",
+    "Director general.",
+    "Ministro."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.5 RD 205/2024.",
+   "referencia": "art. 2.5 RD 205/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-038",
+   "enunciado": "¿De quién depende orgánicamente la Unidad Militar de Emergencias (UME)?",
+   "opciones": [
+    "De la persona titular del Ministerio de Defensa.",
+    "Del Ministerio del Interior.",
+    "De la Dirección General de Protección Civil.",
+    "Del Jefe de Estado Mayor del Ejército de Tierra."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.6 RD 205/2024.",
+   "referencia": "art. 2.6 RD 205/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-039",
+   "enunciado": "¿Qué órgano superior dirige las políticas de armamento y material, infraestructura y sistemas de información en Defensa?",
+   "opciones": [
+    "La Subsecretaría de Defensa.",
+    "La Secretaría General de Política de Defensa.",
+    "El Estado Mayor de la Defensa.",
+    "La Secretaría de Estado de Defensa."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 3.1 RD 205/2024.",
+   "referencia": "art. 3.1 RD 205/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-040",
+   "enunciado": "¿A qué órgano corresponde la política de personal, reclutamiento y enseñanza militar?",
+   "opciones": [
+    "A la Secretaría de Estado de Defensa.",
+    "Al Jefe de Estado Mayor de la Defensa.",
+    "A la Subsecretaría de Defensa.",
+    "A la Secretaría General de Política de Defensa."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 8.1 RD 205/2024.",
+   "referencia": "art. 8.1 RD 205/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-041",
+   "enunciado": "¿Qué órgano desarrolla la política de defensa y promueve la cultura de defensa, incluidas las relaciones con organizaciones internacionales de seguridad?",
+   "opciones": [
+    "La Subsecretaría de Defensa.",
+    "La Secretaría General de Política de Defensa.",
+    "La Dirección General de Personal.",
+    "La Intervención General de la Defensa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15.1 RD 205/2024.",
+   "referencia": "art. 15.1 RD 205/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-042",
+   "enunciado": "¿Cuál de estos es un órgano asesor y consultivo del titular del Ministerio de Defensa?",
+   "opciones": [
+    "El Consejo Superior de la Armada.",
+    "El Consejo Superior de la Guardia Civil.",
+    "El Consejo de Estado.",
+    "La Comisión General de Codificación."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.6 RD 205/2024: también los Consejos Superiores del Ejército de Tierra y del Aire y del Espacio y varias Juntas Superiores.",
+   "referencia": "art. 1.6 RD 205/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T14-043",
+   "enunciado": "En el orden de precedencia de las autoridades del Ministerio de Defensa, tras la persona titular del Ministerio figura:",
+   "opciones": [
+    "La persona titular de la Secretaría de Estado de Defensa.",
+    "La persona titular de la Subsecretaría de Defensa.",
+    "El Jefe de Estado Mayor del Ejército de Tierra.",
+    "El Jefe de Estado Mayor de la Defensa."
+   ],
+   "correcta": 3,
+   "explicacion": "Disposición adicional primera RD 205/2024.",
+   "referencia": "DA 1.ª RD 205/2024",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T14-044",
+   "enunciado": "¿Qué Dirección General depende de la Secretaría de Estado de Defensa?",
+   "opciones": [
+    "La Dirección General de Personal.",
+    "La Dirección General de Reclutamiento y Enseñanza Militar.",
+    "La Dirección General de Armamento y Material.",
+    "La Dirección General de Política de Defensa."
+   ],
+   "correcta": 2,
+   "explicacion": "Arts. 3.3 y 4 bis RD 205/2024.",
+   "referencia": "art. 3.3 RD 205/2024",
+   "dificultad": 3
+  }
+ ]
+}

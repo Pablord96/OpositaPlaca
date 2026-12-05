@@ -1,0 +1,537 @@
+{
+ "id": "PN-T41",
+ "cuerpo": "PN",
+ "numero": 41,
+ "bloque": 2,
+ "titulo": "Ciberdelincuencia y agentes de la Amenaza: Botnet; Business E-mail Compromise; Cartas nigerianas; Cryptojacking; Denegación de servicio; Ingeniería social; Inyección SQL; Malware; Pharming; Phishing; Spear phishing; Ransomware; Skimming; Spoofing; Spyware, Troyano; XSS; Zero-day. Cibercriminales. Crimen as Service. Hacktivistas. Insider threat. APTs. Cyber Kill Chain.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "INCIBE. Glosario de términos de ciberseguridad (2021)",
+   "url": "https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_glosario_ciberseguridad_2021.pdf"
+  },
+  {
+   "titulo": "INCIBE. Aprende ciberseguridad",
+   "url": "https://www.incibe.es/aprendeciberseguridad"
+  },
+  {
+   "titulo": "INCIBE. Malware",
+   "url": "https://www.incibe.es/aprendeciberseguridad/malware"
+  },
+  {
+   "titulo": "INCIBE. Spear phishing",
+   "url": "https://www.incibe.es/aprendeciberseguridad/spear-phishing"
+  },
+  {
+   "titulo": "INCIBE. Cryptojacking",
+   "url": "https://www.incibe.es/aprendeciberseguridad/cryptojacking"
+  },
+  {
+   "titulo": "CCN-CERT. Informes de ciberamenazas y tendencias",
+   "url": "https://www.ccn-cert.cni.es/es/informes/informes-ccn-cert-publicos.html"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Software malicioso",
+   "puntos": [
+    "Malware: programa que se ejecuta sin conocimiento ni autorización del usuario y realiza funciones perjudiciales para él o para el sistema.",
+    "Troyano: se presenta como un programa legítimo para que la víctima lo instale y abre el equipo al atacante.",
+    "Spyware: recopila información del usuario sin su consentimiento y la envía a terceros.",
+    "Ransomware: cifra o bloquea la información y pide un rescate, normalmente en criptomonedas.",
+    "Botnet: red de equipos infectados (bots o zombis) controlados en remoto desde un servidor de mando y control (C&C), usada para spam o ataques DDoS.",
+    "Cryptojacking: uso oculto de la capacidad de proceso de un dispositivo ajeno para minar criptomonedas."
+   ]
+  },
+  {
+   "titulo": "Engaño y suplantación",
+   "puntos": [
+    "Ingeniería social: manipular a las personas para que revelen información o realicen acciones; explota la confianza, la urgencia o el miedo.",
+    "Phishing: suplantar a una entidad de confianza (banco, empresa, organismo) por correo para robar credenciales o datos. Spear phishing: phishing dirigido a una víctima concreta.",
+    "Smishing (por SMS) y vishing (por llamada) son variantes del phishing.",
+    "Pharming: redirigir a la víctima a una web falsa manipulando el DNS o el archivo hosts, aunque escriba bien la dirección.",
+    "Spoofing: suplantar la identidad técnica (dirección IP, correo, número de teléfono, DNS o web).",
+    "BEC (Business E-mail Compromise) o fraude del CEO: suplantar a un directivo o proveedor para ordenar transferencias.",
+    "Cartas nigerianas (fraude 419): promesa de una gran suma a cambio de adelantar dinero para gastos.",
+    "Skimming: copia de los datos de la banda magnética de una tarjeta con un lector oculto en cajeros o datáfonos."
+   ]
+  },
+  {
+   "titulo": "Ataques técnicos",
+   "puntos": [
+    "Denegación de servicio (DoS): saturar un sistema con peticiones para dejarlo fuera de servicio. DDoS: desde muchas fuentes a la vez, normalmente una botnet.",
+    "Inyección SQL: introducir sentencias SQL en campos de una aplicación para leer o alterar su base de datos.",
+    "XSS (Cross-Site Scripting): inyectar scripts maliciosos en una web para que se ejecuten en el navegador de otros usuarios.",
+    "Zero-day (día cero): vulnerabilidad desconocida por el fabricante y sin parche, o el exploit que la aprovecha."
+   ]
+  },
+  {
+   "titulo": "Agentes de la amenaza",
+   "puntos": [
+    "Cibercriminales: buscan beneficio económico. Crime as a Service (CaaS): venta o alquiler de herramientas y servicios delictivos (ransomware como servicio, botnets de alquiler).",
+    "Hacktivistas: atacan por motivos ideológicos o políticos (DDoS, desfiguración o defacement, filtraciones).",
+    "Insider threat: amenaza interna de personas con acceso legítimo a la organización.",
+    "APT (amenaza persistente avanzada): ataque sigiloso y prolongado, a menudo patrocinado por Estados, que permanece oculto para espiar o robar información.",
+    "Cyber Kill Chain (Lockheed Martin): 7 fases. Reconocimiento, preparación del arma, distribución, explotación, instalación, mando y control, y acciones sobre los objetivos."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T41-001",
+   "enunciado": "Según INCIBE, el programa que se ejecuta sin conocimiento del usuario y realiza funciones perjudiciales es:",
+   "opciones": [
+    "Malware.",
+    "Firmware.",
+    "Freeware."
+   ],
+   "correcta": 0,
+   "explicacion": "Definición de INCIBE, Aprende ciberseguridad.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-002",
+   "enunciado": "Una red de equipos infectados controlados en remoto por un atacante se denomina:",
+   "opciones": [
+    "Intranet.",
+    "Botnet.",
+    "VPN."
+   ],
+   "correcta": 1,
+   "explicacion": "Sus equipos (bots o zombis) suelen conectarse a un servidor de mando y control.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-003",
+   "enunciado": "En una botnet, el servidor desde el que el atacante da órdenes a los equipos infectados se llama:",
+   "opciones": [
+    "Servidor DHCP.",
+    "Servidor proxy inverso.",
+    "Servidor de mando y control (C&C)."
+   ],
+   "correcta": 2,
+   "explicacion": "Glosario INCIBE. Las botnets P2P no tienen un único C&C.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-004",
+   "enunciado": "El malware que cifra los archivos de la víctima y exige un pago para recuperarlos es:",
+   "opciones": [
+    "Ransomware.",
+    "Spyware.",
+    "Adware."
+   ],
+   "correcta": 0,
+   "explicacion": "El rescate suele pedirse en criptomonedas.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-005",
+   "enunciado": "El software que recopila información del usuario sin su consentimiento y la envía a terceros es:",
+   "opciones": [
+    "Ransomware.",
+    "Spyware.",
+    "Antivirus."
+   ],
+   "correcta": 1,
+   "explicacion": "Programa espía.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-006",
+   "enunciado": "El malware que se presenta como un programa legítimo para que la víctima lo instale es un:",
+   "opciones": [
+    "Gusano.",
+    "Cortafuegos.",
+    "Troyano."
+   ],
+   "correcta": 2,
+   "explicacion": "Toma su nombre del caballo de Troya.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-007",
+   "enunciado": "Según INCIBE, usar sin consentimiento la capacidad de proceso de un dispositivo para minar criptomonedas es:",
+   "opciones": [
+    "Cryptojacking.",
+    "Skimming.",
+    "Pharming."
+   ],
+   "correcta": 0,
+   "explicacion": "Aprovecha procesador, memoria y tarjeta gráfica de la víctima.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-008",
+   "enunciado": "La técnica que manipula a las personas para que revelen información confidencial se denomina:",
+   "opciones": [
+    "Ingeniería inversa.",
+    "Ingeniería social.",
+    "Inyección SQL."
+   ],
+   "correcta": 1,
+   "explicacion": "Explota la confianza, la urgencia o el miedo de la víctima.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-009",
+   "enunciado": "El envío de correos que suplantan a un banco para robar credenciales es:",
+   "opciones": [
+    "Pharming.",
+    "Skimming.",
+    "Phishing."
+   ],
+   "correcta": 2,
+   "explicacion": "Es una de las técnicas de ingeniería social más comunes.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-010",
+   "enunciado": "Según INCIBE, el phishing dirigido contra un objetivo específico es:",
+   "opciones": [
+    "Spear phishing.",
+    "Smishing.",
+    "Vishing."
+   ],
+   "correcta": 0,
+   "explicacion": "Se personaliza el mensaje para una víctima concreta.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-011",
+   "enunciado": "El phishing realizado mediante mensajes SMS se llama:",
+   "opciones": [
+    "Vishing.",
+    "Smishing.",
+    "Spoofing."
+   ],
+   "correcta": 1,
+   "explicacion": "El vishing se hace por llamada telefónica.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-012",
+   "enunciado": "El ataque que redirige a la víctima a una web falsa manipulando el DNS, aunque escriba correctamente la dirección, es:",
+   "opciones": [
+    "Phishing.",
+    "Cryptojacking.",
+    "Pharming."
+   ],
+   "correcta": 2,
+   "explicacion": "Se manipula el servidor DNS o el archivo hosts.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-013",
+   "enunciado": "La suplantación de una dirección IP, de un remitente de correo o de un número de teléfono se conoce como:",
+   "opciones": [
+    "Spoofing.",
+    "Sniffing.",
+    "Skimming."
+   ],
+   "correcta": 0,
+   "explicacion": "Spoofing es suplantación de identidad técnica.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-014",
+   "enunciado": "El fraude en el que se suplanta a un directivo para ordenar transferencias urgentes se conoce como:",
+   "opciones": [
+    "Cartas nigerianas.",
+    "BEC o fraude del CEO.",
+    "Cryptojacking."
+   ],
+   "correcta": 1,
+   "explicacion": "Business E-mail Compromise.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-015",
+   "enunciado": "El fraude que promete una gran herencia o fortuna a cambio de adelantar dinero para gastos es:",
+   "opciones": [
+    "Fraude del CEO.",
+    "Pharming.",
+    "Cartas nigerianas o fraude 419."
+   ],
+   "correcta": 2,
+   "explicacion": "Recibe el nombre del artículo del código penal nigeriano.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-016",
+   "enunciado": "La copia de la banda magnética de una tarjeta mediante un dispositivo oculto en un cajero es:",
+   "opciones": [
+    "Skimming.",
+    "Spoofing.",
+    "Phishing."
+   ],
+   "correcta": 0,
+   "explicacion": "Se suele combinar con una cámara para captar el PIN.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-017",
+   "enunciado": "El ataque que satura un sistema con peticiones para dejarlo fuera de servicio es:",
+   "opciones": [
+    "Inyección SQL.",
+    "Denegación de servicio (DoS).",
+    "Man in the middle."
+   ],
+   "correcta": 1,
+   "explicacion": "Glosario INCIBE.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-018",
+   "enunciado": "¿Qué diferencia un ataque DDoS de un DoS?",
+   "opciones": [
+    "Solo afecta a teléfonos móviles.",
+    "Cifra los datos de la víctima.",
+    "Las peticiones proceden de muchas fuentes a la vez."
+   ],
+   "correcta": 2,
+   "explicacion": "Suele lanzarse desde una botnet; es más difícil de frenar y rastrear.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-019",
+   "enunciado": "Introducir sentencias en los campos de un formulario para acceder a la base de datos de una web es:",
+   "opciones": [
+    "Inyección SQL.",
+    "XSS.",
+    "Pharming."
+   ],
+   "correcta": 0,
+   "explicacion": "Aprovecha que la aplicación no filtra las entradas.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-020",
+   "enunciado": "El ataque que inyecta scripts maliciosos en una web para que se ejecuten en el navegador de otros usuarios es:",
+   "opciones": [
+    "Inyección SQL.",
+    "Cross-Site Scripting (XSS).",
+    "Denegación de servicio."
+   ],
+   "correcta": 1,
+   "explicacion": "Puede robar cookies de sesión o redirigir a webs maliciosas.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-021",
+   "enunciado": "Una vulnerabilidad desconocida por el fabricante y para la que no existe parche se llama:",
+   "opciones": [
+    "Backdoor.",
+    "Hoax.",
+    "Zero-day o de día cero."
+   ],
+   "correcta": 2,
+   "explicacion": "Las APT las explotan con frecuencia.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-022",
+   "enunciado": "La amenaza persistente avanzada (APT) se caracteriza por ser:",
+   "opciones": [
+    "Un ataque sigiloso y prolongado, a menudo patrocinado por Estados.",
+    "Un ataque rápido y ruidoso que busca notoriedad.",
+    "Un virus que solo afecta a memorias USB."
+   ],
+   "correcta": 0,
+   "explicacion": "Glosario INCIBE: permanece oculto para espiar o robar información.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-023",
+   "enunciado": "Los atacantes que actúan por motivaciones ideológicas o políticas se denominan:",
+   "opciones": [
+    "Insiders.",
+    "Hacktivistas.",
+    "Script kiddies."
+   ],
+   "correcta": 1,
+   "explicacion": "Suelen usar DDoS, desfiguraciones de webs y filtraciones.",
+   "referencia": "CCN-CERT",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-024",
+   "enunciado": "La amenaza que procede de empleados o personas con acceso legítimo a la organización es la:",
+   "opciones": [
+    "Amenaza persistente avanzada.",
+    "Amenaza hacktivista.",
+    "Insider threat o amenaza interna."
+   ],
+   "correcta": 2,
+   "explicacion": "Puede ser malintencionada o por negligencia.",
+   "referencia": "CCN-CERT",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-025",
+   "enunciado": "El modelo en el que se venden o alquilan herramientas y servicios delictivos, como ransomware o botnets, se llama:",
+   "opciones": [
+    "Crime as a Service (CaaS).",
+    "Software as a Service legítimo.",
+    "Bug bounty."
+   ],
+   "correcta": 0,
+   "explicacion": "Facilita que delincuentes sin conocimientos técnicos lancen ataques.",
+   "referencia": "CCN-CERT",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-026",
+   "enunciado": "La principal motivación de los cibercriminales es:",
+   "opciones": [
+    "La reivindicación política.",
+    "El beneficio económico.",
+    "El espionaje entre Estados."
+   ],
+   "correcta": 1,
+   "explicacion": "La política es propia del hacktivismo y el espionaje de las APT estatales.",
+   "referencia": "CCN-CERT",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-027",
+   "enunciado": "¿Cuántas fases tiene la Cyber Kill Chain de Lockheed Martin?",
+   "opciones": [
+    "Cinco.",
+    "Diez.",
+    "Siete."
+   ],
+   "correcta": 2,
+   "explicacion": "Reconocimiento, preparación, distribución, explotación, instalación, mando y control y acciones sobre objetivos.",
+   "referencia": "Cyber Kill Chain (Lockheed Martin)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-028",
+   "enunciado": "¿Cuál es la primera fase de la Cyber Kill Chain?",
+   "opciones": [
+    "Reconocimiento.",
+    "Explotación.",
+    "Instalación."
+   ],
+   "correcta": 0,
+   "explicacion": "El atacante recopila información del objetivo.",
+   "referencia": "Cyber Kill Chain (Lockheed Martin)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-029",
+   "enunciado": "¿Cuál es la última fase de la Cyber Kill Chain?",
+   "opciones": [
+    "Mando y control.",
+    "Acciones sobre los objetivos.",
+    "Distribución."
+   ],
+   "correcta": 1,
+   "explicacion": "El atacante consigue su fin: robo, cifrado, destrucción.",
+   "referencia": "Cyber Kill Chain (Lockheed Martin)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-030",
+   "enunciado": "En la Cyber Kill Chain, el envío del arma a la víctima, por ejemplo un correo con adjunto malicioso, es la fase de:",
+   "opciones": [
+    "Reconocimiento.",
+    "Instalación.",
+    "Distribución (delivery)."
+   ],
+   "correcta": 2,
+   "explicacion": "Sigue a la preparación del arma (weaponization).",
+   "referencia": "Cyber Kill Chain (Lockheed Martin)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T41-031",
+   "enunciado": "En la Cyber Kill Chain, la fase en que el equipo infectado contacta con el servidor del atacante es:",
+   "opciones": [
+    "Mando y control.",
+    "Explotación.",
+    "Reconocimiento."
+   ],
+   "correcta": 0,
+   "explicacion": "Es la sexta fase.",
+   "referencia": "Cyber Kill Chain (Lockheed Martin)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T41-032",
+   "enunciado": "El ataque que modifica la apariencia de una web para mostrar un mensaje del atacante se denomina:",
+   "opciones": [
+    "Pharming.",
+    "Defacement o desfiguración.",
+    "Cryptojacking."
+   ],
+   "correcta": 1,
+   "explicacion": "Muy usado por hacktivistas.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-033",
+   "enunciado": "¿Qué técnica usa normalmente un ataque DDoS para disponer de muchas fuentes?",
+   "opciones": [
+    "Un cortafuegos.",
+    "Un servidor DHCP.",
+    "Una botnet."
+   ],
+   "correcta": 2,
+   "explicacion": "Los equipos zombis lanzan las peticiones a la vez.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T41-034",
+   "enunciado": "El vishing es un fraude realizado mediante:",
+   "opciones": [
+    "Llamadas telefónicas o de voz.",
+    "Mensajes SMS.",
+    "Lectores de tarjetas en cajeros."
+   ],
+   "correcta": 0,
+   "explicacion": "Variante del phishing por voz.",
+   "referencia": "INCIBE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T41-035",
+   "enunciado": "Si un atacante explota un fallo antes de que el fabricante publique un parche, se trata de un ataque:",
+   "opciones": [
+    "De diccionario.",
+    "De día cero (zero-day).",
+    "De fuerza bruta."
+   ],
+   "correcta": 1,
+   "explicacion": "No hay defensa específica hasta que se publica la corrección.",
+   "referencia": "INCIBE",
+   "dificultad": 2
+  }
+ ]
+}

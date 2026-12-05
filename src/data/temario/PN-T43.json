@@ -1,0 +1,495 @@
+{
+ "id": "PN-T43",
+ "cuerpo": "PN",
+ "numero": 43,
+ "bloque": 2,
+ "titulo": "El vehículo prioritario. Definición de vehículo prioritario. Facultades de los conductores de vehículos prioritarios. Comportamiento de los demás conductores respecto de los vehículos prioritarios. La conducción de vehículos en situación de emergencia. Utilización de las señales de emergencia.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto 1428/2003, de 21 de noviembre, por el que se aprueba el Reglamento General de Circulación (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Qué es un vehículo prioritario (arts. 67 y 68.2 RGC)",
+   "texto": "Tienen prioridad de paso sobre los demás vehículos y usuarios de la vía los vehículos de servicios de urgencia, públicos o privados, cuando están en servicio de tal carácter. Pueden superar los límites de velocidad y quedar exentos de otras normas o señales en los casos y condiciones del reglamento (art. 67.1).",
+   "puntos": [
+    "Son prioritarios los vehículos de policía, extinción de incendios, protección civil y salvamento, y asistencia sanitaria, pública o privada, que circulen en servicio urgente y avisen de su presencia usando a la vez la señal luminosa y el aparato emisor de señales acústicas especiales (art. 68.2).",
+    "Excepción: deben usar solo la señal luminosa cuando omitir las acústicas no suponga peligro para nadie (art. 68.2, párrafo segundo).",
+    "Instalar luces y señales acústicas especiales en un vehículo prioritario requiere autorización de la Jefatura Provincial de Tráfico (art. 67.3)."
+   ]
+  },
+  {
+   "titulo": "Facultades y límites de sus conductores (arts. 67.2 y 68.1 RGC)",
+   "puntos": [
+    "Usan su régimen especial de forma ponderada y solo cuando prestan un servicio urgente (art. 67.2).",
+    "En intersecciones y semáforos no deben vulnerar la prioridad sin extremar antes las precauciones, hasta asegurarse de que no hay riesgo de atropello y de que los demás conductores se han detenido o van a facilitarles el paso (art. 67.2).",
+    "Deben cumplir el reglamento, pero, si se han cerciorado de que no ponen en peligro a nadie, pueden dejar de cumplir bajo su exclusiva responsabilidad las normas de los títulos II, III y IV (circulación, otras normas y señalización). Las órdenes y señales de los agentes son siempre obligatorias (art. 68.1).",
+    "Excepcionalmente, en autopista o autovía y en servicio urgente, sin comprometer la seguridad, pueden dar media vuelta o marcha atrás, circular en sentido contrario por el arcén o entrar en la mediana o en sus pasos transversales (art. 68.1).",
+    "Los agentes de tráfico pueden situar sus vehículos donde sea necesario para auxiliar o por necesidades del servicio, y deciden dónde se colocan los vehículos de urgencia (art. 68.1).",
+    "Las infracciones de estas normas son graves (art. 68.3)."
+   ]
+  },
+  {
+   "titulo": "Comportamiento de los demás usuarios (arts. 32, 69 y 122 RGC)",
+   "puntos": [
+    "En cuanto perciben las señales especiales, los demás conductores deben facilitar el paso, apartándose normalmente a su derecha o deteniéndose si es preciso (art. 69).",
+    "Carril de emergencia (art. 32.1): en autopistas y autovías, cuando por una retención se circula a paso de peatón o hay que detenerse, los vehículos se orillan para dejar un espacio libre. Con dos carriles por sentido se forma en el centro, entre ambos; con tres o más, entre el carril de más a la izquierda y su contiguo.",
+    "Si un vehículo de policía con las señales del art. 68.2 se coloca detrás de otro y además emite hacia delante una luz roja intermitente o destellante, el conductor debe detenerse con precaución en el lado derecho, delante del vehículo policial, y permanecer dentro, siguiendo las instrucciones del agente (art. 69).",
+    "Los peatones, al percibir las señales de un vehículo prioritario, deben despejar la calzada y quedarse en refugios o zonas peatonales o alejarse de la zona de circulación (art. 122.5)."
+   ]
+  },
+  {
+   "titulo": "Conducción en situación de emergencia por vehículos no prioritarios (art. 70 RGC)",
+   "puntos": [
+    "Si por circunstancias especialmente graves un conductor de un vehículo no prioritario se ve forzado, sin otro medio, a hacer un servicio de urgencia, debe advertirlo usando el avisador acústico de forma intermitente y la luz de emergencia, si la tiene, o agitando un pañuelo o algo similar.",
+    "Debe respetar las normas de circulación, sobre todo en intersecciones, y los demás usuarios deben facilitarle el paso como a un prioritario.",
+    "Los agentes pueden exigirle en cualquier momento que justifique esas circunstancias. Las infracciones de este precepto son graves."
+   ]
+  },
+  {
+   "titulo": "Señales de emergencia y advertencias (arts. 109, 110, 113, 130 y 141 RGC)",
+   "puntos": [
+    "La inmovilización del vehículo en autopista o autovía, o con visibilidad reducida, se señaliza con la luz de emergencia, si se tiene, y en su caso con las luces de posición (art. 109.2.c).",
+    "Los conductores de vehículos no prioritarios solo pueden hacer advertencias acústicas para evitar un accidente, para avisar fuera de poblado de que van a adelantar o en la situación de urgencia del art. 70 (art. 110.2).",
+    "Los vehículos de obras o servicios, tractores, transportes especiales y vehículos de auxilio en vías públicas advierten su presencia con la señal luminosa V-2 (art. 113).",
+    "Tras un accidente o avería con el vehículo inmovilizado, hay que encender la luz de emergencia y usar el dispositivo de preseñalización de peligro reglamentario. Si hay lugar seguro, los ocupantes salen por el lado contrario al tráfico; si no, permanecen dentro con el cinturón abrochado (art. 130).",
+    "Los agentes de tráfico y los usuarios de vehículos de policía pueden dar órdenes mientras usan la señal V-1, por megafonía o por cualquier medio que se perciba claramente (art. 141.3)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T43-001",
+   "enunciado": "Según el Reglamento General de Circulación, tienen prioridad de paso sobre los demás vehículos:",
+   "opciones": [
+    "Los vehículos de servicios de urgencia, públicos o privados, cuando se hallen en servicio de tal carácter.",
+    "Solo los vehículos de servicios públicos, en cualquier circunstancia.",
+    "Los vehículos oficiales de altos cargos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 67.1 RGC.",
+   "referencia": "art. 67.1 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-002",
+   "enunciado": "Un vehículo de asistencia sanitaria privada en servicio urgente y con las señales reglamentarias activadas:",
+   "opciones": [
+    "No es prioritario por ser privado.",
+    "Tiene la consideración de prioritario.",
+    "Solo es prioritario en vías urbanas."
+   ],
+   "correcta": 1,
+   "explicacion": "Arts. 67.1 y 68.2 RGC: públicos o privados.",
+   "referencia": "art. 68.2 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-003",
+   "enunciado": "¿Pueden los vehículos prioritarios circular por encima de los límites de velocidad?",
+   "opciones": [
+    "No, nunca.",
+    "Sí, sin ninguna limitación ni precaución.",
+    "Sí, en los casos y condiciones que determina el reglamento."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 67.1 RGC.",
+   "referencia": "art. 67.1 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-004",
+   "enunciado": "Los conductores de vehículos prioritarios harán uso de su régimen especial:",
+   "opciones": [
+    "De forma ponderada y únicamente cuando circulen prestando un servicio urgente.",
+    "Siempre que estén de servicio, aunque no sea urgente.",
+    "Solo de noche."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 67.2 RGC.",
+   "referencia": "art. 67.2 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-005",
+   "enunciado": "Antes de pasar un semáforo en rojo, el conductor de un vehículo prioritario debe:",
+   "opciones": [
+    "Reducir a 50 km/h y pasar.",
+    "Adoptar extremadas precauciones hasta cerciorarse de que no hay riesgo de atropello y de que los demás se han detenido o van a facilitarle el paso.",
+    "Detenerse siempre por completo durante tres segundos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 67.2 RGC.",
+   "referencia": "art. 67.2 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-006",
+   "enunciado": "La instalación de aparatos emisores de luces y señales acústicas especiales en vehículos prioritarios requiere autorización de:",
+   "opciones": [
+    "El Ayuntamiento.",
+    "La Delegación del Gobierno.",
+    "La Jefatura Provincial de Tráfico correspondiente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 67.3 RGC.",
+   "referencia": "art. 67.3 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-007",
+   "enunciado": "¿Qué normas del RGC pueden dejar de cumplir, bajo su exclusiva responsabilidad, los conductores de vehículos prioritarios?",
+   "opciones": [
+    "Las de los títulos II, III y IV, si se han cerciorado de que no ponen en peligro a ningún usuario.",
+    "Todas, incluidas las órdenes de los agentes.",
+    "Ninguna."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 68.1 RGC.",
+   "referencia": "art. 68.1 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-008",
+   "enunciado": "Para los conductores de vehículos prioritarios, las órdenes y señales de los agentes son:",
+   "opciones": [
+    "Orientativas.",
+    "Siempre de obligado cumplimiento.",
+    "Obligatorias solo si no están en servicio urgente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 68.1 RGC.",
+   "referencia": "art. 68.1 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-009",
+   "enunciado": "En autopista o autovía y en servicio urgente, un vehículo prioritario puede excepcionalmente circular en sentido contrario siempre que lo haga:",
+   "opciones": [
+    "Por el carril izquierdo.",
+    "Por cualquier carril con las señales activadas.",
+    "Por el arcén y sin comprometer la seguridad de ningún usuario."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 68.1, párrafo segundo, RGC.",
+   "referencia": "art. 68.1 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-010",
+   "enunciado": "¿Quién determina en cada caso dónde deben situarse los vehículos de servicios de urgencia en la vía?",
+   "opciones": [
+    "Los agentes de la autoridad responsables de la vigilancia del tráfico.",
+    "El conductor del vehículo de urgencia.",
+    "El titular de la vía."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 68.1, párrafo tercero, RGC.",
+   "referencia": "art. 68.1 RGC",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T43-011",
+   "enunciado": "¿Cuál de estos vehículos no figura entre los prioritarios del art. 68.2 RGC?",
+   "opciones": [
+    "El de extinción de incendios.",
+    "El de transporte escolar.",
+    "El de protección civil y salvamento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 68.2 RGC: policía, extinción de incendios, protección civil y salvamento y asistencia sanitaria.",
+   "referencia": "art. 68.2 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-012",
+   "enunciado": "Como regla general, un vehículo prioritario advierte de su presencia mediante:",
+   "opciones": [
+    "Solo la señal acústica.",
+    "Las luces de cruce y el claxon.",
+    "El uso simultáneo de la señal luminosa y del aparato emisor de señales acústicas especiales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 68.2 RGC.",
+   "referencia": "art. 68.2 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-013",
+   "enunciado": "¿Cuándo debe un vehículo prioritario usar la señal luminosa de forma aislada?",
+   "opciones": [
+    "Cuando la omisión de las señales acústicas especiales no entrañe peligro para los demás usuarios.",
+    "Siempre de noche.",
+    "Nunca: debe usar siempre ambas señales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 68.2, párrafo segundo, RGC.",
+   "referencia": "art. 68.2 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-014",
+   "enunciado": "Las infracciones de las normas del art. 68 RGC sobre vehículos prioritarios se consideran:",
+   "opciones": [
+    "Leves.",
+    "Graves.",
+    "Muy graves."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 68.3 RGC.",
+   "referencia": "art. 68.3 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-015",
+   "enunciado": "Al percibir las señales de un vehículo prioritario, los demás conductores deben, normalmente:",
+   "opciones": [
+    "Acelerar para dejar la vía libre.",
+    "Apartarse a su izquierda.",
+    "Apartarse a su derecha o detenerse si es preciso."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 69 RGC.",
+   "referencia": "art. 69 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-016",
+   "enunciado": "En una autovía de dos carriles por sentido con retención, el carril de emergencia se forma:",
+   "opciones": [
+    "En el centro de la vía, entre los dos carriles.",
+    "En el arcén derecho.",
+    "Junto a la mediana, en el arcén izquierdo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 32.1 RGC.",
+   "referencia": "art. 32.1 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-017",
+   "enunciado": "En una autopista de tres carriles por sentido con retención, el carril de emergencia se forma:",
+   "opciones": [
+    "Entre el carril derecho y el central.",
+    "Entre el carril situado más a la izquierda y el contiguo a él.",
+    "En el arcén derecho."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 32.1 RGC.",
+   "referencia": "art. 32.1 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-018",
+   "enunciado": "¿Cuándo hay que formar el carril de emergencia en autopistas y autovías?",
+   "opciones": [
+    "Siempre que haya más de dos carriles.",
+    "Solo cuando se oye una sirena.",
+    "Cuando por una retención los vehículos circulen a paso de peatón o se detengan."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 32.1 RGC.",
+   "referencia": "art. 32.1 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-019",
+   "enunciado": "Un coche de policía con las señales activadas se coloca detrás de usted y emite hacia delante una luz roja intermitente. Debe:",
+   "opciones": [
+    "Detenerse con precaución en el lado derecho, delante del vehículo policial, y permanecer en su interior.",
+    "Apartarse a la izquierda y seguir circulando.",
+    "Detenerse y bajar del vehículo inmediatamente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 69, párrafo segundo, RGC.",
+   "referencia": "art. 69 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-020",
+   "enunciado": "Tras detenerse por la señal de luz roja de un vehículo policial, el conductor ajustará su comportamiento a:",
+   "opciones": [
+    "Su propio criterio.",
+    "Las instrucciones que imparta el agente por megafonía o por cualquier medio perceptible.",
+    "Lo que indiquen los demás conductores."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 69 RGC.",
+   "referencia": "art. 69 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-021",
+   "enunciado": "Al percibir las señales de un vehículo prioritario, los peatones deben:",
+   "opciones": [
+    "Seguir cruzando si ya han empezado.",
+    "Detenerse en mitad de la calzada.",
+    "Despejar la calzada y permanecer en refugios o zonas peatonales o alejarse de la circulación."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 122.5 RGC.",
+   "referencia": "art. 122.5 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-022",
+   "enunciado": "Un conductor de un vehículo no prioritario se ve forzado, sin otro medio, a trasladar urgentemente a un herido grave. Para advertirlo debe usar:",
+   "opciones": [
+    "El avisador acústico de forma intermitente y la luz de emergencia, si la tiene, o agitar un pañuelo.",
+    "Las luces de carretera fijas sin otra señal.",
+    "Ninguna señal: basta con circular rápido."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 70.1 RGC.",
+   "referencia": "art. 70.1 RGC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T43-023",
+   "enunciado": "El conductor de un vehículo no prioritario en servicio de urgencia, respecto de las normas de circulación:",
+   "opciones": [
+    "Puede dejar de cumplirlas como un prioritario.",
+    "Debe respetarlas, sobre todo en las intersecciones.",
+    "Solo debe respetar los semáforos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 70.2 RGC.",
+   "referencia": "art. 70.2 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-024",
+   "enunciado": "¿Pueden los agentes exigir al conductor de un vehículo no prioritario en servicio de urgencia que justifique esa situación?",
+   "opciones": [
+    "No, nunca.",
+    "Solo cuando termine el servicio y con orden judicial.",
+    "Sí, en cualquier momento."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 70.3 RGC.",
+   "referencia": "art. 70.3 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-025",
+   "enunciado": "Las infracciones de las normas sobre vehículos no prioritarios en servicio de urgencia se consideran:",
+   "opciones": [
+    "Graves.",
+    "Leves.",
+    "Muy graves."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 70.4 RGC.",
+   "referencia": "art. 70.4 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-026",
+   "enunciado": "Los conductores de vehículos no prioritarios pueden hacer advertencias acústicas, entre otros casos:",
+   "opciones": [
+    "Para saludar a otros conductores.",
+    "Para avisar fuera de poblado al conductor de otro vehículo de que van a adelantarlo.",
+    "Para meter prisa en un semáforo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 110.2.b) RGC.",
+   "referencia": "art. 110.2 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-027",
+   "enunciado": "¿Con qué señal luminosa advierten su presencia los vehículos de obras o servicios y los de auxilio en vías públicas?",
+   "opciones": [
+    "La señal V-1.",
+    "La señal V-16 exclusivamente.",
+    "La señal V-2."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 113 RGC.",
+   "referencia": "art. 113 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-028",
+   "enunciado": "La inmovilización de un vehículo en una autopista debe señalizarse con:",
+   "opciones": [
+    "La luz de emergencia, si se dispone de ella, y en su caso las luces de posición.",
+    "Las luces antiniebla traseras.",
+    "El claxon de forma continua."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 109.2.c) RGC.",
+   "referencia": "art. 109.2 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-029",
+   "enunciado": "Tras una avería en la que el vehículo queda inmovilizado sin poder seguir, los ocupantes deben, como norma general:",
+   "opciones": [
+    "Quedarse siempre dentro con el motor encendido.",
+    "Abandonar el vehículo por el lado contrario al tráfico si existe un lugar seguro fuera de la plataforma.",
+    "Salir por cualquier lado y esperar en el arcén."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 130.3 RGC.",
+   "referencia": "art. 130.3 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-030",
+   "enunciado": "Si las condiciones de circulación no permiten abandonar con seguridad el vehículo averiado, los ocupantes deben:",
+   "opciones": [
+    "Salir igualmente y caminar por el arcén.",
+    "Bajar y colocarse delante del vehículo.",
+    "Permanecer en el habitáculo con el cinturón abrochado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 130.3 RGC.",
+   "referencia": "art. 130.3 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-031",
+   "enunciado": "Para advertir de un vehículo inmovilizado por accidente o avería, además de la luz de emergencia, todo conductor debe emplear:",
+   "opciones": [
+    "El dispositivo de preseñalización de peligro reglamentario.",
+    "Una bengala de cualquier tipo.",
+    "El triángulo solo de noche."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 130.4 RGC.",
+   "referencia": "art. 130.4 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-032",
+   "enunciado": "¿Dónde está prohibido cumplimentar el parte de accidente?",
+   "opciones": [
+    "En un área de servicio.",
+    "En la plataforma de circulación.",
+    "En la acera."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 130.5 RGC.",
+   "referencia": "art. 130.5 RGC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T43-033",
+   "enunciado": "Los agentes de vigilancia del tráfico y los usuarios de vehículos de policía pueden dar órdenes a los conductores mientras usan la señal:",
+   "opciones": [
+    "V-2, solo con gestos.",
+    "V-24, por escrito.",
+    "V-1, por megafonía o por cualquier medio claramente perceptible."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 141.3 RGC.",
+   "referencia": "art. 141.3 RGC",
+   "dificultad": 3
+  }
+ ]
+}

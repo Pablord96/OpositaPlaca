@@ -33,7 +33,7 @@ export default function Repaso() {
         : p.bloque != null
           ? reglas.bloques[p.bloque]
           : reglas.nombre
-      : 'Ortografía';
+      : 'Psicotécnicos';
     return (
       <Tarjeta key={id} style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
         <View style={{ flexDirection: 'row', gap: 3 }} accessibilityLabel={`${e.racha} de ${ACIERTOS_PARA_SALIR} aciertos seguidos`}>

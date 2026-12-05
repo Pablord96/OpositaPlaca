@@ -1,0 +1,457 @@
+{
+ "id": "PN-T28",
+ "cuerpo": "PN",
+ "numero": 28,
+ "bloque": 1,
+ "titulo": "Globalización y antiglobalización. Conceptos y características. Consecuencia de la globalización. Reacciones a la globalización. El Movimiento Antiglobalización: Organizaciones, objetivos e historia. El Foro Social Mundial.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "FMI. La globalización: ¿amenaza u oportunidad? (2000)",
+   "url": "https://www.imf.org/external/np/exr/ib/2000/esl/041200s.htm"
+  },
+  {
+   "titulo": "Organización Mundial del Comercio. ¿Qué es la OMC?",
+   "url": "https://www.wto.org/spanish/thewto_s/whatis_s/whatis_s.htm"
+  },
+  {
+   "titulo": "INJUVE, Revista de Estudios de Juventud nº 76 (2007). Jóvenes, globalización y movimientos altermundistas",
+   "url": "https://www.injuve.es/sites/default/files/Revista-76-capitulo-7.pdf"
+  },
+  {
+   "titulo": "Naciones Unidas. Globalización y desarrollo",
+   "url": "https://www.un.org/es/"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Concepto y características",
+   "puntos": [
+    "Globalización económica (FMI): proceso histórico, fruto de la innovación humana y del progreso tecnológico, que supone una creciente integración de las economías de todo el mundo.",
+    "Dimensiones según el FMI: comercio, movimientos de capital (inversión extranjera directa), movimientos de personas y difusión de conocimientos y tecnología.",
+    "Características: interdependencia entre países, liberalización comercial y financiera, empresas multinacionales, revolución de las tecnologías de la información y el transporte, y abaratamiento de las comunicaciones.",
+    "Tiene también dimensiones política, cultural y social: difusión de pautas de consumo y culturales, problemas globales (clima, terrorismo, pandemias) y gobernanza internacional.",
+    "Organismos clave: Organización Mundial del Comercio (OMC, 1995, sucesora del GATT de 1947), FMI y Banco Mundial (Bretton Woods, 1944)."
+   ]
+  },
+  {
+   "titulo": "Consecuencias",
+   "puntos": [
+    "Positivas: crecimiento del comercio y la renta media, acceso a tecnología y conocimiento, convergencia de algunas economías (especialmente de Asia oriental), más oferta de bienes.",
+    "Negativas: desigualdades entre países y dentro de ellos, deslocalización industrial, volatilidad de los capitales y crisis financieras, pérdida de margen de las políticas nacionales, homogeneización cultural y daños ambientales.",
+    "El FMI propone gestionar estos costes con educación, recualificación y redes de protección social, en lugar de proteccionismo."
+   ]
+  },
+  {
+   "titulo": "Reacciones y movimiento antiglobalización",
+   "puntos": [
+    "Reacciones: proteccionismo y nacionalismo económico, defensa de identidades locales y críticas al modelo neoliberal.",
+    "Movimiento antiglobalización o altermundista: red heterogénea de ONG, sindicatos, ecologistas, campesinos (Vía Campesina) e indigenistas que critica la globalización neoliberal. Su lema es «Otro mundo es posible».",
+    "Hitos: levantamiento zapatista en Chiapas (1 de enero de 1994), protestas contra la cumbre de la OMC en Seattle (1999), protestas del G8 en Génova (2001).",
+    "ATTAC (Francia, 1998) propone gravar las transacciones financieras (tasa Tobin).",
+    "Objetivos: control de los movimientos especulativos de capital, comercio justo, condonación de la deuda externa, protección ambiental y de los derechos laborales."
+   ]
+  },
+  {
+   "titulo": "El Foro Social Mundial",
+   "puntos": [
+    "Nació en Porto Alegre (Brasil), del 25 al 30 de enero de 2001, en las mismas fechas que el Foro Económico Mundial de Davos (Suiza) y como contrapunto social a este. En 2002 adoptó el lema «¡Otro mundo es posible!».",
+    "Su Carta de Principios (2001) lo define como un espacio abierto de encuentro de la sociedad civil opuesta al neoliberalismo; no es una organización ni un órgano que tome decisiones en nombre de todos.",
+    "Es plural, no gubernamental y no partidista; sus encuentros no adoptan decisiones en nombre del Foro."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T28-001",
+   "enunciado": "Según el FMI, la globalización económica es:",
+   "opciones": [
+    "Un proceso histórico de creciente integración de las economías de todo el mundo.",
+    "Un tratado firmado por todos los países en 1945.",
+    "La desaparición total de los Estados nacionales."
+   ],
+   "correcta": 0,
+   "explicacion": "Resultado de la innovación humana y el progreso tecnológico.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-002",
+   "enunciado": "¿Cuál de estas es una de las dimensiones de la globalización que señala el FMI?",
+   "opciones": [
+    "El cierre de fronteras comerciales.",
+    "Los movimientos de capital.",
+    "La autarquía económica."
+   ],
+   "correcta": 1,
+   "explicacion": "Comercio, capital, personas y conocimientos.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-003",
+   "enunciado": "Según el FMI, la globalización se produce principalmente a través de:",
+   "opciones": [
+    "Las guerras y conquistas.",
+    "La reducción del transporte internacional.",
+    "El comercio y los flujos financieros."
+   ],
+   "correcta": 2,
+   "explicacion": "También el movimiento de trabajadores y de conocimientos.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-004",
+   "enunciado": "¿Qué organismo internacional regula las normas del comercio entre países?",
+   "opciones": [
+    "La Organización Mundial del Comercio (OMC).",
+    "La OTAN.",
+    "La UNESCO."
+   ],
+   "correcta": 0,
+   "explicacion": "OMC, ¿Qué es la OMC?",
+   "referencia": "OMC",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-005",
+   "enunciado": "¿En qué año se creó la OMC?",
+   "opciones": [
+    "En 1945.",
+    "En 1995.",
+    "En 2001."
+   ],
+   "correcta": 1,
+   "explicacion": "Sucedió al GATT de 1947.",
+   "referencia": "OMC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-006",
+   "enunciado": "La OMC sustituyó al:",
+   "opciones": [
+    "Plan Marshall.",
+    "Pacto de Varsovia.",
+    "GATT (Acuerdo General sobre Aranceles Aduaneros y Comercio)."
+   ],
+   "correcta": 2,
+   "explicacion": "El GATT se firmó en 1947.",
+   "referencia": "OMC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-007",
+   "enunciado": "El FMI y el Banco Mundial nacieron en la conferencia de:",
+   "opciones": [
+    "Bretton Woods (1944).",
+    "Yalta (1945).",
+    "Maastricht (1992)."
+   ],
+   "correcta": 0,
+   "explicacion": "Pilares del sistema económico internacional de posguerra.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-008",
+   "enunciado": "¿Cuál es una consecuencia negativa de la globalización según el FMI?",
+   "opciones": [
+    "El fin de todo comercio internacional.",
+    "El aumento de las desigualdades entre países ricos y pobres.",
+    "La desaparición de la tecnología."
+   ],
+   "correcta": 1,
+   "explicacion": "También dentro de los países.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-009",
+   "enunciado": "¿Qué región convergió con las economías avanzadas según el FMI?",
+   "opciones": [
+    "Gran parte de África.",
+    "La Antártida.",
+    "Asia oriental."
+   ],
+   "correcta": 2,
+   "explicacion": "Mientras gran parte de África quedó rezagada.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-010",
+   "enunciado": "Para afrontar los costes de la globalización, el FMI propone:",
+   "opciones": [
+    "Educación, recualificación y redes de protección social.",
+    "Proteccionismo y cierre de fronteras.",
+    "Prohibir la inversión extranjera."
+   ],
+   "correcta": 0,
+   "explicacion": "Considera que el proteccionismo perjudica a la economía.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-011",
+   "enunciado": "Trasladar la producción de una empresa a otro país con costes más bajos se llama:",
+   "opciones": [
+    "Nacionalización.",
+    "Deslocalización.",
+    "Autarquía."
+   ],
+   "correcta": 1,
+   "explicacion": "Una de las consecuencias de la globalización en los países desarrollados.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-012",
+   "enunciado": "La inversión de una empresa en otro país para controlar una actividad productiva se llama:",
+   "opciones": [
+    "Inversión de cartera.",
+    "Subvención agraria.",
+    "Inversión extranjera directa."
+   ],
+   "correcta": 2,
+   "explicacion": "Según el FMI, fue la mayor categoría de capital hacia países en desarrollo en los noventa.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-013",
+   "enunciado": "¿Qué lema identifica al movimiento altermundista?",
+   "opciones": [
+    "«Otro mundo es posible».",
+    "«El mercado lo resuelve todo».",
+    "«Paz y progreso»."
+   ],
+   "correcta": 0,
+   "explicacion": "Lema del Foro Social Mundial.",
+   "referencia": "INJUVE, Revista de Estudios de Juventud nº 76",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-014",
+   "enunciado": "¿Dónde se celebró el primer Foro Social Mundial?",
+   "opciones": [
+    "En Davos (Suiza), en 1971.",
+    "En Porto Alegre (Brasil), en 2001.",
+    "En Seattle (Estados Unidos), en 1999."
+   ],
+   "correcta": 1,
+   "explicacion": "Foro Social Mundial.",
+   "referencia": "INJUVE, Revista de Estudios de Juventud nº 76",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-015",
+   "enunciado": "El Foro Social Mundial surgió como alternativa al:",
+   "opciones": [
+    "Consejo de Seguridad de la ONU.",
+    "Parlamento Europeo.",
+    "Foro Económico Mundial de Davos."
+   ],
+   "correcta": 2,
+   "explicacion": "Se celebró en las mismas fechas para contraponerse.",
+   "referencia": "INJUVE, Revista de Estudios de Juventud nº 76",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-016",
+   "enunciado": "Según su Carta de Principios, el Foro Social Mundial es:",
+   "opciones": [
+    "Un espacio abierto de encuentro de la sociedad civil, no una organización que decide en nombre de todos.",
+    "Un partido político internacional.",
+    "Un organismo de la ONU con poder vinculante."
+   ],
+   "correcta": 0,
+   "explicacion": "Plural, no gubernamental y no partidista.",
+   "referencia": "INJUVE, Revista de Estudios de Juventud nº 76",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-017",
+   "enunciado": "¿En qué fechas se celebró el primer Foro Social Mundial?",
+   "opciones": [
+    "Del 1 al 5 de mayo de 1999.",
+    "Del 25 al 30 de enero de 2001.",
+    "Del 10 al 15 de diciembre de 2005."
+   ],
+   "correcta": 1,
+   "explicacion": "Coincidió con el Foro Económico Mundial de Davos.",
+   "referencia": "INJUVE, Revista de Estudios de Juventud nº 76",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T28-018",
+   "enunciado": "Las protestas contra la cumbre de la OMC de 1999 se produjeron en:",
+   "opciones": [
+    "Génova.",
+    "Porto Alegre.",
+    "Seattle."
+   ],
+   "correcta": 2,
+   "explicacion": "Se consideran el gran hito inicial del movimiento antiglobalización.",
+   "referencia": "OMC",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-019",
+   "enunciado": "Las protestas contra la cumbre del G8 de 2001, con un manifestante muerto, tuvieron lugar en:",
+   "opciones": [
+    "Génova.",
+    "Seattle.",
+    "Madrid."
+   ],
+   "correcta": 0,
+   "explicacion": "Julio de 2001.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T28-020",
+   "enunciado": "El levantamiento zapatista en Chiapas (1994) coincidió con la entrada en vigor de:",
+   "opciones": [
+    "El Tratado de Maastricht.",
+    "El Tratado de Libre Comercio de América del Norte.",
+    "El Protocolo de Kioto."
+   ],
+   "correcta": 1,
+   "explicacion": "1 de enero de 1994.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T28-021",
+   "enunciado": "La organización ATTAC, nacida en Francia en 1998, propone:",
+   "opciones": [
+    "Eliminar todos los impuestos.",
+    "Privatizar los servicios públicos.",
+    "Gravar las transacciones financieras internacionales (tasa Tobin)."
+   ],
+   "correcta": 2,
+   "explicacion": "Para frenar la especulación.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T28-022",
+   "enunciado": "La tasa Tobin es un impuesto sobre:",
+   "opciones": [
+    "Las transacciones financieras en divisas.",
+    "La renta de las personas físicas.",
+    "Las emisiones de CO2."
+   ],
+   "correcta": 0,
+   "explicacion": "Propuesta por el economista James Tobin.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T28-023",
+   "enunciado": "¿Qué organización internacional agrupa a movimientos campesinos críticos con la globalización?",
+   "opciones": [
+    "La OPEP.",
+    "Vía Campesina.",
+    "El G20."
+   ],
+   "correcta": 1,
+   "explicacion": "Defiende la soberanía alimentaria.",
+   "referencia": "INJUVE, Revista de Estudios de Juventud nº 76",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T28-024",
+   "enunciado": "¿Cuál es un objetivo típico del movimiento antiglobalización?",
+   "opciones": [
+    "Eliminar la protección ambiental.",
+    "Suprimir los derechos laborales.",
+    "La condonación de la deuda externa de los países pobres."
+   ],
+   "correcta": 2,
+   "explicacion": "También comercio justo y control de capitales.",
+   "referencia": "INJUVE, Revista de Estudios de Juventud nº 76",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-025",
+   "enunciado": "El movimiento antiglobalización también se denomina:",
+   "opciones": [
+    "Altermundista.",
+    "Neoliberal.",
+    "Monetarista."
+   ],
+   "correcta": 0,
+   "explicacion": "Prefiere otra globalización, no rechazar toda integración.",
+   "referencia": "INJUVE, Revista de Estudios de Juventud nº 76",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-026",
+   "enunciado": "¿Qué factor tecnológico ha impulsado decisivamente la globalización?",
+   "opciones": [
+    "La máquina de vapor exclusivamente.",
+    "Las tecnologías de la información y la comunicación.",
+    "La vuelta al trueque."
+   ],
+   "correcta": 1,
+   "explicacion": "Abaratan y aceleran las comunicaciones.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-027",
+   "enunciado": "La difusión mundial de las mismas pautas de consumo y productos culturales se conoce como:",
+   "opciones": [
+    "Diversificación cultural.",
+    "Aislacionismo.",
+    "Homogeneización cultural."
+   ],
+   "correcta": 2,
+   "explicacion": "Una de las críticas a la globalización.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-028",
+   "enunciado": "¿Cuál es una reacción a la globalización basada en proteger la producción nacional?",
+   "opciones": [
+    "El proteccionismo.",
+    "El librecambismo.",
+    "La integración monetaria."
+   ],
+   "correcta": 0,
+   "explicacion": "Aranceles y barreras comerciales.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T28-029",
+   "enunciado": "Las crisis financieras de los noventa mostraron, según el FMI, el riesgo de:",
+   "opciones": [
+    "El exceso de agricultura.",
+    "La volatilidad de los flujos de capital.",
+    "La falta de población mundial."
+   ],
+   "correcta": 1,
+   "explicacion": "Las inversiones de cartera y los préstamos bancarios cayeron bruscamente.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T28-030",
+   "enunciado": "¿Qué empresas son actores centrales de la globalización económica?",
+   "opciones": [
+    "Los pequeños comercios locales exclusivamente.",
+    "Las cooperativas agrarias aisladas.",
+    "Las empresas multinacionales."
+   ],
+   "correcta": 2,
+   "explicacion": "Producen y venden en muchos países.",
+   "referencia": "FMI, La globalización (2000)",
+   "dificultad": 1
+  }
+ ]
+}

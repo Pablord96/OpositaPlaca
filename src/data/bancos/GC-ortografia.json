@@ -1,0 +1,1081 @@
+{
+  "id": "GC-ORT",
+  "cuerpo": "GC",
+  "actualizado": "2026-12-04",
+  "items": [
+    {
+      "id": "GC-ORT-0001",
+      "frase": "Ayer hechó la carta al buzón antes de que cerraran la oficina.",
+      "subrayadas": [
+        {
+          "texto": "hechó",
+          "falta": true,
+          "correcta": "echó",
+          "explicacion": "El verbo echar se escribe sin h."
+        },
+        {
+          "texto": "buzón",
+          "falta": false,
+          "explicacion": "Aguda terminada en n: lleva tilde."
+        },
+        {
+          "texto": "cerraran",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "oficina",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0002",
+      "frase": "El agente tubo que intervenir porque el conductor se negó a soplar en el etilómetro.",
+      "subrayadas": [
+        {
+          "texto": "tubo",
+          "falta": true,
+          "correcta": "tuvo",
+          "explicacion": "Pretérito de tener: se escribe con v. Tubo es una pieza hueca y cilíndrica."
+        },
+        {
+          "texto": "intervenir",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "negó",
+          "falta": false,
+          "explicacion": "Aguda terminada en vocal: lleva tilde."
+        },
+        {
+          "texto": "etilómetro",
+          "falta": false,
+          "explicacion": "Esdrújula: siempre lleva tilde."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0003",
+      "frase": "Hay que valorar si el vehículo havía sido revisado antes del accidente.",
+      "subrayadas": [
+        {
+          "texto": "valorar",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "vehículo",
+          "falta": false,
+          "explicacion": "Esdrújula: lleva tilde."
+        },
+        {
+          "texto": "havía",
+          "falta": true,
+          "correcta": "había",
+          "explicacion": "Las formas del verbo haber terminadas en -aba/-ía se escriben con b: había."
+        },
+        {
+          "texto": "accidente",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0004",
+      "frase": "La víctima declaró que no sabía porqué el agresor la había seguido hasta su casa.",
+      "subrayadas": [
+        {
+          "texto": "víctima",
+          "falta": false,
+          "explicacion": "Esdrújula: lleva tilde."
+        },
+        {
+          "texto": "porqué",
+          "falta": true,
+          "correcta": "por qué",
+          "explicacion": "En interrogativas indirectas se escribe por qué, separado y con tilde. Porqué es un sustantivo (el motivo)."
+        },
+        {
+          "texto": "agresor",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "había",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0005",
+      "frase": "Los testigos dijeron que el sospechoso llevaba una sudadera gris y unas zapatillas blancas.",
+      "subrayadas": [
+        {
+          "texto": "testigos",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "sospechoso",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "sudadera",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "zapatillas",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0006",
+      "frase": "Se a abierto una investigación para esclarecer los hechos ocurridos el sábado.",
+      "subrayadas": [
+        {
+          "texto": "a abierto",
+          "falta": true,
+          "correcta": "ha abierto",
+          "explicacion": "El auxiliar del pretérito perfecto es el verbo haber: ha abierto."
+        },
+        {
+          "texto": "investigación",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "esclarecer",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "sábado",
+          "falta": false,
+          "explicacion": "Esdrújula: lleva tilde."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0007",
+      "frase": "El detenido se nego a firmar el acta y exigió la presencia de su abogado.",
+      "subrayadas": [
+        {
+          "texto": "nego",
+          "falta": true,
+          "correcta": "negó",
+          "explicacion": "Aguda terminada en vocal: debe llevar tilde."
+        },
+        {
+          "texto": "acta",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "exigió",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "abogado",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0008",
+      "frase": "Encontraron una navaja escondida devajo del asiento del copiloto.",
+      "subrayadas": [
+        {
+          "texto": "navaja",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "escondida",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "devajo",
+          "falta": true,
+          "correcta": "debajo",
+          "explicacion": "Debajo se escribe con b."
+        },
+        {
+          "texto": "copiloto",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0009",
+      "frase": "Es imprecindible que el informe se entregue antes del viernes.",
+      "subrayadas": [
+        {
+          "texto": "imprecindible",
+          "falta": true,
+          "correcta": "imprescindible",
+          "explicacion": "Se escribe con sc: imprescindible, de prescindir."
+        },
+        {
+          "texto": "informe",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "entregue",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "viernes",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0010",
+      "frase": "La patrulla acudió rápidamente al lugar del sinestro.",
+      "subrayadas": [
+        {
+          "texto": "acudió",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "rápidamente",
+          "falta": false,
+          "explicacion": "Los adverbios en -mente conservan la tilde del adjetivo: rápido."
+        },
+        {
+          "texto": "lugar",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "sinestro",
+          "falta": true,
+          "correcta": "siniestro",
+          "explicacion": "La palabra correcta es siniestro."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0011",
+      "frase": "El juez ordenó la excarcelación del preso tras revisar su espediente.",
+      "subrayadas": [
+        {
+          "texto": "juez",
+          "falta": false,
+          "explicacion": "Monosílabo: no lleva tilde."
+        },
+        {
+          "texto": "excarcelación",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "revisar",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "espediente",
+          "falta": true,
+          "correcta": "expediente",
+          "explicacion": "Se escribe con x: expediente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0012",
+      "frase": "A pesar de la lluvia, los manifestantes no se dispersaron hasta las nueve.",
+      "subrayadas": [
+        {
+          "texto": "A pesar",
+          "falta": false,
+          "explicacion": "Locución escrita en dos palabras."
+        },
+        {
+          "texto": "lluvia",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "manifestantes",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "dispersaron",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0013",
+      "frase": "Vamos a haber si conseguimos abrir la puerta sin romper la cerradura.",
+      "subrayadas": [
+        {
+          "texto": "a haber si",
+          "falta": true,
+          "correcta": "a ver si",
+          "explicacion": "Se trata del verbo ver: a ver si."
+        },
+        {
+          "texto": "conseguimos",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "romper",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "cerradura",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0014",
+      "frase": "El conductor iva a más de ciento veinte kilómetros por hora.",
+      "subrayadas": [
+        {
+          "texto": "iva",
+          "falta": true,
+          "correcta": "iba",
+          "explicacion": "El pretérito imperfecto de ir se escribe con b: iba."
+        },
+        {
+          "texto": "más",
+          "falta": false,
+          "explicacion": "Adverbio de cantidad: lleva tilde diacrítica."
+        },
+        {
+          "texto": "ciento veinte",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "kilómetros",
+          "falta": false,
+          "explicacion": "Esdrújula: lleva tilde."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0015",
+      "frase": "Le preguntó al testigo dónde estaba cuando oyó la explosión.",
+      "subrayadas": [
+        {
+          "texto": "preguntó",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "dónde",
+          "falta": false,
+          "explicacion": "Interrogativa indirecta: dónde lleva tilde."
+        },
+        {
+          "texto": "oyó",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "explosión",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0016",
+      "frase": "El atracador huyó en un ciclomotor sin matricula y con el casco puesto.",
+      "subrayadas": [
+        {
+          "texto": "huyó",
+          "falta": false,
+          "explicacion": "Bisílaba aguda terminada en vocal: lleva tilde."
+        },
+        {
+          "texto": "ciclomotor",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "matricula",
+          "falta": true,
+          "correcta": "matrícula",
+          "explicacion": "El sustantivo es esdrújulo y lleva tilde: matrícula."
+        },
+        {
+          "texto": "casco",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0017",
+      "frase": "La aglomeración de gente dificultó el aceso de la ambulancia.",
+      "subrayadas": [
+        {
+          "texto": "aglomeración",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "dificultó",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "aceso",
+          "falta": true,
+          "correcta": "acceso",
+          "explicacion": "Se escribe con cc: acceso."
+        },
+        {
+          "texto": "ambulancia",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0018",
+      "frase": "No se si el sospechoso volverá a la escena del crimen.",
+      "subrayadas": [
+        {
+          "texto": "No se si",
+          "falta": true,
+          "correcta": "No sé si",
+          "explicacion": "Sé, del verbo saber, lleva tilde diacrítica."
+        },
+        {
+          "texto": "sospechoso",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "volverá",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "escena",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0019",
+      "frase": "Echo de menos los tiempos en que todo era más sencillo.",
+      "subrayadas": [
+        {
+          "texto": "Echo de menos",
+          "falta": false,
+          "explicacion": "Del verbo echar: se escribe sin h."
+        },
+        {
+          "texto": "tiempos",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "más",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "sencillo",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0020",
+      "frase": "El vigilante ojeó el periodico mientras esperaba el relevo.",
+      "subrayadas": [
+        {
+          "texto": "ojeó",
+          "falta": false,
+          "explicacion": "Ojear es mirar por encima: se escribe sin h."
+        },
+        {
+          "texto": "periodico",
+          "falta": true,
+          "correcta": "periódico",
+          "explicacion": "Esdrújula: debe llevar tilde."
+        },
+        {
+          "texto": "esperaba",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "relevo",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0021",
+      "frase": "Huvo varios heridos leves y uno grave que fue trasladado al hospital.",
+      "subrayadas": [
+        {
+          "texto": "Huvo",
+          "falta": true,
+          "correcta": "Hubo",
+          "explicacion": "El pretérito de haber se escribe con b: hubo."
+        },
+        {
+          "texto": "heridos",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "trasladado",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "hospital",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0022",
+      "frase": "Los vecinos oyeron gritos y abisaron a la policía de inmediato.",
+      "subrayadas": [
+        {
+          "texto": "oyeron",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "abisaron",
+          "falta": true,
+          "correcta": "avisaron",
+          "explicacion": "Avisar se escribe con v."
+        },
+        {
+          "texto": "policía",
+          "falta": false,
+          "explicacion": "Lleva tilde para marcar el hiato."
+        },
+        {
+          "texto": "inmediato",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0023",
+      "frase": "El presunto autor fue puesto a disposicion judicial en el plazo legal.",
+      "subrayadas": [
+        {
+          "texto": "presunto",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "disposicion",
+          "falta": true,
+          "correcta": "disposición",
+          "explicacion": "Aguda terminada en n: debe llevar tilde."
+        },
+        {
+          "texto": "judicial",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "plazo",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0024",
+      "frase": "Tenía la absoluta certeza de que alguien había forsado la ventana.",
+      "subrayadas": [
+        {
+          "texto": "Tenía",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "certeza",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "alguien",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "forsado",
+          "falta": true,
+          "correcta": "forzado",
+          "explicacion": "Forzar se escribe con z."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0025",
+      "frase": "La exibición de fuegos artificiales se suspendió por el viento.",
+      "subrayadas": [
+        {
+          "texto": "exibición",
+          "falta": true,
+          "correcta": "exhibición",
+          "explicacion": "Se escribe con h intercalada: exhibición."
+        },
+        {
+          "texto": "artificiales",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "suspendió",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "viento",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0026",
+      "frase": "El sospechoso se avalanzó sobre el agente y le arrebató la porra.",
+      "subrayadas": [
+        {
+          "texto": "avalanzó",
+          "falta": true,
+          "correcta": "abalanzó",
+          "explicacion": "Abalanzarse se escribe con b."
+        },
+        {
+          "texto": "agente",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "arrebató",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "porra",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0027",
+      "frase": "Al llegar, comprobaron que la puerta estaba entreabierta y el piso rebuelto.",
+      "subrayadas": [
+        {
+          "texto": "llegar",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "comprobaron",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "entreabierta",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "rebuelto",
+          "falta": true,
+          "correcta": "revuelto",
+          "explicacion": "Revolver y revuelto se escriben con v."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0028",
+      "frase": "Es necesario que vallas a la comisaría a ratificar la denuncia.",
+      "subrayadas": [
+        {
+          "texto": "vallas",
+          "falta": true,
+          "correcta": "vayas",
+          "explicacion": "Del verbo ir: vayas. Valla es una cerca."
+        },
+        {
+          "texto": "comisaría",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "ratificar",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "denuncia",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0029",
+      "frase": "El portavoz explico el motivo por el que se había retrasado la operación.",
+      "subrayadas": [
+        {
+          "texto": "portavoz",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "explico",
+          "falta": true,
+          "correcta": "explicó",
+          "explicacion": "Pretérito en tercera persona: aguda terminada en vocal, con tilde."
+        },
+        {
+          "texto": "por el que",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "retrasado",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0030",
+      "frase": "Hoy en dia, la ciberdelincuencia es una de las mayores amenazas.",
+      "subrayadas": [
+        {
+          "texto": "dia",
+          "falta": true,
+          "correcta": "día",
+          "explicacion": "Lleva tilde para marcar el hiato: día."
+        },
+        {
+          "texto": "ciberdelincuencia",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "mayores",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "amenazas",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0031",
+      "frase": "El testigo vió cómo el ladrón saltaba la balla del jardín.",
+      "subrayadas": [
+        {
+          "texto": "vió",
+          "falta": true,
+          "correcta": "vio",
+          "explicacion": "Vio es monosílabo a efectos ortográficos y no lleva tilde."
+        },
+        {
+          "texto": "cómo",
+          "falta": false,
+          "explicacion": "Interrogativa indirecta: cómo lleva tilde."
+        },
+        {
+          "texto": "balla",
+          "falta": true,
+          "correcta": "valla",
+          "explicacion": "Valla, en el sentido de cerca, se escribe con v."
+        },
+        {
+          "texto": "jardín",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0032",
+      "frase": "Es conbeniente que te alejes de esa zona hasta que se valla el humo.",
+      "subrayadas": [
+        {
+          "texto": "conbeniente",
+          "falta": true,
+          "correcta": "conveniente",
+          "explicacion": "Antes de v se escribe n: conveniente."
+        },
+        {
+          "texto": "alejes",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "valla",
+          "falta": true,
+          "correcta": "vaya",
+          "explicacion": "Del verbo ir: vaya."
+        },
+        {
+          "texto": "humo",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0033",
+      "frase": "Hecharon al alborotador del local porque estaba molestando a los clientes.",
+      "subrayadas": [
+        {
+          "texto": "Hecharon",
+          "falta": true,
+          "correcta": "Echaron",
+          "explicacion": "El verbo echar se escribe sin h."
+        },
+        {
+          "texto": "alborotador",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "porque",
+          "falta": false,
+          "explicacion": "Conjunción causal: junto y sin tilde."
+        },
+        {
+          "texto": "molestando",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0034",
+      "frase": "Iremos a la reunión aunque no nos hallan invitado formalmente.",
+      "subrayadas": [
+        {
+          "texto": "reunión",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "aunque",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "hallan",
+          "falta": true,
+          "correcta": "hayan",
+          "explicacion": "Del verbo haber: hayan. Hallan es del verbo hallar."
+        },
+        {
+          "texto": "formalmente",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0035",
+      "frase": "El médico le recetó un jarabe para la tos y le aconsejó reposo.",
+      "subrayadas": [
+        {
+          "texto": "médico",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "recetó",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "jarabe",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "aconsejó",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0036",
+      "frase": "Cuando el semáforo se puso en ámbar, el conductor aceleró bruscamente.",
+      "subrayadas": [
+        {
+          "texto": "semáforo",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "ámbar",
+          "falta": false,
+          "explicacion": "Llana terminada en r: lleva tilde."
+        },
+        {
+          "texto": "aceleró",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "bruscamente",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0037",
+      "frase": "El acusado se acojió a su derecho a no declarar ante el tribunal.",
+      "subrayadas": [
+        {
+          "texto": "acojió",
+          "falta": true,
+          "correcta": "acogió",
+          "explicacion": "Acoger se escribe con g."
+        },
+        {
+          "texto": "derecho",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "declarar",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "tribunal",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0038",
+      "frase": "Tuvieron que hervir el agua porque la red de abastecimiento estaba contaminada.",
+      "subrayadas": [
+        {
+          "texto": "Tuvieron",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "hervir",
+          "falta": false,
+          "explicacion": "Los verbos terminados en -bir se escriben con b, salvo hervir, servir y vivir."
+        },
+        {
+          "texto": "abastecimiento",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "contaminada",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0039",
+      "frase": "La declaración del testigo fue decisiba para resolver el caso.",
+      "subrayadas": [
+        {
+          "texto": "declaración",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "testigo",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "decisiba",
+          "falta": true,
+          "correcta": "decisiva",
+          "explicacion": "Los adjetivos terminados en -ivo/-iva se escriben con v."
+        },
+        {
+          "texto": "resolver",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    },
+    {
+      "id": "GC-ORT-0040",
+      "frase": "Aún no sabemos quién dejó abierta la verja del garaje.",
+      "subrayadas": [
+        {
+          "texto": "Aún",
+          "falta": false,
+          "explicacion": "Lleva tilde cuando equivale a todavía."
+        },
+        {
+          "texto": "quién",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "verja",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        },
+        {
+          "texto": "garaje",
+          "falta": false,
+          "explicacion": "Escrita correctamente."
+        }
+      ]
+    }
+  ]
+}

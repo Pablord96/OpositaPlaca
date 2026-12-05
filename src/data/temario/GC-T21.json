@@ -1,0 +1,670 @@
+{
+ "id": "GC-T21",
+ "cuerpo": "GC",
+ "numero": 21,
+ "bloque": 0,
+ "titulo": "Protección integral contra la violencia de género",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760"
+  },
+  {
+   "titulo": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial (texto consolidado), art. 89",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Objeto y principios (título preliminar, arts. 1 y 2)",
+   "texto": "La LO 1/2004 actúa contra la violencia que, como manifestación de la discriminación, la desigualdad y las relaciones de poder de los hombres sobre las mujeres, ejercen sobre ellas quienes sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia (art. 1.1).",
+   "puntos": [
+    "Finalidad: prevenir, sancionar y erradicar esta violencia y asistir a las mujeres y a sus hijos menores o menores a su cargo (art. 1.2).",
+    "Comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, amenazas, coacciones o privación arbitraria de libertad (art. 1.3), y la ejercida sobre familiares o allegados menores para dañar a la mujer (art. 1.4)."
+   ]
+  },
+  {
+   "titulo": "Sensibilización, prevención y detección (título I, arts. 3 a 16)",
+   "puntos": [
+    "Plan Estatal de Sensibilización y Prevención con carácter permanente (art. 3).",
+    "Educación: formación en derechos fundamentales e igualdad en todas las etapas y formación del profesorado (arts. 4 a 9).",
+    "Publicidad y medios: es ilícita la publicidad que use la imagen de la mujer de forma vejatoria o discriminatoria (art. 10); pueden pedir su cesación, entre otros, la Delegación Especial del Gobierno, el Instituto de la Mujer u órganos autonómicos, el Ministerio Fiscal y asociaciones de defensa de la mujer (art. 12). Los medios deben informar con objetividad y cuidado especial en el tratamiento gráfico (art. 14).",
+    "Sanidad: detección precoz y Comisión contra la Violencia de Género en el Consejo Interterritorial del SNS (arts. 15 y 16)."
+   ]
+  },
+  {
+   "titulo": "Derechos de las víctimas (título II, arts. 17 a 28)",
+   "puntos": [
+    "Derecho a la información (art. 18) y a servicios sociales de atención, emergencia, apoyo, acogida y recuperación integral, con atención permanente, urgente, especializada y multidisciplinar (art. 19).",
+    "Asistencia jurídica gratuita desde el momento inmediatamente previo a la denuncia, también para los causahabientes no partícipes (art. 20).",
+    "Trabajadoras: reducción o reordenación del tiempo de trabajo, movilidad geográfica, cambio de centro, suspensión con reserva de puesto y extinción; la suspensión y la extinción son situación legal de desempleo y la suspensión cotiza (art. 21). Programa específico de empleo (art. 22).",
+    "Acreditación: sentencia condenatoria, orden de protección u otra resolución judicial cautelar, informe del Ministerio Fiscal, o informe de los servicios sociales, especializados o de acogida (art. 23).",
+    "Funcionarias: reducción o reordenación del tiempo de trabajo, movilidad y excedencia; las ausencias por esta causa se consideran justificadas (arts. 24 a 26).",
+    "Ayuda de pago único si las rentas no superan el 75 % del SMI: seis meses de subsidio, o doce con discapacidad igual o superior al 33 % (art. 27). Prioridad en vivienda protegida y residencias públicas para mayores (art. 28)."
+   ]
+  },
+  {
+   "titulo": "Tutela institucional (título III, arts. 29 a 32)",
+   "puntos": [
+    "La Delegación del Gobierno contra la Violencia de Género formula las políticas públicas y elabora la Macroencuesta (art. 29). El Observatorio Estatal de Violencia sobre la Mujer asesora, evalúa y elabora informes (art. 30).",
+    "Unidades especializadas en las FCS del Estado para prevención y control de las medidas judiciales; cooperación de las Policías Locales; actuación conforme al Protocolo de Actuación de las FCS y de Coordinación con los Órganos Judiciales (art. 31).",
+    "Planes de colaboración y protocolos entre sanidad, Justicia, FCS, servicios sociales y organismos de igualdad (art. 32)."
+   ]
+  },
+  {
+   "titulo": "Tutela penal y judicial (títulos IV y V)",
+   "puntos": [
+    "La competencia de los antiguos Juzgados de Violencia sobre la Mujer la ejercen hoy las Secciones de Violencia sobre la Mujer de los Tribunales de Instancia: instrucción de los delitos de violencia de género, órdenes de protección y asuntos civiles de familia conexos (art. 89 LOPJ).",
+    "Orden de protección conforme al art. 544 ter LECrim (art. 62). Protección de la intimidad de las víctimas y posibilidad de vistas a puerta cerrada (art. 63).",
+    "Medidas judiciales: salida del domicilio, alejamiento con distancia fijada por el juez aunque la víctima haya dejado el lugar, prohibición de comunicación, acumulables o separadas (art. 64); suspensión de la patria potestad o custodia (art. 65) y del régimen de visitas (art. 66); suspensión de la tenencia de armas (art. 67).",
+    "Se adoptan por auto motivado, proporcional y necesario, con intervención del Ministerio Fiscal (art. 68), y pueden mantenerse durante los recursos (art. 69). Existe un Fiscal contra la Violencia sobre la Mujer con categoría de Fiscal de Sala (art. 70)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T21-001",
+   "enunciado": "Según el art. 1 LO 1/2004, la violencia de género es la que se ejerce sobre las mujeres por quienes:",
+   "opciones": [
+    "Convivan con ellas en el mismo domicilio, sea cual sea la relación.",
+    "Sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.",
+    "Sean familiares hasta el segundo grado.",
+    "Trabajen con ellas en la misma empresa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.1 LO 1/2004.",
+   "referencia": "art. 1.1 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-002",
+   "enunciado": "La violencia de género de la LO 1/2004 comprende:",
+   "opciones": [
+    "Todo acto de violencia física y psicológica, incluidas agresiones sexuales, amenazas, coacciones y privación arbitraria de libertad.",
+    "Solo la violencia física.",
+    "Solo los actos que causen lesiones.",
+    "Solo las agresiones sexuales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.3 LO 1/2004.",
+   "referencia": "art. 1.3 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-003",
+   "enunciado": "La violencia ejercida sobre los hijos menores de la mujer con el objetivo de causarle daño a ella:",
+   "opciones": [
+    "Es solo violencia doméstica.",
+    "No está contemplada en la ley.",
+    "Solo si el menor convive con el agresor.",
+    "También es violencia de género según la LO 1/2004."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1.4 LO 1/2004.",
+   "referencia": "art. 1.4 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-004",
+   "enunciado": "¿Desde qué momento tienen derecho las víctimas de violencia de género a asesoramiento jurídico gratuito?",
+   "opciones": [
+    "Desde que se admite la denuncia.",
+    "Desde que se dicta la orden de protección.",
+    "Desde el momento inmediatamente previo a la interposición de la denuncia.",
+    "Desde que se celebra el juicio oral."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 20.1 LO 1/2004.",
+   "referencia": "art. 20.1 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-005",
+   "enunciado": "¿Cuál de los siguientes NO es un medio para acreditar la situación de violencia de género según el art. 23 LO 1/2004?",
+   "opciones": [
+    "Una orden de protección.",
+    "Una declaración jurada de un vecino.",
+    "Un informe del Ministerio Fiscal.",
+    "Una sentencia condenatoria."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 23 LO 1/2004: sentencia, orden de protección u otra medida cautelar, informe fiscal o informe de servicios sociales o especializados.",
+   "referencia": "art. 23 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-006",
+   "enunciado": "La trabajadora víctima de violencia de género tiene derecho, entre otros, a:",
+   "opciones": [
+    "La reducción o reordenación de su tiempo de trabajo y a la movilidad geográfica.",
+    "Una pensión vitalicia.",
+    "La jubilación anticipada inmediata.",
+    "Un aumento salarial obligatorio."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.1 LO 1/2004.",
+   "referencia": "art. 21.1 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-007",
+   "enunciado": "¿Qué órgano formula las políticas públicas del Gobierno en relación con la violencia de género y elabora la Macroencuesta?",
+   "opciones": [
+    "El Observatorio Estatal de Violencia sobre la Mujer.",
+    "El Consejo General del Poder Judicial.",
+    "El Consejo Fiscal.",
+    "La Delegación del Gobierno contra la Violencia de Género."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 29.1 LO 1/2004.",
+   "referencia": "art. 29.1 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-008",
+   "enunciado": "Según el art. 31 LO 1/2004, el Gobierno establecerá en las Fuerzas y Cuerpos de Seguridad del Estado:",
+   "opciones": [
+    "Juzgados especiales de guardia.",
+    "Un registro público de agresores.",
+    "Unidades especializadas en la prevención de la violencia de género y en el control de la ejecución de las medidas judiciales.",
+    "Oficinas de mediación familiar."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 31.1 LO 1/2004.",
+   "referencia": "art. 31.1 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-009",
+   "enunciado": "La actuación de las FCS en violencia de género debe tener en cuenta:",
+   "opciones": [
+    "Exclusivamente las instrucciones del Ministerio de Igualdad.",
+    "El Protocolo de Actuación de las Fuerzas y Cuerpos de Seguridad y de Coordinación con los Órganos Judiciales.",
+    "Las indicaciones de la víctima en cada caso.",
+    "Los criterios particulares de cada agente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 31.3 LO 1/2004.",
+   "referencia": "art. 31.3 LO 1/2004",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T21-010",
+   "enunciado": "Recibida una solicitud de orden de protección, el Juez de Violencia sobre la Mujer y, en su caso, el Juez de Guardia actúan conforme a:",
+   "opciones": [
+    "El artículo 544 ter de la Ley de Enjuiciamiento Criminal.",
+    "El artículo 17 de la Constitución.",
+    "El artículo 57 del Código Penal.",
+    "El artículo 20 de la LO 1/2004."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 62 LO 1/2004.",
+   "referencia": "art. 62 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-011",
+   "enunciado": "En los procedimientos de violencia de género, los jueces pueden acordar que las vistas:",
+   "opciones": [
+    "Se retransmitan para garantizar la publicidad.",
+    "Se celebren sin la presencia del Fiscal.",
+    "Se celebren siempre ante jurado.",
+    "Se desarrollen a puerta cerrada y que las actuaciones sean reservadas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 63.2 LO 1/2004.",
+   "referencia": "art. 63.2 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-012",
+   "enunciado": "La prohibición de aproximación a la víctima puede acordarse:",
+   "opciones": [
+    "Solo si la víctima sigue en el domicilio.",
+    "Solo tras sentencia firme.",
+    "Aunque la persona protegida haya abandonado previamente el lugar.",
+    "Solo a petición del agresor."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 64.4 LO 1/2004.",
+   "referencia": "art. 64.4 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-013",
+   "enunciado": "¿Qué debe hacer el juez si NO acuerda la suspensión del régimen de visitas del inculpado respecto de los menores?",
+   "opciones": [
+    "Nada, se mantiene el régimen anterior automáticamente.",
+    "Pronunciarse en todo caso sobre la forma en que se ejercerá ese régimen.",
+    "Remitir la decisión a los servicios sociales.",
+    "Archivar el procedimiento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 66 LO 1/2004.",
+   "referencia": "art. 66 LO 1/2004",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T21-014",
+   "enunciado": "Las medidas restrictivas de derechos del capítulo de protección de la LO 1/2004 se adoptan:",
+   "opciones": [
+    "Mediante auto motivado, con intervención del Ministerio Fiscal.",
+    "Mediante providencia del secretario judicial.",
+    "Por resolución de la Delegación del Gobierno.",
+    "Mediante decreto del Ministerio Fiscal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 68 LO 1/2004.",
+   "referencia": "art. 68 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-015",
+   "enunciado": "¿Pueden mantenerse las medidas de protección tras la sentencia definitiva?",
+   "opciones": [
+    "No, se extinguen con la sentencia.",
+    "Solo si la víctima lo pide por escrito.",
+    "Solo si hay nueva denuncia.",
+    "Sí, durante la tramitación de los recursos, si se hace constar en la sentencia."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 69 LO 1/2004.",
+   "referencia": "art. 69 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-016",
+   "enunciado": "El juez puede acordar respecto del inculpado por violencia de género la suspensión del derecho a:",
+   "opciones": [
+    "Votar en las elecciones.",
+    "Conducir vehículos en todo caso.",
+    "La tenencia, porte y uso de armas, con obligación de depositarlas.",
+    "Ejercer su profesión en todo caso."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 67 LO 1/2004.",
+   "referencia": "art. 67 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-017",
+   "enunciado": "Según el art. 1.2 LO 1/2004, las medidas de protección integral tienen por finalidad:",
+   "opciones": [
+    "Únicamente castigar penalmente al agresor.",
+    "Prevenir, sancionar y erradicar esta violencia y prestar asistencia a las mujeres y a sus hijos menores víctimas.",
+    "Mediar entre los miembros de la pareja.",
+    "Regular el divorcio de mutuo acuerdo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.2 LO 1/2004.",
+   "referencia": "art. 1.2 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-018",
+   "enunciado": "La violencia de género del art. 1.1 LO 1/2004 exige que exista o haya existido entre agresor y víctima:",
+   "opciones": [
+    "Matrimonio o relación similar de afectividad, aun sin convivencia.",
+    "Convivencia durante al menos un año.",
+    "Hijos en común.",
+    "Inscripción como pareja de hecho."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1 LO 1/2004.",
+   "referencia": "art. 1.1 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-019",
+   "enunciado": "¿Qué plan debe poner en marcha el Gobierno con carácter permanente según el art. 3 LO 1/2004?",
+   "opciones": [
+    "Un Plan Nacional de Vivienda.",
+    "Un Plan de Igualdad en la Administración General del Estado.",
+    "Un Plan de Seguridad Vial.",
+    "Un Plan Estatal de Sensibilización y Prevención de la Violencia de Género."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 3.1 LO 1/2004.",
+   "referencia": "art. 3.1 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-020",
+   "enunciado": "Según el art. 4 LO 1/2004, el sistema educativo incluirá entre sus fines la formación en:",
+   "opciones": [
+    "La defensa personal obligatoria.",
+    "El derecho penal básico.",
+    "El respeto de los derechos y libertades fundamentales y de la igualdad entre hombres y mujeres.",
+    "La educación vial exclusivamente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.1 LO 1/2004.",
+   "referencia": "art. 4.1 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-021",
+   "enunciado": "Según el art. 10 LO 1/2004, se considera ilícita la publicidad que:",
+   "opciones": [
+    "Se emita en horario infantil.",
+    "Utilice la imagen de la mujer con carácter vejatorio o discriminatorio.",
+    "Anuncie productos de higiene femenina.",
+    "Esté protagonizada por mujeres."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 10 LO 1/2004, en relación con la Ley General de Publicidad.",
+   "referencia": "art. 10 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-022",
+   "enunciado": "¿Cuál de estos sujetos está legitimado para ejercer la acción de cesación de publicidad ilícita por utilizar de forma vejatoria la imagen de la mujer?",
+   "opciones": [
+    "El Ministerio Fiscal.",
+    "Cualquier empresa competidora.",
+    "El Defensor del Pueblo en exclusiva.",
+    "Los partidos políticos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 12 LO 1/2004: también la Delegación Especial del Gobierno, el Instituto de la Mujer u órgano autonómico equivalente y asociaciones cuyo único objetivo sea defender los intereses de la mujer.",
+   "referencia": "art. 12 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-023",
+   "enunciado": "En el seno de qué órgano se constituye la Comisión contra la Violencia de Género del ámbito sanitario?",
+   "opciones": [
+    "El Consejo General del Poder Judicial.",
+    "El Consejo de Estado.",
+    "La Conferencia de Presidentes.",
+    "El Consejo Interterritorial del Sistema Nacional de Salud."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 16 LO 1/2004.",
+   "referencia": "art. 16 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-024",
+   "enunciado": "La organización de los servicios sociales de atención a las víctimas responde, según el art. 19.1 LO 1/2004, a los principios de:",
+   "opciones": [
+    "Gratuidad parcial y atención en horario de oficina.",
+    "Copago y voluntariedad.",
+    "Atención permanente, actuación urgente, especialización de prestaciones y multidisciplinariedad profesional.",
+    "Centralización estatal y atención diferida."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 19.1 LO 1/2004.",
+   "referencia": "art. 19.1 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-025",
+   "enunciado": "En caso de fallecimiento de la víctima, ¿asiste el derecho a la asistencia jurídica gratuita a sus causahabientes?",
+   "opciones": [
+    "No, se extingue con la víctima.",
+    "Sí, siempre que no fueran partícipes en los hechos.",
+    "Solo a los hijos menores.",
+    "Solo si lo autoriza el Ministerio Fiscal."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 20.1 LO 1/2004.",
+   "referencia": "art. 20.1 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-026",
+   "enunciado": "La suspensión y la extinción del contrato de la trabajadora víctima de violencia de género dan lugar, según el art. 21.2 LO 1/2004, a:",
+   "opciones": [
+    "Situación legal de desempleo.",
+    "Pérdida del derecho a prestaciones.",
+    "Despido disciplinario.",
+    "Jubilación anticipada."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.2 LO 1/2004.",
+   "referencia": "art. 21.2 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-027",
+   "enunciado": "El tiempo de suspensión del contrato de la trabajadora víctima de violencia de género se considera:",
+   "opciones": [
+    "Tiempo no computable.",
+    "Periodo de vacaciones.",
+    "Excedencia voluntaria sin efectos.",
+    "Periodo de cotización efectiva a efectos de prestaciones de Seguridad Social y desempleo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 21.2 LO 1/2004.",
+   "referencia": "art. 21.2 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-028",
+   "enunciado": "Según el art. 24 LO 1/2004, la funcionaria víctima de violencia de género tiene derecho, entre otros, a:",
+   "opciones": [
+    "El ascenso automático de categoría.",
+    "La jubilación inmediata con haber completo.",
+    "La movilidad geográfica de centro de trabajo y a la excedencia.",
+    "Elegir libremente su retribución."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 24 LO 1/2004, en los términos de su legislación específica.",
+   "referencia": "art. 24 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-029",
+   "enunciado": "Las ausencias al trabajo de una funcionaria motivadas por la situación física o psicológica derivada de la violencia de género se consideran:",
+   "opciones": [
+    "Faltas leves.",
+    "Justificadas, en los términos de su legislación específica.",
+    "Injustificadas salvo parte médico de baja.",
+    "Causa de pérdida de destino."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 25 LO 1/2004.",
+   "referencia": "art. 25 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-030",
+   "enunciado": "La ayuda de pago único del art. 27 LO 1/2004 se concede a víctimas cuyas rentas no superen, en cómputo mensual:",
+   "opciones": [
+    "El 75 % del salario mínimo interprofesional, excluida la parte proporcional de dos pagas extraordinarias.",
+    "El 100 % del salario mínimo interprofesional.",
+    "El 50 % del salario mínimo interprofesional.",
+    "El doble del IPREM."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 27.1 LO 1/2004.",
+   "referencia": "art. 27.1 LO 1/2004",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T21-031",
+   "enunciado": "Como regla general, el importe de la ayuda del art. 27 LO 1/2004 equivale a:",
+   "opciones": [
+    "Doce meses de subsidio por desempleo.",
+    "Tres meses de salario mínimo.",
+    "Un año de pensión no contributiva.",
+    "Seis meses de subsidio por desempleo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 27.2 LO 1/2004: doce meses si la víctima tiene una discapacidad igual o superior al 33 %.",
+   "referencia": "art. 27.2 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-032",
+   "enunciado": "Si la víctima tiene reconocida una discapacidad igual o superior al 33 %, la ayuda del art. 27 LO 1/2004 equivale a:",
+   "opciones": [
+    "Seis meses de subsidio por desempleo.",
+    "Dieciocho meses de subsidio por desempleo.",
+    "Doce meses de subsidio por desempleo.",
+    "Veinticuatro meses de subsidio por desempleo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 27.2 LO 1/2004.",
+   "referencia": "art. 27.2 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-033",
+   "enunciado": "Según el art. 28 LO 1/2004, las víctimas de violencia de género son colectivo prioritario en el acceso a:",
+   "opciones": [
+    "Plazas de funcionario sin oposición.",
+    "Viviendas protegidas y residencias públicas para mayores.",
+    "Becas universitarias en todo caso.",
+    "Licencias de armas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 28 LO 1/2004.",
+   "referencia": "art. 28 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-034",
+   "enunciado": "¿Qué órgano elabora la Macroencuesta de Violencia contra las Mujeres según el art. 29 LO 1/2004?",
+   "opciones": [
+    "La Delegación del Gobierno contra la Violencia de Género.",
+    "El Instituto Nacional de Estadística.",
+    "El Centro de Investigaciones Sociológicas.",
+    "El Observatorio de la Infancia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 29.1 LO 1/2004.",
+   "referencia": "art. 29.1 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-035",
+   "enunciado": "Según el art. 31.2 LO 1/2004, ¿qué cuerpos cooperan con las FCS del Estado en asegurar el cumplimiento de las medidas judiciales de protección?",
+   "opciones": [
+    "Las Fuerzas Armadas.",
+    "La seguridad privada.",
+    "Los servicios de aduanas.",
+    "Las Policías Locales."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 31.2 LO 1/2004.",
+   "referencia": "art. 31.2 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-036",
+   "enunciado": "Los planes de colaboración del art. 32 LO 1/2004 deben implicar, entre otros, a:",
+   "opciones": [
+    "Solo a las Fuerzas y Cuerpos de Seguridad.",
+    "Solo a los colegios de abogados.",
+    "Las administraciones sanitarias, la Administración de Justicia, las Fuerzas y Cuerpos de Seguridad y los servicios sociales.",
+    "Exclusivamente a la Administración de Justicia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 32.1 LO 1/2004.",
+   "referencia": "art. 32.1 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-037",
+   "enunciado": "¿Qué protege especialmente el art. 63.1 LO 1/2004 en las actuaciones y procedimientos de violencia de género?",
+   "opciones": [
+    "La publicidad de las actuaciones.",
+    "La intimidad de las víctimas y, en especial, sus datos personales y los de sus descendientes.",
+    "La imagen pública del inculpado.",
+    "El secreto profesional del abogado del inculpado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 63.1 LO 1/2004.",
+   "referencia": "art. 63.1 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-038",
+   "enunciado": "Según el art. 64.1 LO 1/2004, el juez puede ordenar respecto del inculpado:",
+   "opciones": [
+    "La salida obligatoria del domicilio familiar y la prohibición de volver a él.",
+    "Su expulsión del territorio nacional.",
+    "La pérdida de la nacionalidad.",
+    "La inhabilitación absoluta inmediata."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 64.1 LO 1/2004.",
+   "referencia": "art. 64.1 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-039",
+   "enunciado": "La distancia mínima que el inculpado no puede rebasar respecto de la persona protegida la fija:",
+   "opciones": [
+    "La propia víctima.",
+    "La Policía en cada caso.",
+    "La Delegación del Gobierno.",
+    "El juez."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 64.3 LO 1/2004, bajo apercibimiento de incurrir en responsabilidad penal.",
+   "referencia": "art. 64.3 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-040",
+   "enunciado": "Las medidas de salida del domicilio, alejamiento y suspensión de las comunicaciones del art. 64 LO 1/2004 pueden acordarse:",
+   "opciones": [
+    "Solo de forma conjunta.",
+    "Solo una de ellas por procedimiento.",
+    "Acumulada o separadamente.",
+    "Solo tras sentencia firme."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 64.6 LO 1/2004.",
+   "referencia": "art. 64.6 LO 1/2004",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T21-041",
+   "enunciado": "Según el art. 65 LO 1/2004, el juez puede suspender para el inculpado:",
+   "opciones": [
+    "El derecho de sufragio.",
+    "El ejercicio de la patria potestad, guarda y custodia, tutela o curatela respecto de los menores que dependan de él.",
+    "La titularidad de sus bienes.",
+    "La nacionalidad española."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 65 LO 1/2004.",
+   "referencia": "art. 65 LO 1/2004",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T21-042",
+   "enunciado": "Las Secciones de Violencia sobre la Mujer de los Tribunales de Instancia conocen en el orden penal, entre otros supuestos, de:",
+   "opciones": [
+    "La adopción de las órdenes de protección a las víctimas, sin perjuicio de las competencias del juez de guardia.",
+    "El enjuiciamiento de todos los delitos graves.",
+    "Los recursos contra sentencias de las Audiencias Provinciales.",
+    "Los delitos fiscales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 89.5.c) LOPJ, que hoy recoge la competencia creada por la LO 1/2004.",
+   "referencia": "art. 89.5 LOPJ",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T21-043",
+   "enunciado": "En el orden civil, las Secciones de Violencia sobre la Mujer pueden conocer, entre otros, de los asuntos relativos a:",
+   "opciones": [
+    "Los arrendamientos urbanos.",
+    "Las sociedades mercantiles.",
+    "La propiedad horizontal.",
+    "El matrimonio, la guarda y custodia de hijos menores y la filiación."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 89.6 LOPJ.",
+   "referencia": "art. 89.6 LOPJ",
+   "dificultad": 3
+  }
+ ]
+}

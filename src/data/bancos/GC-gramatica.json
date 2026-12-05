@@ -1,0 +1,323 @@
+{
+  "id": "GC-GRA",
+  "cuerpo": "GC",
+  "actualizado": "2026-12-04",
+  "items": [
+    {
+      "id": "GC-GRA-0001",
+      "frase": "Habían muchas personas esperando en la puerta.",
+      "correcta": false,
+      "explicacion": "Haber, como verbo impersonal, se usa en singular.",
+      "forma_correcta": "Había muchas personas esperando en la puerta."
+    },
+    {
+      "id": "GC-GRA-0002",
+      "frase": "Había muchas personas esperando en la puerta.",
+      "correcta": true,
+      "explicacion": "Haber impersonal en singular: correcto."
+    },
+    {
+      "id": "GC-GRA-0003",
+      "frase": "Pienso de que deberíamos esperar al juez.",
+      "correcta": false,
+      "explicacion": "Dequeísmo: pensar no rige la preposición de.",
+      "forma_correcta": "Pienso que deberíamos esperar al juez."
+    },
+    {
+      "id": "GC-GRA-0004",
+      "frase": "Me di cuenta que había olvidado las llaves.",
+      "correcta": false,
+      "explicacion": "Queísmo: darse cuenta exige la preposición de.",
+      "forma_correcta": "Me di cuenta de que había olvidado las llaves."
+    },
+    {
+      "id": "GC-GRA-0005",
+      "frase": "Estoy seguro de que lo conseguirá.",
+      "correcta": true,
+      "explicacion": "Estar seguro de algo: la preposición es obligatoria."
+    },
+    {
+      "id": "GC-GRA-0006",
+      "frase": "Si tendría tiempo, iría contigo.",
+      "correcta": false,
+      "explicacion": "En la condicional con si se usa el pretérito imperfecto de subjuntivo, no el condicional.",
+      "forma_correcta": "Si tuviera tiempo, iría contigo."
+    },
+    {
+      "id": "GC-GRA-0007",
+      "frase": "Si tuviera tiempo, te ayudaría.",
+      "correcta": true,
+      "explicacion": "Correlación correcta: imperfecto de subjuntivo y condicional."
+    },
+    {
+      "id": "GC-GRA-0008",
+      "frase": "Le dije a mis compañeros que vinieran pronto.",
+      "correcta": false,
+      "explicacion": "El pronombre debe concordar en número con el complemento indirecto: les.",
+      "forma_correcta": "Les dije a mis compañeros que vinieran pronto."
+    },
+    {
+      "id": "GC-GRA-0009",
+      "frase": "Les entregué los documentos a los testigos.",
+      "correcta": true,
+      "explicacion": "Concordancia correcta del pronombre con el complemento indirecto plural."
+    },
+    {
+      "id": "GC-GRA-0010",
+      "frase": "Detrás mío había un hombre con gorra.",
+      "correcta": false,
+      "explicacion": "Con adverbios de lugar se usa de más pronombre personal, no el posesivo.",
+      "forma_correcta": "Detrás de mí había un hombre con gorra."
+    },
+    {
+      "id": "GC-GRA-0011",
+      "frase": "Detrás de mí había un hombre con gorra.",
+      "correcta": true,
+      "explicacion": "Uso correcto del adverbio con de y pronombre."
+    },
+    {
+      "id": "GC-GRA-0012",
+      "frase": "Hubieron varios incidentes durante el partido.",
+      "correcta": false,
+      "explicacion": "Haber impersonal: siempre en singular.",
+      "forma_correcta": "Hubo varios incidentes durante el partido."
+    },
+    {
+      "id": "GC-GRA-0013",
+      "frase": "Ha habido varios heridos en el accidente.",
+      "correcta": true,
+      "explicacion": "Haber impersonal en singular, también en tiempos compuestos."
+    },
+    {
+      "id": "GC-GRA-0014",
+      "frase": "Contra más corras, antes llegarás.",
+      "correcta": false,
+      "explicacion": "La forma culta de la correlación es cuanto más.",
+      "forma_correcta": "Cuanto más corras, antes llegarás."
+    },
+    {
+      "id": "GC-GRA-0015",
+      "frase": "Cuanto más lo pienso, menos lo entiendo.",
+      "correcta": true,
+      "explicacion": "Correlación correcta."
+    },
+    {
+      "id": "GC-GRA-0016",
+      "frase": "La dije a María que no viniera.",
+      "correcta": false,
+      "explicacion": "Laísmo: para el complemento indirecto se usa le, también en femenino.",
+      "forma_correcta": "Le dije a María que no viniera."
+    },
+    {
+      "id": "GC-GRA-0017",
+      "frase": "Ves a buscar el coche, por favor.",
+      "correcta": false,
+      "explicacion": "El imperativo de ir en segunda persona del singular es ve.",
+      "forma_correcta": "Ve a buscar el coche, por favor."
+    },
+    {
+      "id": "GC-GRA-0018",
+      "frase": "Ve a buscar el coche, por favor.",
+      "correcta": true,
+      "explicacion": "Imperativo correcto de ir."
+    },
+    {
+      "id": "GC-GRA-0019",
+      "frase": "Andó durante horas hasta encontrar ayuda.",
+      "correcta": false,
+      "explicacion": "El pretérito perfecto simple de andar es anduvo.",
+      "forma_correcta": "Anduvo durante horas hasta encontrar ayuda."
+    },
+    {
+      "id": "GC-GRA-0020",
+      "frase": "Anduvo durante horas hasta encontrar ayuda.",
+      "correcta": true,
+      "explicacion": "Forma verbal correcta."
+    },
+    {
+      "id": "GC-GRA-0021",
+      "frase": "Es más mejor esperar a que llegue la patrulla.",
+      "correcta": false,
+      "explicacion": "Mejor ya es comparativo: no admite más.",
+      "forma_correcta": "Es mejor esperar a que llegue la patrulla."
+    },
+    {
+      "id": "GC-GRA-0022",
+      "frase": "Es mejor que esperemos a la patrulla.",
+      "correcta": true,
+      "explicacion": "Comparativo usado correctamente."
+    },
+    {
+      "id": "GC-GRA-0023",
+      "frase": "Volvistes muy tarde anoche.",
+      "correcta": false,
+      "explicacion": "La segunda persona del singular del pretérito perfecto simple no lleva s final.",
+      "forma_correcta": "Volviste muy tarde anoche."
+    },
+    {
+      "id": "GC-GRA-0024",
+      "frase": "El agente, cuyo el arma estaba descargada, pidió refuerzos.",
+      "correcta": false,
+      "explicacion": "Cuyo concuerda con lo poseído y no admite artículo detrás.",
+      "forma_correcta": "El agente, cuya arma estaba descargada, pidió refuerzos."
+    },
+    {
+      "id": "GC-GRA-0025",
+      "frase": "El agente cuya placa estaba visible se identificó.",
+      "correcta": true,
+      "explicacion": "Uso correcto del relativo posesivo cuyo."
+    },
+    {
+      "id": "GC-GRA-0026",
+      "frase": "Este es el chico que su padre es policía.",
+      "correcta": false,
+      "explicacion": "Quesuismo: debe usarse el relativo posesivo cuyo.",
+      "forma_correcta": "Este es el chico cuyo padre es policía."
+    },
+    {
+      "id": "GC-GRA-0027",
+      "frase": "Hubiera ido si me lo habrías dicho.",
+      "correcta": false,
+      "explicacion": "En la prótasis con si no se usa el condicional.",
+      "forma_correcta": "Hubiera ido si me lo hubieras dicho."
+    },
+    {
+      "id": "GC-GRA-0028",
+      "frase": "Les escribí una carta a mi hermano.",
+      "correcta": false,
+      "explicacion": "El pronombre debe ir en singular, como el complemento indirecto.",
+      "forma_correcta": "Le escribí una carta a mi hermano."
+    },
+    {
+      "id": "GC-GRA-0029",
+      "frase": "Cerca nuestro hay una comisaría.",
+      "correcta": false,
+      "explicacion": "Con adverbios de lugar no se usa el posesivo.",
+      "forma_correcta": "Cerca de nosotros hay una comisaría."
+    },
+    {
+      "id": "GC-GRA-0030",
+      "frase": "Satisfacieron todas las demandas de los vecinos.",
+      "correcta": false,
+      "explicacion": "Satisfacer se conjuga como hacer: satisficieron.",
+      "forma_correcta": "Satisficieron todas las demandas de los vecinos."
+    },
+    {
+      "id": "GC-GRA-0031",
+      "frase": "El inspector previó las consecuencias de la operación.",
+      "correcta": true,
+      "explicacion": "Prever se conjuga como ver: previó."
+    },
+    {
+      "id": "GC-GRA-0032",
+      "frase": "El inspector preveyó las consecuencias de la operación.",
+      "correcta": false,
+      "explicacion": "Prever se conjuga como ver, no como proveer.",
+      "forma_correcta": "El inspector previó las consecuencias de la operación."
+    },
+    {
+      "id": "GC-GRA-0033",
+      "frase": "Habemos muchos interesados en el puesto.",
+      "correcta": false,
+      "explicacion": "Habemos con el sentido de somos o estamos no es propio de la lengua culta.",
+      "forma_correcta": "Somos muchos los interesados en el puesto."
+    },
+    {
+      "id": "GC-GRA-0034",
+      "frase": "Delante suya se encontraba el detenido.",
+      "correcta": false,
+      "explicacion": "Con adverbios de lugar se usa de más pronombre personal.",
+      "forma_correcta": "Delante de ella se encontraba el detenido."
+    },
+    {
+      "id": "GC-GRA-0035",
+      "frase": "Conducí durante toda la noche.",
+      "correcta": false,
+      "explicacion": "El pretérito de conducir es conduje.",
+      "forma_correcta": "Conduje durante toda la noche."
+    },
+    {
+      "id": "GC-GRA-0036",
+      "frase": "Hacen dos años que ingresó en la academia.",
+      "correcta": false,
+      "explicacion": "Hacer, con expresiones de tiempo, es impersonal y va en singular.",
+      "forma_correcta": "Hace dos años que ingresó en la academia."
+    },
+    {
+      "id": "GC-GRA-0037",
+      "frase": "Me recuerdo de aquel caso.",
+      "correcta": false,
+      "explicacion": "Recordar no es pronominal con de; se dice recuerdo aquel caso o me acuerdo de aquel caso.",
+      "forma_correcta": "Me acuerdo de aquel caso."
+    },
+    {
+      "id": "GC-GRA-0038",
+      "frase": "Me acuerdo de aquel caso.",
+      "correcta": true,
+      "explicacion": "Acordarse de algo: uso correcto."
+    },
+    {
+      "id": "GC-GRA-0039",
+      "frase": "El jefe ordenó de que nadie saliera.",
+      "correcta": false,
+      "explicacion": "Dequeísmo: ordenar no rige la preposición de.",
+      "forma_correcta": "El jefe ordenó que nadie saliera."
+    },
+    {
+      "id": "GC-GRA-0040",
+      "frase": "Informó de que la carretera estaba cortada.",
+      "correcta": true,
+      "explicacion": "Informar de algo: la preposición es correcta en este uso."
+    },
+    {
+      "id": "GC-GRA-0041",
+      "frase": "Insistió en que lo acompañáramos.",
+      "correcta": true,
+      "explicacion": "Insistir en algo: régimen correcto."
+    },
+    {
+      "id": "GC-GRA-0042",
+      "frase": "Me alegro de que hayas venido.",
+      "correcta": true,
+      "explicacion": "Alegrarse de algo: la preposición es obligatoria."
+    },
+    {
+      "id": "GC-GRA-0043",
+      "frase": "Me alegro que hayas venido.",
+      "correcta": false,
+      "explicacion": "Queísmo: alegrarse, como pronominal, exige de.",
+      "forma_correcta": "Me alegro de que hayas venido."
+    },
+    {
+      "id": "GC-GRA-0044",
+      "frase": "Lo vi salir del portal a las tres.",
+      "correcta": true,
+      "explicacion": "Uso correcto del pronombre de complemento directo."
+    },
+    {
+      "id": "GC-GRA-0045",
+      "frase": "Hay que tener en cuenta las circunstancias del caso.",
+      "correcta": true,
+      "explicacion": "Perífrasis de obligación impersonal correcta."
+    },
+    {
+      "id": "GC-GRA-0046",
+      "frase": "Se vende pisos en el centro.",
+      "correcta": false,
+      "explicacion": "En la pasiva refleja el verbo concuerda con el sujeto: pisos.",
+      "forma_correcta": "Se venden pisos en el centro."
+    },
+    {
+      "id": "GC-GRA-0047",
+      "frase": "Se venden pisos en el centro.",
+      "correcta": true,
+      "explicacion": "Pasiva refleja con concordancia correcta."
+    },
+    {
+      "id": "GC-GRA-0048",
+      "frase": "Ojalá que no llueva mañana.",
+      "correcta": true,
+      "explicacion": "Ojalá con subjuntivo: correcto."
+    }
+  ]
+}

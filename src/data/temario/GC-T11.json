@@ -1,0 +1,687 @@
+{
+ "id": "GC-T11",
+ "cuerpo": "GC",
+ "numero": 11,
+ "bloque": 0,
+ "titulo": "Protección de datos",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Disposiciones generales y principios (títulos I y II, arts. 1 a 10)",
+   "texto": "La LO 3/2018 adapta el ordenamiento español al Reglamento (UE) 2016/679 (RGPD) y garantiza los derechos digitales. La protección de datos es un derecho fundamental amparado por el art. 18.4 CE (art. 1).",
+   "puntos": [
+    "No se aplica a materias clasificadas ni a datos de fallecidos, salvo lo previsto en el art. 3; régimen electoral, instituciones penitenciarias y registros se rigen por su legislación específica y supletoriamente por el RGPD y la ley (art. 2).",
+    "Fallecidos: herederos y personas vinculadas pueden pedir acceso, rectificación o supresión salvo prohibición expresa del fallecido o de la ley (art. 3).",
+    "Exactitud (art. 4), deber de confidencialidad que subsiste tras la relación (art. 5) y consentimiento libre, específico, informado e inequívoco (art. 6).",
+    "Los mayores de catorce años consienten por sí mismos (art. 7). La obligación legal o el interés público como base exigen norma de la UE o con rango de ley (art. 8).",
+    "Categorías especiales: el solo consentimiento no basta para tratar datos cuyo fin principal sea identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico (art. 9). Datos penales solo con amparo legal (art. 10)."
+   ]
+  },
+  {
+   "titulo": "Derechos de las personas (título III, arts. 11 a 18)",
+   "puntos": [
+    "Información por capas: información básica (identidad del responsable, finalidad y derechos) y un medio para acceder al resto (art. 11).",
+    "Los derechos se ejercen directamente o por representante; la prueba de haber respondido recae en el responsable; la patria potestad actúa por los menores de catorce años; las actuaciones son gratuitas (art. 12).",
+    "Acceso: puede considerarse repetitivo más de una vez en seis meses sin causa legítima (art. 13). Rectificación indicando el dato y la corrección (art. 14). Supresión (art. 15), limitación (art. 16), portabilidad (art. 17) y oposición (art. 18), remitidos al RGPD."
+   ]
+  },
+  {
+   "titulo": "Tratamientos concretos (título IV, arts. 19 a 32)",
+   "puntos": [
+    "Presunciones de licitud: datos de contacto profesionales (art. 19), sistemas de información crediticia con un máximo de cinco años desde el vencimiento (art. 20), operaciones mercantiles (art. 21).",
+    "Videovigilancia (art. 22): no se puede captar el interior de un domicilio privado; las imágenes se suprimen en un mes salvo que deban conservarse para acreditar actos contra la integridad de personas, bienes o instalaciones, y en ese caso se ponen a disposición de la autoridad en setenta y dos horas; el deber de información se cumple con un dispositivo informativo visible.",
+    "Sistemas de exclusión publicitaria (art. 23) y protección de informantes de infracciones (art. 24).",
+    "Bloqueo (art. 32): al rectificar o suprimir, los datos se reservan solo para jueces, Ministerio Fiscal y Administraciones competentes durante el plazo de prescripción, y luego se destruyen."
+   ]
+  },
+  {
+   "titulo": "Responsable, encargado y delegado (títulos V y VI, arts. 28 a 43)",
+   "puntos": [
+    "El acceso del encargado para prestar el servicio no es comunicación de datos (art. 33).",
+    "Deben designar delegado de protección de datos, entre otros, los centros docentes y universidades (art. 34). Su cualificación puede acreditarse por certificación voluntaria (art. 35); no puede ser removido por ejercer sus funciones salvo dolo o negligencia grave (art. 36).",
+    "Si el afectado acude antes al delegado, este responde en un máximo de dos meses (art. 37). ENAC puede acreditar a las certificadoras (art. 39). Las transferencias internacionales se rigen por el RGPD y la ley (art. 40)."
+   ]
+  },
+  {
+   "titulo": "Autoridades de protección de datos (título VII, arts. 44 a 62)",
+   "puntos": [
+    "La AEPD es una autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia, que se relaciona con el Gobierno a través del Ministerio de Justicia (art. 44).",
+    "La Presidencia la dirige, representa y dicta resoluciones, circulares y directrices; la auxilia un Adjunto, que no puede recibir por delegación las funciones de los procedimientos del título VIII (art. 48).",
+    "Administraciones públicas y particulares tienen deber de colaboración con la AEPD (art. 52). Existen además autoridades autonómicas para su sector público (art. 57)."
+   ]
+  },
+  {
+   "titulo": "Procedimientos por posible vulneración (título VIII, arts. 63 a 69)",
+   "puntos": [
+    "Falta de atención de derechos: se inicia por admisión a trámite y se resuelve en seis meses; si no, la reclamación se entiende estimada (art. 64.1).",
+    "Posible infracción: acuerdo de inicio, de oficio o por reclamación; duración máxima de doce meses, tras los que caduca (art. 64.2).",
+    "Inadmisión de reclamaciones ajenas a la protección de datos, manifiestamente infundadas, abusivas o sin indicios racionales (art. 65). Actuaciones previas de investigación: máximo dieciocho meses (art. 67)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T11-001",
+   "enunciado": "¿A qué Reglamento europeo adapta el ordenamiento español la LO 3/2018?",
+   "opciones": [
+    "Al Reglamento (UE) 910/2014, de identificación electrónica.",
+    "Al Reglamento (UE) 2016/679, general de protección de datos.",
+    "Al Reglamento (UE) 2018/1725.",
+    "Al Reglamento (CE) 45/2001."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.a) LO 3/2018.",
+   "referencia": "art. 1 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-002",
+   "enunciado": "El derecho fundamental a la protección de datos personales está amparado por el artículo:",
+   "opciones": [
+    "18.4 de la Constitución.",
+    "20.1 de la Constitución.",
+    "105.b) de la Constitución.",
+    "24.1 de la Constitución."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.a) LO 3/2018.",
+   "referencia": "art. 1 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-003",
+   "enunciado": "¿Se aplica la LO 3/2018 a los tratamientos sometidos a la normativa sobre materias clasificadas?",
+   "opciones": [
+    "Sí, plenamente.",
+    "Solo en lo relativo a la seguridad de los datos.",
+    "Solo si los datos son de menores.",
+    "No."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.2.c) LO 3/2018.",
+   "referencia": "art. 2.2 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-004",
+   "enunciado": "Los herederos de una persona fallecida pueden solicitar el acceso a sus datos personales salvo que:",
+   "opciones": [
+    "Hayan pasado más de seis meses desde el fallecimiento.",
+    "El responsable del tratamiento se oponga.",
+    "El fallecido lo hubiera prohibido expresamente o así lo establezca una ley.",
+    "Sean mayores de edad todos los herederos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.1 LO 3/2018; la prohibición no afecta a los datos patrimoniales.",
+   "referencia": "art. 3.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-005",
+   "enunciado": "El deber de confidencialidad de quienes intervienen en un tratamiento de datos:",
+   "opciones": [
+    "Termina al finalizar la relación laboral.",
+    "Se mantiene aun cuando haya finalizado su relación con el responsable o encargado.",
+    "Solo afecta al responsable del tratamiento.",
+    "Se extingue a los cinco años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.3 LO 3/2018.",
+   "referencia": "art. 5 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-006",
+   "enunciado": "Según la LO 3/2018, el consentimiento del afectado debe ser una manifestación de voluntad:",
+   "opciones": [
+    "Libre, específica, informada e inequívoca.",
+    "Escrita y firmada ante notario.",
+    "Tácita, deducida de su silencio.",
+    "Verbal ante testigos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.1 LO 3/2018, por remisión al art. 4.11 RGPD.",
+   "referencia": "art. 6.1 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-007",
+   "enunciado": "¿A partir de qué edad puede un menor consentir por sí mismo el tratamiento de sus datos personales?",
+   "opciones": [
+    "Mayor de dieciséis años.",
+    "Mayor de doce años.",
+    "Mayor de dieciocho años.",
+    "Mayor de catorce años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 7.1 LO 3/2018.",
+   "referencia": "art. 7.1 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-008",
+   "enunciado": "¿Basta el solo consentimiento del afectado para tratar datos cuya finalidad principal sea identificar su religión u orientación sexual?",
+   "opciones": [
+    "Sí, si es expreso.",
+    "Sí, si es mayor de edad.",
+    "No.",
+    "Sí, si lo autoriza la AEPD."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.1 LO 3/2018, para evitar situaciones discriminatorias.",
+   "referencia": "art. 9.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-009",
+   "enunciado": "Los derechos de acceso, rectificación, supresión y oposición pueden ejercerse:",
+   "opciones": [
+    "Solo personalmente.",
+    "Directamente o por medio de representante legal o voluntario.",
+    "Solo a través de abogado.",
+    "Solo ante la AEPD."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 12.1 LO 3/2018.",
+   "referencia": "art. 12.1 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-010",
+   "enunciado": "Al ejercer el derecho de rectificación, el afectado debe:",
+   "opciones": [
+    "Indicar a qué datos se refiere y la corrección que ha de realizarse.",
+    "Abonar una tasa.",
+    "Acudir siempre en persona.",
+    "Aportar siempre un informe pericial."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14 LO 3/2018.",
+   "referencia": "art. 14 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-011",
+   "enunciado": "Según el art. 22 LO 3/2018, las imágenes de un sistema de videovigilancia privado deben suprimirse en el plazo máximo de:",
+   "opciones": [
+    "Quince días.",
+    "Tres meses.",
+    "Seis meses.",
+    "Un mes desde su captación."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 22.3 LO 3/2018, salvo que deban conservarse para acreditar actos contra personas o bienes.",
+   "referencia": "art. 22.3 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-012",
+   "enunciado": "Si una grabación de videovigilancia debe conservarse por acreditar actos que atenten contra la integridad de personas, bienes o instalaciones, debe ponerse a disposición de la autoridad en un plazo máximo de:",
+   "opciones": [
+    "Veinticuatro horas.",
+    "Un mes.",
+    "Setenta y dos horas desde que se conozca su existencia.",
+    "Cuarenta y ocho horas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 22.3 LO 3/2018.",
+   "referencia": "art. 22.3 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-013",
+   "enunciado": "¿Puede un sistema de videovigilancia captar imágenes del interior de un domicilio privado?",
+   "opciones": [
+    "Sí, con autorización del Delegado del Gobierno.",
+    "No, en ningún caso.",
+    "Sí, si se protege una infraestructura estratégica.",
+    "Sí, si lo autoriza el propietario del edificio colindante."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 22.2 LO 3/2018.",
+   "referencia": "art. 22.2 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-014",
+   "enunciado": "El deber de información en la videovigilancia se entiende cumplido mediante:",
+   "opciones": [
+    "Un dispositivo informativo en lugar suficientemente visible.",
+    "Una comunicación por escrito a cada persona grabada.",
+    "Un anuncio en el boletín oficial.",
+    "Una llamada telefónica a cada afectado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 22.4 LO 3/2018.",
+   "referencia": "art. 22.4 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-015",
+   "enunciado": "¿Cuál de las siguientes entidades debe designar en todo caso un delegado de protección de datos según el art. 34 LO 3/2018?",
+   "opciones": [
+    "Cualquier comercio minorista.",
+    "Las comunidades de propietarios.",
+    "Los talleres mecánicos.",
+    "Los centros docentes y las universidades."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 34.1.b) LO 3/2018.",
+   "referencia": "art. 34 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-016",
+   "enunciado": "Si el afectado se dirige al delegado de protección de datos antes de reclamar ante la AEPD, el delegado debe comunicarle su decisión en un plazo máximo de:",
+   "opciones": [
+    "Un mes.",
+    "Diez días.",
+    "Dos meses.",
+    "Tres meses."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 37.1 LO 3/2018.",
+   "referencia": "art. 37.1 LO 3/2018",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T11-017",
+   "enunciado": "La Agencia Española de Protección de Datos es:",
+   "opciones": [
+    "Un organismo autónomo dependiente del Ministerio del Interior.",
+    "Una autoridad administrativa independiente de ámbito estatal.",
+    "Un órgano del Consejo General del Poder Judicial.",
+    "Una sociedad mercantil estatal."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 44.1 LO 3/2018.",
+   "referencia": "art. 44.1 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-018",
+   "enunciado": "La AEPD se relaciona con el Gobierno a través del:",
+   "opciones": [
+    "Ministerio de Justicia.",
+    "Ministerio del Interior.",
+    "Ministerio de Hacienda.",
+    "Ministerio de Hacienda y Función Pública."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 44.1 LO 3/2018.",
+   "referencia": "art. 44.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-019",
+   "enunciado": "¿A qué tratamientos NO se aplica la LO 3/2018, según su art. 2.2?",
+   "opciones": [
+    "A los tratamientos realizados por las Administraciones públicas.",
+    "A los tratamientos de datos de menores de edad.",
+    "A los tratamientos realizados por empresas privadas.",
+    "A los tratamientos de datos de personas fallecidas, sin perjuicio de lo previsto en su art. 3."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.2.b) LO 3/2018.",
+   "referencia": "art. 2.2 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-020",
+   "enunciado": "Los tratamientos realizados al amparo de la legislación del régimen electoral general se rigen, según el art. 2.3 LO 3/2018:",
+   "opciones": [
+    "Exclusivamente por la LO 3/2018.",
+    "Solo por la Ley Electoral, sin supletoriedad.",
+    "Por su legislación específica y, supletoriamente, por el Reglamento (UE) 2016/679 y la LO 3/2018.",
+    "Por las circulares de la Junta Electoral Central únicamente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.3 LO 3/2018.",
+   "referencia": "art. 2.3 LO 3/2018",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T11-021",
+   "enunciado": "Según el art. 4 LO 3/2018, ¿es imputable al responsable la inexactitud de datos obtenidos directamente del afectado si adoptó medidas razonables para suprimirlos o rectificarlos sin dilación?",
+   "opciones": [
+    "Sí, siempre.",
+    "No.",
+    "Solo si los datos son de salud.",
+    "Solo si el afectado lo denuncia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.2.a) LO 3/2018.",
+   "referencia": "art. 4.2 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-022",
+   "enunciado": "Según el art. 8 LO 3/2018, el tratamiento basado en una obligación legal exige que lo prevea:",
+   "opciones": [
+    "Una norma de Derecho de la Unión Europea o una norma con rango de ley.",
+    "Una circular de la AEPD.",
+    "Una orden ministerial.",
+    "Un convenio colectivo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 8.1 LO 3/2018.",
+   "referencia": "art. 8.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-023",
+   "enunciado": "El tratamiento de datos sobre condenas penales para fines distintos de la prevención o enjuiciamiento de infracciones penales solo puede hacerse cuando lo ampare:",
+   "opciones": [
+    "El consentimiento verbal del afectado.",
+    "Una instrucción interna de la empresa.",
+    "Una resolución del alcalde.",
+    "Una norma de Derecho de la Unión, la LO 3/2018 u otras normas de rango legal."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 10.1 LO 3/2018.",
+   "referencia": "art. 10.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-024",
+   "enunciado": "La información básica que debe facilitarse al afectado cuando sus datos se obtienen de él incluye, al menos, según el art. 11.2 LO 3/2018:",
+   "opciones": [
+    "El presupuesto anual del responsable.",
+    "La lista de todos los empleados con acceso a los datos.",
+    "La identidad del responsable, la finalidad del tratamiento y la posibilidad de ejercer sus derechos.",
+    "El nombre del inspector de la AEPD asignado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 11.2 LO 3/2018.",
+   "referencia": "art. 11.2 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-025",
+   "enunciado": "Según el art. 12.7 LO 3/2018, las actuaciones del responsable para atender las solicitudes de ejercicio de derechos son, como regla general:",
+   "opciones": [
+    "De pago según tarifa oficial.",
+    "Gratuitas.",
+    "Sujetas a una tasa estatal.",
+    "Gratuitas solo para menores."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 12.7 LO 3/2018.",
+   "referencia": "art. 12.7 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-026",
+   "enunciado": "¿Quién puede ejercer en nombre de los menores de catorce años los derechos de acceso, rectificación u oposición?",
+   "opciones": [
+    "Los titulares de la patria potestad.",
+    "Solo el Ministerio Fiscal.",
+    "El propio centro educativo.",
+    "La AEPD de oficio."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 12.6 LO 3/2018.",
+   "referencia": "art. 12.6 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-027",
+   "enunciado": "Sobre quién recae la prueba de haber respondido a la solicitud de ejercicio de derechos del afectado:",
+   "opciones": [
+    "Sobre el afectado.",
+    "Sobre la AEPD.",
+    "Sobre el encargado del tratamiento en todo caso.",
+    "Sobre el responsable del tratamiento."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 12.4 LO 3/2018.",
+   "referencia": "art. 12.4 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-028",
+   "enunciado": "Según el art. 13.3 LO 3/2018, puede considerarse repetitivo el ejercicio del derecho de acceso más de una vez, sin causa legítima, en el plazo de:",
+   "opciones": [
+    "Un mes.",
+    "Un año.",
+    "Seis meses.",
+    "Tres meses."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 13.3 LO 3/2018.",
+   "referencia": "art. 13.3 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-029",
+   "enunciado": "¿Cuál de estos derechos regula el art. 17 LO 3/2018 remitiéndose al art. 20 del Reglamento (UE) 2016/679?",
+   "opciones": [
+    "El derecho al olvido en redes sociales.",
+    "El derecho a la portabilidad.",
+    "El derecho a la desconexión digital.",
+    "El derecho de petición."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17 LO 3/2018.",
+   "referencia": "art. 17 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-030",
+   "enunciado": "Según el art. 20 LO 3/2018, los datos de un deudor solo pueden mantenerse en un sistema de información crediticia mientras persista el incumplimiento, con un máximo de:",
+   "opciones": [
+    "Cinco años desde el vencimiento de la obligación.",
+    "Diez años.",
+    "Dos años.",
+    "Seis años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 20.1.d) LO 3/2018.",
+   "referencia": "art. 20.1.d) LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-031",
+   "enunciado": "Es lícito, según el art. 23 LO 3/2018, el tratamiento de datos que tenga por objeto:",
+   "opciones": [
+    "Enviar publicidad sin límite a cualquier persona.",
+    "Vender listas de teléfonos a terceros.",
+    "Crear perfiles ideológicos para campañas.",
+    "Evitar el envío de comunicaciones comerciales a quienes hubieran manifestado su oposición a recibirlas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 23.1 LO 3/2018.",
+   "referencia": "art. 23.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-032",
+   "enunciado": "El bloqueo de los datos, según el art. 32 LO 3/2018, procede cuando el responsable:",
+   "opciones": [
+    "Recibe una solicitud de acceso.",
+    "Contrata un encargado.",
+    "Rectifica o suprime los datos.",
+    "Designa un delegado de protección de datos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 32.1 LO 3/2018.",
+   "referencia": "art. 32.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-033",
+   "enunciado": "Transcurrido el plazo de prescripción de las posibles responsabilidades, los datos bloqueados deben:",
+   "opciones": [
+    "Publicarse.",
+    "Destruirse.",
+    "Transferirse a la AEPD.",
+    "Conservarse indefinidamente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 32.2 LO 3/2018.",
+   "referencia": "art. 32.2 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-034",
+   "enunciado": "¿Se considera comunicación de datos el acceso del encargado a los datos necesarios para prestar un servicio al responsable, si se cumple la normativa?",
+   "opciones": [
+    "No.",
+    "Sí, siempre.",
+    "Solo si el encargado es una Administración.",
+    "Solo si hay contraprestación económica."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 33.1 LO 3/2018.",
+   "referencia": "art. 33.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-035",
+   "enunciado": "El delegado de protección de datos que sea persona física integrada en la organización no puede ser removido ni sancionado por desempeñar sus funciones, salvo:",
+   "opciones": [
+    "Simple discrepancia con la dirección.",
+    "Reestructuración de la plantilla.",
+    "Petición de cualquier cliente.",
+    "Dolo o negligencia grave en su ejercicio."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 36.2 LO 3/2018.",
+   "referencia": "art. 36.2 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-036",
+   "enunciado": "¿Qué entidad puede acreditar a las instituciones de certificación según el art. 39 LO 3/2018?",
+   "opciones": [
+    "El Banco de España.",
+    "La Comisión Nacional de los Mercados y la Competencia.",
+    "La Entidad Nacional de Acreditación (ENAC).",
+    "El Consejo de Estado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 39 LO 3/2018.",
+   "referencia": "art. 39 LO 3/2018",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T11-037",
+   "enunciado": "¿Quién dirige la AEPD, ostenta su representación y dicta sus resoluciones, circulares y directrices?",
+   "opciones": [
+    "El Ministro de Justicia.",
+    "La Presidencia de la Agencia.",
+    "El Consejo Consultivo.",
+    "El Adjunto a la Presidencia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 48.1 LO 3/2018.",
+   "referencia": "art. 48.1 LO 3/2018",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T11-038",
+   "enunciado": "¿Qué funciones de la Presidencia de la AEPD no puede delegar en su Adjunto?",
+   "opciones": [
+    "Las relacionadas con los procedimientos del título VIII.",
+    "Las de representación institucional.",
+    "Las de elaborar la memoria anual.",
+    "Las de gestión de personal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 48.2 LO 3/2018.",
+   "referencia": "art. 48.2 LO 3/2018",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T11-039",
+   "enunciado": "Según el art. 52 LO 3/2018, ¿están obligados los particulares a proporcionar a la AEPD los datos e informes necesarios para su investigación?",
+   "opciones": [
+    "No, solo las Administraciones públicas.",
+    "Solo si lo ordena un juez.",
+    "Solo si son empresas cotizadas.",
+    "Sí, igual que las Administraciones públicas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 52.1 LO 3/2018.",
+   "referencia": "art. 52.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-040",
+   "enunciado": "Cuando el procedimiento ante la AEPD se refiere solo a la falta de atención de una solicitud de ejercicio de derechos, el plazo para resolver es de:",
+   "opciones": [
+    "Tres meses.",
+    "Doce meses.",
+    "Seis meses desde la notificación al reclamante del acuerdo de admisión a trámite.",
+    "Un mes."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 64.1 LO 3/2018.",
+   "referencia": "art. 64.1 LO 3/2018",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T11-041",
+   "enunciado": "Si transcurre el plazo para resolver el procedimiento por falta de atención de una solicitud de derechos, el interesado puede considerar su reclamación:",
+   "opciones": [
+    "Desestimada.",
+    "Estimada.",
+    "Caducada.",
+    "Archivada."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 64.1 LO 3/2018.",
+   "referencia": "art. 64.1 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-042",
+   "enunciado": "El procedimiento de la AEPD para determinar una posible infracción tiene una duración máxima, desde el acuerdo de inicio, de:",
+   "opciones": [
+    "Doce meses; después se produce su caducidad.",
+    "Seis meses; después se entiende estimado.",
+    "Dieciocho meses.",
+    "Tres años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 64.2 LO 3/2018.",
+   "referencia": "art. 64.2 LO 3/2018",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T11-043",
+   "enunciado": "La AEPD inadmitirá las reclamaciones que, entre otros supuestos:",
+   "opciones": [
+    "Se presenten por vía electrónica.",
+    "Se refieran a una Administración pública.",
+    "Las presente un menor de edad.",
+    "Carezcan manifiestamente de fundamento o sean abusivas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 65.2 LO 3/2018.",
+   "referencia": "art. 65.2 LO 3/2018",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T11-044",
+   "enunciado": "Las actuaciones previas de investigación de la AEPD no pueden durar más de:",
+   "opciones": [
+    "Seis meses.",
+    "Doce meses.",
+    "Dieciocho meses.",
+    "Tres meses."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 67.2 LO 3/2018.",
+   "referencia": "art. 67.2 LO 3/2018",
+   "dificultad": 3
+  }
+ ]
+}

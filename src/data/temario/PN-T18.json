@@ -1,0 +1,627 @@
+{
+  "id": "PN-T18",
+  "cuerpo": "PN",
+  "numero": 18,
+  "bloque": 0,
+  "titulo": "Delitos contra el patrimonio y contra el orden socioeconómico. El hurto. El robo. La extorsión. Robo y hurto de uso de vehículos a motor. Usurpación. De las defraudaciones: estafas; apropiación indebida; defraudaciones de fluido eléctrico y análogo.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal (texto consolidado), Libro II, Título XIII",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "Idea general",
+      "texto": "El Título XIII del Libro II del Código Penal agrupa los delitos contra el patrimonio y contra el orden socioeconómico. En casi todos ellos el umbral de 400 euros separa el tipo básico del delito leve, que se castiga con multa. Entre cónyuges no separados y parientes cercanos rige una excusa absolutoria para los delitos patrimoniales sin violencia ni intimidación (art. 268)."
+    },
+    {
+      "titulo": "El hurto (arts. 234 a 236)",
+      "puntos": [
+        "Tomar con ánimo de lucro cosas muebles ajenas sin la voluntad de su dueño: prisión de seis a dieciocho meses si lo sustraído excede de 400 euros; multa de uno a tres meses si no excede (art. 234.1 y 2).",
+        "Mitad superior si se neutralizan o inutilizan los dispositivos de alarma o seguridad de las cosas (art. 234.3).",
+        "Hurto agravado (prisión de uno a tres años): cosas de valor artístico o histórico, de primera necesidad con desabastecimiento, cableado de infraestructuras, productos agrarios de más de 400 euros, especial gravedad, abuso de la situación de la víctima, multirreincidencia, uso de menores de dieciséis años, organización criminal o teléfonos móviles (art. 235).",
+        "Hurto de posesión: el dueño que sustrae su cosa mueble de quien la tiene legítimamente (art. 236)."
+      ]
+    },
+    {
+      "titulo": "El robo (arts. 237 a 242)",
+      "puntos": [
+        "Apoderamiento con ánimo de lucro de cosas muebles ajenas empleando fuerza en las cosas o violencia o intimidación en las personas (art. 237).",
+        "Fuerza en las cosas: escalamiento, rompimiento de pared, techo o suelo o fractura de puerta o ventana, fractura de muebles cerrados, llaves falsas e inutilización de alarmas (art. 238).",
+        "Son llaves falsas las ganzúas, las llaves legítimas perdidas u obtenidas mediante infracción penal y cualesquiera otras no destinadas por el propietario; también tarjetas y mandos a distancia (art. 239).",
+        "Robo con fuerza: prisión de uno a tres años; de dos a cinco en casa habitada, edificio o local abiertos al público (arts. 240 y 241).",
+        "Robo con violencia o intimidación: prisión de dos a cinco años; de tres años y seis meses a cinco en casa habitada o local abierto al público; mitad superior con armas o atacando a quienes auxilien o persigan (art. 242)."
+      ]
+    },
+    {
+      "titulo": "Extorsión y robo y hurto de uso de vehículos (arts. 243 y 244)",
+      "puntos": [
+        "Extorsión: obligar a otro, con ánimo de lucro y violencia o intimidación, a realizar u omitir un acto o negocio jurídico en perjuicio de su patrimonio o de un tercero; prisión de uno a cinco años (art. 243).",
+        "Utilización ilegítima de vehículo a motor o ciclomotor ajeno sin ánimo de apropiárselo, restituyéndolo en un plazo no superior a 48 horas: trabajos en beneficio de la comunidad o multa; mitad superior con fuerza en las cosas; si no se restituye en plazo, hurto o robo; con violencia o intimidación, penas del art. 242 (art. 244)."
+      ]
+    },
+    {
+      "titulo": "Usurpación (arts. 245 a 247)",
+      "puntos": [
+        "Ocupar un inmueble o usurpar un derecho real inmobiliario con violencia o intimidación: prisión de uno a dos años (art. 245.1).",
+        "Ocupar sin autorización un inmueble, vivienda o edificio ajeno que no constituya morada, o mantenerse en él contra la voluntad del titular: multa de tres a seis meses (art. 245.2).",
+        "Alteración de lindes (art. 246) y distracción de aguas (art. 247)."
+      ]
+    },
+    {
+      "titulo": "Las defraudaciones (arts. 248 a 256)",
+      "puntos": [
+        "Estafa: engaño bastante, con ánimo de lucro, que produce error en otro y le induce a un acto de disposición en perjuicio propio o ajeno; prisión de seis meses a tres años; multa si no excede de 400 euros (art. 248).",
+        "Estafas informáticas y con tarjetas u otros instrumentos de pago distintos del efectivo (art. 249).",
+        "Estafa agravada (uno a seis años y multa): cosas de primera necesidad o viviendas, abuso de firma, patrimonio histórico, especial gravedad, más de 50.000 euros o elevado número de afectados, abuso de relaciones personales, estafa procesal (art. 250).",
+        "Administración desleal: infringir las facultades de administrar un patrimonio ajeno causando perjuicio (art. 252).",
+        "Apropiación indebida: apropiarse de dinero o cosas muebles recibidas en depósito, comisión o custodia con obligación de entregarlas o devolverlas, o negar haberlas recibido (art. 253). Apropiación de cosa mueble ajena fuera de esos supuestos: multa (art. 254).",
+        "Defraudación de fluido eléctrico, gas, agua o telecomunicaciones mediante mecanismos instalados, alteración de contadores u otros medios clandestinos: multa de tres a doce meses (art. 255). Uso de terminal de telecomunicación ajeno sin consentimiento (art. 256)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T18-001",
+      "enunciado": "El hurto se castiga con prisión de seis a dieciocho meses cuando la cuantía de lo sustraído:",
+      "opciones": [
+        "Excede de 400 euros.",
+        "Excede de 1.000 euros.",
+        "Excede de 300 euros."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 234.1 CP.",
+      "referencia": "art. 234.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-002",
+      "enunciado": "Si la cuantía de lo hurtado no excede de 400 euros y no concurre ninguna circunstancia del art. 235, la pena es:",
+      "opciones": [
+        "Prisión de tres a seis meses.",
+        "Multa de uno a tres meses.",
+        "Localización permanente de uno a tres meses."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 234.2 CP.",
+      "referencia": "art. 234.2 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-003",
+      "enunciado": "¿Qué elemento distingue el hurto del robo?",
+      "opciones": [
+        "En el hurto no existe ánimo de lucro.",
+        "El robo solo recae sobre inmuebles.",
+        "En el robo se emplea fuerza en las cosas o violencia o intimidación en las personas."
+      ],
+      "correcta": 2,
+      "explicacion": "Arts. 234 y 237 CP.",
+      "referencia": "arts. 234 y 237 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-004",
+      "enunciado": "Las penas del hurto se imponen en su mitad superior cuando:",
+      "opciones": [
+        "Se neutralizan o inutilizan los dispositivos de alarma o seguridad instalados en las cosas sustraídas.",
+        "El hurto se comete de noche.",
+        "El autor es menor de veintiún años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 234.3 CP.",
+      "referencia": "art. 234.3 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-005",
+      "enunciado": "¿Cuál de los siguientes supuestos convierte el hurto en agravado del art. 235 CP?",
+      "opciones": [
+        "Que el hurto se cometa en la vía pública.",
+        "Que los objetos sustraídos sean teléfonos móviles.",
+        "Que la víctima sea extranjera."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 235.1.10.º CP (salvo los que estén a la venta o exposición en comercios).",
+      "referencia": "art. 235.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-006",
+      "enunciado": "El hurto agravado del artículo 235 CP se castiga con prisión de:",
+      "opciones": [
+        "Dos a cinco años.",
+        "Seis a dieciocho meses.",
+        "Uno a tres años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 235.1 CP; en su mitad superior si concurren dos o más circunstancias (art. 235.2).",
+      "referencia": "art. 235 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-007",
+      "enunciado": "Utilizar a menores de dieciséis años para cometer un hurto:",
+      "opciones": [
+        "Es una circunstancia que agrava el hurto.",
+        "Exime al adulto de responsabilidad.",
+        "No tiene relevancia penal específica."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 235.1.8.º CP.",
+      "referencia": "art. 235.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-008",
+      "enunciado": "El dueño de una cosa mueble que la sustrae de quien la tiene legítimamente en su poder, con perjuicio de este:",
+      "opciones": [
+        "No comete delito, porque la cosa es suya.",
+        "Comete un delito castigado con multa de tres a doce meses.",
+        "Comete un robo con fuerza."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 236.1 CP (hurto de posesión).",
+      "referencia": "art. 236 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-009",
+      "enunciado": "¿Cuál de las siguientes NO es una forma de fuerza en las cosas del art. 238 CP?",
+      "opciones": [
+        "Escalamiento.",
+        "Uso de llaves falsas.",
+        "Arrebatar el bolso a la víctima por sorpresa."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 238 CP enumera escalamiento, rompimiento, fractura de muebles cerrados, llaves falsas e inutilización de alarmas.",
+      "referencia": "art. 238 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-010",
+      "enunciado": "A efectos del robo, ¿se considera llave falsa la llave legítima perdida por el propietario?",
+      "opciones": [
+        "Sí.",
+        "No, porque es la llave original.",
+        "Solo si se ha duplicado."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 239.2 CP.",
+      "referencia": "art. 239 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-011",
+      "enunciado": "¿Tienen la consideración de llaves a efectos del art. 239 CP las tarjetas magnéticas y los mandos a distancia?",
+      "opciones": [
+        "No, solo las llaves metálicas.",
+        "Sí, expresamente.",
+        "Solo las tarjetas, no los mandos."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 239, último párrafo, CP.",
+      "referencia": "art. 239 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-012",
+      "enunciado": "El robo con fuerza en las cosas del tipo básico se castiga con prisión de:",
+      "opciones": [
+        "Dos a cinco años.",
+        "Seis meses a dos años.",
+        "Uno a tres años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 240.1 CP.",
+      "referencia": "art. 240.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-013",
+      "enunciado": "El robo con fuerza cometido en casa habitada se castiga con prisión de:",
+      "opciones": [
+        "Dos a cinco años.",
+        "Uno a tres años.",
+        "Tres a seis años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 241.1 CP.",
+      "referencia": "art. 241.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-014",
+      "enunciado": "¿Sigue siendo casa habitada la morada cuyos moradores están accidentalmente ausentes cuando se comete el robo?",
+      "opciones": [
+        "No.",
+        "Sí.",
+        "Solo si la ausencia es inferior a veinticuatro horas."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 241.2 CP.",
+      "referencia": "art. 241.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-015",
+      "enunciado": "El robo con violencia o intimidación en las personas se castiga con prisión de:",
+      "opciones": [
+        "Uno a tres años.",
+        "Cuatro a ocho años.",
+        "Dos a cinco años, sin perjuicio de la pena por los actos de violencia física."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 242.1 CP.",
+      "referencia": "art. 242.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-016",
+      "enunciado": "El robo con violencia cometido en casa habitada se castiga con prisión de:",
+      "opciones": [
+        "Tres años y seis meses a cinco años.",
+        "Dos a cinco años.",
+        "Cinco a ocho años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 242.2 CP.",
+      "referencia": "art. 242.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-017",
+      "enunciado": "En el robo con violencia, la pena se impone en su mitad superior cuando el delincuente:",
+      "opciones": [
+        "Actúa de noche.",
+        "Hace uso de armas u otros medios igualmente peligrosos.",
+        "Es reincidente."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 242.3 CP.",
+      "referencia": "art. 242.3 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-018",
+      "enunciado": "Atendiendo a la menor entidad de la violencia o intimidación, en el robo con violencia puede imponerse:",
+      "opciones": [
+        "Solo multa.",
+        "La pena del hurto.",
+        "La pena inferior en grado."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 242.4 CP.",
+      "referencia": "art. 242.4 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-019",
+      "enunciado": "Obligar a otro con violencia o intimidación, y con ánimo de lucro, a firmar un contrato en perjuicio de su patrimonio es:",
+      "opciones": [
+        "Extorsión.",
+        "Estafa.",
+        "Coacciones."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 243 CP.",
+      "referencia": "art. 243 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-020",
+      "enunciado": "La extorsión se castiga con prisión de:",
+      "opciones": [
+        "Seis meses a tres años.",
+        "Uno a cinco años.",
+        "Dos a seis años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 243 CP.",
+      "referencia": "art. 243 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-021",
+      "enunciado": "En el hurto de uso de vehículos a motor, ¿en qué plazo máximo debe restituirse el vehículo?",
+      "opciones": [
+        "Veinticuatro horas.",
+        "Setenta y dos horas.",
+        "Cuarenta y ocho horas."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 244.1 CP.",
+      "referencia": "art. 244.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-022",
+      "enunciado": "Si el vehículo utilizado sin autorización no se restituye en el plazo legal:",
+      "opciones": [
+        "El hecho se castiga como hurto o robo, según el caso.",
+        "Se impone la pena en su mitad superior.",
+        "Se castiga como apropiación indebida."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 244.3 CP.",
+      "referencia": "art. 244.3 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-023",
+      "enunciado": "La utilización de un vehículo ajeno sin ánimo de apropiárselo empleando fuerza en las cosas:",
+      "opciones": [
+        "Se castiga siempre como robo con fuerza.",
+        "Se castiga con la pena del art. 244.1 en su mitad superior.",
+        "No tiene agravación."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 244.2 CP.",
+      "referencia": "art. 244.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-024",
+      "enunciado": "Si la utilización ilegítima de un vehículo se comete con violencia o intimidación en las personas:",
+      "opciones": [
+        "Se aplica la pena del art. 244.1 en su mitad superior.",
+        "Se castiga como coacciones.",
+        "Se imponen en todo caso las penas del art. 242."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 244.4 CP.",
+      "referencia": "art. 244.4 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-025",
+      "enunciado": "Ocupar sin autorización un inmueble ajeno que no constituya morada se castiga con:",
+      "opciones": [
+        "Multa de tres a seis meses.",
+        "Prisión de uno a dos años.",
+        "Prisión de seis meses a un año."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 245.2 CP. Si es morada, el hecho sería allanamiento.",
+      "referencia": "art. 245.2 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-026",
+      "enunciado": "La ocupación de un inmueble ajeno con violencia o intimidación se castiga con:",
+      "opciones": [
+        "Multa de tres a seis meses.",
+        "Prisión de uno a dos años, además de las penas por las violencias ejercidas.",
+        "Prisión de dos a cinco años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 245.1 CP.",
+      "referencia": "art. 245.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-027",
+      "enunciado": "Alterar los mojones que fijan los límites de propiedades contiguas es un delito de:",
+      "opciones": [
+        "Daños.",
+        "Estafa.",
+        "Usurpación (alteración de lindes)."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 246 CP.",
+      "referencia": "art. 246 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-028",
+      "enunciado": "¿Cuáles son los elementos de la estafa del artículo 248 CP?",
+      "opciones": [
+        "Ánimo de lucro, engaño bastante, error y acto de disposición en perjuicio propio o ajeno.",
+        "Ánimo de lucro, violencia y apoderamiento.",
+        "Engaño y apoderamiento de cosa mueble sin acto de disposición de la víctima."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 248 CP.",
+      "referencia": "art. 248 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-029",
+      "enunciado": "La estafa del tipo básico se castiga con prisión de:",
+      "opciones": [
+        "Uno a seis años.",
+        "Seis meses a tres años.",
+        "Uno a tres años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 248 CP.",
+      "referencia": "art. 248 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-030",
+      "enunciado": "Realizar operaciones utilizando fraudulentamente una tarjeta de crédito ajena en perjuicio de su titular es:",
+      "opciones": [
+        "Un hurto.",
+        "Una apropiación indebida.",
+        "Una estafa del artículo 249 CP."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 249.1.b) CP.",
+      "referencia": "art. 249.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-031",
+      "enunciado": "La estafa se agrava (art. 250 CP) cuando el valor de la defraudación supera:",
+      "opciones": [
+        "50.000 euros.",
+        "10.000 euros.",
+        "120.000 euros."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 250.1.5.º CP (o afecta a un elevado número de personas).",
+      "referencia": "art. 250.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-032",
+      "enunciado": "La estafa agravada del art. 250.1 CP se castiga con:",
+      "opciones": [
+        "Prisión de seis meses a tres años.",
+        "Prisión de uno a seis años y multa de seis a doce meses.",
+        "Prisión de dos a ocho años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 250.1 CP.",
+      "referencia": "art. 250.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-033",
+      "enunciado": "Manipular las pruebas en un procedimiento judicial para provocar error en el juez es:",
+      "opciones": [
+        "Falso testimonio en todo caso.",
+        "Obstrucción a la justicia sin pena de prisión.",
+        "Estafa procesal, una modalidad agravada de estafa."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 250.1.7.º CP.",
+      "referencia": "art. 250.1 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T18-034",
+      "enunciado": "Vender una cosa como libre ocultando la existencia de una carga sobre ella, en perjuicio del comprador, se castiga en el:",
+      "opciones": [
+        "Artículo 251 CP.",
+        "Artículo 254 CP.",
+        "Artículo 236 CP."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 251.2.º CP: prisión de uno a cuatro años.",
+      "referencia": "art. 251 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T18-035",
+      "enunciado": "Quien recibe dinero en depósito con obligación de devolverlo y se lo apropia en perjuicio de otro comete:",
+      "opciones": [
+        "Hurto.",
+        "Apropiación indebida.",
+        "Estafa informática."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 253.1 CP.",
+      "referencia": "art. 253.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T18-036",
+      "enunciado": "Negar haber recibido una cosa mueble recibida en custodia, en perjuicio de otro, es:",
+      "opciones": [
+        "Una estafa procesal.",
+        "Un hurto de posesión.",
+        "Una modalidad de apropiación indebida."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 253.1 CP.",
+      "referencia": "art. 253.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-037",
+      "enunciado": "Quien se apropia de una cosa mueble ajena fuera de los supuestos del art. 253 (por ejemplo, una cartera encontrada) es castigado, como regla, con:",
+      "opciones": [
+        "Multa de tres a seis meses.",
+        "Prisión de seis meses a tres años.",
+        "No comete delito."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 254.1 CP.",
+      "referencia": "art. 254.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-038",
+      "enunciado": "Quien teniendo facultades para administrar un patrimonio ajeno se excede en ellas causando un perjuicio comete:",
+      "opciones": [
+        "Apropiación indebida.",
+        "Administración desleal.",
+        "Extorsión."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 252.1 CP.",
+      "referencia": "art. 252.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-039",
+      "enunciado": "Alterar maliciosamente un contador de electricidad para defraudar es un delito castigado con:",
+      "opciones": [
+        "Prisión de seis meses a tres años.",
+        "Multa de uno a dos meses en todo caso.",
+        "Multa de tres a doce meses."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 255.1 CP. Si lo defraudado no excede de 400 euros, multa de uno a tres meses.",
+      "referencia": "art. 255 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-040",
+      "enunciado": "La defraudación de energía eléctrica para abastecer instalaciones usadas para el tráfico de drogas se castiga con:",
+      "opciones": [
+        "Prisión de seis a dieciocho meses o multa de doce a veinticuatro meses.",
+        "Multa de tres a doce meses.",
+        "Prisión de uno a tres años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 255.3 CP.",
+      "referencia": "art. 255.3 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T18-041",
+      "enunciado": "Usar sin consentimiento un terminal de telecomunicación ajeno causando a su titular un perjuicio económico de más de 400 euros se castiga con:",
+      "opciones": [
+        "Prisión de seis meses a un año.",
+        "Multa de tres a doce meses.",
+        "Multa de uno a tres meses."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 256 CP.",
+      "referencia": "art. 256 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T18-042",
+      "enunciado": "Según el art. 268 CP, están exentos de responsabilidad criminal por delitos patrimoniales causados entre sí, sin violencia ni intimidación:",
+      "opciones": [
+        "Cualquier persona que conviva con la víctima.",
+        "Los amigos íntimos de la víctima.",
+        "Los cónyuges no separados y los ascendientes, descendientes y hermanos."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 268.1 CP; quedan sujetos solo a responsabilidad civil.",
+      "referencia": "art. 268.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T18-043",
+      "enunciado": "La excusa absolutoria del art. 268 CP, ¿se aplica a los extraños que participan en el delito?",
+      "opciones": [
+        "No.",
+        "Sí, si actúan junto a un pariente.",
+        "Sí, si no obtienen beneficio."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 268.2 CP.",
+      "referencia": "art. 268.2 CP",
+      "dificultad": 2
+    }
+  ]
+}

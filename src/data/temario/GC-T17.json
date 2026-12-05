@@ -1,0 +1,476 @@
+{
+ "id": "GC-T17",
+ "cuerpo": "GC",
+ "numero": 17,
+ "bloque": 2,
+ "titulo": "Materias técnico-científicas. Tecnologías de la información y la comunicación",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley 11/2022, de 28 de junio, General de Telecomunicaciones (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10757"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Ley 11/2022, General de Telecomunicaciones: principios",
+   "puntos": [
+    "Regula redes y servicios de comunicaciones electrónicas, recursos asociados, equipos radioeléctricos y terminales y el dominio público radioeléctrico, al amparo del art. 149.1.21.ª CE; excluye lo audiovisual (art. 1).",
+    "Las telecomunicaciones son servicios de interés general en libre competencia (arts. 2 y 5). Solo son servicio público los del art. 4 (seguridad y defensa nacionales, seguridad pública, seguridad vial y protección civil); los esenciales para la defensa se reservan al Estado.",
+    "Basta notificar para ser operador; el Registro de operadores depende de la CNMC (art. 7)."
+   ]
+  },
+  {
+   "titulo": "Derechos y obligaciones",
+   "puntos": [
+    "Conservación del número al cambiar de operador (art. 33). Servicio universal para todos los consumidores, con banda ancha fija de al menos 10 Mbit/s descendentes (art. 37).",
+    "Secreto de las comunicaciones (arts. 18.3 y 55.2 CE); interceptaciones solo con autorización judicial (LECrim o LO 2/2002 del CNI) (art. 58). Conservación de datos para delitos graves según la Ley 25/2007 (art. 61).",
+    "112 gratuito para usuarios y autoridades (art. 74); alertas públicas por los operadores móviles en catástrofes (art. 75); acceso abierto a internet (art. 76)."
+   ]
+  },
+  {
+   "titulo": "Espectro e infracciones",
+   "puntos": [
+    "El espectro radioeléctrico es dominio público del Estado y se administra conforme a la UE y la UIT (art. 85).",
+    "Infracciones muy graves, graves y leves (art. 105); multas de hasta 20 millones de euros por las muy graves (art. 109); prescripción a los tres años, dos años y un año (art. 113)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T17-001",
+   "enunciado": "¿Qué ley regula actualmente las telecomunicaciones en España?",
+   "opciones": [
+    "La Ley 9/2014, de 9 de mayo.",
+    "La Ley 11/2022, de 28 de junio, General de Telecomunicaciones.",
+    "La Ley 32/2003, de 3 de noviembre.",
+    "La Ley 34/2002, de servicios de la sociedad de la información."
+   ],
+   "correcta": 1,
+   "explicacion": "Ley 11/2022, en vigor desde el 30 de junio de 2022.",
+   "referencia": "Ley 11/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T17-002",
+   "enunciado": "¿En qué título competencial de la Constitución se ampara la Ley General de Telecomunicaciones?",
+   "opciones": [
+    "El artículo 149.1.21.ª",
+    "El artículo 148.1.22.ª",
+    "El artículo 149.1.29.ª",
+    "El artículo 104."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1 Ley 11/2022.",
+   "referencia": "art. 1.1 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-003",
+   "enunciado": "¿Cuál de estos servicios queda excluido del ámbito de la Ley General de Telecomunicaciones?",
+   "opciones": [
+    "Las redes de comunicaciones electrónicas.",
+    "Los equipos radioeléctricos.",
+    "El dominio público radioeléctrico.",
+    "Los servicios de comunicación audiovisual."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1.2 Ley 11/2022: también los servicios de intercambio de vídeos a través de plataforma y los contenidos audiovisuales.",
+   "referencia": "art. 1.2 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-004",
+   "enunciado": "Según el art. 2 de la Ley 11/2022, las telecomunicaciones son:",
+   "opciones": [
+    "Servicios públicos reservados al Estado.",
+    "Actividades privadas sin regulación.",
+    "Servicios de interés general que se prestan en régimen de libre competencia.",
+    "Monopolios autonómicos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.1 Ley 11/2022.",
+   "referencia": "art. 2.1 Ley 11/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T17-005",
+   "enunciado": "¿Qué servicios de telecomunicaciones tienen la consideración de servicio público según la Ley 11/2022?",
+   "opciones": [
+    "Todos los servicios de telefonía.",
+    "Solo los vinculados a la seguridad y defensa nacionales, la seguridad pública, la seguridad vial y la protección civil del art. 4.",
+    "El acceso a internet.",
+    "La televisión digital terrestre."
+   ],
+   "correcta": 1,
+   "explicacion": "Arts. 2.2 y 4.1 Ley 11/2022.",
+   "referencia": "art. 4.1 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-006",
+   "enunciado": "Las redes y equipos de telecomunicaciones esenciales para la seguridad y defensa nacionales:",
+   "opciones": [
+    "Se reservan al Estado y se rigen por su normativa específica.",
+    "Se prestan en libre competencia.",
+    "Se adjudican por subasta.",
+    "Corresponden a las Comunidades Autónomas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.2 Ley 11/2022.",
+   "referencia": "art. 4.2 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-007",
+   "enunciado": "¿De qué organismo depende el Registro de operadores de telecomunicaciones?",
+   "opciones": [
+    "Del Ministerio del Interior.",
+    "De la Agencia Española de Protección de Datos.",
+    "Del Instituto Nacional de Ciberseguridad.",
+    "De la Comisión Nacional de los Mercados y la Competencia."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 7.1 Ley 11/2022.",
+   "referencia": "art. 7.1 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-008",
+   "enunciado": "¿Cuándo adquiere el interesado la condición de operador según el art. 7.2 de la Ley 11/2022?",
+   "opciones": [
+    "Cuando obtiene una licencia individual.",
+    "Tras superar una auditoría técnica.",
+    "Una vez realizada la notificación de su intención de prestar servicios.",
+    "Cuando lo autoriza el Consejo de Ministros."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7.2 Ley 11/2022.",
+   "referencia": "art. 7.2 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-009",
+   "enunciado": "¿Qué derecho garantiza el art. 33 de la Ley 11/2022 a los usuarios finales?",
+   "opciones": [
+    "Obtener gratis un terminal móvil.",
+    "Conservar sus números aunque cambien de operador.",
+    "Elegir el número de cualquier otro usuario.",
+    "No pagar las llamadas internacionales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 33.1 Ley 11/2022.",
+   "referencia": "art. 33 Ley 11/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T17-010",
+   "enunciado": "Según el art. 37 de la Ley 11/2022, el servicio universal es el conjunto de servicios garantizados para todos los consumidores:",
+   "opciones": [
+    "Con independencia de su localización geográfica, con una calidad determinada y a un precio asequible.",
+    "Solo en las capitales de provincia.",
+    "De forma gratuita en todo caso.",
+    "Solo para los mayores de 65 años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 37.1 Ley 11/2022.",
+   "referencia": "art. 37.1 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-011",
+   "enunciado": "¿Qué velocidad mínima de acceso a internet de banda ancha fija la Ley 11/2022 dentro del servicio universal?",
+   "opciones": [
+    "1 Mbit por segundo.",
+    "100 Mbit por segundo.",
+    "30 Mbit por segundo.",
+    "10 Mbit por segundo en sentido descendente."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 37.1.a) Ley 11/2022.",
+   "referencia": "art. 37.1 Ley 11/2022",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T17-012",
+   "enunciado": "¿Qué artículos de la Constitución cita el art. 58 de la Ley 11/2022 al obligar a los operadores a garantizar el secreto de las comunicaciones?",
+   "opciones": [
+    "Los artículos 20 y 21.",
+    "Los artículos 104 y 126.",
+    "Los artículos 18.3 y 55.2.",
+    "Los artículos 9.3 y 103."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 58.1 Ley 11/2022.",
+   "referencia": "art. 58.1 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-013",
+   "enunciado": "Los operadores están obligados a realizar interceptaciones de las comunicaciones:",
+   "opciones": [
+    "Cuando lo pida cualquier agente de policía.",
+    "Cuando se autoricen judicialmente conforme a la LECrim o a la LO 2/2002 del CNI.",
+    "Cuando lo solicite un particular perjudicado.",
+    "Nunca, porque está prohibido."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 58.2 Ley 11/2022.",
+   "referencia": "art. 58.2 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-014",
+   "enunciado": "La conservación y cesión de datos de tráfico de las comunicaciones a los agentes facultados para investigar delitos graves se rige por:",
+   "opciones": [
+    "La Ley 25/2007, de conservación de datos, con autorización judicial.",
+    "El Código Civil.",
+    "La Ley de Seguridad Ciudadana exclusivamente.",
+    "Las condiciones generales de cada operador."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 61 Ley 11/2022.",
+   "referencia": "art. 61 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-015",
+   "enunciado": "¿Cuál es el número de emergencia de acceso gratuito previsto en el art. 74 de la Ley 11/2022?",
+   "opciones": [
+    "El 091.",
+    "El 062.",
+    "El 016.",
+    "El 112."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 74.1 Ley 11/2022: sin contraprestación ni medio de pago.",
+   "referencia": "art. 74 Ley 11/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T17-016",
+   "enunciado": "El servicio de comunicaciones de emergencia es gratuito:",
+   "opciones": [
+    "Solo para los usuarios con contrato.",
+    "Solo para las autoridades.",
+    "Para los usuarios y para las autoridades receptoras de las comunicaciones.",
+    "Solo para llamadas desde teléfono fijo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 74.1 Ley 11/2022.",
+   "referencia": "art. 74 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-017",
+   "enunciado": "¿Qué deben transmitir los operadores móviles en casos de grandes catástrofes o emergencias inminentes?",
+   "opciones": [
+    "Publicidad institucional.",
+    "Alertas públicas a los usuarios finales afectados.",
+    "La ubicación de todos sus clientes a la prensa.",
+    "Mensajes de recarga gratuita."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 75.1 Ley 11/2022 (sistema ES-Alert).",
+   "referencia": "art. 75 Ley 11/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T17-018",
+   "enunciado": "El derecho de los usuarios a acceder y distribuir contenidos y usar las aplicaciones y equipos de su elección a través de internet se denomina en la ley:",
+   "opciones": [
+    "Acceso abierto a internet.",
+    "Servicio universal.",
+    "Portabilidad.",
+    "Itinerancia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 76.1 Ley 11/2022.",
+   "referencia": "art. 76 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-019",
+   "enunciado": "Según el art. 85 de la Ley 11/2022, el espectro radioeléctrico es:",
+   "opciones": [
+    "Un bien privado de los operadores.",
+    "Un bien comunal de los ayuntamientos.",
+    "Un bien de titularidad autonómica.",
+    "Un bien de dominio público cuya titularidad y administración corresponden al Estado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 85.1 Ley 11/2022.",
+   "referencia": "art. 85.1 Ley 11/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T17-020",
+   "enunciado": "¿Qué organismo internacional emite resoluciones y recomendaciones que se tienen en cuenta en la administración del espectro radioeléctrico?",
+   "opciones": [
+    "La Organización Mundial del Comercio.",
+    "La UNESCO.",
+    "La Unión Internacional de Telecomunicaciones.",
+    "La Interpol."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 85.1 Ley 11/2022.",
+   "referencia": "art. 85.1 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-021",
+   "enunciado": "¿Cómo se clasifican las infracciones en materia de telecomunicaciones?",
+   "opciones": [
+    "Delitos y faltas.",
+    "Muy graves, graves y leves.",
+    "Graves y leves.",
+    "De primer, segundo y tercer grado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 105 Ley 11/2022.",
+   "referencia": "art. 105 Ley 11/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T17-022",
+   "enunciado": "Con carácter general, las infracciones muy graves en materia de telecomunicaciones se sancionan con multa de hasta:",
+   "opciones": [
+    "Veinte millones de euros.",
+    "Seiscientos mil euros.",
+    "Dos millones de euros.",
+    "Cien millones de euros."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 109.1.a) Ley 11/2022.",
+   "referencia": "art. 109 Ley 11/2022",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T17-023",
+   "enunciado": "Las infracciones muy graves en materia de telecomunicaciones prescriben a los:",
+   "opciones": [
+    "Dos años.",
+    "Cinco años.",
+    "Cuatro años.",
+    "Tres años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 113.1 Ley 11/2022: las graves a los dos años y las leves al año.",
+   "referencia": "art. 113 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-024",
+   "enunciado": "Las infracciones leves en materia de telecomunicaciones prescriben:",
+   "opciones": [
+    "A los seis meses.",
+    "A los dos años.",
+    "Al año.",
+    "A los tres meses."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 113.1 Ley 11/2022.",
+   "referencia": "art. 113 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-025",
+   "enunciado": "Según el art. 5 de la Ley 11/2022, la instalación y explotación de redes y la prestación de servicios de comunicaciones electrónicas se realiza:",
+   "opciones": [
+    "Mediante concesión administrativa exclusiva.",
+    "En régimen de libre competencia, sin más limitaciones que las de la ley.",
+    "En monopolio estatal.",
+    "Solo por empresas públicas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5 Ley 11/2022.",
+   "referencia": "art. 5 Ley 11/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T17-026",
+   "enunciado": "¿Qué tipo de interceptación regula el art. 59 de la Ley 11/2022?",
+   "opciones": [
+    "La de señales no dirigidas al público por los servicios técnicos para controlar el espectro o localizar interferencias.",
+    "Las escuchas policiales sin control judicial.",
+    "La lectura de correos electrónicos por el empleador.",
+    "La grabación de llamadas por los propios usuarios."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 59.1 Ley 11/2022, minimizando el riesgo de afectar al contenido.",
+   "referencia": "art. 59 Ley 11/2022",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T17-027",
+   "enunciado": "¿Qué carácter tiene el Registro de operadores?",
+   "opciones": [
+    "Secreto.",
+    "Reservado a las Fuerzas y Cuerpos de Seguridad.",
+    "Accesible solo a los operadores inscritos.",
+    "Público, con acceso por medios electrónicos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 7.1 Ley 11/2022; se regula por real decreto.",
+   "referencia": "art. 7.1 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-028",
+   "enunciado": "El servicio universal se presta, según el art. 37 de la Ley 11/2022, en condiciones de:",
+   "opciones": [
+    "Exclusividad de la fibra óptica.",
+    "Monopolio del operador histórico.",
+    "Neutralidad tecnológica.",
+    "Gratuidad absoluta."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 37.1 Ley 11/2022.",
+   "referencia": "art. 37.1 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-029",
+   "enunciado": "¿Qué organismo puede fijar por circular características y condiciones para la conservación de los números?",
+   "opciones": [
+    "La Agencia Española de Protección de Datos.",
+    "La Comisión Nacional de los Mercados y la Competencia.",
+    "El Defensor del Pueblo.",
+    "El Consejo de Consumidores y Usuarios."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 33.1 Ley 11/2022.",
+   "referencia": "art. 33 Ley 11/2022",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T17-030",
+   "enunciado": "El derecho de acceso abierto a internet se reconoce a los usuarios finales:",
+   "opciones": [
+    "Con independencia de su ubicación y del origen o destino de la información.",
+    "Solo dentro de su municipio.",
+    "Solo para contenidos nacionales.",
+    "Solo si contratan una tarifa premium."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 76.1 Ley 11/2022, sin perjuicio de la licitud de los contenidos.",
+   "referencia": "art. 76 Ley 11/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T17-031",
+   "enunciado": "¿Desde cuándo se computa la prescripción de las infracciones en materia de telecomunicaciones?",
+   "opciones": [
+    "Desde que las conoce la Administración.",
+    "Desde la denuncia del usuario.",
+    "Desde la firmeza de la sanción.",
+    "Desde el día en que se hubieran cometido."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 113.1 Ley 11/2022; en las continuadas, desde que cesa la actividad infractora.",
+   "referencia": "art. 113 Ley 11/2022",
+   "dificultad": 2
+  }
+ ]
+}

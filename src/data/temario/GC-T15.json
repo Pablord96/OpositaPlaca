@@ -1,0 +1,968 @@
+{
+ "id": "GC-T15",
+ "cuerpo": "GC",
+ "numero": 15,
+ "bloque": 0,
+ "titulo": "Fuerzas y Cuerpos de Seguridad. Guardia Civil",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859"
+  },
+  {
+   "titulo": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12474"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "LO 2/1986: disposiciones generales y principios básicos (título I)",
+   "texto": "La seguridad pública es competencia exclusiva del Estado y su mantenimiento corresponde al Gobierno de la Nación (art. 1). Son Fuerzas y Cuerpos de Seguridad los del Estado (Policía Nacional y Guardia Civil), los de las Comunidades Autónomas y los de las Corporaciones Locales (art. 2), que actúan por el principio de cooperación recíproca (art. 3).",
+   "puntos": [
+    "Principios básicos de actuación (art. 5): adecuación al ordenamiento (neutralidad, imparcialidad, integridad, sin que la obediencia debida ampare órdenes delictivas), relaciones con la comunidad (congruencia, oportunidad y proporcionalidad; armas solo ante riesgo racionalmente grave), tratamiento de detenidos (identificarse al detener), dedicación profesional en cualquier tiempo y lugar, secreto profesional y responsabilidad personal y directa.",
+    "Formación profesional y permanente; sin derecho de huelga; puestos por mérito, capacidad y antigüedad (art. 6). Son agentes de la autoridad, y tienen consideración de autoridad, a efectos de su protección penal, ante atentados con armas de fuego, explosivos u otros medios de análoga peligrosidad (art. 7). La Guardia Civil solo es fuerza armada en misiones militares (art. 7.3). Prisión en establecimientos ordinarios con separación (art. 8)."
+   ]
+  },
+  {
+   "titulo": "LO 2/1986: Fuerzas y Cuerpos de Seguridad del Estado (título II)",
+   "puntos": [
+    "Policía Nacional: instituto armado de naturaleza civil dependiente del Ministro del Interior. Guardia Civil: instituto armado de naturaleza militar que depende del Ministro del Interior en las funciones que le atribuye la ley y del de Defensa en las misiones de carácter militar; en guerra y estado de sitio, solo de Defensa (art. 9). Mando superior: Ministro del Interior (art. 10).",
+    "Funciones comunes (art. 11) y reparto territorial: Policía Nacional en capitales de provincia y términos y núcleos urbanos que el Gobierno determine; Guardia Civil en el resto del territorio y su mar territorial. En caso de conflicto, actúa el Cuerpo que hizo las primeras diligencias (art. 11).",
+    "Exclusivas de la Guardia Civil, entre otras: armas y explosivos, resguardo fiscal, tráfico interurbano, custodia de vías terrestres, costas, fronteras, puertos y aeropuertos, protección de la naturaleza y conducción interurbana de presos (art. 12.1.B). Los guardias civiles no pueden pertenecer a partidos ni a sindicatos (art. 15).",
+    "Policía Judicial: unidades dependientes orgánicamente del Ministerio del Interior y funcionalmente de jueces, tribunales y Fiscal; diploma obligatorio; no pueden ser apartadas sin autorización judicial o fiscal (arts. 29 a 36)."
+   ]
+  },
+  {
+   "titulo": "LO 2/1986: policías autonómicas y locales y coordinación (títulos III a V)",
+   "puntos": [
+    "Policías autonómicas: institutos armados de naturaleza civil; la licencia de armas la otorga el Gobierno de la Nación; en servicios concurrentes mandan los mandos de las FCSE (arts. 41 y 46). Unidades adscritas del CNP (art. 47). Consejo de Política de Seguridad presidido por el Ministro del Interior (art. 48), con Comité de Expertos de ocho miembros (art. 49).",
+    "Policías locales: donde no existan, sus funciones las ejercen los auxiliares, guardas o similares (art. 51); funciones como instruir atestados por accidentes en el casco urbano (art. 53). Junta Local de Seguridad presidida por el Alcalde (art. 54)."
+   ]
+  },
+  {
+   "titulo": "Ley 29/2014: disposiciones generales (título preliminar)",
+   "puntos": [
+    "Objeto: el régimen del personal de la Guardia Civil, Cuerpo de Seguridad del Estado de naturaleza militar (art. 1). Se aplican supletoriamente los principios generales del personal de la AGE si no contradicen su legislación específica (art. 2).",
+    "Son guardias civiles los españoles vinculados por una relación de servicios profesionales permanente; son militares de carrera de la Guardia Civil; la condición se adquiere con el primer empleo conferido por el Rey y refrendado por el Ministro de Defensa (art. 3), previo juramento o promesa ante la Bandera (art. 4).",
+    "Igualdad y conciliación (art. 5); código de conducta y reglas de comportamiento (arts. 6 y 7)."
+   ]
+  },
+  {
+   "titulo": "Ley 29/2014: competencias en materia de personal (título I)",
+   "puntos": [
+    "Consejo de Ministros: plantillas, provisión de plazas y directrices de promoción (art. 8).",
+    "Ministro de Defensa: ascensos y situaciones administrativas. Ministro del Interior: destinos y retribuciones. Conjuntamente: selección, formación y perfeccionamiento (art. 9).",
+    "Secretario de Estado de Seguridad (art. 10), Subsecretario de Defensa (art. 11) y Director General de la Guardia Civil (art. 12). Consejo Superior de la Guardia Civil, órgano asesor y consultivo (art. 13), y Consejo de la Guardia Civil, con representantes de los guardias civiles (art. 14)."
+   ]
+  },
+  {
+   "titulo": "Ley 29/2014: ordenación del personal (título II)",
+   "puntos": [
+    "Funciones operativas, técnicas, logísticas, administrativas y docentes, mediante acciones directivas (incluido el mando), de gestión y ejecutivas (art. 15).",
+    "Escalas de oficiales, suboficiales y cabos y guardias; se crean o suprimen por ley (art. 16). Los suboficiales son el eslabón fundamental de la estructura orgánica (art. 17).",
+    "Empleos (art. 18): oficiales generales (Teniente General, General de División, General de Brigada); oficiales (Coronel, Teniente Coronel, Comandante, Capitán, Teniente); suboficiales (Suboficial Mayor, Subteniente, Brigada, Sargento Primero, Sargento); cabos y guardias (Cabo Mayor, Cabo Primero, Cabo, Guardia Civil). Dentro de cada empleo, orden por antigüedad.",
+    "Empleos eventuales (art. 19) y honoríficos concedidos por el Consejo de Ministros a propuesta del Ministro de Defensa (art. 20). Escalafón (art. 21), capacidades profesionales (art. 22) y especialidades (art. 23)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T15-001",
+   "enunciado": "Según la LO 2/1986, ¿a quién corresponde el mantenimiento de la Seguridad Pública?",
+   "opciones": [
+    "A las Comunidades Autónomas.",
+    "Al Gobierno de la Nación.",
+    "Al Ministerio Fiscal.",
+    "A los Ayuntamientos."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 1.1 dice que la Seguridad Pública es competencia exclusiva del Estado y que su mantenimiento corresponde al Gobierno de la Nación.",
+   "referencia": "art. 1.1 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-002",
+   "enunciado": "¿Cuál de los siguientes NO es una Fuerza y Cuerpo de Seguridad según el artículo 2 de la LO 2/1986?",
+   "opciones": [
+    "El personal de seguridad privada.",
+    "Los Cuerpos de Policía dependientes de las Corporaciones Locales.",
+    "Los Cuerpos de Policía dependientes de las Comunidades Autónomas.",
+    "La Policía Nacional."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 2 enumera tres grupos: FCSE, policías autonómicas y policías locales. La seguridad privada colabora con ellas (art. 4.2), pero no forma parte de ellas.",
+   "referencia": "arts. 2 y 4.2 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-003",
+   "enunciado": "¿Qué principio rige la actuación conjunta de los miembros de las Fuerzas y Cuerpos de Seguridad según el artículo 3?",
+   "opciones": [
+    "La subordinación de las policías locales a las autonómicas.",
+    "La competencia exclusiva de cada Cuerpo en su territorio.",
+    "La competencia exclusiva de la Guardia Civil en todo el territorio.",
+    "La cooperación recíproca."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 3 establece que ajustarán su actuación al principio de cooperación recíproca, con coordinación a través de los órganos de la ley.",
+   "referencia": "art. 3 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-004",
+   "enunciado": "¿Quiénes tienen especial obligación de auxiliar o colaborar en todo momento con las Fuerzas y Cuerpos de Seguridad?",
+   "opciones": [
+    "Únicamente los funcionarios de las Administraciones Públicas.",
+    "Los testigos de un delito, solo cuando lo ordene un juez.",
+    "Las personas y entidades que ejerzan funciones de vigilancia, seguridad o custodia.",
+    "Solo los medios de comunicación."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 4.2 impone esa especial obligación a quienes ejercen vigilancia, seguridad o custodia de personas, bienes o servicios, públicos o privados.",
+   "referencia": "art. 4.2 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-005",
+   "enunciado": "En el artículo 5 de la LO 2/1986, la neutralidad política y la imparcialidad se incluyen entre los principios de:",
+   "opciones": [
+    "Relaciones con la comunidad.",
+    "Adecuación al ordenamiento jurídico.",
+    "Dedicación profesional.",
+    "Tratamiento de detenidos."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 5.1.b) incluye la neutralidad política e imparcialidad dentro de la adecuación al ordenamiento jurídico.",
+   "referencia": "art. 5.1.b) LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-006",
+   "enunciado": "Según la LO 2/1986, la obediencia debida:",
+   "opciones": [
+    "Nunca puede amparar órdenes que entrañen actos manifiestamente delictivos o contrarios a la Constitución o a las leyes.",
+    "Exime de responsabilidad al agente que cumple cualquier orden de un superior.",
+    "Solo se aplica en las misiones de carácter militar de la Guardia Civil.",
+    "Es una eximente en todos los casos."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 5.1.d) sujeta a los agentes a la jerarquía y subordinación, pero aclara que la obediencia debida en ningún caso ampara esas órdenes.",
+   "referencia": "art. 5.1.d) LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-007",
+   "enunciado": "¿Por qué principios deben regirse los agentes al actuar sin demora para evitar un daño grave, inmediato e irreparable?",
+   "opciones": [
+    "Legalidad, jerarquía y eficacia.",
+    "Necesidad, urgencia y celeridad.",
+    "Discrecionalidad, rapidez y eficacia.",
+    "Congruencia, oportunidad y proporcionalidad."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 5.2.c) exige actuar con la decisión necesaria y sin demora, rigiéndose por los principios de congruencia, oportunidad y proporcionalidad.",
+   "referencia": "art. 5.2.c) LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-008",
+   "enunciado": "Según el artículo 5.2.d), los miembros de las FCS solo deberán utilizar las armas cuando exista:",
+   "opciones": [
+    "Cualquier resistencia a la autoridad, aunque no sea violenta.",
+    "Una orden expresa del Juez de guardia.",
+    "Un riesgo racionalmente grave para su vida, su integridad física o las de terceras personas.",
+    "La negativa a identificarse."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 5.2.d) limita el uso de armas a un riesgo racionalmente grave para la vida o integridad propia o de terceros, o a circunstancias de grave riesgo para la seguridad ciudadana.",
+   "referencia": "art. 5.2.d) LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-009",
+   "enunciado": "¿En qué momento deben identificarse debidamente los agentes como miembros de las FCS en el tratamiento de detenidos?",
+   "opciones": [
+    "Al llegar a dependencias policiales.",
+    "En el momento de efectuar una detención.",
+    "Solo si el detenido lo solicita.",
+    "Solo cuando el detenido sea extranjero."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 5.3.a) obliga a identificarse debidamente en el momento de efectuar una detención.",
+   "referencia": "art. 5.3.a) LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-010",
+   "enunciado": "El principio de dedicación profesional del artículo 5.4 obliga a los agentes a intervenir:",
+   "opciones": [
+    "Siempre, en cualquier tiempo y lugar, se hallaren o no de servicio.",
+    "Solo durante su horario de servicio.",
+    "Fuera de servicio únicamente si portan el arma reglamentaria.",
+    "Solo cuando lo ordene el juez."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 5.4 exige total dedicación e intervenir siempre, en cualquier tiempo y lugar, de servicio o no, en defensa de la ley y la seguridad ciudadana.",
+   "referencia": "art. 5.4 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-011",
+   "enunciado": "Respecto al secreto profesional, la LO 2/1986 establece que los agentes:",
+   "opciones": [
+    "Deben revelar sus fuentes siempre que lo pida un superior jerárquico.",
+    "Solo guardan secreto sobre las informaciones clasificadas oficialmente.",
+    "Deben comunicar sus fuentes a cualquier ciudadano que lo pida.",
+    "No están obligados a revelar las fuentes de información, salvo que el ejercicio de sus funciones o la ley les impongan otra cosa."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 5.5 impone riguroso secreto y dispensa de revelar las fuentes salvo que las funciones o la ley obliguen a otra cosa.",
+   "referencia": "art. 5.5 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-012",
+   "enunciado": "La responsabilidad de los miembros de las FCS por los actos que realicen infringiendo las normas es:",
+   "opciones": [
+    "Exclusivamente de la Administración de la que dependen.",
+    "Subsidiaria respecto de la de sus mandos.",
+    "Personal y directa, sin perjuicio de la responsabilidad patrimonial de la Administración.",
+    "Solo disciplinaria, nunca penal."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 5.6 declara que son responsables personal y directamente, sin perjuicio de la responsabilidad patrimonial que pueda corresponder a las Administraciones.",
+   "referencia": "art. 5.6 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-013",
+   "enunciado": "¿Qué carácter debe tener la formación de los miembros de las FCS según el artículo 6.2?",
+   "opciones": [
+    "Universitaria y voluntaria.",
+    "Profesional y permanente.",
+    "Inicial y obligatoria solo para el ingreso.",
+    "Ocasional y voluntaria."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 6.2.a) señala que la formación tendrá carácter profesional y permanente.",
+   "referencia": "art. 6.2.a) LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-014",
+   "enunciado": "Sobre el derecho de huelga, la LO 2/1986 dispone que los miembros de las FCS:",
+   "opciones": [
+    "No pueden ejercerlo en ningún caso, ni acciones sustitutivas del mismo.",
+    "Pueden ejercerlo garantizando servicios mínimos.",
+    "Pueden ejercerlo solo las policías locales.",
+    "Pueden ejercerlo si lo autoriza el Ministro."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 6.8 prohíbe en todo caso la huelga y las acciones sustitutivas o concertadas para alterar el normal funcionamiento de los servicios.",
+   "referencia": "art. 6.8 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-015",
+   "enunciado": "¿Conforme a qué principios se proveen los puestos de servicio en las respectivas categorías?",
+   "opciones": [
+    "Libre designación y confianza.",
+    "Igualdad, publicidad y sorteo.",
+    "Antigüedad exclusivamente.",
+    "Mérito, capacidad y antigüedad."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 6.6 dice que se proveerán conforme a los principios de mérito, capacidad y antigüedad.",
+   "referencia": "art. 6.6 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-016",
+   "enunciado": "En el ejercicio de sus funciones, los miembros de las FCS tienen a todos los efectos legales el carácter de:",
+   "opciones": [
+    "Autoridad.",
+    "Funcionarios de la Administración de Justicia.",
+    "Agentes de la autoridad.",
+    "Personal laboral."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 7.1 les atribuye el carácter de agentes de la autoridad. Solo en el caso del art. 7.2 tienen consideración de autoridad a efectos de protección penal.",
+   "referencia": "art. 7.1 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-017",
+   "enunciado": "¿Cuándo tienen los miembros de las FCS la consideración de autoridad a efectos de su protección penal?",
+   "opciones": [
+    "Siempre que estén de servicio y uniformados.",
+    "Cuando se comete atentado contra ellos empleando armas de fuego, explosivos u otros medios de análoga peligrosidad.",
+    "Cuando actúan como Policía Judicial por orden de un juez.",
+    "Siempre que actúen fuera de servicio."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 7.2 lo prevé para el atentado con armas de fuego, explosivos u otros medios de agresión de análoga peligrosidad que pongan en peligro grave su integridad.",
+   "referencia": "art. 7.2 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-018",
+   "enunciado": "La Guardia Civil solo tiene consideración de fuerza armada:",
+   "opciones": [
+    "En el cumplimiento de las misiones de carácter militar que se le encomienden.",
+    "En todo caso, por ser un instituto de naturaleza militar.",
+    "Cuando actúa en el mar territorial.",
+    "Cuando actúa en el interior de las ciudades."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 7.3 limita esa consideración al cumplimiento de misiones de carácter militar.",
+   "referencia": "art. 7.3 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-019",
+   "enunciado": "¿Dónde cumplen la prisión preventiva y las penas privativas de libertad los miembros de las FCS?",
+   "opciones": [
+    "En establecimientos penitenciarios militares.",
+    "En dependencias policiales habilitadas al efecto.",
+    "En su propio domicilio.",
+    "En establecimientos penitenciarios ordinarios, con separación del resto de detenidos o presos."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 8.2 dispone establecimientos ordinarios con separación del resto de detenidos o presos.",
+   "referencia": "art. 8.2 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-020",
+   "enunciado": "Si se inicia un procedimiento penal contra un miembro de las FCS por los mismos hechos que un expediente disciplinario:",
+   "opciones": [
+    "El expediente disciplinario queda archivado de forma automática.",
+    "La Administración puede resolver el expediente antes que el juez.",
+    "El expediente puede tramitarse, pero solo se resuelve definitivamente cuando la sentencia penal sea firme.",
+    "El juez archiva la causa penal."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 8.3 permite incoar y tramitar el expediente, pero su resolución definitiva espera a la sentencia firme, cuya declaración de hechos probados vincula a la Administración.",
+   "referencia": "art. 8.3 LO 2/1986",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T15-021",
+   "enunciado": "Según el artículo 9, el Cuerpo Nacional de Policía es:",
+   "opciones": [
+    "Un Instituto Armado de naturaleza militar, dependiente del Ministro de Defensa.",
+    "Un Instituto Armado de naturaleza civil, dependiente del Ministro del Interior.",
+    "Un cuerpo de funcionarios civiles sin carácter armado.",
+    "Una empresa pública estatal."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 9.a) lo define como Instituto Armado de naturaleza civil dependiente del Ministro del Interior.",
+   "referencia": "art. 9.a) LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-022",
+   "enunciado": "En tiempo de guerra y durante el estado de sitio, la Guardia Civil depende:",
+   "opciones": [
+    "Exclusivamente del Ministro de Defensa.",
+    "Exclusivamente del Ministro del Interior.",
+    "Conjuntamente de los Ministros de Interior y Defensa.",
+    "Del Presidente del Gobierno."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 9.b) dispone que en tiempo de guerra y durante el estado de sitio dependerá exclusivamente del Ministro de Defensa.",
+   "referencia": "art. 9.b) LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-023",
+   "enunciado": "¿Quién ostenta el mando superior de las Fuerzas y Cuerpos de Seguridad del Estado?",
+   "opciones": [
+    "El Presidente del Gobierno.",
+    "El Director General de la Policía.",
+    "El Secretario de Estado de Seguridad.",
+    "El Ministro del Interior."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 10.1 atribuye al Ministro del Interior la administración general de la seguridad ciudadana y el mando superior de las FCSE.",
+   "referencia": "art. 10.1 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-024",
+   "enunciado": "Según el reparto territorial del artículo 11.2, el Cuerpo Nacional de Policía ejerce sus funciones:",
+   "opciones": [
+    "En todos los municipios de más de 20.000 habitantes.",
+    "En el resto del territorio nacional y su mar territorial.",
+    "En las capitales de provincia y en los términos municipales y núcleos urbanos que el Gobierno determine.",
+    "En el mar territorial exclusivamente."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 11.2.a) asigna al CNP las capitales de provincia y los municipios y núcleos urbanos que determine el Gobierno; el resto, incluido el mar territorial, corresponde a la Guardia Civil.",
+   "referencia": "art. 11.2 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-025",
+   "enunciado": "En caso de conflicto de competencias entre el CNP y la Guardia Civil, ¿quién se hace cargo del servicio hasta que se resuelva?",
+   "opciones": [
+    "El Cuerpo con más efectivos en la zona.",
+    "El Cuerpo que haya realizado las primeras actuaciones.",
+    "La Guardia Civil, por su carácter territorial.",
+    "La Policía Local del municipio."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 11.5 dispone que se hará cargo el Cuerpo que haya realizado las primeras actuaciones hasta que resuelva el Gobernador civil o el Ministerio del Interior.",
+   "referencia": "art. 11.5 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-026",
+   "enunciado": "¿Cuál de estas funciones corresponde en exclusiva al Cuerpo Nacional de Policía según el artículo 12?",
+   "opciones": [
+    "La investigación y persecución de los delitos relacionados con la droga.",
+    "El resguardo fiscal del Estado.",
+    "La conducción interurbana de presos y detenidos.",
+    "La custodia de vías de comunicación terrestre."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 12.1.A.e) atribuye al CNP los delitos relacionados con la droga; el resguardo fiscal y la conducción interurbana de presos son de la Guardia Civil (art. 12.1.B).",
+   "referencia": "art. 12.1.A).e) LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-027",
+   "enunciado": "¿A quién corresponde el control de las entidades y servicios privados de seguridad según el artículo 12?",
+   "opciones": [
+    "A la Guardia Civil.",
+    "A las policías de las Comunidades Autónomas.",
+    "A los ayuntamientos.",
+    "Al Cuerpo Nacional de Policía."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 12.1.A.g) lo atribuye al CNP.",
+   "referencia": "art. 12.1.A).g) LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-028",
+   "enunciado": "¿Cuál de estas funciones corresponde a la Guardia Civil según el artículo 12?",
+   "opciones": [
+    "La expedición del documento nacional de identidad.",
+    "La vigilancia e inspección de la normativa en materia de juego.",
+    "La vigilancia del tráfico, tránsito y transporte en las vías públicas interurbanas.",
+    "La expedición de pasaportes."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 12.1.B.c) asigna a la Guardia Civil el tráfico interurbano; el DNI y el juego corresponden al CNP.",
+   "referencia": "art. 12.1.B).c) LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-029",
+   "enunciado": "Según el artículo 15.2, los miembros de la Guardia Civil:",
+   "opciones": [
+    "Pueden afiliarse a sindicatos, pero no hacer huelga.",
+    "No pueden pertenecer a partidos políticos o sindicatos ni hacer peticiones colectivas.",
+    "Pueden pertenecer a partidos políticos si no ostentan mando.",
+    "Pueden afiliarse a partidos si están en reserva."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 15.2 lo prohíbe; individualmente pueden ejercer el derecho de petición conforme a su legislación específica.",
+   "referencia": "art. 15.2 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-030",
+   "enunciado": "Las Unidades de Policía Judicial dependen:",
+   "opciones": [
+    "Orgánicamente del Ministerio del Interior y funcionalmente de Jueces, Tribunales o Ministerio Fiscal.",
+    "Orgánica y funcionalmente del Consejo General del Poder Judicial.",
+    "Orgánicamente del Ministerio de Justicia y funcionalmente del Ministerio del Interior.",
+    "Orgánicamente del Ministerio Fiscal."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 31.1 establece la dependencia orgánica del Ministerio del Interior y funcional de los Jueces, Tribunales o Fiscal que conozcan del asunto.",
+   "referencia": "art. 31.1 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-031",
+   "enunciado": "¿Qué carácter tienen las policías autonómicas y locales en las funciones de Policía Judicial?",
+   "opciones": [
+    "De Policía Judicial con carácter exclusivo.",
+    "Ninguno, porque no pueden intervenir en funciones de Policía Judicial.",
+    "De autoridades judiciales.",
+    "De colaboradoras de las Fuerzas y Cuerpos de Seguridad del Estado."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 29.2 les atribuye carácter colaborador de las FCSE.",
+   "referencia": "art. 29.2 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-032",
+   "enunciado": "¿Qué requisito es necesario para ocupar puestos en las Unidades de Policía Judicial?",
+   "opciones": [
+    "Una antigüedad mínima de diez años en el Cuerpo.",
+    "Ser licenciado o graduado en Derecho.",
+    "La posesión del diploma correspondiente.",
+    "Ser mayor de cuarenta años."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 32 exige el diploma de la especialización como requisito necesario.",
+   "referencia": "art. 32 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-033",
+   "enunciado": "Un funcionario de una Unidad de Policía Judicial puede ser apartado de la investigación que tiene encomendada:",
+   "opciones": [
+    "Por decisión de su jefe orgánico en cualquier momento.",
+    "Solo por decisión o con autorización del Juez o Fiscal competente, antes de que finalice.",
+    "Únicamente al jubilarse.",
+    "Por decisión del alcalde."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 34.1 impide removerlos hasta que finalice la investigación o la fase procesal, salvo decisión o autorización del Juez o Fiscal competente.",
+   "referencia": "art. 34.1 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-034",
+   "enunciado": "Los Cuerpos de Policía de las Comunidades Autónomas son:",
+   "opciones": [
+    "Institutos armados de naturaleza civil, con estructura y organización jerarquizada.",
+    "Institutos armados de naturaleza militar.",
+    "Cuerpos administrativos sin armamento.",
+    "Cuerpos de seguridad privada."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 41.2 los define así.",
+   "referencia": "art. 41.2 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-035",
+   "enunciado": "¿A quién compete el otorgamiento de la licencia de armas a los miembros de las policías autonómicas?",
+   "opciones": [
+    "Al Consejero de Interior de cada Comunidad.",
+    "A la Junta de Seguridad de la Comunidad.",
+    "Al Defensor del Pueblo.",
+    "Al Gobierno de la Nación, en todo caso."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 41.4 dispone que la licencia de armas competerá, en todo caso, al Gobierno de la Nación.",
+   "referencia": "art. 41.4 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-036",
+   "enunciado": "Cuando en un mismo servicio concurren unidades de las FCSE y de la policía autonómica (fuera de los supuestos de auxilio), ¿quién asume la dirección de la operación?",
+   "opciones": [
+    "Los mandos de la policía autonómica.",
+    "El mando de mayor empleo, sea del cuerpo que sea.",
+    "Los mandos de las Fuerzas y Cuerpos de Seguridad del Estado.",
+    "Los mandos de la policía local."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 46.2 atribuye la dirección a los mandos de las FCSE.",
+   "referencia": "art. 46.2 LO 2/1986",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T15-037",
+   "enunciado": "Las Unidades del CNP adscritas a una Comunidad Autónoma dependen:",
+   "opciones": [
+    "Orgánica y funcionalmente de la Comunidad Autónoma.",
+    "Funcionalmente de las Autoridades de la Comunidad Autónoma y orgánicamente del Ministerio del Interior.",
+    "Funcionalmente del Ministerio del Interior y orgánicamente de la Comunidad.",
+    "Del Ayuntamiento de la capital."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 47 fija esos principios; además, la adscripción afecta a unidades completas y actúan bajo el mando de sus jefes naturales.",
+   "referencia": "art. 47 LO 2/1986",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T15-038",
+   "enunciado": "¿Quién preside el Consejo de Política de Seguridad?",
+   "opciones": [
+    "El Ministro del Interior.",
+    "El Presidente del Gobierno.",
+    "Un Consejero autonómico elegido por turno anual.",
+    "El Secretario de Estado de Seguridad."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 48.1 dispone que estará presidido por el Ministro del Interior.",
+   "referencia": "art. 48.1 LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-039",
+   "enunciado": "¿Cuántos miembros integran el Comité de Expertos del Consejo de Política de Seguridad?",
+   "opciones": [
+    "Seis: tres del Estado y tres de las Comunidades Autónomas.",
+    "Diez: cinco del Estado y cinco de las Comunidades Autónomas.",
+    "Doce: seis del Estado y seis de las Comunidades Autónomas.",
+    "Ocho: cuatro del Estado y cuatro de las Comunidades Autónomas."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 49.1 lo integra con ocho representantes, cuatro del Estado y cuatro de las Comunidades Autónomas.",
+   "referencia": "art. 49.1 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-040",
+   "enunciado": "En los municipios donde no exista policía municipal, sus cometidos serán ejercidos por:",
+   "opciones": [
+    "La Guardia Civil, en todo caso.",
+    "La policía de la Comunidad Autónoma.",
+    "El personal que desempeñe funciones de custodia y vigilancia de bienes, servicios e instalaciones (guardas, vigilantes, agentes, alguaciles o análogos).",
+    "El personal de protección civil voluntario."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 51.2 lo atribuye a ese personal municipal de custodia y vigilancia.",
+   "referencia": "art. 51.2 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-041",
+   "enunciado": "¿Cuál de estas funciones corresponde a los Cuerpos de Policía Local según el artículo 53?",
+   "opciones": [
+    "El control de entrada y salida del territorio nacional.",
+    "Instruir atestados por accidentes de circulación dentro del casco urbano.",
+    "La custodia de puertos y aeropuertos.",
+    "La investigación de delitos de terrorismo."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 53.1.c) incluye la instrucción de atestados por accidentes de circulación dentro del casco urbano.",
+   "referencia": "art. 53.1.c) LO 2/1986",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-042",
+   "enunciado": "¿Quién preside la Junta Local de Seguridad?",
+   "opciones": [
+    "El Alcalde, salvo que asista el Gobernador civil, en cuyo caso la presidencia es compartida.",
+    "El Jefe de la Policía Local.",
+    "El Delegado del Gobierno en la Comunidad Autónoma.",
+    "El Presidente de la Diputación provincial."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 54.2 atribuye la presidencia al Alcalde, compartida con el Gobernador civil si este concurre.",
+   "referencia": "art. 54.2 LO 2/1986",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-043",
+   "enunciado": "Según el art. 1 de la Ley 29/2014, la Guardia Civil es un Cuerpo de Seguridad del Estado de naturaleza:",
+   "opciones": [
+    "Civil.",
+    "Mixta civil y judicial.",
+    "Administrativa.",
+    "Militar."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1 Ley 29/2014.",
+   "referencia": "art. 1 Ley 29/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-044",
+   "enunciado": "Según el art. 3 de la Ley 29/2014, ¿cómo se adquiere la condición de guardia civil?",
+   "opciones": [
+    "Al aprobar la fase de oposición.",
+    "Al ingresar en el centro docente de formación.",
+    "Al obtener el primer empleo, conferido por el Rey y refrendado por el Ministro de Defensa, e incorporarse a la escala correspondiente.",
+    "Al recibir el destino del Ministro del Interior."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.2 Ley 29/2014.",
+   "referencia": "art. 3 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-045",
+   "enunciado": "Para adquirir la condición de guardia civil debe prestarse previamente, según el art. 4 de la Ley 29/2014:",
+   "opciones": [
+    "Declaración de bienes ante notario.",
+    "Juramento o promesa ante la Bandera de España.",
+    "Promesa ante el Defensor del Pueblo.",
+    "Juramento ante el Consejo de la Guardia Civil."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4 Ley 29/2014.",
+   "referencia": "art. 4 Ley 29/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-046",
+   "enunciado": "¿A quién corresponde, según el art. 8 de la Ley 29/2014, fijar periódicamente las plantillas reglamentarias de la Guardia Civil?",
+   "opciones": [
+    "Al Consejo de Ministros.",
+    "Al Director General de la Guardia Civil.",
+    "Al Ministro del Interior en solitario.",
+    "A las Cortes Generales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 8.a) Ley 29/2014.",
+   "referencia": "art. 8 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-047",
+   "enunciado": "En materia de personal de la Guardia Civil, ¿qué corresponde al Ministro de Defensa según el art. 9 de la Ley 29/2014?",
+   "opciones": [
+    "La dirección de la política de destinos y retribuciones.",
+    "La aprobación de la oferta de empleo público.",
+    "El régimen disciplinario en exclusiva.",
+    "La función directiva sobre el régimen de ascensos y situaciones administrativas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 9.a) Ley 29/2014.",
+   "referencia": "art. 9 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-048",
+   "enunciado": "¿Qué corresponde al Ministro del Interior según el art. 9 de la Ley 29/2014?",
+   "opciones": [
+    "El régimen de ascensos.",
+    "Las situaciones administrativas.",
+    "La dirección de la política de personal relativa a los destinos y las retribuciones.",
+    "La concesión de empleos honoríficos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.b) Ley 29/2014.",
+   "referencia": "art. 9 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-049",
+   "enunciado": "Los Ministros de Defensa y del Interior ejercen conjuntamente sus competencias en materia de:",
+   "opciones": [
+    "Retribuciones.",
+    "Selección, formación y perfeccionamiento.",
+    "Ascensos.",
+    "Destinos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 9.c) Ley 29/2014.",
+   "referencia": "art. 9 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-050",
+   "enunciado": "El órgano colegiado asesor y consultivo de los Ministros de Defensa e Interior, del Secretario de Estado de Seguridad y del Director General en materia de personal es:",
+   "opciones": [
+    "El Consejo Superior de la Guardia Civil.",
+    "El Consejo de la Guardia Civil.",
+    "La Junta de Seguridad.",
+    "El Consejo de Policía."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 13.1 Ley 29/2014.",
+   "referencia": "art. 13 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-051",
+   "enunciado": "El órgano colegiado en el que participan representantes de los miembros del Cuerpo y de los Ministerios de Defensa e Interior es:",
+   "opciones": [
+    "El Consejo Superior de la Guardia Civil.",
+    "La Comisión Mixta de Seguridad.",
+    "El Consejo de Política de Seguridad.",
+    "El Consejo de la Guardia Civil."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 14 Ley 29/2014.",
+   "referencia": "art. 14 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-052",
+   "enunciado": "Según el art. 15 de la Ley 29/2014, los guardias civiles desarrollan sus funciones mediante acciones:",
+   "opciones": [
+    "Exclusivamente ejecutivas.",
+    "Políticas y legislativas.",
+    "Directivas, que incluyen las de mando, y de gestión y ejecutivas.",
+    "Judiciales y de instrucción."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15.1 Ley 29/2014.",
+   "referencia": "art. 15 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-053",
+   "enunciado": "¿En qué escalas se agrupa el personal de la Guardia Civil según el art. 16 de la Ley 29/2014?",
+   "opciones": [
+    "Superior, media y básica.",
+    "Oficiales, suboficiales y cabos y guardias.",
+    "Mando, ejecución y apoyo.",
+    "Oficiales generales, oficiales y tropa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 16.1 Ley 29/2014.",
+   "referencia": "art. 16 Ley 29/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-054",
+   "enunciado": "La creación, extinción, integración o refundición de escalas de la Guardia Civil se efectúa por:",
+   "opciones": [
+    "Ley.",
+    "Real Decreto.",
+    "Orden ministerial.",
+    "Resolución del Director General."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 16.2 Ley 29/2014.",
+   "referencia": "art. 16 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-055",
+   "enunciado": "Según el art. 17 de la Ley 29/2014, ¿qué escala constituye el eslabón fundamental de la estructura orgánica de la Guardia Civil?",
+   "opciones": [
+    "La de oficiales.",
+    "La de cabos y guardias.",
+    "La de oficiales generales.",
+    "La de suboficiales."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 17.2 Ley 29/2014.",
+   "referencia": "art. 17 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-056",
+   "enunciado": "¿Cuál es el orden de empleos, de mayor a menor, en la categoría de cabos y guardias?",
+   "opciones": [
+    "Cabo Primero, Cabo Mayor, Cabo y Guardia Civil.",
+    "Cabo, Cabo Primero, Cabo Mayor y Guardia Civil.",
+    "Cabo Mayor, Cabo Primero, Cabo y Guardia Civil.",
+    "Cabo Mayor, Cabo, Cabo Primero y Guardia Civil."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 18.3.d) Ley 29/2014.",
+   "referencia": "art. 18 Ley 29/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-057",
+   "enunciado": "¿Cuál de estos empleos pertenece a la categoría de suboficiales?",
+   "opciones": [
+    "Teniente.",
+    "Brigada.",
+    "Cabo Mayor.",
+    "Comandante."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 18.3.c) Ley 29/2014: Suboficial Mayor, Subteniente, Brigada, Sargento Primero y Sargento.",
+   "referencia": "art. 18 Ley 29/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-058",
+   "enunciado": "¿Cuál es el empleo más alto de la categoría de oficiales generales de la Guardia Civil?",
+   "opciones": [
+    "Teniente General.",
+    "General de División.",
+    "General de Brigada.",
+    "Coronel."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 18.3.a) Ley 29/2014.",
+   "referencia": "art. 18 Ley 29/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-059",
+   "enunciado": "Dentro de cada categoría, los guardias civiles se ordenan por empleos y, dentro de estos, por:",
+   "opciones": [
+    "Edad.",
+    "Orden alfabético.",
+    "Nota de la oposición en todo caso.",
+    "Antigüedad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 18.1 Ley 29/2014.",
+   "referencia": "art. 18 Ley 29/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-060",
+   "enunciado": "¿Quién puede conceder con carácter honorífico el empleo inmediato superior a un guardia civil que haya pasado a retiro?",
+   "opciones": [
+    "El Rey, a propuesta del Congreso.",
+    "El Director General de la Guardia Civil.",
+    "El Consejo de Ministros, a propuesta del Ministro de Defensa.",
+    "El Ministro del Interior en solitario."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 20.1 Ley 29/2014.",
+   "referencia": "art. 20 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-061",
+   "enunciado": "La ordenación de los componentes del Cuerpo según su escala y, dentro de ella, por empleos y antigüedad se denomina:",
+   "opciones": [
+    "Catálogo de puestos.",
+    "Escalafón.",
+    "Plantilla reglamentaria.",
+    "Historial profesional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 21.1 Ley 29/2014.",
+   "referencia": "art. 21 Ley 29/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T15-062",
+   "enunciado": "La plantilla reglamentaria para los distintos empleos y escalas la fija el Consejo de Ministros con vigencia para períodos de:",
+   "opciones": [
+    "Cuatro años.",
+    "Un año.",
+    "Dos años.",
+    "Seis años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 25.2 Ley 29/2014.",
+   "referencia": "art. 25 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-063",
+   "enunciado": "La enseñanza de formación para la incorporación a la escala de oficiales incluye, además:",
+   "opciones": [
+    "Un máster en seguridad obligatorio.",
+    "Un periodo de prácticas en el extranjero.",
+    "El doctorado.",
+    "La necesaria para obtener un título de grado universitario."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 29.2 Ley 29/2014.",
+   "referencia": "art. 29 Ley 29/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T15-064",
+   "enunciado": "¿Cuál de estas es una finalidad de la enseñanza de perfeccionamiento según el art. 30 de la Ley 29/2014?",
+   "opciones": [
+    "La formación para el ingreso en el Cuerpo.",
+    "La obtención del título de bachiller.",
+    "Capacitar para el ascenso a los empleos en que la ley lo determine.",
+    "La formación de los alumnos de los colegios de huérfanos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 30.a) Ley 29/2014.",
+   "referencia": "art. 30 Ley 29/2014",
+   "dificultad": 2
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "id": "PN-T20",
+ "cuerpo": "PN",
+ "numero": 20,
+ "bloque": 0,
+ "titulo": "Delitos informáticos. Especial consideración al derecho a la intimidad. La prueba digital en el proceso penal.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"
+  },
+  {
+   "titulo": "Real Decreto de 14 de septiembre de 1882, Ley de Enjuiciamiento Criminal (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036"
+  },
+  {
+   "titulo": "Constitución Española (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "El derecho a la intimidad (art. 18 CE)",
+   "texto": "La Constitución garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen (art. 18.1), la inviolabilidad del domicilio (art. 18.2) y el secreto de las comunicaciones, en especial postales, telegráficas y telefónicas, salvo resolución judicial (art. 18.3). Además, la ley limita el uso de la informática para garantizar el honor, la intimidad y el pleno ejercicio de los derechos (art. 18.4). Los delitos informáticos protegen sobre todo estos bienes y el patrimonio."
+  },
+  {
+   "titulo": "Descubrimiento y revelación de secretos (arts. 197 a 201 CP)",
+   "puntos": [
+    "Art. 197.1: apoderarse de papeles, cartas, correos electrónicos u otros documentos, interceptar telecomunicaciones o usar artificios de escucha, grabación o reproducción para descubrir secretos o vulnerar la intimidad de otro sin su consentimiento. Prisión de uno a cuatro años y multa de doce a veinticuatro meses.",
+    "Art. 197.2: apoderarse, utilizar o modificar sin autorización datos reservados personales o familiares registrados en ficheros o soportes informáticos, o acceder a ellos. Mismas penas.",
+    "Si se difunden o ceden a terceros los datos o imágenes, prisión de dos a cinco años (art. 197.3). Agravantes: responsables de los ficheros, datos sensibles (ideología, religión, salud, origen racial, vida sexual), víctimas menores o con discapacidad y fines lucrativos (art. 197.4 a 6).",
+    "Art. 197.7: difundir sin autorización imágenes o grabaciones íntimas obtenidas con el consentimiento de la víctima en un domicilio o lugar fuera de la mirada de terceros, si menoscaba gravemente su intimidad. Prisión de tres meses a un año o multa de seis a doce meses. Quien las recibe y las reenvía, multa de uno a tres meses.",
+    "Art. 197 bis.1: acceder sin autorización a un sistema de información vulnerando sus medidas de seguridad, o mantenerse en él contra la voluntad del titular. Prisión de seis meses a dos años. Art. 197 bis.2: interceptar transmisiones no públicas de datos informáticos.",
+    "Art. 197 ter: producir, adquirir o facilitar programas o contraseñas para cometer esos delitos. Si se cometen en organización o grupo criminal, penas superiores en grado (art. 197 quater).",
+    "Si el autor es autoridad o funcionario que se prevale de su cargo, pena en mitad superior e inhabilitación absoluta de seis a doce años (art. 198).",
+    "Perseguibilidad (art. 201): hace falta denuncia de la persona agraviada o de su representante, salvo en el art. 198, cuando afecte a intereses generales o a una pluralidad de personas, o si la víctima es menor o persona con discapacidad necesitada de especial protección. El perdón del ofendido extingue la acción penal."
+   ]
+  },
+  {
+   "titulo": "Daños informáticos y estafa informática (arts. 249 y 264 a 264 quater CP)",
+   "puntos": [
+    "Art. 264: borrar, dañar, deteriorar, alterar, suprimir o hacer inaccesibles datos, programas o documentos electrónicos ajenos, de forma grave y con resultado grave. Prisión de seis meses a tres años; de dos a cinco años con agravantes como organización criminal, afectar a muchos sistemas, a servicios públicos esenciales o a una infraestructura crítica.",
+    "Art. 264 bis: obstaculizar o interrumpir gravemente el funcionamiento de un sistema informático ajeno (ataques de denegación de servicio, sabotajes). Prisión de seis meses a tres años.",
+    "Art. 264 ter: producir o facilitar programas o contraseñas para cometer estos daños. Las personas jurídicas también pueden responder (art. 264 quater).",
+    "Estafa informática (art. 249.1.a): con ánimo de lucro, conseguir una transferencia no consentida de un activo patrimonial mediante manipulación informática o interfiriendo en un sistema de información. Art. 249.1.b: usar fraudulentamente tarjetas u otros instrumentos de pago distintos del efectivo. Prisión de seis meses a tres años."
+   ]
+  },
+  {
+   "titulo": "Delitos contra menores a través de las TIC (arts. 183 y 189 CP)",
+   "puntos": [
+    "Ciberacoso sexual a menores (art. 183.1): contactar por internet, teléfono u otra TIC con un menor de dieciséis años y proponerle un encuentro para cometer delitos sexuales, con actos materiales de acercamiento. Prisión de uno a tres años o multa.",
+    "Art. 183.2: contactar por esos medios con un menor de dieciséis años para embaucarle y que facilite material pornográfico o muestre imágenes pornográficas de menores. Prisión de seis meses a dos años.",
+    "Pornografía infantil (art. 189): producir, vender, distribuir o poseer para esos fines, prisión de uno a cinco años; adquirir o poseer para uso propio, o acceder a sabiendas por TIC, prisión de tres meses a un año o multa."
+   ]
+  },
+  {
+   "titulo": "La prueba digital en el proceso penal (arts. 588 bis a a 588 octies LECrim)",
+   "puntos": [
+    "Las medidas de investigación tecnológica exigen autorización judicial sujeta a los principios de especialidad, idoneidad, excepcionalidad, necesidad y proporcionalidad (art. 588 bis a). No pueden autorizarse para prevenir delitos o despejar sospechas sin base objetiva.",
+    "Interceptación de comunicaciones telefónicas y telemáticas (art. 588 ter): para delitos del art. 579.1 o cometidos por medios informáticos. Duración inicial máxima de tres meses, prorrogable por periodos iguales hasta dieciocho meses (art. 588 ter g).",
+    "Si la Policía Judicial tiene una dirección IP usada para cometer un delito, pide al juez de instrucción que requiera a los prestadores los datos de identificación del terminal y del sospechoso (art. 588 ter k).",
+    "La Policía Judicial puede captar imágenes del investigado en lugares públicos sin autorización judicial (art. 588 quinquies a). Los dispositivos de seguimiento y localización necesitan autorización judicial; por urgencia, la policía puede colocarlos dando cuenta al juez en un máximo de veinticuatro horas (art. 588 quinquies b). Duran como máximo tres meses.",
+    "Registro de dispositivos (art. 588 sexies): la simple incautación de un ordenador o un móvil no legitima el acceso a su contenido, que debe autorizar el juez. En urgencia, la policía puede examinarlos comunicándolo al juez en veinticuatro horas, y el juez confirma o revoca en setenta y dos horas. Se procura hacer copias que garanticen la autenticidad e integridad de los datos.",
+    "Registros remotos con software (art. 588 septies): solo para delitos de organizaciones criminales, terrorismo, contra menores o personas con capacidad modificada, contra la Constitución o la defensa nacional, o cometidos por medios informáticos. Duración máxima de un mes, prorrogable hasta tres meses.",
+    "Orden de conservación de datos (art. 588 octies): el Ministerio Fiscal o la Policía Judicial pueden requerir que se conserven datos concretos hasta obtener la autorización judicial, durante un máximo de noventa días, prorrogable una vez hasta ciento ochenta días."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T20-001",
+   "enunciado": "¿Qué artículo de la Constitución establece que la ley limitará el uso de la informática para garantizar el honor y la intimidad?",
+   "opciones": [
+    "El artículo 18.4.",
+    "El artículo 20.4.",
+    "El artículo 105.b)."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 18.4 CE.",
+   "referencia": "art. 18.4 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-002",
+   "enunciado": "Según el art. 18.3 CE, el secreto de las comunicaciones puede levantarse:",
+   "opciones": [
+    "Por orden del Ministro del Interior.",
+    "Por resolución judicial.",
+    "Por decisión de la Policía Judicial en cualquier caso."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 18.3 CE.",
+   "referencia": "art. 18.3 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-003",
+   "enunciado": "Apoderarse de los correos electrónicos de otro sin su consentimiento para vulnerar su intimidad es un delito del:",
+   "opciones": [
+    "Art. 264 CP, daños informáticos.",
+    "Art. 249 CP, estafa informática.",
+    "Art. 197.1 CP, descubrimiento y revelación de secretos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 197.1 CP.",
+   "referencia": "art. 197.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-004",
+   "enunciado": "¿Qué pena prevé el art. 197.1 CP?",
+   "opciones": [
+    "Prisión de uno a cuatro años y multa de doce a veinticuatro meses.",
+    "Prisión de seis meses a dos años.",
+    "Multa de tres a seis meses."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 197.1 CP.",
+   "referencia": "art. 197.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-005",
+   "enunciado": "Si se difunden o ceden a terceros los datos o imágenes descubiertos conforme al art. 197.1 o 2 CP, la pena es de:",
+   "opciones": [
+    "Prisión de uno a tres años.",
+    "Prisión de dos a cinco años.",
+    "Prisión de tres meses a un año."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 197.3 CP.",
+   "referencia": "art. 197.3 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-006",
+   "enunciado": "¿Cuál de estas circunstancias agrava las penas del art. 197 CP?",
+   "opciones": [
+    "Que la víctima sea mayor de sesenta años.",
+    "Que el hecho se cometa de día.",
+    "Que los datos revelen la salud o la vida sexual de la víctima."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 197.5 CP.",
+   "referencia": "art. 197.5 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-007",
+   "enunciado": "Una persona difunde sin autorización un vídeo íntimo que su expareja le envió voluntariamente, menoscabando gravemente su intimidad. ¿Qué precepto lo castiga?",
+   "opciones": [
+    "El art. 197.7 CP.",
+    "El art. 197 bis CP.",
+    "El art. 264 CP."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 197.7 CP.",
+   "referencia": "art. 197.7 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-008",
+   "enunciado": "Quien recibe imágenes íntimas de otra persona y las reenvía a terceros sin su consentimiento es castigado, según el art. 197.7 CP, con:",
+   "opciones": [
+    "Prisión de dos a cinco años.",
+    "Multa de uno a tres meses.",
+    "No es delito."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 197.7, párrafo segundo, CP.",
+   "referencia": "art. 197.7 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T20-009",
+   "enunciado": "Las penas del art. 197.7 CP se imponen en su mitad superior cuando los hechos los comete:",
+   "opciones": [
+    "Un desconocido.",
+    "Un funcionario de prisiones.",
+    "El cónyuge o quien esté o haya estado unido a la víctima por análoga relación de afectividad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 197.7, párrafo tercero, CP.",
+   "referencia": "art. 197.7 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-010",
+   "enunciado": "Acceder sin autorización a un sistema de información vulnerando sus medidas de seguridad está castigado en el:",
+   "opciones": [
+    "Art. 197 bis.1 CP.",
+    "Art. 264 bis CP.",
+    "Art. 248 CP."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 197 bis.1 CP: prisión de seis meses a dos años.",
+   "referencia": "art. 197 bis CP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-011",
+   "enunciado": "¿Qué pena corresponde al acceso ilícito a sistemas de información del art. 197 bis.1 CP?",
+   "opciones": [
+    "Prisión de uno a cuatro años.",
+    "Prisión de seis meses a dos años.",
+    "Multa de uno a tres meses."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 197 bis.1 CP.",
+   "referencia": "art. 197 bis CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-012",
+   "enunciado": "Interceptar sin autorización transmisiones no públicas de datos informáticos dentro de un sistema de información es un delito del:",
+   "opciones": [
+    "Art. 197.7 CP.",
+    "Art. 264 ter CP.",
+    "Art. 197 bis.2 CP."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 197 bis.2 CP.",
+   "referencia": "art. 197 bis CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-013",
+   "enunciado": "Facilitar a terceros una contraseña para que cometan un acceso ilícito a un sistema de información se castiga en el:",
+   "opciones": [
+    "Art. 197 ter CP.",
+    "Art. 197.3 CP.",
+    "Art. 201 CP."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 197 ter.b) CP.",
+   "referencia": "art. 197 ter CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-014",
+   "enunciado": "Si los delitos de descubrimiento y revelación de secretos se cometen en el seno de una organización o grupo criminal:",
+   "opciones": [
+    "Se aplican las penas en su mitad inferior.",
+    "Se aplican las penas superiores en grado.",
+    "No cambia la pena."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 197 quater CP.",
+   "referencia": "art. 197 quater CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-015",
+   "enunciado": "El funcionario que, prevaliéndose de su cargo y sin causa legal, comete las conductas del art. 197 CP recibe además la pena de:",
+   "opciones": [
+    "Suspensión de empleo de un año.",
+    "Multa de doce meses.",
+    "Inhabilitación absoluta de seis a doce años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 198 CP.",
+   "referencia": "art. 198 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-016",
+   "enunciado": "Para proceder por los delitos de descubrimiento y revelación de secretos es necesaria, como regla general:",
+   "opciones": [
+    "Denuncia de la persona agraviada o de su representante legal.",
+    "Querella del Ministerio Fiscal.",
+    "Autorización del juez de guardia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 201.1 CP.",
+   "referencia": "art. 201.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-017",
+   "enunciado": "No es precisa la denuncia del agraviado para perseguir un delito de descubrimiento de secretos cuando:",
+   "opciones": [
+    "El autor es un familiar.",
+    "La víctima es menor de edad.",
+    "El hecho ocurre en un domicilio."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 201.2 CP.",
+   "referencia": "art. 201.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-018",
+   "enunciado": "En los delitos de descubrimiento y revelación de secretos, el perdón del ofendido:",
+   "opciones": [
+    "No produce ningún efecto.",
+    "Solo reduce la pena a la mitad.",
+    "Extingue la acción penal."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 201.3 CP.",
+   "referencia": "art. 201.3 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-019",
+   "enunciado": "Borrar de forma grave datos informáticos ajenos sin autorización, con resultado grave, es un delito de:",
+   "opciones": [
+    "Daños informáticos del art. 264 CP.",
+    "Estafa informática.",
+    "Descubrimiento de secretos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 264.1 CP: prisión de seis meses a tres años.",
+   "referencia": "art. 264.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-020",
+   "enunciado": "Es circunstancia agravante de los daños informáticos del art. 264.2 CP que los hechos:",
+   "opciones": [
+    "Se cometan desde el extranjero.",
+    "Hayan afectado al sistema informático de una infraestructura crítica.",
+    "Se cometan con un ordenador portátil."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 264.2.4.ª CP.",
+   "referencia": "art. 264.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-021",
+   "enunciado": "Obstaculizar o interrumpir gravemente el funcionamiento de un sistema informático ajeno introduciendo o transmitiendo datos se castiga en el:",
+   "opciones": [
+    "Art. 197 bis CP.",
+    "Art. 249 CP.",
+    "Art. 264 bis CP."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 264 bis.1.b) CP.",
+   "referencia": "art. 264 bis CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-022",
+   "enunciado": "Los daños informáticos de los arts. 264 y 264 bis CP se agravan cuando se comenten usando ilícitamente datos personales de otra persona para:",
+   "opciones": [
+    "Facilitarse el acceso al sistema o ganarse la confianza de un tercero.",
+    "Pedir un rescate.",
+    "Publicitar un servicio."
+   ],
+   "correcta": 0,
+   "explicacion": "Arts. 264.3 y 264 bis.3 CP.",
+   "referencia": "art. 264.3 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T20-023",
+   "enunciado": "¿Pueden las personas jurídicas ser responsables de los delitos de daños informáticos?",
+   "opciones": [
+    "No, nunca.",
+    "Sí, conforme al art. 31 bis, con las penas del art. 264 quater.",
+    "Solo si son administraciones públicas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 264 quater CP.",
+   "referencia": "art. 264 quater CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-024",
+   "enunciado": "Conseguir con ánimo de lucro una transferencia no consentida de dinero mediante una manipulación informática es:",
+   "opciones": [
+    "Hurto.",
+    "Daños informáticos.",
+    "Estafa, según el art. 249.1.a) CP."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 249.1.a) CP.",
+   "referencia": "art. 249.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-025",
+   "enunciado": "Usar fraudulentamente los datos de una tarjeta de crédito ajena para hacer compras en perjuicio de su titular se castiga como:",
+   "opciones": [
+    "Estafa del art. 249.1.b) CP.",
+    "Apropiación indebida.",
+    "Descubrimiento de secretos del art. 197.2 CP."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 249.1.b) CP.",
+   "referencia": "art. 249.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-026",
+   "enunciado": "¿Qué pena prevé el art. 249.1 CP para la estafa informática?",
+   "opciones": [
+    "Prisión de uno a seis años.",
+    "Prisión de seis meses a tres años.",
+    "Multa de tres a doce meses."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 249.1 CP.",
+   "referencia": "art. 249.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-027",
+   "enunciado": "El art. 183.1 CP castiga a quien, por internet, contacta con un menor de:",
+   "opciones": [
+    "Dieciocho años y le envía publicidad.",
+    "Catorce años, aunque no proponga ningún encuentro.",
+    "Dieciséis años y le propone un encuentro para cometer un delito sexual, con actos materiales de acercamiento."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 183.1 CP.",
+   "referencia": "art. 183.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-028",
+   "enunciado": "Las penas del art. 183.1 CP se imponen en su mitad superior cuando el acercamiento se obtiene mediante:",
+   "opciones": [
+    "Coacción, intimidación o engaño.",
+    "Una red social.",
+    "Mensajes de texto."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 183.1 CP.",
+   "referencia": "art. 183.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-029",
+   "enunciado": "Contactar por TIC con un menor de dieciséis años para embaucarle y que facilite material pornográfico se castiga con:",
+   "opciones": [
+    "Prisión de uno a tres años.",
+    "Prisión de seis meses a dos años.",
+    "Multa de uno a tres meses."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 183.2 CP.",
+   "referencia": "art. 183.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-030",
+   "enunciado": "Adquirir o poseer pornografía infantil para uso propio se castiga con:",
+   "opciones": [
+    "Prisión de uno a cinco años.",
+    "No es delito.",
+    "Prisión de tres meses a un año o multa de seis meses a dos años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 189.5 CP.",
+   "referencia": "art. 189.5 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-031",
+   "enunciado": "Distribuir pornografía infantil por cualquier medio se castiga, en el tipo básico, con:",
+   "opciones": [
+    "Prisión de uno a cinco años.",
+    "Prisión de tres meses a un año.",
+    "Multa de seis a doce meses."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 189.1.b) CP.",
+   "referencia": "art. 189.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-032",
+   "enunciado": "¿Cuál de estos es un principio rector de las medidas de investigación tecnológica según el art. 588 bis a LECrim?",
+   "opciones": [
+    "Oportunidad.",
+    "Proporcionalidad.",
+    "Publicidad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 588 bis a.1: especialidad, idoneidad, excepcionalidad, necesidad y proporcionalidad.",
+   "referencia": "art. 588 bis a LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-033",
+   "enunciado": "El principio de especialidad de las medidas de investigación tecnológica exige que la medida:",
+   "opciones": [
+    "La practique una unidad especializada.",
+    "Se adopte solo en delitos especialmente graves.",
+    "Esté relacionada con la investigación de un delito concreto."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 588 bis a.2 LECrim.",
+   "referencia": "art. 588 bis a LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-034",
+   "enunciado": "¿Pueden autorizarse medidas de investigación tecnológica para despejar sospechas sin base objetiva?",
+   "opciones": [
+    "No.",
+    "Sí, si lo pide el Ministerio Fiscal.",
+    "Sí, en delitos leves."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 588 bis a.2 LECrim.",
+   "referencia": "art. 588 bis a LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-035",
+   "enunciado": "¿Cuál es la duración máxima inicial de la interceptación de comunicaciones telefónicas y telemáticas?",
+   "opciones": [
+    "Un mes.",
+    "Tres meses.",
+    "Seis meses."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 588 ter g LECrim.",
+   "referencia": "art. 588 ter g LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-036",
+   "enunciado": "La interceptación de comunicaciones telefónicas puede prorrogarse hasta un plazo máximo total de:",
+   "opciones": [
+    "Doce meses.",
+    "Veinticuatro meses.",
+    "Dieciocho meses."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 588 ter g LECrim.",
+   "referencia": "art. 588 ter g LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-037",
+   "enunciado": "Cuando la Policía Judicial conoce una dirección IP usada para cometer un delito pero no la identidad del usuario, debe:",
+   "opciones": [
+    "Solicitar al juez de instrucción que requiera a los prestadores los datos de identificación.",
+    "Pedir directamente los datos al prestador sin intervención judicial.",
+    "Archivar la investigación."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 588 ter k LECrim.",
+   "referencia": "art. 588 ter k LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-038",
+   "enunciado": "La captación de imágenes de la persona investigada en un lugar público por la Policía Judicial:",
+   "opciones": [
+    "Requiere siempre autorización judicial previa.",
+    "Puede hacerse si es necesaria para identificarla o esclarecer los hechos, sin que la ley exija autorización judicial.",
+    "Está prohibida."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 588 quinquies a LECrim.",
+   "referencia": "art. 588 quinquies a LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-039",
+   "enunciado": "Si por urgencia la Policía Judicial coloca un dispositivo de seguimiento sin autorización judicial previa, debe dar cuenta al juez en un plazo máximo de:",
+   "opciones": [
+    "Setenta y dos horas.",
+    "Cinco días.",
+    "Veinticuatro horas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 588 quinquies b.4 LECrim.",
+   "referencia": "art. 588 quinquies b LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-040",
+   "enunciado": "La medida de utilización de dispositivos de seguimiento y localización tiene una duración máxima inicial de:",
+   "opciones": [
+    "Tres meses.",
+    "Un mes.",
+    "Dieciocho meses."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 588 quinquies c LECrim.",
+   "referencia": "art. 588 quinquies c LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-041",
+   "enunciado": "La simple incautación de un ordenador durante un registro domiciliario:",
+   "opciones": [
+    "Permite acceder libremente a su contenido.",
+    "No legitima el acceso a su contenido, que debe autorizar el juez.",
+    "Permite acceder solo con permiso del Fiscal."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 588 sexies a.2 LECrim.",
+   "referencia": "art. 588 sexies a LECrim",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T20-042",
+   "enunciado": "En caso de urgencia, la Policía Judicial puede examinar directamente los datos de un dispositivo incautado comunicándolo al juez en un plazo máximo de:",
+   "opciones": [
+    "Setenta y dos horas, y el juez resuelve en diez días.",
+    "Un mes.",
+    "Veinticuatro horas, y el juez confirma o revoca en setenta y dos horas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 588 sexies c.4 LECrim.",
+   "referencia": "art. 588 sexies c LECrim",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T20-043",
+   "enunciado": "¿Puede la policía ordenar al propio investigado que facilite las contraseñas de su dispositivo bajo apercibimiento de desobediencia?",
+   "opciones": [
+    "No, el deber de colaborar del art. 588 sexies c.5 no se aplica al investigado.",
+    "Sí, siempre.",
+    "Sí, si lo autoriza el Fiscal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 588 sexies c.5 LECrim.",
+   "referencia": "art. 588 sexies c LECrim",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T20-044",
+   "enunciado": "Los registros remotos sobre equipos informáticos con software pueden autorizarse para investigar, entre otros, delitos:",
+   "opciones": [
+    "Contra la seguridad vial.",
+    "De terrorismo.",
+    "Leves de hurto."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 588 septies a.1.b) LECrim.",
+   "referencia": "art. 588 septies a LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-045",
+   "enunciado": "¿Cuál es la duración máxima de un registro remoto sobre equipos informáticos, incluidas las prórrogas?",
+   "opciones": [
+    "Un mes, sin prórroga.",
+    "Dieciocho meses.",
+    "Tres meses."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 588 septies c: un mes, prorrogable por iguales periodos hasta tres meses.",
+   "referencia": "art. 588 septies c LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-046",
+   "enunciado": "¿Quién puede dictar una orden de conservación de datos informáticos hasta que se obtenga la autorización judicial?",
+   "opciones": [
+    "El Ministerio Fiscal o la Policía Judicial.",
+    "Solo el juez de instrucción.",
+    "El Delegado del Gobierno."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 588 octies LECrim.",
+   "referencia": "art. 588 octies LECrim",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T20-047",
+   "enunciado": "¿Durante cuánto tiempo deben conservarse los datos requeridos por una orden de conservación, como máximo inicial?",
+   "opciones": [
+    "Treinta días, prorrogables sin límite.",
+    "Noventa días, prorrogable una sola vez hasta ciento ochenta días.",
+    "Un año."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 588 octies LECrim.",
+   "referencia": "art. 588 octies LECrim",
+   "dificultad": 2
+  }
+ ]
+}

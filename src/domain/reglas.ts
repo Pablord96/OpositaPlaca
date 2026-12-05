@@ -23,6 +23,8 @@ export interface ReglasCuerpo {
   notaCorte: number | null;
   referenciaTexto: string;
   simulacro: { preguntas: number; minutos: number; descripcion: string };
+  /** Prueba psicotécnica de aptitudes. `orientativo` si la convocatoria no fija el número de preguntas. */
+  psicotecnico: { preguntas: number; minutos: number; orientativo: boolean; descripcion: string };
   bloques: string[];
   /** Errores de ortografía que eliminan (solo GC). */
   ortografiaElimina: number | null;
@@ -43,6 +45,7 @@ export const REGLAS: Record<CuerpoId, ReglasCuerpo> = {
     notaCorte: null,
     referenciaTexto: 'Sin nota de corte oficial publicada; referencia 5,00',
     simulacro: { preguntas: 100, minutos: 50, descripcion: '100 preguntas en 50 minutos' },
+    psicotecnico: { preguntas: 80, minutos: 60, orientativo: true, descripcion: 'Aptitudes de inteligencia general y específica, hasta 60 minutos' },
     bloques: ['Ciencias jurídicas', 'Ciencias sociales', 'Materias técnico-científicas'],
     ortografiaElimina: null,
     colores: { principal: '#1b3f94', principalOscuro: '#7ea2f2', suave: '#e6ecfa', suaveOscuro: '#1a2440' },
@@ -59,6 +62,7 @@ export const REGLAS: Record<CuerpoId, ReglasCuerpo> = {
     notaMinima: 50,
     notaCorte: 76.46,
     referenciaTexto: 'Corte acceso libre 2026: 76,46',
+    psicotecnico: { preguntas: 80, minutos: 55, orientativo: false, descripcion: '80 preguntas de aptitudes intelectuales en 55 minutos' },
     simulacro: { preguntas: 100, minutos: 140, descripcion: '100 preguntas en una sesión de 140 minutos que incluye ortografía, gramática e inglés' },
     bloques: ['Ciencias jurídicas', 'Materias socioculturales', 'Materias técnico-científicas'],
     ortografiaElimina: 6,

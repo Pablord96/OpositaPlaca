@@ -1,0 +1,827 @@
+{
+ "id": "PN-T05",
+ "cuerpo": "PN",
+ "numero": 5,
+ "bloque": 0,
+ "titulo": "La organización y funcionamiento de la Administración General del Estado: Principios de organización, funcionamiento y relaciones con los ciudadanos; órganos superiores y órganos directivos en la organización central. El Gobierno: composición, organización y funciones; el Gobierno en funciones.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+   "titulo": "Ley 50/1997, de 27 de noviembre, del Gobierno (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336"
+  },
+  {
+   "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+   "titulo": "Constitución Española (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Principios de organización y funcionamiento (art. 103 CE y art. 3 Ley 40/2015)",
+   "texto": "Las Administraciones Públicas sirven con objetividad los intereses generales y actúan según los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la Constitución, a la Ley y al Derecho. Cada Administración actúa con personalidad jurídica única (art. 3.4).",
+   "puntos": [
+    "Principios de actuación y relación (art. 3.1): servicio efectivo a los ciudadanos; simplicidad, claridad y proximidad; participación, objetividad y transparencia; racionalización y agilidad de los procedimientos; buena fe, confianza legítima y lealtad institucional; responsabilidad por la gestión pública; planificación y dirección por objetivos; eficacia; economía y adecuación de los medios a los fines; eficiencia; y cooperación, colaboración y coordinación entre Administraciones.",
+    "Las Administraciones se relacionan entre sí por medios electrónicos que aseguren la interoperabilidad y la seguridad (art. 3.2).",
+    "La Administración General del Estado se organiza, además, según los principios de descentralización funcional y desconcentración funcional y territorial, y garantiza la presencia equilibrada de mujeres y hombres en sus órganos superiores y directivos (art. 54.1). En cada departamento, ninguno de los dos sexos puede superar el 60 % ni bajar del 40 % (art. 55 bis)."
+   ]
+  },
+  {
+   "titulo": "Relaciones con los ciudadanos (art. 13 Ley 39/2015)",
+   "puntos": [
+    "Derechos de las personas ante las Administraciones: comunicarse a través de un Punto de Acceso General electrónico; ser asistidas en el uso de medios electrónicos; usar las lenguas oficiales de su comunidad autónoma; acceder a la información pública, archivos y registros; ser tratadas con respeto y deferencia; exigir responsabilidades; obtener y usar medios de identificación y firma electrónica; y la protección de sus datos personales."
+   ]
+  },
+  {
+   "titulo": "Estructura de la Administración General del Estado (arts. 55 a 60 Ley 40/2015)",
+   "puntos": [
+    "Responde a la división funcional en departamentos ministeriales y a la gestión territorial integrada en Delegaciones del Gobierno (art. 55.1). Comprende la Organización Central, la Organización Territorial y la Administración en el exterior (art. 55.2).",
+    "Órganos superiores de la organización central: los Ministros y los Secretarios de Estado. Órganos directivos: Subsecretarios y Secretarios generales; Secretarios generales técnicos y Directores generales; y Subdirectores generales (art. 55.3).",
+    "En la organización territorial son órganos directivos los Delegados del Gobierno, con rango de Subsecretario, y los Subdelegados del Gobierno, con nivel de Subdirector general (art. 55.4). En el exterior, los embajadores y representantes permanentes ante organizaciones internacionales (art. 55.5).",
+    "Todos los órganos superiores y directivos son altos cargos, salvo los Subdirectores generales y asimilados (art. 55.6).",
+    "Las unidades administrativas son los elementos organizativos básicos y se establecen mediante las relaciones de puestos de trabajo (art. 56).",
+    "El número, la denominación y las competencias de los Ministerios y de las Secretarías de Estado se fijan por Real Decreto del Presidente del Gobierno (art. 57.3). Cada Ministerio tiene siempre una Subsecretaría y, dependiendo de ella, una Secretaría General Técnica (art. 58.2).",
+    "Subsecretarías, Secretarías Generales, Secretarías Generales Técnicas, Direcciones y Subdirecciones Generales se crean, modifican y suprimen por Real Decreto del Consejo de Ministros. Los órganos inferiores a Subdirección General, por orden del Ministro respectivo (art. 59).",
+    "Orden jerárquico de los órganos directivos: Subsecretario, Director general y Subdirector general. Los Secretarios generales tienen categoría de Subsecretario y los Secretarios generales técnicos, de Director general (art. 60.2)."
+   ]
+  },
+  {
+   "titulo": "Funciones de cada órgano (arts. 61 a 67 Ley 40/2015)",
+   "puntos": [
+    "Ministros (art. 61): jefes superiores del departamento. Ejercen la potestad reglamentaria en su materia, fijan objetivos, aprueban planes y nombran y separan a los titulares de los órganos directivos cuando no lo hace el Consejo de Ministros.",
+    "Secretarios de Estado (art. 62): responsables directos de la ejecución de la acción del Gobierno en un sector de actividad. Nombran y separan a los Subdirectores generales de su Secretaría de Estado.",
+    "Subsecretarios (art. 63): tienen la representación ordinaria del Ministerio, dirigen los servicios comunes y ejercen la jefatura superior de todo el personal del departamento.",
+    "Secretarios generales técnicos (art. 65): dependen del Subsecretario y se encargan, en todo caso, de la producción normativa, la asistencia jurídica y las publicaciones. Se nombran entre funcionarios de carrera del Subgrupo A1.",
+    "Directores generales (art. 66): gestionan una o varias áreas funcionalmente homogéneas. Se nombran por Real Decreto del Consejo de Ministros, en principio entre funcionarios de carrera del Subgrupo A1.",
+    "Subdirectores generales (art. 67): responsables inmediatos de los proyectos asignados. Los nombra y cesa el Ministro, Secretario de Estado o Subsecretario del que dependan, entre funcionarios del Subgrupo A1."
+   ]
+  },
+  {
+   "titulo": "Organización territorial (arts. 69 a 73 Ley 40/2015)",
+   "puntos": [
+    "Hay una Delegación del Gobierno en cada comunidad autónoma, con sede donde radica el Consejo de Gobierno autonómico salvo acuerdo distinto del Consejo de Ministros (art. 69).",
+    "En cada provincia de las comunidades pluriprovinciales hay un Subdelegado del Gobierno, bajo la inmediata dependencia del Delegado (art. 69.4). En algunas islas hay Directores Insulares, nombrados por el Delegado del Gobierno por libre designación (art. 70).",
+    "Los Delegados del Gobierno representan al Gobierno de la Nación en la comunidad autónoma y dirigen y supervisan la Administración General del Estado en su territorio. Dependen orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente por la materia. Los nombra el Consejo de Ministros por Real Decreto, a propuesta del Presidente (art. 72).",
+    "El Delegado nombra a los Subdelegados del Gobierno de su ámbito y, en su caso, a los Directores Insulares (art. 73.1.a)."
+   ]
+  },
+  {
+   "titulo": "El Gobierno: composición y funciones (art. 97 y ss. CE y arts. 1 a 10 Ley 50/1997)",
+   "puntos": [
+    "El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado, y ejerce la función ejecutiva y la potestad reglamentaria (art. 97 CE y art. 1.1 Ley 50/1997).",
+    "Se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros. Sus miembros se reúnen en Consejo de Ministros y en Comisiones Delegadas (art. 1.2 y 3). Puede haber Ministros sin cartera (art. 4.2).",
+    "Presidente (art. 2): dirige la acción del Gobierno y coordina a sus miembros; propone al Rey, previa deliberación del Consejo de Ministros, la disolución de las Cámaras; plantea la cuestión de confianza; propone el referéndum consultivo con autorización del Congreso; interpone el recurso de inconstitucionalidad; crea, modifica y suprime por Real Decreto los Ministerios y las Secretarías de Estado; y propone al Rey el nombramiento y separación de Vicepresidentes y Ministros.",
+    "Consejo de Ministros (art. 5): aprueba los proyectos de ley y el de Presupuestos, los Reales Decretos-leyes y los Reales Decretos Legislativos; acuerda la negociación de tratados; declara los estados de alarma y de excepción y propone al Congreso el de sitio; y aprueba los reglamentos de desarrollo de las leyes, previo dictamen del Consejo de Estado. Sus deliberaciones son secretas.",
+    "Comisiones Delegadas (art. 6): las crea el Consejo de Ministros por Real Decreto a propuesta del Presidente. Resuelven asuntos que afectan a varios Ministerios y no necesitan ir al Consejo.",
+    "Comisión General de Secretarios de Estado y Subsecretarios (art. 8): prepara los asuntos del Consejo de Ministros. Sus deliberaciones son reservadas y nunca puede decidir por delegación del Gobierno.",
+    "El Secretariado del Gobierno apoya al Consejo de Ministros y vela por la publicación en el BOE de las normas del Gobierno (art. 9). Los Gabinetes son órganos de apoyo político y técnico y no pueden dictar actos de los órganos administrativos (art. 10)."
+   ]
+  },
+  {
+   "titulo": "Estatuto de los miembros del Gobierno (arts. 11 a 20 Ley 50/1997)",
+   "puntos": [
+    "Requisitos: ser español, mayor de edad, tener derecho de sufragio activo y pasivo y no estar inhabilitado por sentencia judicial firme (art. 11).",
+    "Vicepresidentes y Ministros son nombrados y separados por el Rey a propuesta del Presidente (art. 12.2 y art. 100 CE). En el conjunto de Vicepresidencias y Ministerios, cada sexo debe suponer como mínimo el 40 % (art. 12.2 bis).",
+    "Suplencia del Presidente: los Vicepresidentes por su orden y, en su defecto, los Ministros según el orden de precedencia de los departamentos (art. 13.1).",
+    "Los miembros del Gobierno no pueden ejercer otras funciones representativas que las del mandato parlamentario, ni otra función pública ajena a su cargo, ni actividad profesional o mercantil (art. 14 y art. 98.3 CE).",
+    "Los Secretarios de Estado son nombrados y separados por Real Decreto del Consejo de Ministros (art. 15). El Ministro de la Presidencia actúa como Secretario del Consejo de Ministros (art. 18.1).",
+    "No son delegables, entre otras, las competencias atribuidas directamente por la Constitución ni el nombramiento y separación de altos cargos atribuidos al Consejo de Ministros (art. 20.3).",
+    "La responsabilidad criminal del Presidente y de los demás miembros del Gobierno se exige ante la Sala de lo Penal del Tribunal Supremo (art. 102 CE)."
+   ]
+  },
+  {
+   "titulo": "El Gobierno en funciones (art. 101 CE y art. 21 Ley 50/1997)",
+   "puntos": [
+    "El Gobierno cesa tras las elecciones generales, por pérdida de la confianza parlamentaria o por dimisión o fallecimiento de su Presidente, y sigue en funciones hasta que toma posesión el nuevo.",
+    "Limita su gestión al despacho ordinario de los asuntos públicos, salvo urgencia o razones de interés general debidamente acreditadas (art. 21.3).",
+    "El Presidente en funciones no puede proponer la disolución de las Cámaras, plantear la cuestión de confianza ni proponer un referéndum consultivo (art. 21.4).",
+    "El Gobierno en funciones no puede aprobar el Proyecto de Ley de Presupuestos ni presentar proyectos de ley a las Cortes (art. 21.5). Las delegaciones legislativas quedan en suspenso mientras esté en funciones tras unas elecciones generales (art. 21.6)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T05-001",
+   "enunciado": "¿Cuál de estos principios de actuación de las Administraciones Públicas recoge el art. 103.1 CE?",
+   "opciones": [
+    "Desconcentración.",
+    "Autonomía financiera.",
+    "Neutralidad política."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 103.1 CE: eficacia, jerarquía, descentralización, desconcentración y coordinación.",
+   "referencia": "art. 103.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-002",
+   "enunciado": "Según el art. 3.1 de la Ley 40/2015, las Administraciones deben respetar en su actuación el principio de:",
+   "opciones": [
+    "Rentabilidad económica.",
+    "Buena fe, confianza legítima y lealtad institucional.",
+    "Secreto de la actuación administrativa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3.1.e) Ley 40/2015.",
+   "referencia": "art. 3.1 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-003",
+   "enunciado": "Cada una de las Administraciones Públicas actúa para el cumplimiento de sus fines con:",
+   "opciones": [
+    "Personalidad jurídica múltiple, una por órgano.",
+    "La personalidad jurídica del Estado.",
+    "Personalidad jurídica única."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.4 Ley 40/2015.",
+   "referencia": "art. 3.4 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-004",
+   "enunciado": "Además de los principios del art. 3, la Administración General del Estado se organiza según los principios de:",
+   "opciones": [
+    "Descentralización funcional y desconcentración funcional y territorial.",
+    "Autonomía local y subsidiariedad.",
+    "Centralización y concentración."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 54.1 Ley 40/2015.",
+   "referencia": "art. 54.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-005",
+   "enunciado": "En el ámbito de cada departamento ministerial, las personas de cada sexo entre los titulares de Secretarías de Estado y órganos directivos no deben ser menos del:",
+   "opciones": [
+    "Treinta por ciento.",
+    "Cuarenta por ciento.",
+    "Cincuenta por ciento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 55 bis Ley 40/2015: ni más del 60 % ni menos del 40 %.",
+   "referencia": "art. 55 bis Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-006",
+   "enunciado": "Es un derecho de las personas en sus relaciones con las Administraciones Públicas:",
+   "opciones": [
+    "Elegir al funcionario que tramita su expediente.",
+    "No identificarse nunca.",
+    "Ser asistidas en el uso de medios electrónicos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 13.b) Ley 39/2015.",
+   "referencia": "art. 13 Ley 39/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-007",
+   "enunciado": "La organización de la Administración General del Estado responde a los principios de división funcional en departamentos ministeriales y de:",
+   "opciones": [
+    "Gestión territorial integrada en Delegaciones del Gobierno.",
+    "Gestión municipal delegada.",
+    "Gestión autonómica exclusiva."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 55.1 Ley 40/2015.",
+   "referencia": "art. 55.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-008",
+   "enunciado": "¿Qué comprende la Administración General del Estado según el art. 55.2 de la Ley 40/2015?",
+   "opciones": [
+    "Los Ministerios y las comunidades autónomas.",
+    "La Organización Central, la Organización Territorial y la Administración en el exterior.",
+    "El Gobierno y las Cortes Generales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 55.2.",
+   "referencia": "art. 55.2 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-009",
+   "enunciado": "¿Cuáles son los órganos superiores en la organización central de la Administración General del Estado?",
+   "opciones": [
+    "Los Ministros y los Subsecretarios.",
+    "Los Secretarios de Estado y los Directores generales.",
+    "Los Ministros y los Secretarios de Estado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 55.3.a).",
+   "referencia": "art. 55.3 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-010",
+   "enunciado": "En la organización central, el Subsecretario es un órgano:",
+   "opciones": [
+    "Directivo.",
+    "Superior.",
+    "Consultivo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 55.3.b).",
+   "referencia": "art. 55.3 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-011",
+   "enunciado": "¿Qué rango tienen los Delegados del Gobierno en las comunidades autónomas?",
+   "opciones": [
+    "Rango de Secretario de Estado.",
+    "Rango de Subsecretario.",
+    "Rango de Director general."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 55.4 y art. 72.3.",
+   "referencia": "art. 55.4 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-012",
+   "enunciado": "Los Subdelegados del Gobierno en las provincias tienen nivel de:",
+   "opciones": [
+    "Director general.",
+    "Subsecretario.",
+    "Subdirector general."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 55.4.",
+   "referencia": "art. 55.4 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-013",
+   "enunciado": "¿Qué órganos superiores y directivos no tienen la condición de alto cargo?",
+   "opciones": [
+    "Los Subdirectores generales y asimilados.",
+    "Los Directores generales.",
+    "Los Secretarios generales técnicos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 55.6.",
+   "referencia": "art. 55.6 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-014",
+   "enunciado": "Los elementos organizativos básicos de las estructuras orgánicas son:",
+   "opciones": [
+    "Las Subdirecciones Generales.",
+    "Las unidades administrativas.",
+    "Los Gabinetes."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 56.1.",
+   "referencia": "art. 56.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-015",
+   "enunciado": "El número, denominación y ámbito de competencia de los Ministerios se establecen mediante:",
+   "opciones": [
+    "Ley de las Cortes Generales.",
+    "Orden del Ministro de la Presidencia.",
+    "Real Decreto del Presidente del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 57.3 Ley 40/2015 y art. 2.2.j) Ley 50/1997.",
+   "referencia": "art. 57.3 Ley 40/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-016",
+   "enunciado": "¿Qué órganos existen en todo caso en cada Ministerio?",
+   "opciones": [
+    "Una Subsecretaría y, dependiendo de ella, una Secretaría General Técnica.",
+    "Una Secretaría de Estado y una Secretaría General.",
+    "Una Dirección General de Personal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 58.2.",
+   "referencia": "art. 58.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-017",
+   "enunciado": "Las Direcciones Generales se crean, modifican y suprimen por:",
+   "opciones": [
+    "Orden del Ministro respectivo.",
+    "Real Decreto del Consejo de Ministros.",
+    "Resolución del Subsecretario."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 59.1.",
+   "referencia": "art. 59.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-018",
+   "enunciado": "Los órganos de nivel inferior a Subdirección General se crean, modifican y suprimen por:",
+   "opciones": [
+    "Real Decreto del Consejo de Ministros.",
+    "Ley.",
+    "Orden del Ministro respectivo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 59.2.",
+   "referencia": "art. 59.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-019",
+   "enunciado": "Según el art. 60 de la Ley 40/2015, los Secretarios generales técnicos tienen categoría de:",
+   "opciones": [
+    "Director general.",
+    "Subsecretario.",
+    "Subdirector general."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 60.2 y art. 65.2.",
+   "referencia": "art. 60.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-020",
+   "enunciado": "Los Secretarios generales tienen categoría de:",
+   "opciones": [
+    "Secretario de Estado.",
+    "Subsecretario.",
+    "Director general."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 60.2 y art. 64.3.",
+   "referencia": "art. 60.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-021",
+   "enunciado": "Los Ministros son superiores jerárquicos directos de:",
+   "opciones": [
+    "Los Delegados del Gobierno exclusivamente.",
+    "Los Subdirectores generales exclusivamente.",
+    "Los Secretarios de Estado y los Subsecretarios."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 60.1.",
+   "referencia": "art. 60.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-022",
+   "enunciado": "¿Quién ostenta la representación ordinaria del Ministerio y la jefatura superior de todo su personal?",
+   "opciones": [
+    "El Subsecretario.",
+    "El Secretario general técnico.",
+    "El Ministro."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 63.1 y 63.1.f).",
+   "referencia": "art. 63 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-023",
+   "enunciado": "Las competencias relativas a producción normativa, asistencia jurídica y publicaciones corresponden, en todo caso, al:",
+   "opciones": [
+    "Director general.",
+    "Secretario general técnico.",
+    "Secretario de Estado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 65.1.",
+   "referencia": "art. 65.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-024",
+   "enunciado": "¿Quién nombra y separa a los Subdirectores generales de una Secretaría de Estado?",
+   "opciones": [
+    "El Consejo de Ministros.",
+    "El Presidente del Gobierno.",
+    "El Secretario de Estado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 62.2.c) y art. 67.2.",
+   "referencia": "art. 62.2 Ley 40/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T05-025",
+   "enunciado": "Los Directores generales se nombran, como regla general, entre funcionarios de carrera del:",
+   "opciones": [
+    "Subgrupo A1.",
+    "Subgrupo A2.",
+    "Grupo C."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 66.2.",
+   "referencia": "art. 66.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-026",
+   "enunciado": "¿Dónde tienen su sede las Delegaciones del Gobierno, como regla general?",
+   "opciones": [
+    "En la capital de la provincia más poblada.",
+    "En la localidad donde radica el Consejo de Gobierno de la comunidad autónoma.",
+    "En Madrid."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 69.2.",
+   "referencia": "art. 69.2 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-027",
+   "enunciado": "¿Quién nombra a los Directores Insulares de la Administración General del Estado?",
+   "opciones": [
+    "El Consejo de Ministros.",
+    "El Cabildo insular.",
+    "El Delegado del Gobierno, por libre designación."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 70.",
+   "referencia": "art. 70 Ley 40/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T05-028",
+   "enunciado": "Los Delegados del Gobierno dependen orgánicamente de:",
+   "opciones": [
+    "El Presidente del Gobierno.",
+    "El Ministro del Interior.",
+    "El Presidente de la comunidad autónoma."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 72.3: orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente por la materia.",
+   "referencia": "art. 72.3 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-029",
+   "enunciado": "¿Quién nombra a los Subdelegados del Gobierno en las provincias?",
+   "opciones": [
+    "El Consejo de Ministros.",
+    "El Delegado del Gobierno en la comunidad autónoma.",
+    "El Ministro de la Presidencia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 73.1.a).2.º.",
+   "referencia": "art. 73.1 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-030",
+   "enunciado": "En ausencia del Delegado del Gobierno, le suple:",
+   "opciones": [
+    "El Presidente de la comunidad autónoma.",
+    "El Secretario de Estado de Seguridad.",
+    "El Subdelegado del Gobierno que el Delegado designe."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 72.5. En su defecto, el de la provincia donde está la sede.",
+   "referencia": "art. 72.5 Ley 40/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-031",
+   "enunciado": "Según el art. 97 CE, el Gobierno ejerce:",
+   "opciones": [
+    "La función ejecutiva y la potestad reglamentaria.",
+    "La potestad legislativa y la ejecutiva.",
+    "La potestad jurisdiccional."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 97 CE y art. 1.1 Ley 50/1997.",
+   "referencia": "art. 97 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-032",
+   "enunciado": "Según la Ley 50/1997, el Gobierno se compone de:",
+   "opciones": [
+    "El Presidente, los Ministros y los Secretarios de Estado.",
+    "El Presidente, el Vicepresidente o Vicepresidentes, en su caso, y los Ministros.",
+    "El Rey, el Presidente y los Ministros."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.2 Ley 50/1997.",
+   "referencia": "art. 1.2 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-033",
+   "enunciado": "¿A quién corresponde interponer el recurso de inconstitucionalidad en nombre del Gobierno, según la Ley 50/1997?",
+   "opciones": [
+    "Al Consejo de Ministros.",
+    "Al Ministro de Justicia.",
+    "Al Presidente del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.2.i) Ley 50/1997.",
+   "referencia": "art. 2.2 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-034",
+   "enunciado": "¿Quién propone al Rey la disolución del Congreso, del Senado o de las Cortes Generales?",
+   "opciones": [
+    "El Presidente del Gobierno, previa deliberación del Consejo de Ministros.",
+    "El Consejo de Ministros por mayoría.",
+    "El Presidente del Congreso."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.2.c) Ley 50/1997.",
+   "referencia": "art. 2.2 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-035",
+   "enunciado": "Para proponer al Rey la convocatoria de un referéndum consultivo, el Presidente del Gobierno necesita:",
+   "opciones": [
+    "La autorización del Senado.",
+    "La autorización previa del Congreso de los Diputados.",
+    "El dictamen del Consejo de Estado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.2.e) Ley 50/1997.",
+   "referencia": "art. 2.2 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-036",
+   "enunciado": "El Vicepresidente que asume la titularidad de un departamento ministerial:",
+   "opciones": [
+    "Pierde la condición de Vicepresidente.",
+    "Pasa a ser Ministro sin cartera.",
+    "Ostenta además la condición de Ministro."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.2 Ley 50/1997.",
+   "referencia": "art. 3.2 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-037",
+   "enunciado": "¿Qué órgano aprueba los Reales Decretos-leyes?",
+   "opciones": [
+    "El Consejo de Ministros.",
+    "El Presidente del Gobierno.",
+    "Las Cortes Generales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 5.1.c) Ley 50/1997.",
+   "referencia": "art. 5.1 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-038",
+   "enunciado": "¿Quién declara el estado de alarma según la Ley 50/1997?",
+   "opciones": [
+    "El Congreso de los Diputados.",
+    "El Consejo de Ministros.",
+    "El Ministro del Interior."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.1.f): declara los estados de alarma y de excepción y propone al Congreso el de sitio.",
+   "referencia": "art. 5.1 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-039",
+   "enunciado": "Las deliberaciones del Consejo de Ministros son:",
+   "opciones": [
+    "Públicas.",
+    "Reservadas solo para los Secretarios de Estado.",
+    "Secretas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.3 Ley 50/1997.",
+   "referencia": "art. 5.3 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-040",
+   "enunciado": "Las Comisiones Delegadas del Gobierno se crean por:",
+   "opciones": [
+    "Real Decreto acordado por el Consejo de Ministros, a propuesta del Presidente.",
+    "Ley orgánica.",
+    "Orden del Ministro de la Presidencia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.1 Ley 50/1997.",
+   "referencia": "art. 6.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-041",
+   "enunciado": "¿Puede la Comisión General de Secretarios de Estado y Subsecretarios adoptar acuerdos por delegación del Gobierno?",
+   "opciones": [
+    "Sí, en asuntos de trámite.",
+    "No, en ningún caso.",
+    "Sí, si lo autoriza el Presidente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 8.4 Ley 50/1997.",
+   "referencia": "art. 8.4 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-042",
+   "enunciado": "¿Qué órgano vela por la correcta publicación en el BOE de las disposiciones del Gobierno?",
+   "opciones": [
+    "La Comisión General de Secretarios de Estado y Subsecretarios.",
+    "El Gabinete de la Presidencia.",
+    "El Secretariado del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.1.f) Ley 50/1997.",
+   "referencia": "art. 9.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-043",
+   "enunciado": "¿Pueden los miembros de los Gabinetes adoptar actos o resoluciones que correspondan legalmente a los órganos de la Administración?",
+   "opciones": [
+    "No, realizan tareas de confianza y asesoramiento especial.",
+    "Sí, por delegación del Ministro.",
+    "Sí, en ausencia del titular del órgano."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 10.1 Ley 50/1997.",
+   "referencia": "art. 10.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-044",
+   "enunciado": "¿Cuál de estos es requisito para ser miembro del Gobierno?",
+   "opciones": [
+    "Ser diputado o senador.",
+    "Ser español y mayor de edad.",
+    "Ser funcionario de carrera."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 11 Ley 50/1997.",
+   "referencia": "art. 11 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-045",
+   "enunciado": "¿Quién nombra y separa a los Ministros?",
+   "opciones": [
+    "El Congreso de los Diputados.",
+    "El Presidente del Gobierno directamente.",
+    "El Rey, a propuesta del Presidente del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 100 CE y art. 12.2 Ley 50/1997.",
+   "referencia": "art. 100 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-046",
+   "enunciado": "En caso de vacante, ausencia o enfermedad del Presidente del Gobierno, asumen sus funciones:",
+   "opciones": [
+    "Los Vicepresidentes por su orden y, en su defecto, los Ministros según el orden de precedencia.",
+    "El Presidente del Congreso.",
+    "El Ministro de la Presidencia en todo caso."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 13.1 Ley 50/1997.",
+   "referencia": "art. 13.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-047",
+   "enunciado": "Los Secretarios de Estado son nombrados y separados por:",
+   "opciones": [
+    "El Rey, a propuesta del Congreso.",
+    "Real Decreto del Consejo de Ministros.",
+    "Orden del Ministro del departamento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15.1 Ley 50/1997.",
+   "referencia": "art. 15.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-048",
+   "enunciado": "¿Quién actúa como Secretario del Consejo de Ministros?",
+   "opciones": [
+    "El Subsecretario de la Presidencia.",
+    "El Vicepresidente primero.",
+    "El Ministro de la Presidencia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 18.1 Ley 50/1997.",
+   "referencia": "art. 18.1 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-049",
+   "enunciado": "No son delegables, en ningún caso, las competencias:",
+   "opciones": [
+    "Atribuidas directamente por la Constitución.",
+    "De los Ministros en los Secretarios de Estado.",
+    "Administrativas del Consejo de Ministros en las Comisiones Delegadas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 20.3.a) Ley 50/1997.",
+   "referencia": "art. 20.3 Ley 50/1997",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T05-050",
+   "enunciado": "¿Ante qué órgano se exige la responsabilidad criminal del Presidente y demás miembros del Gobierno?",
+   "opciones": [
+    "La Audiencia Nacional.",
+    "La Sala de lo Penal del Tribunal Supremo.",
+    "El Tribunal Constitucional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 102.1 CE.",
+   "referencia": "art. 102.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-051",
+   "enunciado": "¿Cuándo cesa el Gobierno según la Ley 50/1997?",
+   "opciones": [
+    "Cada cuatro años de forma automática, aunque no haya elecciones.",
+    "Cuando lo acuerda el Senado.",
+    "Tras las elecciones generales, por pérdida de la confianza parlamentaria o por dimisión o fallecimiento de su Presidente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 21.1 Ley 50/1997 y art. 101.1 CE.",
+   "referencia": "art. 21.1 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-052",
+   "enunciado": "El Gobierno en funciones limita su gestión, salvo urgencia o interés general acreditados, a:",
+   "opciones": [
+    "El despacho ordinario de los asuntos públicos.",
+    "La aprobación de los Presupuestos.",
+    "La firma de tratados internacionales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.3 Ley 50/1997.",
+   "referencia": "art. 21.3 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-053",
+   "enunciado": "¿Cuál de estas facultades no puede ejercer el Presidente del Gobierno en funciones?",
+   "opciones": [
+    "Convocar el Consejo de Ministros.",
+    "Plantear la cuestión de confianza.",
+    "Representar al Gobierno."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 21.4.b) Ley 50/1997.",
+   "referencia": "art. 21.4 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-054",
+   "enunciado": "El Gobierno en funciones no puede:",
+   "opciones": [
+    "Aprobar reales decretos de trámite.",
+    "Reunirse en Consejo de Ministros.",
+    "Presentar proyectos de ley al Congreso de los Diputados o al Senado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 21.5.b) Ley 50/1997.",
+   "referencia": "art. 21.5 Ley 50/1997",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T05-055",
+   "enunciado": "Mientras el Gobierno está en funciones tras unas elecciones generales, las delegaciones legislativas otorgadas por las Cortes:",
+   "opciones": [
+    "Quedan en suspenso.",
+    "Se mantienen plenamente.",
+    "Se extinguen definitivamente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.6 Ley 50/1997.",
+   "referencia": "art. 21.6 Ley 50/1997",
+   "dificultad": 2
+  }
+ ]
+}

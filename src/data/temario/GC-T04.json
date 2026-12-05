@@ -1,0 +1,1484 @@
+{
+ "id": "GC-T04",
+ "cuerpo": "GC",
+ "numero": 4,
+ "bloque": 0,
+ "titulo": "Derecho constitucional",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Constitución Española de 1978 (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Estructura y caracteres",
+   "texto": "La Constitución de 1978 consta de un preámbulo, 169 artículos repartidos en un Título Preliminar y diez Títulos (I a X), cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final.",
+   "puntos": [
+    "Es una constitución escrita, extensa, rígida (su reforma exige procedimientos reforzados, Título X) y de consenso.",
+    "Los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico (art. 9.1).",
+    "El art. 9.3 garantiza legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad."
+   ]
+  },
+  {
+   "titulo": "Valores y principios del régimen constitucional",
+   "puntos": [
+    "Valores superiores: libertad, justicia, igualdad y pluralismo político (art. 1.1).",
+    "Estado social y democrático de Derecho (art. 1.1); la soberanía nacional reside en el pueblo español (art. 1.2); la forma política es la Monarquía parlamentaria (art. 1.3).",
+    "Estado autonómico: unidad de la Nación, derecho a la autonomía de nacionalidades y regiones y solidaridad entre ellas (art. 2).",
+    "Partidos políticos (art. 6) y sindicatos y asociaciones empresariales (art. 7): creación libre y funcionamiento democrático.",
+    "El art. 9.2 encarga a los poderes públicos hacer reales y efectivas la libertad y la igualdad (Estado social)."
+   ]
+  },
+  {
+   "titulo": "Derechos y deberes fundamentales (Título I)",
+   "texto": "El Título I se abre con el art. 10 y se divide en cinco capítulos.",
+   "puntos": [
+    "Art. 10: la dignidad de la persona es fundamento del orden político; los derechos se interpretan conforme a la Declaración Universal de Derechos Humanos y los tratados ratificados.",
+    "Capítulo I (arts. 11-13): nacionalidad, mayoría de edad a los 18 años y derechos de los extranjeros.",
+    "Capítulo II: art. 14 (igualdad), Sección 1.ª (arts. 15-29, derechos fundamentales y libertades públicas) y Sección 2.ª (arts. 30-38, derechos y deberes de los ciudadanos).",
+    "Capítulo III (arts. 39-52): principios rectores de la política social y económica.",
+    "Capítulo IV (arts. 53-54): garantías. Capítulo V (art. 55): suspensión."
+   ]
+  },
+  {
+   "titulo": "Derechos de especial interés policial",
+   "puntos": [
+    "Detención preventiva: el tiempo estrictamente necesario y, como máximo, 72 horas; información inmediata y comprensible de derechos y razones; no obligación de declarar; asistencia de abogado; habeas corpus (art. 17).",
+    "Domicilio inviolable: entrada solo con consentimiento del titular, resolución judicial o flagrante delito (art. 18.2). Secreto de las comunicaciones salvo resolución judicial (art. 18.3).",
+    "Reunión pacífica y sin armas sin autorización previa; en lugares de tránsito público y manifestaciones, comunicación previa (art. 21).",
+    "Asociación: inscripción a efectos de publicidad; disolución o suspensión solo por resolución judicial motivada; prohibidas las secretas y paramilitares (art. 22).",
+    "Tutela judicial efectiva sin indefensión y garantías procesales, incluida la presunción de inocencia (art. 24).",
+    "La Administración civil no puede imponer sanciones que impliquen privación de libertad (art. 25.3).",
+    "Sindicación limitable para Fuerzas o Institutos armados (art. 28.1); el derecho de petición solo individual para los cuerpos sometidos a disciplina militar (art. 29.2)."
+   ]
+  },
+  {
+   "titulo": "Garantías (arts. 53 y 54)",
+   "puntos": [
+    "Los derechos del Capítulo II vinculan a todos los poderes públicos; solo por ley, que respete su contenido esencial, puede regularse su ejercicio (art. 53.1).",
+    "Art. 14 y Sección 1.ª: tutela ante los tribunales ordinarios por un procedimiento preferente y sumario y, en su caso, recurso de amparo ante el Tribunal Constitucional; el amparo también protege la objeción de conciencia del art. 30 (art. 53.2).",
+    "Principios rectores: informan la legislación, la práctica judicial y la actuación de los poderes públicos, y solo pueden alegarse ante la jurisdicción ordinaria según las leyes que los desarrollen (art. 53.3).",
+    "Defensor del Pueblo: alto comisionado de las Cortes Generales, regulado por ley orgánica, que puede supervisar la actividad de la Administración dando cuenta a las Cortes (art. 54). Está legitimado para el recurso de inconstitucionalidad y el de amparo (art. 162.1)."
+   ]
+  },
+  {
+   "titulo": "Suspensión de derechos (art. 55)",
+   "puntos": [
+    "Suspensión general en los estados de excepción o de sitio: arts. 17, 18.2 y 18.3, 19, 20.1.a) y d) y 20.5, 21, 28.2 y 37.2 (art. 55.1).",
+    "En el estado de excepción no puede suspenderse el art. 17.3 (derechos del detenido) (art. 55.1).",
+    "Suspensión individual, por ley orgánica, con intervención judicial y control parlamentario, de los arts. 17.2 y 18.2 y 18.3 para investigaciones sobre bandas armadas o elementos terroristas (art. 55.2).",
+    "Estado de alarma: lo declara el Gobierno por un máximo de 15 días, dando cuenta al Congreso. Estado de excepción: Gobierno, previa autorización del Congreso, hasta 30 días prorrogables por otros 30. Estado de sitio: mayoría absoluta del Congreso a propuesta exclusiva del Gobierno (art. 116)."
+   ]
+  },
+  {
+   "titulo": "De la Corona (Título II, arts. 56 a 65)",
+   "puntos": [
+    "El Rey es el Jefe del Estado, símbolo de su unidad y permanencia, arbitra y modera el funcionamiento de las instituciones; es inviolable y no está sujeto a responsabilidad (art. 56).",
+    "Sus actos se refrendan por el Presidente del Gobierno o los Ministros competentes; la propuesta y nombramiento del Presidente del Gobierno y la disolución del art. 99 los refrenda el Presidente del Congreso. Responden quienes refrendan (art. 64).",
+    "Sucesión por primogenitura y representación; el heredero es Príncipe de Asturias (art. 57). Regencia por minoría de edad o inhabilitación reconocida por las Cortes (art. 59).",
+    "Funciones del art. 62: sancionar y promulgar las leyes, convocar y disolver las Cortes, convocar referéndum, proponer y nombrar al Presidente del Gobierno, expedir decretos, mando supremo de las Fuerzas Armadas, derecho de gracia, etc."
+   ]
+  },
+  {
+   "titulo": "De las Cortes Generales (Título III, arts. 66 a 96)",
+   "puntos": [
+    "Representan al pueblo español; las forman el Congreso y el Senado; ejercen la potestad legislativa, aprueban los Presupuestos y controlan al Gobierno; son inviolables (art. 66).",
+    "Congreso: entre 300 y 400 diputados, circunscripción provincial, Ceuta y Melilla con un diputado cada una, representación proporcional, mandato de cuatro años (art. 68).",
+    "Senado: Cámara de representación territorial; cuatro senadores por provincia, dos por Ceuta y dos por Melilla, más los designados por las Comunidades Autónomas (art. 69).",
+    "Diputados y senadores tienen inviolabilidad por sus opiniones e inmunidad: solo pueden ser detenidos en flagrante delito y necesitan suplicatorio para ser inculpados o procesados; les juzga la Sala de lo Penal del Tribunal Supremo (art. 71).",
+    "Diputación Permanente de al menos 21 miembros en cada Cámara (art. 78).",
+    "Leyes orgánicas: derechos fundamentales, Estatutos de Autonomía, régimen electoral y demás previstas; requieren mayoría absoluta del Congreso en votación final (art. 81).",
+    "Decretos-leyes: extraordinaria y urgente necesidad; no pueden afectar a las instituciones básicas, a los derechos del Título I, al régimen autonómico ni al Derecho electoral; el Congreso debe convalidarlos o derogarlos en 30 días (art. 86).",
+    "Iniciativa popular: al menos 500.000 firmas, excluida en materias de ley orgánica, tributarias, internacionales y de prerrogativa de gracia (art. 87.3). Veto o enmiendas del Senado en dos meses (art. 90)."
+   ]
+  },
+  {
+   "titulo": "Del Gobierno y de sus relaciones con las Cortes (Títulos IV y V)",
+   "puntos": [
+    "El Gobierno se compone del Presidente, Vicepresidentes en su caso, Ministros y demás miembros que establezca la ley (art. 98).",
+    "Investidura: mayoría absoluta en primera votación o simple 48 horas después; si en dos meses desde la primera votación nadie la obtiene, el Rey disuelve ambas Cámaras (art. 99).",
+    "El Gobierno cesa tras elecciones, por pérdida de confianza o por dimisión o fallecimiento de su Presidente, y sigue en funciones hasta que tome posesión el nuevo (art. 101).",
+    "La responsabilidad criminal del Gobierno se exige ante la Sala de lo Penal del Tribunal Supremo (art. 102).",
+    "Cuestión de confianza: la plantea el Presidente, previa deliberación del Consejo de Ministros; basta la mayoría simple (art. 112).",
+    "Moción de censura: propuesta por al menos la décima parte de los diputados, con candidato; se aprueba por mayoría absoluta y no se vota hasta pasados cinco días (art. 113).",
+    "Disolución anticipada a propuesta del Presidente; no cabe con una moción de censura en trámite ni antes de un año desde la anterior, salvo el art. 99.5 (art. 115)."
+   ]
+  },
+  {
+   "titulo": "Del Poder Judicial (Título VI)",
+   "puntos": [
+    "La justicia emana del pueblo y se administra en nombre del Rey por jueces y magistrados independientes, inamovibles, responsables y sometidos solo a la ley (art. 117).",
+    "Consejo General del Poder Judicial: el Presidente del Tribunal Supremo y veinte miembros nombrados por cinco años (art. 122.3).",
+    "Ministerio Fiscal: unidad de actuación y dependencia jerárquica, con sujeción a la legalidad e imparcialidad; el Fiscal General lo nombra el Rey a propuesta del Gobierno, oído el CGPJ (art. 124).",
+    "La policía judicial depende de Jueces, Tribunales y Ministerio Fiscal en la averiguación del delito y el descubrimiento y aseguramiento del delincuente (art. 126)."
+   ]
+  },
+  {
+   "titulo": "Organización territorial, Tribunal Constitucional y reforma (Títulos VIII, IX y X)",
+   "puntos": [
+    "El Estado se organiza en municipios, provincias y Comunidades Autónomas, con autonomía para gestionar sus intereses (art. 137).",
+    "Tribunal Constitucional: 12 miembros nombrados por el Rey (cuatro a propuesta del Congreso, cuatro del Senado, dos del Gobierno y dos del CGPJ), por nueve años, renovándose por terceras partes cada tres (art. 159). Su Presidente se nombra por tres años (art. 160).",
+    "Reforma ordinaria: tres quintos de cada Cámara; referéndum si lo pide una décima parte de los miembros de cualquier Cámara en 15 días (art. 167).",
+    "Reforma agravada (revisión total o del Título Preliminar, Sección 1.ª del Capítulo II del Título I o Título II): dos tercios de cada Cámara, disolución, ratificación por las nuevas Cámaras y referéndum obligatorio (art. 168)."
+   ]
+  },
+  {
+   "titulo": "Economía y Hacienda (título VII) y ampliación de los títulos VIII y IX",
+   "puntos": [
+    "Toda la riqueza del país está subordinada al interés general (art. 128). El Gobierno elabora los Presupuestos, anuales, y las Cortes los examinan, enmiendan y aprueban (art. 134). El Tribunal de Cuentas es el supremo órgano fiscalizador y depende de las Cortes (art. 136).",
+    "El Estado se organiza en municipios, provincias y Comunidades Autónomas (art. 137). Municipios gobernados por Ayuntamientos (art. 140); provincias con límites alterables solo por ley orgánica (art. 141). No se admite la federación de Comunidades (art. 145). El Estatuto es la norma institucional básica de cada Comunidad (art. 147).",
+    "Control de las Comunidades: Tribunal Constitucional (normas con fuerza de ley), Gobierno con dictamen del Consejo de Estado (funciones delegadas), contencioso-administrativo (administración y reglamentos) y Tribunal de Cuentas (economía y presupuesto) (art. 153). Medidas del art. 155 con aprobación por mayoría absoluta del Senado.",
+    "Recurso de inconstitucionalidad: Presidente del Gobierno, Defensor del Pueblo, 50 diputados, 50 senadores y órganos ejecutivos y asambleas autonómicas. Amparo: personas con interés legítimo, Defensor del Pueblo y Ministerio Fiscal (art. 162). Cuestión de inconstitucionalidad sin efectos suspensivos (art. 163). Sentencias con valor de cosa juzgada desde el día siguiente a su publicación en el BOE (art. 164)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T04-001",
+   "enunciado": "¿Cuántos artículos tiene la Constitución Española de 1978?",
+   "opciones": [
+    "196.",
+    "169.",
+    "159.",
+    "175."
+   ],
+   "correcta": 1,
+   "explicacion": "El articulado de la Constitución termina en el art. 169, dentro del Título X (reforma constitucional).",
+   "referencia": "arts. 1 a 169 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-002",
+   "enunciado": "¿Cuántas disposiciones transitorias contiene la Constitución Española?",
+   "opciones": [
+    "Nueve.",
+    "Cuatro.",
+    "Seis.",
+    "Diez."
+   ],
+   "correcta": 0,
+   "explicacion": "La Constitución tiene cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final.",
+   "referencia": "disposiciones transitorias primera a novena CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-003",
+   "enunciado": "¿Cuál de los siguientes NO es un valor superior del ordenamiento jurídico según el artículo 1.1 de la Constitución?",
+   "opciones": [
+    "El pluralismo político.",
+    "La justicia.",
+    "La igualdad.",
+    "La seguridad."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 1.1 propugna como valores superiores la libertad, la justicia, la igualdad y el pluralismo político.",
+   "referencia": "art. 1.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-004",
+   "enunciado": "Según la Constitución, la soberanía nacional reside en:",
+   "opciones": [
+    "Las Cortes Generales.",
+    "La Corona.",
+    "El pueblo español.",
+    "El Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 1.2 dispone que la soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.",
+   "referencia": "art. 1.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-005",
+   "enunciado": "¿Cuál es la forma política del Estado español?",
+   "opciones": [
+    "La Monarquía constitucional.",
+    "La Monarquía parlamentaria.",
+    "El Estado autonómico.",
+    "La República federal."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 1.3 establece que la forma política del Estado español es la Monarquía parlamentaria.",
+   "referencia": "art. 1.3 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-006",
+   "enunciado": "¿Qué exige la Constitución a la estructura interna y al funcionamiento de los partidos políticos?",
+   "opciones": [
+    "Que sean democráticos.",
+    "Que estén inscritos en el Ministerio del Interior.",
+    "Que tengan implantación en todo el territorio nacional.",
+    "Que estén financiados exclusivamente por el Estado."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 6 dispone que su estructura interna y funcionamiento deberán ser democráticos.",
+   "referencia": "art. 6 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-007",
+   "enunciado": "¿Cuál de los siguientes principios NO aparece expresamente garantizado en el artículo 9.3 de la Constitución?",
+   "opciones": [
+    "La interdicción de la arbitrariedad de los poderes públicos.",
+    "La publicidad de las normas.",
+    "La irretroactividad de las disposiciones sancionadoras no favorables.",
+    "La presunción de inocencia."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 9.3 garantiza legalidad, jerarquía normativa, publicidad, irretroactividad de las disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad. La presunción de inocencia está en el art. 24.2.",
+   "referencia": "arts. 9.3 y 24.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-008",
+   "enunciado": "Según el artículo 10.2, las normas relativas a los derechos fundamentales se interpretarán de conformidad con:",
+   "opciones": [
+    "La jurisprudencia del Tribunal Supremo.",
+    "Las leyes orgánicas que los desarrollen.",
+    "La Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales ratificados por España.",
+    "Las resoluciones del Defensor del Pueblo."
+   ],
+   "correcta": 2,
+   "explicacion": "Así lo establece el art. 10.2.",
+   "referencia": "art. 10.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-009",
+   "enunciado": "Según la Constitución, ningún español de origen podrá ser:",
+   "opciones": [
+    "Extraditado a otro país.",
+    "Privado de su nacionalidad.",
+    "Titular de doble nacionalidad.",
+    "Juzgado por tribunales militares."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 11.2 dispone que ningún español de origen podrá ser privado de su nacionalidad.",
+   "referencia": "art. 11.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-010",
+   "enunciado": "¿A qué edad son mayores de edad los españoles según la Constitución?",
+   "opciones": [
+    "A los dieciocho años.",
+    "A los dieciséis años.",
+    "A los veintiún años.",
+    "A los diecinueve años."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 12 fija la mayoría de edad a los dieciocho años.",
+   "referencia": "art. 12 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-011",
+   "enunciado": "¿Qué delitos quedan excluidos de la extradición según el artículo 13.3?",
+   "opciones": [
+    "Los delitos castigados con pena inferior a un año.",
+    "Todos los delitos cometidos por españoles.",
+    "Los delitos contra el patrimonio.",
+    "Los delitos políticos, sin considerar como tales los actos de terrorismo."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 13.3 excluye los delitos políticos y aclara que los actos de terrorismo no se consideran como tales.",
+   "referencia": "art. 13.3 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-012",
+   "enunciado": "El derecho a la igualdad ante la ley y a no ser discriminado se recoge en el artículo:",
+   "opciones": [
+    "9.2.",
+    "23.",
+    "14.",
+    "1."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 14 recoge la igualdad ante la ley sin discriminación por nacimiento, raza, sexo, religión, opinión o cualquier otra condición.",
+   "referencia": "art. 14 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-013",
+   "enunciado": "Según el artículo 15, la pena de muerte:",
+   "opciones": [
+    "Queda abolida en todo caso y sin excepciones en el texto constitucional.",
+    "Queda abolida, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.",
+    "Puede imponerse por delitos de terrorismo.",
+    "Puede imponerse en estado de sitio por tribunales civiles."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 15 abolió la pena de muerte con esa salvedad, que se mantiene en su redacción literal.",
+   "referencia": "art. 15 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-014",
+   "enunciado": "¿Cuál es el plazo máximo de la detención preventiva según la Constitución?",
+   "opciones": [
+    "Setenta y dos horas.",
+    "Cuarenta y ocho horas.",
+    "Veinticuatro horas.",
+    "Noventa y seis horas."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 17.2 fija el plazo máximo de setenta y dos horas para poner al detenido en libertad o a disposición judicial.",
+   "referencia": "art. 17.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-015",
+   "enunciado": "Según el artículo 17.3, toda persona detenida debe ser informada de sus derechos y de las razones de su detención:",
+   "opciones": [
+    "En el plazo de veinticuatro horas y por escrito.",
+    "Cuando sea puesta a disposición judicial.",
+    "Solo si lo solicita su abogado.",
+    "De forma inmediata y de modo que le sea comprensible."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 17.3 exige informar de forma inmediata y de modo que le sea comprensible.",
+   "referencia": "art. 17.3 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-016",
+   "enunciado": "¿Qué procedimiento prevé la Constitución para la inmediata puesta a disposición judicial de toda persona detenida ilegalmente?",
+   "opciones": [
+    "El recurso de amparo.",
+    "El procedimiento preferente y sumario.",
+    "El habeas corpus.",
+    "La cuestión de inconstitucionalidad."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 17.4 ordena que la ley regule un procedimiento de habeas corpus con esa finalidad.",
+   "referencia": "art. 17.4 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-017",
+   "enunciado": "Según el artículo 18.2, se puede entrar o registrar un domicilio sin consentimiento del titular:",
+   "opciones": [
+    "Con autorización del Ministerio Fiscal.",
+    "Con resolución judicial o en caso de flagrante delito.",
+    "Con orden del jefe de la unidad policial.",
+    "Con autorización del alcalde."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 18.2 solo permite la entrada o registro con consentimiento del titular, resolución judicial o flagrante delito.",
+   "referencia": "art. 18.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-018",
+   "enunciado": "¿Qué exige la Constitución para el ejercicio del derecho de reunión pacífica y sin armas?",
+   "opciones": [
+    "No necesita autorización previa.",
+    "Autorización previa de la Delegación del Gobierno.",
+    "Autorización judicial si hay más de veinte personas.",
+    "Autorización del Ministerio del Interior."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 21.1 dispone que el ejercicio de este derecho no necesitará autorización previa.",
+   "referencia": "art. 21.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-019",
+   "enunciado": "En el caso de reuniones en lugares de tránsito público y manifestaciones, la Constitución exige:",
+   "opciones": [
+    "Autorización previa de la autoridad.",
+    "Comunicación posterior en el plazo de 24 horas.",
+    "No requieren comunicación alguna.",
+    "Comunicación previa a la autoridad."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 21.2 exige comunicación previa; la autoridad solo puede prohibirlas por razones fundadas de alteración del orden público con peligro para personas o bienes.",
+   "referencia": "art. 21.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-020",
+   "enunciado": "¿Quién puede disolver o suspender las actividades de una asociación?",
+   "opciones": [
+    "El Ministerio del Interior.",
+    "El registro en el que esté inscrita.",
+    "Un juez, mediante resolución judicial motivada.",
+    "El Defensor del Pueblo."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 22.4 dispone que solo podrán ser disueltas o suspendidas en virtud de resolución judicial motivada.",
+   "referencia": "art. 22.4 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-021",
+   "enunciado": "¿Qué asociaciones prohíbe expresamente el artículo 22.5 de la Constitución?",
+   "opciones": [
+    "Las que no estén inscritas en un registro.",
+    "Las secretas y las de carácter paramilitar.",
+    "Las que tengan fines políticos.",
+    "Las de carácter religioso."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 22.5 prohíbe las asociaciones secretas y las de carácter paramilitar. La inscripción en registro es solo a efectos de publicidad (art. 22.3).",
+   "referencia": "art. 22.5 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-022",
+   "enunciado": "¿Cuál de estos derechos se recoge en el artículo 24.2 de la Constitución?",
+   "opciones": [
+    "La presunción de inocencia.",
+    "El derecho a la propia imagen.",
+    "La libertad de circulación.",
+    "El derecho a la vivienda digna."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 24.2 incluye, entre otros, el derecho a no declarar contra sí mismo, a no confesarse culpable y a la presunción de inocencia.",
+   "referencia": "art. 24.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-023",
+   "enunciado": "Según el artículo 25.3, la Administración civil:",
+   "opciones": [
+    "Puede imponer arresto domiciliario por infracciones graves.",
+    "Puede imponer privación de libertad de hasta 72 horas.",
+    "Puede imponer penas de prisión en materia de tráfico.",
+    "No puede imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 25.3 lo prohíbe expresamente.",
+   "referencia": "art. 25.3 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-024",
+   "enunciado": "La Constitución prohíbe los Tribunales de Honor:",
+   "opciones": [
+    "En todos los ámbitos, incluido el militar.",
+    "Únicamente en las Fuerzas Armadas.",
+    "En el ámbito de la Administración civil y de las organizaciones profesionales.",
+    "Solo en el ámbito judicial."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 26 los prohíbe en el ámbito de la Administración civil y de las organizaciones profesionales.",
+   "referencia": "art. 26 CE",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T04-025",
+   "enunciado": "Según el artículo 28.1, la ley podrá limitar o exceptuar el derecho de sindicación a:",
+   "opciones": [
+    "Todos los funcionarios públicos.",
+    "Las Fuerzas o Institutos armados y los demás Cuerpos sometidos a disciplina militar.",
+    "Los trabajadores de servicios esenciales.",
+    "Los trabajadores autónomos."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 28.1 permite esa limitación o excepción para las Fuerzas o Institutos armados y Cuerpos sometidos a disciplina militar.",
+   "referencia": "art. 28.1 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-026",
+   "enunciado": "¿Cómo pueden ejercer el derecho de petición los miembros de los Cuerpos sometidos a disciplina militar?",
+   "opciones": [
+    "Solo individualmente y con arreglo a su legislación específica.",
+    "Individual y colectivamente, como el resto de españoles.",
+    "No pueden ejercerlo.",
+    "Solo colectivamente, a través de sus mandos."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 29.2 limita su ejercicio a la forma individual y con arreglo a su legislación específica.",
+   "referencia": "art. 29.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-027",
+   "enunciado": "La Sección 1.ª del Capítulo II del Título I, de los derechos fundamentales y libertades públicas, comprende los artículos:",
+   "opciones": [
+    "14 a 38.",
+    "10 a 29.",
+    "1 a 9.",
+    "15 a 29."
+   ],
+   "correcta": 3,
+   "explicacion": "La Sección 1.ª va del art. 15 al 29; la Sección 2.ª, del 30 al 38. El art. 14 está al inicio del Capítulo II, fuera de ambas secciones.",
+   "referencia": "arts. 14 a 38 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-028",
+   "enunciado": "Los principios rectores de la política social y económica se encuentran en el:",
+   "opciones": [
+    "Capítulo II del Título I.",
+    "Título VII.",
+    "Capítulo III del Título I.",
+    "Título VIII."
+   ],
+   "correcta": 2,
+   "explicacion": "El Capítulo III del Título I (arts. 39 a 52) recoge los principios rectores de la política social y económica.",
+   "referencia": "Título I, Capítulo III CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-029",
+   "enunciado": "¿Qué derechos pueden protegerse mediante recurso de amparo ante el Tribunal Constitucional?",
+   "opciones": [
+    "Todos los derechos del Título I.",
+    "El art. 14, los de la Sección 1.ª del Capítulo II y la objeción de conciencia del art. 30.",
+    "Solo los derechos de la Sección 2.ª del Capítulo II.",
+    "Solo los del Capítulo III del Título I."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 53.2 los enumera.",
+   "referencia": "art. 53.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-030",
+   "enunciado": "Los principios reconocidos en el Capítulo III del Título I:",
+   "opciones": [
+    "Solo pueden alegarse ante la jurisdicción ordinaria de acuerdo con las leyes que los desarrollen.",
+    "Pueden alegarse directamente mediante recurso de amparo.",
+    "Vinculan a los poderes públicos solo si se desarrollan por ley orgánica.",
+    "Generan derechos subjetivos exigibles directamente."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 53.3 lo dispone así.",
+   "referencia": "art. 53.3 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-031",
+   "enunciado": "¿Qué exige la Constitución a la ley que regule el ejercicio de los derechos del Capítulo II del Título I?",
+   "opciones": [
+    "Que sea aprobada por mayoría de tres quintos.",
+    "Que se someta a referéndum.",
+    "Que tenga vigencia temporal limitada.",
+    "Que respete en todo caso su contenido esencial."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 53.1 establece que solo por ley, que deberá respetar su contenido esencial, podrá regularse su ejercicio.",
+   "referencia": "art. 53.1 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-032",
+   "enunciado": "¿Cómo define la Constitución al Defensor del Pueblo?",
+   "opciones": [
+    "Como órgano del Poder Judicial para la defensa de los ciudadanos.",
+    "Como órgano consultivo del Gobierno.",
+    "Como alto comisionado de las Cortes Generales para la defensa de los derechos del Título I.",
+    "Como representante del Gobierno en las Comunidades Autónomas."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 54 lo define como alto comisionado de las Cortes Generales, designado por estas.",
+   "referencia": "art. 54 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-033",
+   "enunciado": "¿Qué norma debe regular la institución del Defensor del Pueblo según el artículo 54?",
+   "opciones": [
+    "Una ley ordinaria.",
+    "Una ley orgánica.",
+    "Un real decreto.",
+    "Un decreto-ley."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 54 remite a una ley orgánica.",
+   "referencia": "art. 54 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-034",
+   "enunciado": "¿Puede interponer el Defensor del Pueblo un recurso de amparo?",
+   "opciones": [
+    "Sí, el artículo 162 le legitima tanto para el recurso de amparo como para el de inconstitucionalidad.",
+    "No, solo puede interponer recurso de inconstitucionalidad.",
+    "Solo si se lo piden las Cortes Generales.",
+    "Solo en materia tributaria."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 162.1 legitima al Defensor del Pueblo para el recurso de inconstitucionalidad (letra a) y para el de amparo (letra b).",
+   "referencia": "art. 162.1 CE",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T04-035",
+   "enunciado": "¿Cuál de estos derechos NO puede suspenderse con la declaración del estado de excepción?",
+   "opciones": [
+    "La libertad de circulación del artículo 19.",
+    "El derecho de reunión del artículo 21.",
+    "La libertad de expresión del artículo 20.1.a).",
+    "Los derechos del detenido del artículo 17.3."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 55.1 permite suspender, entre otros, los arts. 19 y 21, pero exceptúa el art. 17.3 en el estado de excepción.",
+   "referencia": "art. 55.1 CE",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T04-036",
+   "enunciado": "¿Cuál de los siguientes derechos NO figura entre los que pueden suspenderse en los estados de excepción o de sitio?",
+   "opciones": [
+    "La inviolabilidad del domicilio del artículo 18.2.",
+    "El derecho de huelga del artículo 28.2.",
+    "La libertad ideológica y religiosa del artículo 16.",
+    "La libertad de circulación del artículo 19."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 55.1 no incluye el art. 16 entre los derechos suspendibles.",
+   "referencia": "art. 55.1 CE",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T04-037",
+   "enunciado": "¿Qué derechos pueden suspenderse de forma individual en investigaciones sobre bandas armadas o elementos terroristas?",
+   "opciones": [
+    "Los de los artículos 20 y 21.",
+    "Los de los artículos 17.2 y 18.2 y 18.3.",
+    "Los de los artículos 24 y 25.",
+    "Los de los artículos 14 y 15."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 55.2 permite la suspensión individual del plazo de detención (17.2), la inviolabilidad del domicilio (18.2) y el secreto de las comunicaciones (18.3), con intervención judicial y control parlamentario.",
+   "referencia": "art. 55.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-038",
+   "enunciado": "¿Quién declara el estado de alarma y por qué plazo máximo inicial?",
+   "opciones": [
+    "El Gobierno, por un máximo de quince días, dando cuenta al Congreso.",
+    "El Congreso de los Diputados, por un máximo de treinta días.",
+    "El Rey, a propuesta del Gobierno, por un máximo de un mes.",
+    "El Senado, por un máximo de sesenta días."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 116.2 atribuye la declaración al Gobierno por un plazo máximo de quince días; su prórroga requiere autorización del Congreso.",
+   "referencia": "art. 116.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-039",
+   "enunciado": "¿Quién declara el estado de sitio?",
+   "opciones": [
+    "El Gobierno, previa autorización del Congreso.",
+    "El Senado por mayoría absoluta.",
+    "El Rey, a propuesta del Senado.",
+    "El Congreso de los Diputados por mayoría absoluta, a propuesta exclusiva del Gobierno."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 116.4 lo atribuye a la mayoría absoluta del Congreso a propuesta exclusiva del Gobierno.",
+   "referencia": "art. 116.4 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-040",
+   "enunciado": "¿Cuál es la duración máxima del estado de excepción?",
+   "opciones": [
+    "Quince días, prorrogables con autorización del Congreso.",
+    "Sesenta días improrrogables.",
+    "Treinta días, prorrogables por otro plazo igual.",
+    "Noventa días, prorrogables."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 116.3 fija una duración que no puede exceder de treinta días, prorrogables por otro plazo igual.",
+   "referencia": "art. 116.3 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-041",
+   "enunciado": "Según el artículo 56, el Rey es:",
+   "opciones": [
+    "El Jefe del Gobierno y de la Administración.",
+    "El Jefe del Estado, símbolo de su unidad y permanencia.",
+    "El titular de la potestad legislativa.",
+    "El presidente del Consejo de Estado."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 56.1 lo define como Jefe del Estado, símbolo de su unidad y permanencia.",
+   "referencia": "art. 56.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-042",
+   "enunciado": "¿Quién refrenda la propuesta y el nombramiento del Presidente del Gobierno?",
+   "opciones": [
+    "El Presidente del Congreso.",
+    "El Presidente del Gobierno saliente.",
+    "El Ministro de la Presidencia.",
+    "El Ministro de Justicia."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 64.1 atribuye ese refrendo al Presidente del Congreso.",
+   "referencia": "art. 64.1 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-043",
+   "enunciado": "¿Quién responde de los actos del Rey?",
+   "opciones": [
+    "El propio Rey ante el Tribunal Supremo.",
+    "El Consejo de Estado.",
+    "El Tribunal Constitucional.",
+    "Las personas que los refrenden."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 64.2 dispone que de los actos del Rey serán responsables las personas que los refrenden.",
+   "referencia": "art. 64.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-044",
+   "enunciado": "¿Qué título tiene el heredero de la Corona?",
+   "opciones": [
+    "Infante de España.",
+    "Duque de Madrid.",
+    "Príncipe de Asturias.",
+    "Príncipe de Gerona."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 57.2 otorga al heredero la dignidad de Príncipe de Asturias.",
+   "referencia": "art. 57.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-045",
+   "enunciado": "Si el Rey es menor de edad, ¿quién ejerce la Regencia en primer lugar?",
+   "opciones": [
+    "El Presidente del Gobierno.",
+    "El padre o la madre del Rey.",
+    "Quien designen las Cortes Generales.",
+    "El pariente de mayor edad más próximo a suceder."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 59.1 atribuye la Regencia al padre o la madre del Rey y, en su defecto, al pariente mayor de edad más próximo a suceder.",
+   "referencia": "art. 59.1 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-046",
+   "enunciado": "¿Cuál de estas funciones corresponde al Rey según el artículo 62?",
+   "opciones": [
+    "Sancionar y promulgar las leyes.",
+    "Aprobar los Presupuestos Generales del Estado.",
+    "Dirigir la política interior y exterior.",
+    "Nombrar a los alcaldes."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 62.a) atribuye al Rey sancionar y promulgar las leyes. Aprobar los Presupuestos corresponde a las Cortes y dirigir la política, al Gobierno.",
+   "referencia": "art. 62.a) CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-047",
+   "enunciado": "¿Qué órganos forman las Cortes Generales?",
+   "opciones": [
+    "El Congreso, el Senado y el Consejo de Estado.",
+    "El Congreso y las Asambleas autonómicas.",
+    "El Senado y el Tribunal de Cuentas.",
+    "El Congreso de los Diputados y el Senado."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 66.1 dispone que están formadas por el Congreso de los Diputados y el Senado.",
+   "referencia": "art. 66.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-048",
+   "enunciado": "¿Entre cuántos diputados puede tener el Congreso según la Constitución?",
+   "opciones": [
+    "Entre 250 y 350.",
+    "Exactamente 350.",
+    "Entre 300 y 400.",
+    "Entre 200 y 300."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 68.1 fija un mínimo de 300 y un máximo de 400 diputados. El número de 350 lo fija la ley electoral, no la Constitución.",
+   "referencia": "art. 68.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-049",
+   "enunciado": "¿Cuál es la circunscripción electoral para el Congreso de los Diputados?",
+   "opciones": [
+    "La Comunidad Autónoma.",
+    "La provincia.",
+    "El municipio.",
+    "La comarca."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 68.2 establece que la circunscripción electoral es la provincia.",
+   "referencia": "art. 68.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-050",
+   "enunciado": "¿Cuántos senadores se eligen en cada provincia peninsular?",
+   "opciones": [
+    "Cuatro.",
+    "Tres.",
+    "Dos.",
+    "Cinco."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 69.2 dispone que en cada provincia se elegirán cuatro senadores.",
+   "referencia": "art. 69.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-051",
+   "enunciado": "¿Cuántos senadores elige cada una de las ciudades de Ceuta y Melilla?",
+   "opciones": [
+    "Uno.",
+    "Cuatro.",
+    "Tres.",
+    "Dos."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 69.4 dispone que Ceuta y Melilla elegirán cada una dos senadores.",
+   "referencia": "art. 69.4 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-052",
+   "enunciado": "Según el artículo 71, los diputados y senadores durante su mandato:",
+   "opciones": [
+    "No pueden ser detenidos en ningún caso.",
+    "Pueden ser detenidos por cualquier delito sin limitación.",
+    "Solo pueden ser detenidos en caso de flagrante delito.",
+    "Solo con autorización del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 71.2 les reconoce inmunidad: solo pueden ser detenidos en flagrante delito y no pueden ser inculpados ni procesados sin autorización de su Cámara.",
+   "referencia": "art. 71.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-053",
+   "enunciado": "¿Qué órgano es competente en las causas contra diputados y senadores?",
+   "opciones": [
+    "El Tribunal Constitucional.",
+    "La Sala de lo Penal del Tribunal Supremo.",
+    "La Audiencia Nacional.",
+    "El Tribunal Superior de Justicia."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 71.3 lo atribuye a la Sala de lo Penal del Tribunal Supremo.",
+   "referencia": "art. 71.3 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-054",
+   "enunciado": "¿Cuál es el número mínimo de miembros de cada Diputación Permanente?",
+   "opciones": [
+    "Veintiuno.",
+    "Quince.",
+    "Treinta.",
+    "Diez."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 78.1 fija un mínimo de veintiún miembros.",
+   "referencia": "art. 78.1 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-055",
+   "enunciado": "¿Qué mayoría exige la aprobación de una ley orgánica?",
+   "opciones": [
+    "Mayoría de tres quintos de cada Cámara.",
+    "Mayoría simple del Congreso y del Senado.",
+    "Mayoría de dos tercios del Senado.",
+    "Mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 81.2 exige mayoría absoluta del Congreso en votación final sobre el conjunto.",
+   "referencia": "art. 81.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-056",
+   "enunciado": "¿En qué plazo debe el Congreso pronunciarse sobre la convalidación o derogación de un Decreto-ley?",
+   "opciones": [
+    "En los quince días siguientes a su publicación.",
+    "En los dos meses siguientes a su aprobación.",
+    "En los treinta días siguientes a su promulgación.",
+    "En los tres meses siguientes."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 86.2 fija el plazo de treinta días siguientes a su promulgación.",
+   "referencia": "art. 86.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-057",
+   "enunciado": "¿Cuál de estas materias NO puede regularse por Decreto-ley?",
+   "opciones": [
+    "Medidas económicas urgentes ante una crisis.",
+    "Los derechos, deberes y libertades de los ciudadanos del Título I.",
+    "Ayudas extraordinarias tras una catástrofe.",
+    "Medidas urgentes de apoyo a sectores productivos."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 86.1 excluye del Decreto-ley las instituciones básicas del Estado, los derechos del Título I, el régimen autonómico y el Derecho electoral general.",
+   "referencia": "art. 86.1 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-058",
+   "enunciado": "¿Cuántas firmas acreditadas exige, como mínimo, la iniciativa legislativa popular?",
+   "opciones": [
+    "500.000.",
+    "100.000.",
+    "1.000.000.",
+    "250.000."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 87.3 exige no menos de 500.000 firmas acreditadas.",
+   "referencia": "art. 87.3 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-059",
+   "enunciado": "¿De qué plazo dispone el Senado para oponer su veto o introducir enmiendas a un proyecto de ley ordinario?",
+   "opciones": [
+    "Un mes desde la recepción del texto.",
+    "Veinte días naturales.",
+    "Tres meses.",
+    "Dos meses desde la recepción del texto."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 90.2 concede al Senado dos meses; el plazo se reduce a veinte días naturales en los proyectos declarados urgentes (art. 90.3).",
+   "referencia": "art. 90.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-060",
+   "enunciado": "¿Quién convoca el referéndum consultivo del artículo 92?",
+   "opciones": [
+    "El Presidente del Gobierno, con autorización del Senado.",
+    "El Congreso de los Diputados por mayoría absoluta.",
+    "El Rey, a propuesta del Presidente del Gobierno, previamente autorizada por el Congreso.",
+    "El Presidente del Senado."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 92.2 lo dispone así.",
+   "referencia": "art. 92.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-061",
+   "enunciado": "En la investidura del Presidente del Gobierno, si no se alcanza la mayoría absoluta en la primera votación:",
+   "opciones": [
+    "Se disuelven inmediatamente las Cortes.",
+    "Se vota de nuevo 48 horas después y basta la mayoría simple.",
+    "Decide el Senado por mayoría absoluta.",
+    "Gobierna en funciones el Presidente del Congreso."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 99.3 prevé una nueva votación cuarenta y ocho horas después en la que basta la mayoría simple.",
+   "referencia": "art. 99.3 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-062",
+   "enunciado": "Si transcurridos dos meses desde la primera votación de investidura ningún candidato obtiene la confianza del Congreso:",
+   "opciones": [
+    "El Rey disuelve ambas Cámaras y convoca nuevas elecciones.",
+    "Se nombra Presidente al candidato más votado.",
+    "El Gobierno en funciones continúa indefinidamente.",
+    "Se convoca un referéndum."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 99.5 obliga al Rey a disolver ambas Cámaras y convocar elecciones con el refrendo del Presidente del Congreso.",
+   "referencia": "art. 99.5 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-063",
+   "enunciado": "¿Cuál de estos supuestos NO es causa de cese del Gobierno según el artículo 101?",
+   "opciones": [
+    "La celebración de elecciones generales.",
+    "El fallecimiento del Presidente del Gobierno.",
+    "La pérdida de la confianza parlamentaria.",
+    "La dimisión de un Ministro."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 101.1 prevé el cese tras elecciones generales, por pérdida de la confianza parlamentaria o por dimisión o fallecimiento de su Presidente.",
+   "referencia": "art. 101.1 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-064",
+   "enunciado": "La responsabilidad criminal del Presidente y los miembros del Gobierno es exigible ante:",
+   "opciones": [
+    "El Tribunal Constitucional.",
+    "La Sala de lo Penal de la Audiencia Nacional.",
+    "La Sala de lo Penal del Tribunal Supremo.",
+    "El Tribunal Superior de Justicia de Madrid."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 102.1 la atribuye a la Sala de lo Penal del Tribunal Supremo.",
+   "referencia": "art. 102.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-065",
+   "enunciado": "¿Qué mayoría se exige para entender otorgada la confianza en una cuestión de confianza?",
+   "opciones": [
+    "La mayoría absoluta del Congreso.",
+    "La mayoría simple de los diputados.",
+    "La mayoría de tres quintos.",
+    "Mayoría de dos tercios."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 112 dispone que se entiende otorgada cuando vote a favor la mayoría simple.",
+   "referencia": "art. 112 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-066",
+   "enunciado": "La moción de censura debe ser propuesta, al menos, por:",
+   "opciones": [
+    "La décima parte de los diputados, e incluir un candidato a la Presidencia del Gobierno.",
+    "La cuarta parte de los diputados, sin necesidad de candidato.",
+    "Dos grupos parlamentarios.",
+    "Un grupo parlamentario cualquiera."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 113.2 exige la décima parte de los diputados y la inclusión de un candidato.",
+   "referencia": "art. 113.2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-067",
+   "enunciado": "¿Cuánto tiempo debe transcurrir desde la presentación de una moción de censura hasta su votación?",
+   "opciones": [
+    "Dos días.",
+    "Diez días.",
+    "Veinticuatro horas.",
+    "Cinco días."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 113.3 impide votarla hasta que transcurran cinco días; en los dos primeros pueden presentarse mociones alternativas.",
+   "referencia": "art. 113.3 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-068",
+   "enunciado": "¿Cuándo NO puede presentarse la propuesta de disolución de las Cortes?",
+   "opciones": [
+    "Durante el periodo de sesiones.",
+    "En el primer año de legislatura, en ningún caso.",
+    "Cuando esté en trámite una moción de censura.",
+    "Durante el estado de alarma, en todo caso."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 115.2 lo prohíbe con una moción de censura en trámite. El art. 115.3 impide una nueva disolución antes de un año desde la anterior, salvo el caso del art. 99.5.",
+   "referencia": "art. 115.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-069",
+   "enunciado": "Según el artículo 117, la justicia emana:",
+   "opciones": [
+    "Del Rey, y se administra en nombre del pueblo.",
+    "Del pueblo, y se administra en nombre del Rey.",
+    "Del Consejo General del Poder Judicial.",
+    "Del Gobierno."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 117.1 dispone que la justicia emana del pueblo y se administra en nombre del Rey por jueces y magistrados.",
+   "referencia": "art. 117.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-070",
+   "enunciado": "¿Cuántos miembros, además de su Presidente, integran el Consejo General del Poder Judicial y por cuánto tiempo?",
+   "opciones": [
+    "Veinte miembros por cinco años.",
+    "Doce miembros por nueve años.",
+    "Veinte miembros por cuatro años.",
+    "Quince miembros por seis años."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 122.3 lo integra con el Presidente del Tribunal Supremo y veinte miembros nombrados por el Rey por cinco años.",
+   "referencia": "art. 122.3 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-071",
+   "enunciado": "¿Quién nombra al Fiscal General del Estado?",
+   "opciones": [
+    "El Congreso por mayoría de tres quintos.",
+    "El Consejo General del Poder Judicial.",
+    "El Presidente del Gobierno sin intervención del Rey.",
+    "El Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 124.4 lo dispone así.",
+   "referencia": "art. 124.4 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-072",
+   "enunciado": "¿Conforme a qué principios ejerce sus funciones el Ministerio Fiscal?",
+   "opciones": [
+    "Independencia e inamovilidad, como los jueces.",
+    "Oportunidad y discrecionalidad.",
+    "Unidad de actuación y dependencia jerárquica, con sujeción a la legalidad e imparcialidad.",
+    "Legalidad estricta sin dependencia."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 124.2 recoge esos principios.",
+   "referencia": "art. 124.2 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-073",
+   "enunciado": "Según el artículo 126, la policía judicial depende de:",
+   "opciones": [
+    "El Ministerio de Justicia en todas sus funciones.",
+    "Los Jueces, los Tribunales y el Ministerio Fiscal en la averiguación del delito y el descubrimiento y aseguramiento del delincuente.",
+    "El Consejo General del Poder Judicial.",
+    "El Ministerio del Interior."
+   ],
+   "correcta": 1,
+   "explicacion": "Así lo establece el art. 126.",
+   "referencia": "art. 126 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-074",
+   "enunciado": "¿En qué entidades se organiza territorialmente el Estado según el artículo 137?",
+   "opciones": [
+    "Municipios, provincias y Comunidades Autónomas.",
+    "Comarcas, provincias y regiones.",
+    "Municipios, comarcas y Comunidades Autónomas.",
+    "Regiones, provincias y municipios."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 137 enumera municipios, provincias y Comunidades Autónomas.",
+   "referencia": "art. 137 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-075",
+   "enunciado": "¿Cuántos miembros componen el Tribunal Constitucional?",
+   "opciones": [
+    "Nueve.",
+    "Quince.",
+    "Diez.",
+    "Doce."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 159.1 lo compone de 12 miembros nombrados por el Rey.",
+   "referencia": "art. 159.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-076",
+   "enunciado": "¿Cuántos magistrados del Tribunal Constitucional se nombran a propuesta del Gobierno?",
+   "opciones": [
+    "Cuatro.",
+    "Ninguno.",
+    "Dos.",
+    "Tres."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 159.1: cuatro a propuesta del Congreso, cuatro del Senado, dos del Gobierno y dos del CGPJ.",
+   "referencia": "art. 159.1 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-077",
+   "enunciado": "¿Por cuánto tiempo son designados los miembros del Tribunal Constitucional?",
+   "opciones": [
+    "Seis años, renovándose por mitades cada tres.",
+    "Nueve años, renovándose por terceras partes cada tres.",
+    "Cinco años, coincidiendo con el CGPJ.",
+    "Doce años, sin renovación."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 159.3 fija nueve años con renovación por terceras partes cada tres.",
+   "referencia": "art. 159.3 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-078",
+   "enunciado": "¿Qué mayoría exige la reforma constitucional ordinaria del artículo 167?",
+   "opciones": [
+    "Tres quintos de cada una de las Cámaras.",
+    "Dos tercios de cada una de las Cámaras.",
+    "Mayoría absoluta del Congreso.",
+    "Mayoría absoluta de cada Cámara."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 167.1 exige mayoría de tres quintos de cada Cámara.",
+   "referencia": "art. 167.1 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-079",
+   "enunciado": "En la reforma del artículo 167, el referéndum de ratificación se celebra:",
+   "opciones": [
+    "Siempre, de forma obligatoria.",
+    "Solo si lo solicita el Gobierno.",
+    "Si lo pide el Rey.",
+    "Si lo solicita una décima parte de los miembros de cualquiera de las Cámaras en los quince días siguientes."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 167.3 lo condiciona a esa solicitud.",
+   "referencia": "art. 167.3 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-080",
+   "enunciado": "¿Cuál de estas partes de la Constitución exige el procedimiento agravado del artículo 168 para su reforma?",
+   "opciones": [
+    "El Título VIII, de la organización territorial.",
+    "El Título III, de las Cortes Generales.",
+    "El Título II, de la Corona.",
+    "El Título VI, del Poder Judicial."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 168.1 lo exige para la revisión total o la parcial que afecte al Título Preliminar, a la Sección 1.ª del Capítulo II del Título I o al Título II.",
+   "referencia": "art. 168.1 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-081",
+   "enunciado": "Según el art. 2 CE, la Constitución reconoce y garantiza:",
+   "opciones": [
+    "La independencia de las regiones que lo soliciten.",
+    "El derecho a la autonomía de las nacionalidades y regiones que integran la Nación y la solidaridad entre todas ellas.",
+    "La federación de Comunidades Autónomas.",
+    "La soberanía de cada Comunidad Autónoma."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2 CE.",
+   "referencia": "art. 2 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-082",
+   "enunciado": "Según el art. 3.1 CE, el castellano es la lengua española oficial del Estado y todos los españoles tienen:",
+   "opciones": [
+    "El deber de conocerla y el derecho a usarla.",
+    "Solo el derecho a usarla.",
+    "El deber de usarla en todo caso.",
+    "El derecho a no conocerla si hablan otra lengua oficial."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.1 CE.",
+   "referencia": "art. 3 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-083",
+   "enunciado": "Según el art. 4.1 CE, en la bandera de España la franja amarilla es:",
+   "opciones": [
+    "De la misma anchura que cada una de las rojas.",
+    "De triple anchura que cada una de las rojas.",
+    "De la mitad de anchura que cada una de las rojas.",
+    "De doble anchura que cada una de las rojas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.1 CE.",
+   "referencia": "art. 4 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-084",
+   "enunciado": "Según el art. 97 CE, el Gobierno dirige:",
+   "opciones": [
+    "La potestad legislativa del Estado.",
+    "El Poder Judicial.",
+    "La política interior y exterior, la Administración civil y militar y la defensa del Estado.",
+    "La política autonómica de las Comunidades."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 97 CE.",
+   "referencia": "art. 97 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-085",
+   "enunciado": "Según el art. 134 CE, corresponde al Gobierno la elaboración de los Presupuestos Generales del Estado y a las Cortes Generales:",
+   "opciones": [
+    "Solo su publicación.",
+    "Su examen, enmienda y aprobación.",
+    "Su ejecución.",
+    "Su fiscalización exclusiva tras su ejecución."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 134.1 CE.",
+   "referencia": "art. 134 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-086",
+   "enunciado": "El supremo órgano fiscalizador de las cuentas y de la gestión económica del Estado y del sector público es:",
+   "opciones": [
+    "El Tribunal de Cuentas.",
+    "El Banco de España.",
+    "La Intervención General del Estado.",
+    "El Consejo de Estado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 136.1 CE.",
+   "referencia": "art. 136 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-087",
+   "enunciado": "Según el art. 140 CE, el gobierno y administración de los municipios corresponde a:",
+   "opciones": [
+    "Las Diputaciones provinciales.",
+    "Las Comunidades Autónomas.",
+    "Los Delegados del Gobierno.",
+    "Sus Ayuntamientos, integrados por los Alcaldes y los Concejales."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 140 CE.",
+   "referencia": "art. 140 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-088",
+   "enunciado": "La alteración de los límites provinciales debe aprobarse por las Cortes Generales mediante:",
+   "opciones": [
+    "Ley ordinaria.",
+    "Real Decreto.",
+    "Ley orgánica.",
+    "Acuerdo del Senado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 141.1 CE.",
+   "referencia": "art. 141 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-089",
+   "enunciado": "Según el art. 145.1 CE, la federación de Comunidades Autónomas:",
+   "opciones": [
+    "Se admite con autorización de las Cortes.",
+    "No se admite en ningún caso.",
+    "Se admite si lo prevén sus Estatutos.",
+    "Se admite mediante referéndum."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 145.1 CE.",
+   "referencia": "art. 145 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-090",
+   "enunciado": "Según el art. 147 CE, la norma institucional básica de cada Comunidad Autónoma es:",
+   "opciones": [
+    "Su Estatuto de Autonomía.",
+    "La ley de presupuestos autonómica.",
+    "El reglamento de su Parlamento.",
+    "Su Constitución propia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 147.1 CE.",
+   "referencia": "art. 147 CE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T04-091",
+   "enunciado": "El control de la administración autónoma y de sus normas reglamentarias corresponde, según el art. 153 CE, a:",
+   "opciones": [
+    "El Tribunal Constitucional.",
+    "El Gobierno, previo dictamen del Consejo de Estado.",
+    "El Tribunal de Cuentas.",
+    "La jurisdicción contencioso-administrativa."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 153.c) CE.",
+   "referencia": "art. 153 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-092",
+   "enunciado": "Para adoptar las medidas del art. 155 CE frente a una Comunidad Autónoma, el Gobierno necesita, tras requerir a su Presidente:",
+   "opciones": [
+    "La autorización del Congreso por mayoría simple.",
+    "El dictamen favorable del Tribunal Constitucional.",
+    "La aprobación por mayoría absoluta del Senado.",
+    "La firma del Rey sin más trámite."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 155.1 CE.",
+   "referencia": "art. 155 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-093",
+   "enunciado": "¿Cuántos diputados están legitimados, como mínimo, para interponer recurso de inconstitucionalidad?",
+   "opciones": [
+    "25.",
+    "50.",
+    "35.",
+    "70."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 162.1.a) CE.",
+   "referencia": "art. 162 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-094",
+   "enunciado": "¿Quiénes están legitimados para interponer recurso de amparo según el art. 162.1.b) CE?",
+   "opciones": [
+    "Toda persona natural o jurídica que invoque un interés legítimo, el Defensor del Pueblo y el Ministerio Fiscal.",
+    "Solo los españoles mayores de edad.",
+    "Solo el Ministerio Fiscal.",
+    "Solo 50 diputados o 50 senadores."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 162.1.b) CE.",
+   "referencia": "art. 162 CE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T04-095",
+   "enunciado": "La cuestión de inconstitucionalidad planteada por un órgano judicial produce, según el art. 163 CE, efectos:",
+   "opciones": [
+    "Siempre suspensivos.",
+    "Suspensivos solo en materia penal.",
+    "Suspensivos durante un mes.",
+    "En ningún caso suspensivos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 163 CE.",
+   "referencia": "art. 163 CE",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T04-096",
+   "enunciado": "Las sentencias del Tribunal Constitucional tienen valor de cosa juzgada:",
+   "opciones": [
+    "Desde que se dictan, con recurso ante el Tribunal Supremo.",
+    "Al mes de su publicación.",
+    "A partir del día siguiente de su publicación, y no cabe recurso alguno contra ellas.",
+    "Cuando las ratifican las Cortes Generales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 164.1 CE.",
+   "referencia": "art. 164 CE",
+   "dificultad": 2
+  }
+ ]
+}

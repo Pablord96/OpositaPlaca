@@ -1,0 +1,760 @@
+{
+ "id": "PN-T12",
+ "cuerpo": "PN",
+ "numero": 12,
+ "bloque": 0,
+ "titulo": "La protección internacional. Reglas procedimentales para el reconocimiento de la protección internacional. De los menores y otras personas vulnerables. Centros de acogida a refugiados. Apátridas y desplazados.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Qué es la protección internacional (arts. 1 a 5)",
+   "texto": "La Ley 12/2009 desarrolla el art. 13.4 de la Constitución y regula cómo los nacionales de países no comunitarios y los apátridas pueden obtener en España protección internacional. Esa protección tiene dos formas: el derecho de asilo, que se da a quien se reconoce la condición de refugiado, y la protección subsidiaria. Ambas consisten, sobre todo, en la no devolución ni expulsión de la persona protegida y en los derechos del art. 36.",
+   "puntos": [
+    "Refugiado (art. 3): persona con fundados temores de ser perseguida por raza, religión, nacionalidad, opiniones políticas, pertenencia a determinado grupo social, de género, orientación sexual o identidad sexual, que está fuera de su país y no puede o no quiere acogerse a su protección. Incluye al apátrida en la misma situación respecto del país de su residencia habitual. La referencia internacional es la Convención de Ginebra de 1951 y el Protocolo de Nueva York de 1967 (art. 2).",
+    "Protección subsidiaria (art. 4): para quien no reúne los requisitos del asilo pero, si volviera a su país, correría un riesgo real de sufrir daños graves.",
+    "Daños graves (art. 10): la condena a muerte o el riesgo de su ejecución; la tortura y los tratos inhumanos o degradantes; y las amenazas graves contra la vida o la integridad de los civiles por violencia indiscriminada en un conflicto internacional o interno."
+   ]
+  },
+  {
+   "titulo": "Persecución, agentes y exclusiones (arts. 6 a 15)",
+   "puntos": [
+    "Los actos de persecución deben ser suficientemente graves, por su naturaleza o por repetirse, o ser una acumulación grave de medidas (art. 6). Pueden ser violencia física o psíquica, medidas discriminatorias, penas desproporcionadas o actos de naturaleza sexual, entre otras formas.",
+    "Agentes de persecución (art. 13): el Estado, los partidos u organizaciones que lo controlen o controlen buena parte de su territorio, y agentes no estatales si los anteriores no pueden o no quieren proteger.",
+    "Causas de exclusión del asilo (art. 8) y de la protección subsidiaria (art. 11): haber cometido delitos contra la paz, de guerra o contra la humanidad, delitos graves fuera del país de refugio o actos contrarios a los fines de Naciones Unidas.",
+    "Causas de denegación (arts. 9 y 12): ser, por razones fundadas, un peligro para la seguridad de España, o haber sido condenado por sentencia firme por delito grave y constituir una amenaza para la comunidad.",
+    "Necesidades surgidas «in situ» (art. 15): el temor puede basarse en hechos o actividades posteriores a la salida del país de origen."
+   ]
+  },
+  {
+   "titulo": "Solicitud: derechos y obligaciones (arts. 16 a 19)",
+   "puntos": [
+    "Tienen derecho a solicitarla los nacionales no comunitarios y los apátridas presentes en territorio español (art. 16.1). Toda la información del procedimiento es confidencial (art. 16.4).",
+    "Durante el procedimiento tienen derecho a asistencia sanitaria, asistencia jurídica gratuita e intérprete (art. 16.2).",
+    "La solicitud se presenta por comparecencia personal y sin demora, como máximo en un mes desde la entrada en España o desde los hechos que justifican el temor (art. 17.1 y 2). La entrada ilegal no se sanciona si la persona reúne los requisitos de la protección.",
+    "La solicitud se formaliza mediante entrevista personal, siempre individual (art. 17.4). Por razones de seguridad puede registrarse al solicitante y sus pertenencias, respetando su dignidad (art. 17.7).",
+    "Derechos del solicitante (art. 18.1): ser documentado, asistencia jurídica e intérprete, comunicación de la solicitud al ACNUR, suspensión de la devolución, expulsión o extradición, conocer el expediente, atención sanitaria y prestaciones sociales.",
+    "Obligaciones (art. 18.2): cooperar con las autoridades, aportar cuanto antes los elementos de su solicitud, dar sus huellas dactilares y dejarse fotografiar, e informar de su domicilio y de sus cambios.",
+    "Mientras se resuelve, el solicitante no puede ser objeto de retorno, devolución o expulsión, y se suspende la ejecución de una extradición pendiente (art. 19). Sí cabe la entrega por orden europea de detención."
+   ]
+  },
+  {
+   "titulo": "Admisión a trámite y procedimientos (arts. 20 a 29)",
+   "puntos": [
+    "Dentro del territorio, el Ministro del Interior, a propuesta de la Oficina de Asilo y Refugio, puede no admitir a trámite por falta de competencia (otro Estado responsable) o por falta de requisitos, como proceder de un tercer país seguro, reiterar una solicitud denegada o ser nacional de la UE (art. 20.1). La inadmisión debe notificarse en un mes; si no, la solicitud queda admitida (art. 20.2).",
+    "En puesto fronterizo, la inadmisión o la denegación deben notificarse en cuatro días, ampliables a diez si el ACNUR lo pide razonadamente. Cabe petición de reexamen en dos días, que se resuelve también en dos días (art. 21). Si vencen los plazos sin resolución, se pasa al procedimiento ordinario con entrada y permanencia provisional (art. 21.5).",
+    "La Oficina de Asilo y Refugio, del Ministerio del Interior, tramita las solicitudes. La Comisión Interministerial de Asilo y Refugio, órgano colegiado adscrito al Ministerio del Interior, formula la propuesta, y el Ministro del Interior resuelve (arts. 23 y 24).",
+    "Procedimiento ordinario: a los seis meses sin resolución notificada, la solicitud puede entenderse desestimada (art. 24.3). Hay tramitación de urgencia, entre otros casos, para solicitudes manifiestamente fundadas, menores no acompañados o solicitudes presentadas fuera del plazo de un mes sin motivo (art. 25).",
+    "Basta con que aparezcan indicios suficientes de persecución o de daños graves para resolver a favor (art. 26.2). Se presume el desistimiento si en treinta días el solicitante no aporta información esencial (art. 27).",
+    "Las resoluciones ponen fin a la vía administrativa y admiten recurso potestativo de reposición y recurso contencioso-administrativo (art. 29)."
+   ]
+  },
+  {
+   "titulo": "Acogida y papel del ACNUR (arts. 30 a 35)",
+   "puntos": [
+    "A los solicitantes sin recursos se les dan los servicios sociales y de acogida necesarios para cubrir sus necesidades básicas con dignidad (art. 30). El Ministerio competente determina reglamentariamente los servicios de acogida, que puede prestar directamente o mediante entidades (art. 31). Los Centros de Acogida a Refugiados (CAR), de titularidad pública, forman parte de esa red, aunque la ley no los menciona por su nombre.",
+    "Los solicitantes pueden ser autorizados a trabajar en los términos reglamentarios (art. 32). Las condiciones de acogida pueden reducirse o retirarse, por ejemplo, si el solicitante abandona sin aviso la residencia asignada (art. 33).",
+    "El ACNUR es informado de las solicitudes, puede estar en las audiencias, presentar informes y acceder a los solicitantes, incluso en frontera o en CIE (art. 34). Su representante es convocado a las sesiones de la Comisión Interministerial (art. 35)."
+   ]
+  },
+  {
+   "titulo": "Efectos, familia, cese y revocación (arts. 36 a 45)",
+   "puntos": [
+    "La concesión da derecho, entre otros, a la protección contra la devolución, la autorización de residencia y trabajo permanente, documentos de identidad y viaje, y acceso a empleo, educación, sanidad, vivienda y servicios sociales en las mismas condiciones que los españoles (art. 36).",
+    "La no admisión o la denegación llevan al retorno, devolución, expulsión o salida obligatoria, salvo que la persona pueda quedarse por la normativa de extranjería o por razones humanitarias (art. 37).",
+    "En embajadas y consulados, los Embajadores pueden promover el traslado a España de solicitantes cuya integridad física corra peligro, si no son nacionales del país donde está la representación (art. 38).",
+    "Unidad familiar: extensión familiar del asilo o de la protección subsidiaria a ascendientes dependientes, descendientes menores, cónyuge o pareja y otros familiares dependientes (art. 40), o reagrupación familiar, que solo puede ejercerse una vez (art. 41).",
+    "Cese del estatuto (arts. 42 y 43): por petición expresa, por volver a acogerse a la protección del país de origen, por adquirir otra nacionalidad, por fijar la residencia en otro país o porque desaparecen las circunstancias que lo justificaron.",
+    "Revocación (art. 44): si concurre una causa de exclusión o denegación, si se ocultaron o falsearon hechos decisivos o si la persona es un peligro para la seguridad de España. Nunca puede llevar al envío a un país donde corra peligro su vida o libertad. La Oficina de Asilo y Refugio inicia los procedimientos de cese y revocación (art. 45)."
+   ]
+  },
+  {
+   "titulo": "Menores y personas vulnerables (arts. 46 a 48)",
+   "puntos": [
+    "Se tiene en cuenta la situación de vulnerabilidad de menores, menores no acompañados, personas con discapacidad o de edad avanzada, embarazadas, familias monoparentales con menores, víctimas de tortura, violación u otras formas graves de violencia y víctimas de trata (art. 46.1).",
+    "Por razones humanitarias distintas de las de la protección subsidiaria, puede autorizarse la permanencia en España según la normativa de extranjería (art. 46.3).",
+    "Los menores víctimas de abusos, tortura o conflictos armados reciben asistencia sanitaria y psicológica adecuada (art. 47).",
+    "Los menores no acompañados se remiten a los servicios de protección de menores y se informa al Ministerio Fiscal. Si la minoría de edad es dudosa, el Fiscal dispone las pruebas para determinar la edad. Negarse a la prueba no impide dictar resolución (art. 48)."
+   ]
+  },
+  {
+   "titulo": "Reasentados, desplazados y apátridas",
+   "puntos": [
+    "Reasentamiento (disposición adicional primera): el Consejo de Ministros fija cada año cuántas personas pueden ser reasentadas en España en programas con el ACNUR. Los refugiados reasentados tienen el mismo estatuto que los reconocidos por la ley.",
+    "Desplazados (disposición adicional segunda): la protección temporal en caso de afluencia masiva de personas desplazadas se rige por el Reglamento aprobado por el Real Decreto 1325/2003.",
+    "Apátridas: la Ley 12/2009 los incluye como posibles refugiados o beneficiarios de protección subsidiaria respecto del país de su residencia habitual. El reconocimiento del estatuto de apátrida tiene su propio reglamento, que no se desarrolla en este banco de preguntas."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T12-001",
+   "enunciado": "¿Qué artículo de la Constitución desarrolla la Ley 12/2009, reguladora del derecho de asilo?",
+   "opciones": [
+    "El artículo 13.4.",
+    "El artículo 13.3.",
+    "El artículo 19."
+   ],
+   "correcta": 0,
+   "explicacion": "La ley se dicta de acuerdo con el apartado cuatro del art. 13 CE.",
+   "referencia": "art. 1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-002",
+   "enunciado": "La protección internacional regulada en la Ley 12/2009 está constituida por:",
+   "opciones": [
+    "El derecho de asilo y la protección temporal.",
+    "El derecho de asilo y la protección subsidiaria.",
+    "La protección subsidiaria y la autorización por razones humanitarias."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1: la protección internacional la constituyen el derecho de asilo y la protección subsidiaria.",
+   "referencia": "art. 1 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-003",
+   "enunciado": "El derecho de asilo se dispensa a quienes se reconozca la condición de:",
+   "opciones": [
+    "Desplazado.",
+    "Beneficiario de protección subsidiaria.",
+    "Refugiado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2: el asilo protege a quienes se reconoce la condición de refugiado.",
+   "referencia": "art. 2 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-004",
+   "enunciado": "¿En qué año se firmó la Convención de Ginebra sobre el Estatuto de los Refugiados?",
+   "opciones": [
+    "En 1951.",
+    "En 1967.",
+    "En 1948."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2: Convención hecha en Ginebra el 28 de julio de 1951; su Protocolo se suscribió en Nueva York en 1967.",
+   "referencia": "art. 2 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-005",
+   "enunciado": "¿Cuál de estos motivos de persecución recoge expresamente el art. 3 de la Ley 12/2009 para la condición de refugiado?",
+   "opciones": [
+    "La situación económica.",
+    "La orientación sexual.",
+    "El nivel de estudios."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3: raza, religión, nacionalidad, opiniones políticas, pertenencia a determinado grupo social, de género, orientación sexual o identidad sexual.",
+   "referencia": "art. 3 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-006",
+   "enunciado": "La protección subsidiaria se concede a quien, sin reunir los requisitos del asilo, correría al volver a su país un riesgo real de sufrir:",
+   "opciones": [
+    "Persecución por motivos políticos.",
+    "Dificultades económicas.",
+    "Daños graves."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4, en relación con los daños graves del art. 10.",
+   "referencia": "art. 4 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-007",
+   "enunciado": "¿Cuál de estos supuestos es un daño grave que da lugar a la protección subsidiaria?",
+   "opciones": [
+    "La condena a pena de muerte o el riesgo de su ejecución material.",
+    "La falta de empleo en el país de origen.",
+    "La imposibilidad de acceder a estudios superiores."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 10.a).",
+   "referencia": "art. 10 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-008",
+   "enunciado": "Las amenazas graves contra la vida de civiles por violencia indiscriminada en un conflicto armado son, en la Ley 12/2009:",
+   "opciones": [
+    "Una causa de exclusión.",
+    "Un daño grave que da lugar a la protección subsidiaria.",
+    "Un motivo de persecución para el asilo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 10.c).",
+   "referencia": "art. 10 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-009",
+   "enunciado": "¿En qué consiste, ante todo, la protección concedida con el asilo y la protección subsidiaria?",
+   "opciones": [
+    "En la concesión automática de la nacionalidad española.",
+    "En una ayuda económica de duración indefinida.",
+    "En la no devolución ni expulsión de las personas a quienes se haya reconocido."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.",
+   "referencia": "art. 5 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-010",
+   "enunciado": "Según la Ley 12/2009, ¿quién puede ser agente de persecución?",
+   "opciones": [
+    "También un agente no estatal, si el Estado u organizaciones que lo controlan no pueden o no quieren proteger.",
+    "Solo el Estado.",
+    "Solo los partidos que controlan el Estado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 13.c).",
+   "referencia": "art. 13 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-011",
+   "enunciado": "Haber cometido un delito contra la humanidad es, respecto de la condición de refugiado, una causa de:",
+   "opciones": [
+    "Cese.",
+    "Exclusión.",
+    "Tramitación de urgencia exclusivamente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 8.2.a).",
+   "referencia": "art. 8 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-012",
+   "enunciado": "El derecho de asilo se denegará, en todo caso, a las personas que:",
+   "opciones": [
+    "Hayan entrado ilegalmente en España.",
+    "Presenten la solicitud en un puesto fronterizo.",
+    "Constituyan, por razones fundadas, un peligro para la seguridad de España."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.a).",
+   "referencia": "art. 9 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-013",
+   "enunciado": "¿Quiénes tienen derecho a solicitar protección internacional en España?",
+   "opciones": [
+    "Los nacionales no comunitarios y los apátridas presentes en territorio español.",
+    "Cualquier persona, incluidos los nacionales de la UE.",
+    "Solo quienes hayan entrado legalmente en España."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 16.1.",
+   "referencia": "art. 16.1 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-014",
+   "enunciado": "Durante el procedimiento de protección internacional, el solicitante tiene derecho a:",
+   "opciones": [
+    "Asistencia jurídica solo si la paga.",
+    "Asistencia jurídica gratuita e intérprete.",
+    "Intérprete solo en la fase de recurso."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 16.2.",
+   "referencia": "art. 16.2 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-015",
+   "enunciado": "La información relativa al procedimiento de protección internacional, incluido el hecho de presentar la solicitud, tiene carácter:",
+   "opciones": [
+    "Público.",
+    "Reservado solo para el ACNUR.",
+    "Confidencial."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 16.4.",
+   "referencia": "art. 16.4 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-016",
+   "enunciado": "¿Cuál es el plazo máximo para presentar la solicitud desde la entrada en territorio español?",
+   "opciones": [
+    "Un mes.",
+    "Tres meses.",
+    "Quince días."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 17.2: sin demora y como máximo en un mes desde la entrada o desde los hechos que justifican el temor.",
+   "referencia": "art. 17.2 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-017",
+   "enunciado": "Una persona que reúne los requisitos de la protección internacional entró ilegalmente en España. Según la Ley 12/2009, esa entrada ilegal:",
+   "opciones": [
+    "Se sanciona como infracción grave.",
+    "No puede ser sancionada.",
+    "Impide presentar la solicitud."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.2, último inciso.",
+   "referencia": "art. 17.2 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-018",
+   "enunciado": "¿Cómo se formaliza la solicitud de protección internacional?",
+   "opciones": [
+    "Mediante escrito presentado por correo.",
+    "Mediante entrevista colectiva con toda la familia.",
+    "Mediante entrevista personal, que se realiza siempre individualmente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 17.4. Excepcionalmente puede requerirse a otros familiares si es imprescindible.",
+   "referencia": "art. 17.4 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-019",
+   "enunciado": "Cuando razones de seguridad lo aconsejen, ¿puede registrarse al solicitante de protección y sus pertenencias?",
+   "opciones": [
+    "Sí, garantizando el pleno respeto a su dignidad e integridad.",
+    "No, nunca.",
+    "Solo con autorización judicial previa."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 17.7.",
+   "referencia": "art. 17.7 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-020",
+   "enunciado": "¿A qué organismo se comunica la solicitud de protección internacional como derecho del solicitante?",
+   "opciones": [
+    "A la Organización Internacional para las Migraciones.",
+    "Al ACNUR.",
+    "A Europol."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 18.1.c) y art. 34.",
+   "referencia": "art. 18.1 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-021",
+   "enunciado": "Es una obligación del solicitante de protección internacional:",
+   "opciones": [
+    "Renunciar a la asistencia letrada.",
+    "Residir en un centro de internamiento.",
+    "Proporcionar sus impresiones dactilares y permitir ser fotografiado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 18.2.c).",
+   "referencia": "art. 18.2 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-022",
+   "enunciado": "Presentada la solicitud de protección, la persona extranjera:",
+   "opciones": [
+    "No puede ser objeto de retorno, devolución o expulsión hasta que se resuelva o no sea admitida.",
+    "Puede ser expulsada si entró irregularmente.",
+    "Queda en libertad, pero sin documentación."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 19.1.",
+   "referencia": "art. 19.1 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-023",
+   "enunciado": "La solicitud de protección internacional, respecto de un proceso de extradición pendiente:",
+   "opciones": [
+    "No tiene ningún efecto.",
+    "Suspende la ejecución del fallo hasta la decisión definitiva.",
+    "Archiva definitivamente la extradición."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 19.2. Sí cabe la entrega por orden europea de detención y entrega (art. 19.3).",
+   "referencia": "art. 19.2 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-024",
+   "enunciado": "¿Quién puede acordar la no admisión a trámite de una solicitud presentada dentro del territorio español?",
+   "opciones": [
+    "El Delegado del Gobierno.",
+    "La Comisión Interministerial de Asilo y Refugio.",
+    "El Ministro del Interior, a propuesta de la Oficina de Asilo y Refugio."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 20.1.",
+   "referencia": "art. 20.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-025",
+   "enunciado": "Es causa de no admisión a trámite por falta de requisitos que el solicitante sea:",
+   "opciones": [
+    "Nacional de un Estado miembro de la Unión Europea.",
+    "Menor de edad.",
+    "Apátrida."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 20.1.f).",
+   "referencia": "art. 20.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-026",
+   "enunciado": "¿En qué plazo debe notificarse la no admisión a trámite de una solicitud presentada dentro del territorio?",
+   "opciones": [
+    "En seis meses; si no, se entiende denegada.",
+    "En un mes desde la presentación; si no, la solicitud queda admitida a trámite.",
+    "En cuatro días; si no, se archiva."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 20.2.",
+   "referencia": "art. 20.2 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-027",
+   "enunciado": "En una solicitud presentada en un puesto fronterizo, la resolución de inadmisión debe notificarse en un plazo máximo de:",
+   "opciones": [
+    "Un mes.",
+    "Setenta y dos horas.",
+    "Cuatro días desde su presentación."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 21.1.",
+   "referencia": "art. 21.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-028",
+   "enunciado": "El plazo para resolver una solicitud en frontera puede ampliarse hasta diez días cuando lo solicite de manera razonada:",
+   "opciones": [
+    "El ACNUR.",
+    "El propio solicitante.",
+    "El Ministerio Fiscal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.3.",
+   "referencia": "art. 21.3 Ley 12/2009",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T12-029",
+   "enunciado": "Contra la inadmisión o la denegación en frontera puede presentarse una petición de reexamen en el plazo de:",
+   "opciones": [
+    "Diez días.",
+    "Dos días desde la notificación.",
+    "Un mes."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 21.4.",
+   "referencia": "art. 21.4 Ley 12/2009",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T12-030",
+   "enunciado": "¿Qué órgano tramita las solicitudes de protección internacional?",
+   "opciones": [
+    "La Comisaría General de Extranjería y Fronteras.",
+    "El ACNUR.",
+    "La Oficina de Asilo y Refugio, dependiente del Ministerio del Interior."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 23.1.",
+   "referencia": "art. 23.1 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-031",
+   "enunciado": "¿Quién dicta la resolución que concede o deniega el asilo en el procedimiento ordinario?",
+   "opciones": [
+    "El Ministro del Interior, a propuesta de la Comisión Interministerial de Asilo y Refugio.",
+    "El Consejo de Ministros.",
+    "La Oficina de Asilo y Refugio."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 24.2.",
+   "referencia": "art. 24.2 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-032",
+   "enunciado": "En el procedimiento ordinario, transcurridos seis meses sin resolución notificada, la solicitud:",
+   "opciones": [
+    "Se entiende estimada.",
+    "Puede entenderse desestimada.",
+    "Caduca y se archiva."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 24.3, sin perjuicio de la obligación de resolver.",
+   "referencia": "art. 24.3 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-033",
+   "enunciado": "Es un supuesto de tramitación de urgencia que la solicitud:",
+   "opciones": [
+    "Se haya presentado dentro del primer mes.",
+    "Proceda de un país en conflicto.",
+    "Haya sido formulada por un menor no acompañado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 25.1.b).",
+   "referencia": "art. 25.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-034",
+   "enunciado": "Para que se resuelva favorablemente la solicitud de protección internacional basta con que:",
+   "opciones": [
+    "Aparezcan indicios suficientes de persecución o de daños graves.",
+    "Se aporte prueba plena de la persecución.",
+    "Lo informe favorablemente el ACNUR."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 26.2.",
+   "referencia": "art. 26.2 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-035",
+   "enunciado": "Se presume el desistimiento cuando el solicitante no responde a peticiones de información esencial en el plazo de:",
+   "opciones": [
+    "Diez días.",
+    "Treinta días.",
+    "Tres meses."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 27.",
+   "referencia": "art. 27 Ley 12/2009",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T12-036",
+   "enunciado": "Contra las resoluciones de la Ley 12/2009 que ponen fin a la vía administrativa cabe:",
+   "opciones": [
+    "Solo recurso de alzada.",
+    "Recurso de amparo directo.",
+    "Recurso potestativo de reposición y recurso contencioso-administrativo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 29.1.",
+   "referencia": "art. 29.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-037",
+   "enunciado": "Según la Ley 12/2009, ¿a quién se proporcionan los servicios sociales y de acogida?",
+   "opciones": [
+    "A los solicitantes que carezcan de recursos económicos.",
+    "A todos los solicitantes, sin excepción.",
+    "Solo a quienes ya tienen reconocido el asilo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 30.1.",
+   "referencia": "art. 30.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-038",
+   "enunciado": "Puede reducirse o retirarse la acogida a un solicitante cuando:",
+   "opciones": [
+    "Presente un recurso.",
+    "Abandone el lugar de residencia asignado sin informar a la autoridad.",
+    "Pida asistencia jurídica."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 33.1.a).",
+   "referencia": "art. 33.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-039",
+   "enunciado": "El representante en España del ACNUR:",
+   "opciones": [
+    "Preside la Comisión Interministerial de Asilo y Refugio.",
+    "Resuelve las peticiones de reexamen.",
+    "Es convocado a las sesiones de la Comisión Interministerial de Asilo y Refugio."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 35.1.",
+   "referencia": "art. 35.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-040",
+   "enunciado": "La concesión del asilo o de la protección subsidiaria implica, entre otros derechos:",
+   "opciones": [
+    "La autorización de residencia y trabajo permanente.",
+    "La nacionalidad española por carta de naturaleza.",
+    "La exención de cotizar a la Seguridad Social."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 36.1.c).",
+   "referencia": "art. 36.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-041",
+   "enunciado": "En embajadas y consulados, los Embajadores pueden promover el traslado a España de un solicitante cuando:",
+   "opciones": [
+    "Lo pida cualquier nacional de ese país.",
+    "Corra peligro su integridad física y no sea nacional del país donde está la representación.",
+    "Tenga familiares en España."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 38.",
+   "referencia": "art. 38 Ley 12/2009",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T12-042",
+   "enunciado": "La reagrupación familiar de las personas refugiadas puede ejercerse:",
+   "opciones": [
+    "Sin límite de veces.",
+    "Dos veces como máximo.",
+    "Una sola vez."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 41.4.",
+   "referencia": "art. 41.4 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-043",
+   "enunciado": "Cesa la condición de refugiado de quien:",
+   "opciones": [
+    "Se acoja de nuevo, voluntariamente, a la protección del país de su nacionalidad.",
+    "Cambie de domicilio dentro de España.",
+    "Trabaje por cuenta ajena."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 42.1.b).",
+   "referencia": "art. 42.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-044",
+   "enunciado": "Haber usado documentos falsos decisivos para obtener el estatuto de refugiado es causa de:",
+   "opciones": [
+    "Cese a petición propia.",
+    "Revocación.",
+    "Reagrupación familiar."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 44.1.b).",
+   "referencia": "art. 44.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-045",
+   "enunciado": "¿Puede la revocación del estatuto llevar al envío de la persona a un país donde corra peligro su vida o su libertad?",
+   "opciones": [
+    "Sí, si la revocación es firme.",
+    "Sí, si lo acuerda el Consejo de Ministros.",
+    "No, en ningún caso."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 44.4.",
+   "referencia": "art. 44.4 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-046",
+   "enunciado": "¿Qué órgano inicia los procedimientos de cese y revocación de la protección internacional?",
+   "opciones": [
+    "La Oficina de Asilo y Refugio.",
+    "La Comisión Interministerial de Asilo y Refugio.",
+    "El Juzgado de lo Contencioso-Administrativo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 45.1.",
+   "referencia": "art. 45.1 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-047",
+   "enunciado": "¿Cuál de estas personas menciona el art. 46 de la Ley 12/2009 como persona en situación de vulnerabilidad?",
+   "opciones": [
+    "Los solicitantes con estudios superiores.",
+    "Las víctimas de trata de seres humanos.",
+    "Los solicitantes que llegan en avión."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 46.1.",
+   "referencia": "art. 46.1 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-048",
+   "enunciado": "Los menores no acompañados solicitantes de protección internacional se remiten a los servicios de protección de menores y se pone el hecho en conocimiento de:",
+   "opciones": [
+    "El Defensor del Pueblo.",
+    "El Juez de Instrucción de guardia.",
+    "El Ministerio Fiscal."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 48.1.",
+   "referencia": "art. 48.1 Ley 12/2009",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T12-049",
+   "enunciado": "Si la minoría de edad de un solicitante no puede establecerse con seguridad, ¿quién dispone lo necesario para determinar su edad?",
+   "opciones": [
+    "El Ministerio Fiscal.",
+    "La Oficina de Asilo y Refugio.",
+    "El ACNUR."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 48.2.",
+   "referencia": "art. 48.2 Ley 12/2009",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T12-050",
+   "enunciado": "La protección temporal en caso de afluencia masiva de personas desplazadas se rige por:",
+   "opciones": [
+    "El artículo 4 de la Ley 12/2009.",
+    "El Reglamento aprobado por el Real Decreto 1325/2003.",
+    "La Ley Orgánica 4/2000 exclusivamente."
+   ],
+   "correcta": 1,
+   "explicacion": "Disposición adicional segunda de la Ley 12/2009.",
+   "referencia": "disp. adic. 2.ª Ley 12/2009",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T12-051",
+   "enunciado": "¿Quién acuerda anualmente el número de personas que pueden ser reasentadas en España?",
+   "opciones": [
+    "El Ministro del Interior en solitario.",
+    "El ACNUR.",
+    "El Consejo de Ministros."
+   ],
+   "correcta": 2,
+   "explicacion": "Disposición adicional primera: el Consejo de Ministros, a propuesta de los Ministros competentes y oída la Comisión Interministerial.",
+   "referencia": "disp. adic. 1.ª Ley 12/2009",
+   "dificultad": 3
+  }
+ ]
+}

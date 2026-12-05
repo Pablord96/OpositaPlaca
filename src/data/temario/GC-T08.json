@@ -1,0 +1,1693 @@
+{
+ "id": "GC-T08",
+ "cuerpo": "GC",
+ "numero": 8,
+ "bloque": 0,
+ "titulo": "Derecho penal",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Garantías y aplicación de la ley penal (título preliminar, arts. 1 a 9)",
+   "texto": "No se castiga ninguna acción u omisión que no esté prevista como delito por ley anterior a su perpetración (art. 1). Las leyes penales favorables al reo son retroactivas, incluso con sentencia firme; en caso de duda se oye al reo (art. 2).",
+   "puntos": [
+    "No caben la analogía ni penas por conductas no tipificadas; el juez que estime digna de represión una conducta no penada se abstiene y lo expone al Gobierno (art. 4). No hay pena sin dolo o imprudencia (art. 5). Las medidas de seguridad se basan en la peligrosidad criminal (art. 6).",
+    "El delito se entiende cometido cuando el sujeto ejecuta la acción u omite el acto debido (art. 7)."
+   ]
+  },
+  {
+   "titulo": "La infracción penal y las personas responsables (títulos I y II del libro I)",
+   "puntos": [
+    "Delitos: acciones y omisiones dolosas o imprudentes penadas por la ley; la imprudencia solo se castiga si la ley lo dispone (arts. 10 y 12). Comisión por omisión con obligación legal o contractual de actuar o creación de riesgo (art. 11). Delitos graves, menos graves y leves según la pena (art. 13).",
+    "Error de tipo (vencible: imprudencia) y de prohibición (vencible: pena inferior en uno o dos grados) (art. 14). Son punibles el delito consumado y la tentativa; el desistimiento voluntario exime por el delito intentado (arts. 15 y 16). Conspiración, proposición y provocación (arts. 17 y 18).",
+    "Eximentes: anomalía psíquica, intoxicación plena, alteraciones de la percepción, legítima defensa, estado de necesidad, miedo insuperable y cumplimiento de un deber (art. 20). Atenuantes (art. 21), agravantes como alevosía o reincidencia (art. 22) y la mixta de parentesco (art. 23). Autoridad y funcionario a efectos penales (art. 24).",
+    "Son responsables los autores (incluidos inductores y cooperadores necesarios) y los cómplices (arts. 27 a 29)."
+   ]
+  },
+  {
+   "titulo": "Penas, medidas de seguridad y responsabilidad civil (títulos III a V)",
+   "puntos": [
+    "Penas graves, menos graves y leves; las de las personas jurídicas son todas graves (art. 33). No son penas la prisión preventiva y otras medidas cautelares (art. 34). Privativas de libertad: prisión permanente revisable, prisión (de tres meses a veinte años), localización permanente (hasta seis meses) y responsabilidad personal subsidiaria por impago de multa (arts. 35 a 37). Días-multa de 2 a 400 euros (art. 50).",
+    "Medidas de seguridad: exigen haber cometido un delito y un pronóstico de peligrosidad (art. 95); privativas (internamiento psiquiátrico, de deshabituación o educativo) y no privativas (art. 96).",
+    "El responsable penal lo es también civilmente si hay daños; autores y cómplices responden solidariamente dentro de su clase (art. 116). Responsables civiles subsidiarios (art. 120)."
+   ]
+  },
+  {
+   "titulo": "Extinción de la responsabilidad criminal (título VII)",
+   "puntos": [
+    "Causas: muerte del reo, cumplimiento de la condena, remisión definitiva de la pena, amnistía o indulto, perdón del ofendido en los casos previstos, prescripción del delito y de la pena (art. 130).",
+    "Los delitos leves prescriben al año; no prescriben, entre otros, los de lesa humanidad, genocidio y terrorismo con resultado de muerte (art. 131)."
+   ]
+  },
+  {
+   "titulo": "Delitos contra las personas (títulos I, III, VI, VII, VII bis y VIII del libro II)",
+   "puntos": [
+    "Homicidio: diez a quince años; asesinato (alevosía, precio, ensañamiento o para facilitar otro delito): quince a veinticinco; prisión permanente revisable en supuestos como víctima menor de dieciséis años o especialmente vulnerable (arts. 138 a 140). Homicidio imprudente grave: uno a cuatro años (art. 142). Inducción y cooperación al suicidio y exención en la eutanasia legal (art. 143).",
+    "Lesiones que requieren tratamiento médico o quirúrgico además de primera asistencia (art. 147); agravadas por medios peligrosos, ensañamiento o víctima menor de catorce años, entre otras (art. 148); pérdida de un órgano principal o de un sentido: seis a doce años (art. 149).",
+    "Detención ilegal (cuatro a seis años), secuestro, amenazas, coacciones, matrimonio forzado (art. 172 bis) y acoso (art. 172 ter) (arts. 163 a 172 ter). Trato degradante y tortura por autoridad o funcionario (arts. 173 a 177). Trata de seres humanos: cinco a ocho años (art. 177 bis).",
+    "Libertad sexual: solo hay consentimiento cuando se manifiesta libremente; agresión sexual (uno a cuatro años) y violación (cuatro a doce, o seis a doce con violencia o intimidación); menores de dieciséis años; acoso sexual; perseguibilidad por denuncia y sin efectos del perdón (arts. 178 a 191)."
+   ]
+  },
+  {
+   "titulo": "Relaciones familiares, Administración pública, Constitución y Comunidad internacional",
+   "puntos": [
+    "Matrimonios ilegales: bigamia (seis meses a un año) y matrimonio inválido en perjuicio del otro contrayente (arts. 217 y 218). Suposición de parto y alteración de la filiación (art. 220).",
+    "Administración pública: prevaricación (art. 404), abandono de destino (art. 407), omisión del deber de perseguir delitos (art. 408), desobediencia (art. 410), infidelidad en la custodia de documentos (art. 413), revelación de secretos (art. 417), cohecho (arts. 419 y 420), tráfico de influencias (art. 428) y malversación (art. 432).",
+    "Constitución: rebelión (art. 472), delitos contra la Corona (art. 485), delitos de odio (art. 510) y delitos de funcionarios contra las garantías constitucionales, como la entrada en domicilio sin respetar las garantías (art. 534).",
+    "Comunidad internacional: genocidio (art. 607) y lesa humanidad (art. 607 bis)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T08-001",
+   "enunciado": "Según el Código Penal, ¿puede castigarse una acción que no estaba prevista como delito cuando se cometió?",
+   "opciones": [
+    "Sí, si la ley posterior así lo establece expresamente.",
+    "No, en ningún caso.",
+    "Sí, cuando el juez la considere especialmente grave.",
+    "Sí, si lo pide el Ministerio Fiscal."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 1.1 CP prohíbe castigar acciones u omisiones no previstas como delito por ley anterior a su perpetración (principio de legalidad).",
+   "referencia": "art. 1.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-002",
+   "enunciado": "Una ley penal posterior que favorece al reo:",
+   "opciones": [
+    "Tiene efecto retroactivo, aunque haya recaído sentencia firme y el sujeto esté cumpliendo condena.",
+    "Solo se aplica a los hechos aún no juzgados.",
+    "No se aplica nunca a hechos anteriores a su entrada en vigor.",
+    "Solo se aplica si lo solicita la víctima."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 2.2 CP establece la retroactividad de la ley penal favorable incluso con sentencia firme.",
+   "referencia": "art. 2.2 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-003",
+   "enunciado": "En caso de duda sobre cuál es la ley penal más favorable:",
+   "opciones": [
+    "Decide el Ministerio Fiscal.",
+    "Se aplica siempre la ley vigente en el momento del juicio.",
+    "Decide el juez sin oír a nadie.",
+    "Será oído el reo."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 2.2 CP dispone que, en caso de duda, será oído el reo.",
+   "referencia": "art. 2.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-004",
+   "enunciado": "Los hechos cometidos bajo la vigencia de una ley temporal:",
+   "opciones": [
+    "Se juzgan conforme a la ley vigente en el momento del juicio.",
+    "Quedan impunes al expirar la ley temporal.",
+    "Se juzgan conforme a ella, salvo que se disponga expresamente lo contrario.",
+    "Se juzgan siempre con la ley más grave."
+   ],
+   "correcta": 2,
+   "explicacion": "Así lo establece el último inciso del art. 2.2 CP.",
+   "referencia": "art. 2.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-005",
+   "enunciado": "Si un juez conoce una conducta no penada por la ley que estima digna de represión, debe:",
+   "opciones": [
+    "Castigarla aplicando por analogía el delito más parecido.",
+    "Abstenerse de todo procedimiento y exponer al Gobierno las razones para que sea objeto de sanción penal.",
+    "Remitir el caso al Tribunal Constitucional.",
+    "Archivar el caso sin informar a nadie."
+   ],
+   "correcta": 1,
+   "explicacion": "El art. 4.2 CP lo prevé así, en coherencia con la prohibición de analogía del art. 4.1.",
+   "referencia": "art. 4.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-006",
+   "enunciado": "¿Qué principio recoge el artículo 5 del Código Penal al decir que no hay pena sin dolo o imprudencia?",
+   "opciones": [
+    "El principio de culpabilidad.",
+    "El principio de legalidad.",
+    "El principio de intervención mínima.",
+    "El principio de proporcionalidad."
+   ],
+   "correcta": 0,
+   "explicacion": "El art. 5 CP exige dolo o imprudencia para imponer una pena, lo que excluye la responsabilidad objetiva.",
+   "referencia": "art. 5 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-007",
+   "enunciado": "Las medidas de seguridad se fundamentan en:",
+   "opciones": [
+    "La culpabilidad del sujeto.",
+    "La gravedad del daño causado a la víctima.",
+    "La reparación del daño.",
+    "La peligrosidad criminal del sujeto, exteriorizada en la comisión de un hecho previsto como delito."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 6.1 CP.",
+   "referencia": "art. 6.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-008",
+   "enunciado": "A efectos de determinar la ley penal aplicable en el tiempo, el delito se considera cometido:",
+   "opciones": [
+    "En el momento en que se produce el resultado.",
+    "En el momento en que se descubre el hecho.",
+    "En el momento en que el sujeto ejecuta la acción u omite el acto que estaba obligado a realizar.",
+    "En el momento en que se interpone la denuncia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7 CP.",
+   "referencia": "art. 7 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-009",
+   "enunciado": "Según el Código Penal, son delitos:",
+   "opciones": [
+    "Solo las acciones dolosas penadas por la ley.",
+    "Las acciones y omisiones dolosas o imprudentes penadas por la ley.",
+    "Las conductas contrarias a la moral social.",
+    "Solo las conductas que causen un resultado lesivo."
+   ],
+   "correcta": 1,
+   "explicacion": "Definición del art. 10 CP.",
+   "referencia": "art. 10 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-010",
+   "enunciado": "Las acciones u omisiones imprudentes se castigan:",
+   "opciones": [
+    "Solo cuando expresamente lo disponga la ley.",
+    "Siempre, con la pena inferior en grado a la del delito doloso.",
+    "Solo cuando causen la muerte de una persona.",
+    "Nunca, porque falta dolo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 12 CP (sistema de incriminación cerrada de la imprudencia).",
+   "referencia": "art. 12 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-011",
+   "enunciado": "Para equiparar la omisión a la acción en los delitos de resultado, el art. 11 exige, entre otros supuestos:",
+   "opciones": [
+    "Que el resultado sea mortal.",
+    "Que el omitente sea funcionario público.",
+    "Que la víctima sea menor de edad.",
+    "Una específica obligación legal o contractual de actuar."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 11 CP equipara omisión y acción cuando existe obligación legal o contractual de actuar o el omitente creó la ocasión de riesgo.",
+   "referencia": "art. 11 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-012",
+   "enunciado": "Si la pena de un delito, por su extensión, puede ser a la vez grave y menos grave, el delito se considera:",
+   "opciones": [
+    "Menos grave.",
+    "Grave o menos grave, a elección del tribunal.",
+    "Grave.",
+    "Leve."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 13.4 CP resuelve que se considera en todo caso grave.",
+   "referencia": "art. 13.4 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-013",
+   "enunciado": "Si la pena, por su extensión, puede considerarse leve y menos grave, el delito será:",
+   "opciones": [
+    "Menos grave.",
+    "Leve.",
+    "Grave.",
+    "Grave o leve, a elección del juez."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 13.4, segundo párrafo, CP.",
+   "referencia": "art. 13.4 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-014",
+   "enunciado": "El error vencible sobre un hecho constitutivo de la infracción penal determina que:",
+   "opciones": [
+    "La infracción se castigue, en su caso, como imprudente.",
+    "Se excluya totalmente la responsabilidad criminal.",
+    "Se imponga la pena inferior en uno o dos grados.",
+    "La pena se agrave en un grado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.1 CP. El error invencible excluye la responsabilidad.",
+   "referencia": "art. 14.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-015",
+   "enunciado": "El error vencible sobre la ilicitud del hecho:",
+   "opciones": [
+    "Excluye la responsabilidad criminal.",
+    "Convierte el delito en imprudente.",
+    "Se castiga con la misma pena del delito doloso.",
+    "Se castiga con la pena inferior en uno o dos grados."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 14.3 CP.",
+   "referencia": "art. 14.3 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T08-016",
+   "enunciado": "¿Qué formas de ejecución del delito son punibles según el art. 15 CP?",
+   "opciones": [
+    "Solo el delito consumado.",
+    "El consumado, la tentativa y la frustración.",
+    "El delito consumado y la tentativa.",
+    "Solo la tentativa acabada."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15 CP. El Código de 1995 no recoge la frustración como categoría separada.",
+   "referencia": "art. 15 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-017",
+   "enunciado": "Hay tentativa cuando:",
+   "opciones": [
+    "El autor decide cometer el delito y lo comunica a otros.",
+    "Se da principio a la ejecución por hechos exteriores y el resultado no se produce por causas independientes de la voluntad del autor.",
+    "El autor abandona voluntariamente la ejecución.",
+    "El autor prepara los instrumentos sin iniciar la ejecución."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 16.1 CP.",
+   "referencia": "art. 16.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-018",
+   "enunciado": "Quien evita voluntariamente la consumación del delito, desistiendo de la ejecución iniciada:",
+   "opciones": [
+    "Queda exento de responsabilidad por el delito intentado, sin perjuicio de responder por los actos ya ejecutados que sean delito.",
+    "Responde por tentativa con la pena inferior en un grado.",
+    "Responde siempre como si el delito se hubiera consumado.",
+    "Responde por conspiración."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 16.2 CP (desistimiento voluntario).",
+   "referencia": "art. 16.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-019",
+   "enunciado": "¿Con qué pena se castiga a los autores de tentativa?",
+   "opciones": [
+    "Con la misma pena que el delito consumado.",
+    "Con la pena inferior en tres grados.",
+    "Con la pena superior en grado.",
+    "Con la pena inferior en uno o dos grados a la del delito consumado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 62 CP, atendiendo al peligro del intento y al grado de ejecución.",
+   "referencia": "art. 62 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-020",
+   "enunciado": "Cuando dos o más personas se conciertan para la ejecución de un delito y resuelven ejecutarlo, existe:",
+   "opciones": [
+    "Proposición.",
+    "Provocación.",
+    "Conspiración.",
+    "Encubrimiento."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 17.1 CP.",
+   "referencia": "art. 17.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-021",
+   "enunciado": "La proposición existe cuando:",
+   "opciones": [
+    "Varias personas se conciertan y resuelven ejecutar un delito.",
+    "El que ha resuelto cometer un delito invita a otra u otras personas a participar en él.",
+    "Se incita públicamente a cometer un delito.",
+    "El autor alaba públicamente un delito ya cometido."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.2 CP.",
+   "referencia": "art. 17.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-022",
+   "enunciado": "Si a la provocación le sigue la perpetración del delito, se castiga como:",
+   "opciones": [
+    "Inducción.",
+    "Complicidad.",
+    "Conspiración.",
+    "Encubrimiento."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 18.2 CP.",
+   "referencia": "art. 18.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-023",
+   "enunciado": "La apología del delito:",
+   "opciones": [
+    "Es siempre delito autónomo.",
+    "Nunca es delictiva por amparo de la libertad de expresión.",
+    "Es una atenuante.",
+    "Solo es delictiva como forma de provocación y si constituye una incitación directa a cometer un delito."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 18.1 CP.",
+   "referencia": "art. 18.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-024",
+   "enunciado": "¿Quiénes son responsables criminalmente de los delitos según el art. 27 CP?",
+   "opciones": [
+    "Los autores, los cómplices y los encubridores.",
+    "Solo los autores materiales.",
+    "Los autores y los cómplices.",
+    "Los autores y los encubridores."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 27 CP. El encubrimiento es hoy un delito autónomo.",
+   "referencia": "art. 27 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-025",
+   "enunciado": "Quien coopera a la ejecución del delito con un acto sin el cual no se habría efectuado es considerado:",
+   "opciones": [
+    "Cómplice.",
+    "Autor.",
+    "Encubridor.",
+    "Inductor de segundo grado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 28.b) CP: cooperador necesario, considerado autor.",
+   "referencia": "art. 28 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-026",
+   "enunciado": "Los cómplices de un delito consumado o intentado son castigados con:",
+   "opciones": [
+    "La pena inferior en grado a la fijada para los autores.",
+    "La misma pena que los autores.",
+    "La pena inferior en dos grados.",
+    "La pena superior en grado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 63 CP.",
+   "referencia": "art. 63 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-027",
+   "enunciado": "En los delitos cometidos mediante medios o soportes de difusión mecánicos, ¿responden los cómplices?",
+   "opciones": [
+    "Sí, con la pena inferior en grado.",
+    "Sí, solidariamente con los autores.",
+    "Sí, como encubridores.",
+    "No."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 30.1 CP.",
+   "referencia": "art. 30.1 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T08-028",
+   "enunciado": "¿Qué carácter tienen todas las penas aplicables a las personas jurídicas?",
+   "opciones": [
+    "Menos graves.",
+    "Depende de la pena concreta.",
+    "Graves.",
+    "Leves."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 33.7 CP.",
+   "referencia": "art. 33.7 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-029",
+   "enunciado": "¿Cuál de las siguientes es una pena privativa de libertad?",
+   "opciones": [
+    "La privación del derecho a conducir.",
+    "La localización permanente.",
+    "Los trabajos en beneficio de la comunidad.",
+    "La multa proporcional."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 35 CP: prisión permanente revisable, prisión, localización permanente y responsabilidad personal subsidiaria por impago de multa.",
+   "referencia": "art. 35 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-030",
+   "enunciado": "Con carácter general, la pena de prisión tiene una duración:",
+   "opciones": [
+    "De tres meses a veinte años.",
+    "De seis meses a veinte años.",
+    "De tres meses a treinta años.",
+    "De un mes a quince años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 36.2 CP, salvo lo que excepcionalmente dispongan otros preceptos.",
+   "referencia": "art. 36.2 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-031",
+   "enunciado": "¿Cuál es la duración máxima de la localización permanente?",
+   "opciones": [
+    "Tres meses.",
+    "Un año.",
+    "Dos años.",
+    "Seis meses."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 37.1 CP.",
+   "referencia": "art. 37.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-032",
+   "enunciado": "La prisión de tres meses hasta cinco años es una pena:",
+   "opciones": [
+    "Grave.",
+    "Leve.",
+    "Menos grave.",
+    "Muy grave."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 33.3.a) CP. La prisión superior a cinco años es grave.",
+   "referencia": "art. 33.3 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-033",
+   "enunciado": "En el sistema de días-multa, la cuota diaria para personas físicas oscila entre:",
+   "opciones": [
+    "30 y 5.000 euros.",
+    "2 y 400 euros.",
+    "6 y 300 euros.",
+    "10 y 1.000 euros."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 50.4 CP. Para personas jurídicas, de 30 a 5.000 euros.",
+   "referencia": "art. 50.4 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-034",
+   "enunciado": "Según el art. 34 CP, NO se reputa pena:",
+   "opciones": [
+    "La prisión preventiva.",
+    "La localización permanente.",
+    "La multa por días-multa.",
+    "La pena de prisión."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 34 CP: tampoco las sanciones gubernativas o disciplinarias.",
+   "referencia": "art. 34 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-035",
+   "enunciado": "¿Cuál de las siguientes es una medida de seguridad privativa de libertad?",
+   "opciones": [
+    "La libertad vigilada.",
+    "La custodia familiar.",
+    "La prohibición de residir en un lugar determinado.",
+    "El internamiento en centro de deshabituación."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 96.2 CP.",
+   "referencia": "art. 96.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-036",
+   "enunciado": "Según el art. 19 CP, los menores de dieciocho años que cometan un hecho delictivo:",
+   "opciones": [
+    "Son plenamente irresponsables.",
+    "Responden con arreglo al Código Penal con la pena atenuada.",
+    "Podrán ser responsables con arreglo a la ley que regule la responsabilidad penal del menor.",
+    "Responden como adultos si tienen dieciséis años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 19 CP.",
+   "referencia": "art. 19 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-037",
+   "enunciado": "¿Cuál de los siguientes NO es requisito de la legítima defensa?",
+   "opciones": [
+    "Necesidad racional del medio empleado.",
+    "Que el mal causado no sea mayor que el que se trate de evitar.",
+    "Falta de provocación suficiente por parte del defensor.",
+    "Agresión ilegítima."
+   ],
+   "correcta": 1,
+   "explicacion": "Ese requisito es del estado de necesidad (art. 20.5.º). La legítima defensa exige agresión ilegítima, necesidad racional del medio y falta de provocación (art. 20.4.º).",
+   "referencia": "art. 20.4.º y 5.º CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-038",
+   "enunciado": "En defensa de la morada, se reputa agresión ilegítima:",
+   "opciones": [
+    "La entrada indebida en ella o en sus dependencias.",
+    "Cualquier ruido sospechoso en el exterior.",
+    "Solo el ataque armado a sus moradores.",
+    "Mirar a través de la ventana."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 20.4.º, primero, CP.",
+   "referencia": "art. 20.4.º CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-039",
+   "enunciado": "El trastorno mental transitorio NO exime de pena cuando:",
+   "opciones": [
+    "Dura menos de veinticuatro horas.",
+    "El delito es menos grave.",
+    "El autor es mayor de edad.",
+    "Fue provocado por el sujeto con el propósito de cometer el delito."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 20.1.º, segundo párrafo, CP.",
+   "referencia": "art. 20.1.º CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-040",
+   "enunciado": "Actuar el agente de policía en cumplimiento de un deber o en el ejercicio legítimo de su cargo es:",
+   "opciones": [
+    "Una atenuante.",
+    "Una circunstancia mixta.",
+    "Una eximente.",
+    "Una agravante."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 20.7.º CP.",
+   "referencia": "art. 20.7.º CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-041",
+   "enunciado": "Para que la reparación del daño sea atenuante debe producirse:",
+   "opciones": [
+    "Antes de que se inicie el procedimiento judicial.",
+    "En cualquier momento del procedimiento y antes de la celebración del juicio oral.",
+    "Antes de que la sentencia sea firme.",
+    "Solo antes de la detención."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 21.5.ª CP.",
+   "referencia": "art. 21.5.ª CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-042",
+   "enunciado": "La confesión es atenuante si el culpable confiesa la infracción a las autoridades:",
+   "opciones": [
+    "Antes de conocer que el procedimiento judicial se dirige contra él.",
+    "En cualquier momento antes del juicio oral.",
+    "Solo si lo hace ante el juez.",
+    "Tras la sentencia de primera instancia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 21.4.ª CP.",
+   "referencia": "art. 21.4.ª CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-043",
+   "enunciado": "Hay alevosía cuando el culpable comete un delito contra las personas:",
+   "opciones": [
+    "Aumentando deliberadamente el sufrimiento de la víctima.",
+    "Mediante precio, recompensa o promesa.",
+    "Por motivos de lucro.",
+    "Empleando medios, modos o formas que aseguren la ejecución sin el riesgo que pudiera proceder de la defensa del ofendido."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 22.1.ª CP. El aumento del sufrimiento es el ensañamiento (22.5.ª).",
+   "referencia": "art. 22.1.ª CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-044",
+   "enunciado": "A efectos de reincidencia, ¿se computan los antecedentes penales cancelados?",
+   "opciones": [
+    "Sí, durante diez años.",
+    "Sí, si el delito es del mismo título.",
+    "No.",
+    "Sí, durante cinco años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 22.8.ª CP.",
+   "referencia": "art. 22.8.ª CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-045",
+   "enunciado": "El parentesco (art. 23 CP) es una circunstancia que:",
+   "opciones": [
+    "Siempre agrava.",
+    "Puede atenuar o agravar la responsabilidad según la naturaleza, motivos y efectos del delito.",
+    "Siempre atenúa.",
+    "Solo afecta a los delitos patrimoniales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 23 CP: circunstancia mixta.",
+   "referencia": "art. 23 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-046",
+   "enunciado": "A efectos penales, ¿tienen la consideración de autoridad los funcionarios del Ministerio Fiscal?",
+   "opciones": [
+    "Sí, expresamente.",
+    "No, son funcionarios públicos.",
+    "Solo el Fiscal General del Estado.",
+    "Solo si son Fiscales de Sala."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 24.1 CP.",
+   "referencia": "art. 24.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-047",
+   "enunciado": "¿Cuál de las siguientes NO es causa de extinción de la responsabilidad criminal según el art. 130 CP?",
+   "opciones": [
+    "La muerte del reo.",
+    "La prescripción del delito.",
+    "El indulto.",
+    "La rehabilitación del condenado por buena conducta."
+   ],
+   "correcta": 3,
+   "explicacion": "El art. 130.1 CP enumera muerte, cumplimiento, remisión definitiva, amnistía o indulto, perdón del ofendido en ciertos casos y prescripción del delito y de la pena.",
+   "referencia": "art. 130.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-048",
+   "enunciado": "¿En qué plazo prescriben los delitos leves?",
+   "opciones": [
+    "A los seis meses.",
+    "A los cinco años.",
+    "Al año.",
+    "A los tres meses."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 131.1 CP (también las injurias y calumnias).",
+   "referencia": "art. 131.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-049",
+   "enunciado": "¿Prescriben los delitos de terrorismo que hayan causado la muerte de una persona?",
+   "opciones": [
+    "Sí, a los veinte años.",
+    "No, en ningún caso.",
+    "Sí, a los treinta años.",
+    "Sí, a los cuarenta años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 131.3 CP.",
+   "referencia": "art. 131.3 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-050",
+   "enunciado": "¿Con qué pena se castiga el homicidio del artículo 138.1 CP?",
+   "opciones": [
+    "Prisión de diez a quince años.",
+    "Prisión de quince a veinticinco años.",
+    "Prisión de ocho a doce años.",
+    "Prisión de cinco a diez años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 138.1 CP.",
+   "referencia": "art. 138.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-051",
+   "enunciado": "El homicidio se castiga con la pena superior en grado cuando los hechos son además constitutivos de:",
+   "opciones": [
+    "Un delito de robo con violencia.",
+    "Un delito de desórdenes públicos.",
+    "Un delito de amenazas leves.",
+    "Un delito de atentado del artículo 550."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 138.2.b) CP.",
+   "referencia": "art. 138.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-052",
+   "enunciado": "¿Cuál de las siguientes NO es una circunstancia que convierte el homicidio en asesinato?",
+   "opciones": [
+    "Alevosía.",
+    "Ensañamiento.",
+    "Cometer el hecho por motivos racistas.",
+    "Por precio, recompensa o promesa."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 139.1 CP recoge alevosía, precio o promesa, ensañamiento y facilitar otro delito o evitar que se descubra. Los motivos racistas son una agravante genérica (art. 22.4.ª).",
+   "referencia": "art. 139.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-053",
+   "enunciado": "La pena del asesinato del artículo 139 CP es:",
+   "opciones": [
+    "Prisión de diez a quince años.",
+    "Prisión de quince a veinticinco años.",
+    "Prisión permanente revisable en todo caso.",
+    "Prisión de veinte a treinta años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 139.1 CP.",
+   "referencia": "art. 139.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-054",
+   "enunciado": "Si en un asesinato concurren más de una de las circunstancias del art. 139.1:",
+   "opciones": [
+    "La pena se impone en su mitad superior.",
+    "Se impone la pena superior en grado.",
+    "Se impone prisión permanente revisable.",
+    "Se rebaja la pena en un grado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 139.2 CP.",
+   "referencia": "art. 139.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-055",
+   "enunciado": "¿Cuál de estos asesinatos se castiga con prisión permanente revisable?",
+   "opciones": [
+    "El cometido con alevosía sobre un adulto.",
+    "El cometido por precio.",
+    "El cometido con ensañamiento sobre un adulto.",
+    "El de una víctima menor de dieciséis años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 140.1.1.ª CP.",
+   "referencia": "art. 140.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-056",
+   "enunciado": "El asesinato cometido por quien pertenece a un grupo u organización criminal se castiga con:",
+   "opciones": [
+    "Prisión de quince a veinticinco años en su mitad superior.",
+    "Prisión de veinte a treinta años.",
+    "Prisión permanente revisable.",
+    "Prisión de diez a quince años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 140.1.3.ª CP.",
+   "referencia": "art. 140.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-057",
+   "enunciado": "El homicidio por imprudencia grave se castiga con:",
+   "opciones": [
+    "Prisión de tres a seis años.",
+    "Prisión de uno a cuatro años.",
+    "Multa de tres a dieciocho meses.",
+    "Prisión de seis meses a dos años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 142.1 CP. La multa corresponde a la imprudencia menos grave.",
+   "referencia": "art. 142.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-058",
+   "enunciado": "Si el homicidio imprudente se comete con un arma de fuego, se impone también:",
+   "opciones": [
+    "La privación del derecho a la tenencia y porte de armas de uno a seis años.",
+    "La inhabilitación absoluta.",
+    "La privación del derecho a conducir de uno a seis años.",
+    "La pérdida de la nacionalidad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 142.1 CP.",
+   "referencia": "art. 142.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-059",
+   "enunciado": "La inducción al suicidio se castiga con prisión de:",
+   "opciones": [
+    "Dos a cinco años.",
+    "Seis a diez años.",
+    "Uno a tres años.",
+    "Cuatro a ocho años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 143.1 CP. La cooperación necesaria es de dos a cinco años y la ejecutiva de seis a diez.",
+   "referencia": "art. 143.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-060",
+   "enunciado": "Quien causa la muerte de otra persona cumpliendo lo establecido en la ley orgánica reguladora de la eutanasia:",
+   "opciones": [
+    "Responde con la pena inferior en uno o dos grados.",
+    "Responde por homicidio atenuado.",
+    "No incurre en responsabilidad penal.",
+    "Responde por homicidio imprudente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 143.5 CP.",
+   "referencia": "art. 143.5 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-061",
+   "enunciado": "Para que exista el delito de lesiones del art. 147.1 CP la lesión debe requerir objetivamente para su sanidad:",
+   "opciones": [
+    "Solo una primera asistencia facultativa.",
+    "Además de una primera asistencia facultativa, tratamiento médico o quirúrgico.",
+    "Hospitalización de al menos veinticuatro horas.",
+    "Que el autor use un arma blanca."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 147.1 CP. La simple vigilancia del curso de la lesión no es tratamiento.",
+   "referencia": "art. 147.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-062",
+   "enunciado": "El maltrato de obra sin causar lesión (art. 147.3 CP):",
+   "opciones": [
+    "Solo es perseguible mediante denuncia de la persona agraviada o de su representante legal.",
+    "Es perseguible de oficio.",
+    "No es delito, sino infracción administrativa.",
+    "Es perseguible por querella del Fiscal."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 147.4 CP.",
+   "referencia": "art. 147.3 y 4 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-063",
+   "enunciado": "¿Cuál de las siguientes circunstancias permite agravar las lesiones según el art. 148 CP?",
+   "opciones": [
+    "Que la víctima sea menor de dieciocho años.",
+    "Que el autor sea reincidente.",
+    "Que la víctima sea mayor de sesenta años.",
+    "Que la víctima sea menor de catorce años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 148.3.º CP.",
+   "referencia": "art. 148 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-064",
+   "enunciado": "Causar a otro la pérdida de un sentido se castiga con prisión de:",
+   "opciones": [
+    "Tres a seis años.",
+    "Dos a cinco años.",
+    "Seis a doce años.",
+    "Uno a tres años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 149.1 CP.",
+   "referencia": "art. 149.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-065",
+   "enunciado": "La pérdida o inutilidad de un órgano o miembro NO principal se castiga con prisión de:",
+   "opciones": [
+    "Seis a doce años.",
+    "Tres a seis años.",
+    "Uno a tres años.",
+    "Doce a quince años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 150 CP.",
+   "referencia": "art. 150 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-066",
+   "enunciado": "En los delitos de lesiones, el consentimiento válido del ofendido:",
+   "opciones": [
+    "Rebaja la pena en uno o dos grados.",
+    "Exime siempre de responsabilidad.",
+    "No tiene ningún efecto.",
+    "Duplica la pena."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 155 CP. Exime solo en los supuestos del art. 156.",
+   "referencia": "art. 155 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-067",
+   "enunciado": "¿En cuál de estos supuestos el consentimiento válido exime de responsabilidad penal por lesiones?",
+   "opciones": [
+    "Pelea consentida entre adultos.",
+    "Lesiones causadas en una competición no reglada.",
+    "Lesiones por intervención estética sin titulación.",
+    "Trasplante de órganos efectuado conforme a la ley."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 156 CP: trasplantes, esterilizaciones y cirugía transexual realizadas por facultativo.",
+   "referencia": "art. 156 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-068",
+   "enunciado": "El particular que detiene ilegalmente a otro es castigado con prisión de:",
+   "opciones": [
+    "Seis a diez años.",
+    "Dos a cuatro años.",
+    "Cuatro a seis años.",
+    "Uno a dos años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 163.1 CP.",
+   "referencia": "art. 163.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-069",
+   "enunciado": "Si el autor de una detención ilegal libera al detenido dentro de los tres primeros días sin haber logrado su objeto:",
+   "opciones": [
+    "Queda exento de pena.",
+    "Se impone la pena inferior en grado.",
+    "Se impone la pena en su mitad inferior.",
+    "Se impone la pena superior en grado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 163.2 CP.",
+   "referencia": "art. 163.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-070",
+   "enunciado": "La detención ilegal que dura más de quince días se castiga con prisión de:",
+   "opciones": [
+    "Cinco a ocho años.",
+    "Seis a diez años.",
+    "Diez a quince años.",
+    "Uno a tres años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 163.3 CP.",
+   "referencia": "art. 163.3 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-071",
+   "enunciado": "El particular que, fuera de los casos permitidos por las leyes, aprehende a una persona para presentarla inmediatamente a la autoridad, es castigado con:",
+   "opciones": [
+    "Prisión de cuatro a seis años.",
+    "No comete delito alguno.",
+    "Prisión de dos a cuatro años.",
+    "Multa de tres a seis meses."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 163.4 CP.",
+   "referencia": "art. 163.4 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-072",
+   "enunciado": "¿Qué distingue el secuestro de la detención ilegal?",
+   "opciones": [
+    "Que la privación de libertad dura más de quince días.",
+    "Que lo comete una autoridad o funcionario.",
+    "Que se exige alguna condición para poner a la persona en libertad.",
+    "Que el autor sea un funcionario."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 164 CP: prisión de seis a diez años.",
+   "referencia": "art. 164 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-073",
+   "enunciado": "La autoridad o funcionario que, fuera de los casos permitidos y sin mediar causa por delito, detiene ilegalmente a una persona, recibe además la pena de:",
+   "opciones": [
+    "Suspensión de empleo de uno a tres años.",
+    "Inhabilitación absoluta de ocho a doce años.",
+    "Inhabilitación especial de dos a cuatro años.",
+    "Multa de seis a doce meses."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 167.1 y 3 CP.",
+   "referencia": "art. 167 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-074",
+   "enunciado": "Impedir a otro con violencia hacer lo que la ley no prohíbe constituye un delito de:",
+   "opciones": [
+    "Coacciones.",
+    "Amenazas.",
+    "Detención ilegal.",
+    "Estafa."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 172.1 CP.",
+   "referencia": "art. 172.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-075",
+   "enunciado": "Las coacciones se castigan en su mitad superior cuando tienen por objeto:",
+   "opciones": [
+    "Cobrar una deuda vencida.",
+    "Obligar a cumplir un contrato.",
+    "Recuperar un objeto propio.",
+    "Impedir el ejercicio de un derecho fundamental."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 172.1, segundo párrafo, CP (también impedir el legítimo disfrute de la vivienda).",
+   "referencia": "art. 172.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-076",
+   "enunciado": "Vigilar, perseguir o buscar la cercanía física de una persona de forma insistente y reiterada, alterando su vida cotidiana, es un delito de:",
+   "opciones": [
+    "Coacciones leves.",
+    "Amenazas no condicionales.",
+    "Acoso (art. 172 ter).",
+    "Allanamiento de morada."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 172 ter.1 CP.",
+   "referencia": "art. 172 ter CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-077",
+   "enunciado": "Obligar con intimidación grave o violencia a otra persona a contraer matrimonio se castiga en el:",
+   "opciones": [
+    "Artículo 173 CP.",
+    "Artículo 172 bis CP.",
+    "Artículo 187 CP.",
+    "Artículo 177 bis CP."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 172 bis.1 CP (matrimonio forzado).",
+   "referencia": "art. 172 bis CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-078",
+   "enunciado": "La amenaza no condicional de un mal constitutivo de delito se castiga con prisión de:",
+   "opciones": [
+    "Seis meses a dos años.",
+    "Uno a cinco años.",
+    "Tres meses a un año.",
+    "Cinco a diez años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 169.2.º CP.",
+   "referencia": "art. 169 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T08-079",
+   "enunciado": "Infligir a otra persona un trato degradante que menoscabe gravemente su integridad moral se castiga con prisión de:",
+   "opciones": [
+    "Dos a seis años.",
+    "Uno a tres años.",
+    "Cuatro a ocho años.",
+    "Seis meses a dos años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 173.1 CP.",
+   "referencia": "art. 173.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-080",
+   "enunciado": "¿Quién puede ser sujeto activo del delito de tortura del art. 174 CP?",
+   "opciones": [
+    "Cualquier persona.",
+    "Solo los funcionarios de instituciones penitenciarias.",
+    "La autoridad o funcionario público que abusa de su cargo.",
+    "Solo los militares."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 174.1 CP. El apartado 2 incluye también a funcionarios de prisiones y centros de menores.",
+   "referencia": "art. 174 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-081",
+   "enunciado": "La tortura grave se castiga con prisión de:",
+   "opciones": [
+    "Uno a tres años y suspensión de empleo.",
+    "Dos a seis años, además de inhabilitación absoluta de ocho a doce años.",
+    "Seis a diez años.",
+    "Diez a quince años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 174.1 CP.",
+   "referencia": "art. 174.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-082",
+   "enunciado": "La autoridad o funcionario que, faltando a los deberes de su cargo, permite que otras personas cometan torturas:",
+   "opciones": [
+    "Es castigado con las mismas penas que el autor.",
+    "Comete solo una falta disciplinaria.",
+    "Es castigado con la pena inferior en grado.",
+    "Queda exento si avisa después."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 176 CP.",
+   "referencia": "art. 176 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-083",
+   "enunciado": "Si en una tortura se producen además lesiones a la víctima:",
+   "opciones": [
+    "Las lesiones quedan absorbidas por la tortura.",
+    "Se aplica solo la pena de las lesiones.",
+    "Se suman las penas sin límite.",
+    "Los hechos se castigan separadamente con la pena que corresponda a cada delito."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 177 CP, salvo que el resultado ya esté especialmente castigado.",
+   "referencia": "art. 177 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-084",
+   "enunciado": "Según el art. 178 CP, ¿cuándo se entiende que hay consentimiento en materia sexual?",
+   "opciones": [
+    "Cuando la víctima no se haya opuesto físicamente.",
+    "Cuando exista una relación sentimental previa.",
+    "Cuando se haya manifestado libremente mediante actos que expresen de manera clara la voluntad de la persona.",
+    "Cuando la víctima guarde silencio."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 178.1 CP.",
+   "referencia": "art. 178.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-085",
+   "enunciado": "La agresión sexual básica del art. 178.1 CP se castiga con prisión de:",
+   "opciones": [
+    "Cuatro a doce años.",
+    "Uno a cuatro años.",
+    "Seis meses a dos años.",
+    "Ocho a doce años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 178.1 CP.",
+   "referencia": "art. 178.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-086",
+   "enunciado": "La violación cometida con violencia o intimidación se castiga con prisión de:",
+   "opciones": [
+    "Seis a doce años.",
+    "Cuatro a doce años.",
+    "Doce a quince años.",
+    "Dos a cuatro años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 179.2 CP.",
+   "referencia": "art. 179.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-087",
+   "enunciado": "¿Cuál de las siguientes es una agravante específica de la agresión sexual del art. 180 CP?",
+   "opciones": [
+    "Que el autor sea reincidente.",
+    "Que el hecho se cometa de noche.",
+    "Que el autor esté desempleado.",
+    "Que los hechos se cometan por la actuación conjunta de dos o más personas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 180.1.1.ª CP.",
+   "referencia": "art. 180.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-088",
+   "enunciado": "Realizar actos de carácter sexual con un menor de dieciséis años se castiga con prisión de:",
+   "opciones": [
+    "Uno a tres años.",
+    "Seis meses a dos años.",
+    "Dos a seis años.",
+    "Diez a quince años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 181.1 CP.",
+   "referencia": "art. 181.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-089",
+   "enunciado": "Contactar con un menor de dieciséis años por internet y proponerle un encuentro para cometer un delito sexual, con actos materiales de acercamiento, es delito según el:",
+   "opciones": [
+    "Artículo 185 CP.",
+    "Artículo 183.1 CP.",
+    "Artículo 197 CP.",
+    "Artículo 172 CP."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 183.1 CP.",
+   "referencia": "art. 183.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-090",
+   "enunciado": "El libre consentimiento del menor de dieciséis años excluye la responsabilidad penal por los delitos sexuales del capítulo cuando:",
+   "opciones": [
+    "El autor es una persona próxima al menor por edad y grado de desarrollo o madurez.",
+    "El menor tiene catorce años cumplidos.",
+    "Los padres del menor lo autorizan.",
+    "El autor es funcionario docente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 183 bis CP, salvo que concurra alguna circunstancia del art. 178.2.",
+   "referencia": "art. 183 bis CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-091",
+   "enunciado": "Solicitar favores sexuales en una relación laboral provocando una situación gravemente intimidatoria, hostil o humillante es:",
+   "opciones": [
+    "Agresión sexual.",
+    "Trato degradante.",
+    "Coacciones leves.",
+    "Acoso sexual."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 184.1 CP.",
+   "referencia": "art. 184.1 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-092",
+   "enunciado": "Para proceder por un delito de agresión sexual contra un adulto se requiere:",
+   "opciones": [
+    "Querella del perjudicado en todo caso.",
+    "Nada, son siempre perseguibles de oficio por la policía.",
+    "Denuncia de la persona agraviada, de su representante legal o querella del Ministerio Fiscal.",
+    "Autorización judicial previa."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 191.1 CP.",
+   "referencia": "art. 191.1 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-093",
+   "enunciado": "En los delitos de agresión sexual y acoso sexual, el perdón del ofendido:",
+   "opciones": [
+    "Extingue la responsabilidad si se otorga antes de la sentencia.",
+    "No extingue la acción penal ni la responsabilidad penal.",
+    "Extingue la acción penal pero no la responsabilidad civil.",
+    "Extingue la acción en todo caso."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 191.2 CP.",
+   "referencia": "art. 191.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-094",
+   "enunciado": "A efectos penales, ¿quién se considera funcionario público según el art. 24.2 CP?",
+   "opciones": [
+    "Todo el que, por disposición de la ley, elección o nombramiento de autoridad competente, participe en el ejercicio de funciones públicas.",
+    "Solo quien haya aprobado una oposición.",
+    "Solo el personal con mando o jurisdicción propia.",
+    "Cualquier trabajador de una empresa contratista."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 24.2 CP.",
+   "referencia": "art. 24.2 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-095",
+   "enunciado": "Según el art. 95 CP, para aplicar una medida de seguridad es necesario, entre otras circunstancias:",
+   "opciones": [
+    "Que el sujeto sea mayor de setenta años.",
+    "Que lo solicite la víctima.",
+    "Que el sujeto tenga antecedentes penales.",
+    "Que el sujeto haya cometido un hecho previsto como delito."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 95.1.1.ª CP.",
+   "referencia": "art. 95 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-096",
+   "enunciado": "Según el art. 116 CP, toda persona criminalmente responsable de un delito lo es también civilmente:",
+   "opciones": [
+    "En todo caso.",
+    "Solo si es funcionario público.",
+    "Si del hecho se derivan daños o perjuicios.",
+    "Solo si lo pide el Ministerio Fiscal."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 116.1 CP.",
+   "referencia": "art. 116 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-097",
+   "enunciado": "Los autores y los cómplices de un delito, cada uno dentro de su clase, responden civilmente por sus cuotas:",
+   "opciones": [
+    "Mancomunadamente sin solidaridad.",
+    "Solidariamente entre sí.",
+    "Solo los autores.",
+    "Por partes iguales con los encubridores."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 116.2 CP.",
+   "referencia": "art. 116 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-098",
+   "enunciado": "La trata de seres humanos del art. 177 bis CP se castiga con prisión de:",
+   "opciones": [
+    "Cinco a ocho años.",
+    "Dos a cuatro años.",
+    "Diez a quince años.",
+    "Uno a tres años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 177 bis.1 CP.",
+   "referencia": "art. 177 bis CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-099",
+   "enunciado": "¿Qué delito comete quien contrae segundo matrimonio a sabiendas de que subsiste legalmente el anterior?",
+   "opciones": [
+    "Estafa procesal.",
+    "Falsedad documental, sin pena de prisión.",
+    "Ningún delito, solo nulidad civil.",
+    "Bigamia, castigada con prisión de seis meses a un año (art. 217 CP)."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 217 CP.",
+   "referencia": "art. 217 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-100",
+   "enunciado": "Quien celebra un matrimonio inválido para perjudicar al otro contrayente queda exento de pena si:",
+   "opciones": [
+    "Paga una multa.",
+    "Se divorcia en un año.",
+    "El matrimonio es posteriormente convalidado.",
+    "El perjudicado no denuncia en un mes."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 218.2 CP.",
+   "referencia": "art. 218 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-101",
+   "enunciado": "La sustitución de un niño por otro se castiga, según el art. 220 CP, con prisión de:",
+   "opciones": [
+    "Seis meses a dos años.",
+    "Uno a cinco años.",
+    "Cinco a diez años.",
+    "Tres meses a un año."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 220.3 CP.",
+   "referencia": "art. 220 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T08-102",
+   "enunciado": "La autoridad o funcionario que, a sabiendas de su injusticia, dicta una resolución arbitraria en un asunto administrativo comete:",
+   "opciones": [
+    "Prevaricación administrativa.",
+    "Cohecho.",
+    "Malversación.",
+    "Tráfico de influencias."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 404 CP.",
+   "referencia": "art. 404 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-103",
+   "enunciado": "La prevaricación administrativa del art. 404 CP se castiga con:",
+   "opciones": [
+    "Prisión de tres a seis años.",
+    "Multa de seis a doce meses únicamente.",
+    "Suspensión de empleo de seis meses.",
+    "Inhabilitación especial para empleo o cargo público y sufragio pasivo de nueve a quince años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 404 CP.",
+   "referencia": "art. 404 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-104",
+   "enunciado": "La autoridad o funcionario que deja intencionadamente de promover la persecución de los delitos de que tenga noticia comete el delito del:",
+   "opciones": [
+    "Art. 404 CP.",
+    "Art. 419 CP.",
+    "Art. 408 CP.",
+    "Art. 432 CP."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 408 CP: omisión del deber de perseguir delitos.",
+   "referencia": "art. 408 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-105",
+   "enunciado": "Las autoridades o funcionarios que se niegan abiertamente a cumplir resoluciones judiciales u órdenes de la autoridad superior revestidas de las formalidades legales cometen:",
+   "opciones": [
+    "Prevaricación judicial.",
+    "Desobediencia (art. 410 CP).",
+    "Revelación de secretos.",
+    "Abandono de destino."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 410.1 CP.",
+   "referencia": "art. 410 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-106",
+   "enunciado": "La autoridad o funcionario que revela secretos o informaciones conocidos por razón de su cargo que no deban divulgarse incurre, en el tipo básico, en:",
+   "opciones": [
+    "Multa de doce a dieciocho meses e inhabilitación especial de uno a tres años.",
+    "Prisión de cinco a ocho años.",
+    "Una simple falta disciplinaria.",
+    "Inhabilitación absoluta de diez a veinte años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 417.1 CP.",
+   "referencia": "art. 417 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T08-107",
+   "enunciado": "El funcionario que solicita una dádiva para realizar en el ejercicio de su cargo un acto contrario a sus deberes comete:",
+   "opciones": [
+    "Cohecho del art. 420 CP, con prisión de dos a cuatro años.",
+    "Malversación del art. 432 CP.",
+    "Tráfico de influencias del art. 429 CP.",
+    "Cohecho del art. 419 CP, con prisión de tres a seis años, entre otras penas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 419 CP.",
+   "referencia": "art. 419 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T08-108",
+   "enunciado": "Si la dádiva se solicita para realizar un acto propio del cargo, el cohecho del art. 420 CP se castiga con prisión de:",
+   "opciones": [
+    "Tres a seis años.",
+    "Seis meses a un año.",
+    "Dos a cuatro años.",
+    "Cinco a ocho años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 420 CP.",
+   "referencia": "art. 420 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T08-109",
+   "enunciado": "El funcionario que influye en otro funcionario prevaliéndose de su cargo para conseguir una resolución que le genere un beneficio económico comete:",
+   "opciones": [
+    "Cohecho pasivo.",
+    "Tráfico de influencias (art. 428 CP).",
+    "Prevaricación.",
+    "Negociaciones prohibidas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 428 CP.",
+   "referencia": "art. 428 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-110",
+   "enunciado": "La autoridad o funcionario que, con ánimo de lucro, se apropia del patrimonio público a su cargo comete:",
+   "opciones": [
+    "Malversación (art. 432 CP).",
+    "Apropiación indebida común.",
+    "Cohecho.",
+    "Fraude de subvenciones."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 432.1 CP: prisión de dos a seis años e inhabilitación especial.",
+   "referencia": "art. 432 CP",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T08-111",
+   "enunciado": "Según el art. 472 CP, son reos de rebelión los que se alzan:",
+   "opciones": [
+    "Pacíficamente para pedir la reforma de una ley.",
+    "En secreto para cometer delitos patrimoniales.",
+    "Para impedir la celebración de un evento deportivo.",
+    "Violenta y públicamente para fines como derogar, suspender o modificar la Constitución."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 472 CP.",
+   "referencia": "art. 472 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-112",
+   "enunciado": "¿Qué pena corresponde a quien matare al Rey o a la Reina según el art. 485 CP?",
+   "opciones": [
+    "Prisión de veinte a veinticinco años.",
+    "Prisión de quince a veinte años.",
+    "Prisión permanente revisable.",
+    "Prisión de diez a quince años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 485.1 CP.",
+   "referencia": "art. 485 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-113",
+   "enunciado": "Fomentar públicamente el odio o la violencia contra un grupo por motivos racistas o religiosos se castiga, según el art. 510.1 CP, con:",
+   "opciones": [
+    "Multa de uno a tres meses.",
+    "Prisión de uno a cuatro años y multa de seis a doce meses.",
+    "Prisión de cinco a diez años.",
+    "Solo con sanción administrativa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 510.1 CP.",
+   "referencia": "art. 510 CP",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T08-114",
+   "enunciado": "La autoridad o funcionario que, mediando causa por delito y sin respetar las garantías, entra en un domicilio sin consentimiento del morador comete un delito:",
+   "opciones": [
+    "Contra la inviolabilidad domiciliaria cometido por funcionario (art. 534 CP).",
+    "De allanamiento de morada común del art. 202 CP.",
+    "De desórdenes públicos.",
+    "De coacciones leves."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 534.1 CP.",
+   "referencia": "art. 534 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-115",
+   "enunciado": "Matar a miembros de un grupo nacional, étnico, racial o religioso con el propósito de destruirlo total o parcialmente es:",
+   "opciones": [
+    "Lesa humanidad, con prisión de diez a quince años.",
+    "Asesinato común.",
+    "Delito de odio del art. 510 CP.",
+    "Genocidio, castigado con prisión permanente revisable."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 607.1.1.º CP.",
+   "referencia": "art. 607 CP",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T08-116",
+   "enunciado": "Los delitos de lesa humanidad se caracterizan por cometerse:",
+   "opciones": [
+    "Solo en tiempo de guerra declarada.",
+    "Solo por militares.",
+    "Como parte de un ataque generalizado o sistemático contra la población civil.",
+    "Contra bienes culturales exclusivamente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 607 bis.1 CP.",
+   "referencia": "art. 607 bis CP",
+   "dificultad": 2
+  }
+ ]
+}

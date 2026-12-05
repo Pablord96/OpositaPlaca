@@ -1,0 +1,428 @@
+{
+ "id": "PN-T07",
+ "cuerpo": "PN",
+ "numero": 7,
+ "bloque": 0,
+ "titulo": "El Ministerio del Interior: estructura orgánica básica. La Secretaría de Estado de Seguridad: estructura y funciones.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto 207/2024, de 27 de febrero, estructura orgánica básica del Ministerio del Interior (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-3793"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Ministerio del Interior (RD 207/2024)",
+   "puntos": [
+    "Competencias: seguridad ciudadana, derechos fundamentales (libertad y seguridad), mando de las FCS del Estado, seguridad privada, extranjería, protección internacional, instituciones penitenciarias, procesos electorales, protección civil y tráfico (art. 1.1). El Ministro tiene el mando superior de las FCS del Estado (art. 1.2).",
+    "Estructura (art. 1.5): Secretaría de Estado de Seguridad (DG de la Policía, DG de la Guardia Civil, DG de Relaciones Internacionales y Extranjería, DG de Coordinación y Estudios); Secretaría General de Instituciones Penitenciarias (DG de Ejecución Penal y Reinserción Social); Secretaría General de Protección Civil y Emergencias (DG de Protección Civil y Emergencias, tras el RD 328/2026); Subsecretaría (Secretaría General Técnica, DG de Política Interior, DG de Tráfico, DG de Apoyo a Víctimas del Terrorismo, DG de Protección Internacional).",
+    "Gabinete con nivel de dirección general y Oficina de Comunicación con nivel de subdirección general (art. 1.3 y 1.4).",
+    "La Secretaría de Estado de Seguridad ejerce el mando de las FCS del Estado y dirige la cooperación policial internacional (EUROPOL, INTERPOL, SIRENE) (art. 2). La DGT gestiona el organismo autónomo Jefatura Central de Tráfico (art. 12)."
+   ]
+  },
+  {
+   "titulo": "Dirección General de la Guardia Civil (art. 4 RD 207/2024)",
+   "puntos": [
+    "Su titular tiene rango de subsecretario y el mando directo del Cuerpo, bajo la Secretaría de Estado de Seguridad, con directrices de Interior y de Defensa.",
+    "Adscritos: Consejo Superior de la Guardia Civil (lo preside el Director General) y Consejo de la Guardia Civil.",
+    "Dependen del Director General: Dirección Adjunta Operativa (primer auxiliar y sustituto, Teniente General), Mando de Personal y Mando de Apoyo, además de un Gabinete Técnico.",
+    "De la Dirección Adjunta Operativa dependen el Mando de Operaciones, el Mando de Fronteras y Policía Marítima y las Jefaturas de Información, Policía Judicial, Cooperación Internacional y Transformación Digital y Ciberseguridad.",
+    "Del Mando de Operaciones dependen el Estado Mayor, Unidades Especiales y de Reserva, Agrupación de Tráfico, Servicio de Protección de la Naturaleza, Armas, Explosivos y Seguridad, y las Zonas. Del Mando de Fronteras y Policía Marítima, la Jefatura Fiscal y de Fronteras y la de Policía Marítima."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T07-001",
+   "enunciado": "Según el RD 207/2024, ¿a qué Ministerio corresponde la propuesta y ejecución de la política del Gobierno en materia de seguridad ciudadana?",
+   "opciones": [
+    "Al Ministerio del Interior.",
+    "Al Ministerio de Defensa.",
+    "Al Ministerio de la Presidencia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1 RD 207/2024.",
+   "referencia": "art. 1.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T07-002",
+   "enunciado": "¿Cuál de estas materias no atribuye el art. 1.1 RD 207/2024 al Ministerio del Interior?",
+   "opciones": [
+    "La administración y régimen de las instituciones penitenciarias.",
+    "La política de defensa nacional.",
+    "El tráfico, la seguridad vial y la movilidad sostenible."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.1 RD 207/2024: la política de defensa corresponde al Ministerio de Defensa.",
+   "referencia": "art. 1.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T07-003",
+   "enunciado": "¿Quién ostenta el mando superior de las Fuerzas y Cuerpos de Seguridad del Estado según el RD 207/2024?",
+   "opciones": [
+    "La persona titular de la Secretaría de Estado de Seguridad.",
+    "El Presidente del Gobierno.",
+    "La persona titular del Ministerio del Interior."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 1.2 RD 207/2024.",
+   "referencia": "art. 1.2 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T07-004",
+   "enunciado": "¿Qué órgano superior del Ministerio del Interior tiene dependiente la Dirección General de la Guardia Civil?",
+   "opciones": [
+    "La Secretaría de Estado de Seguridad.",
+    "La Subsecretaría del Interior.",
+    "La Secretaría General Técnica."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.5.a) RD 207/2024.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T07-005",
+   "enunciado": "¿Cuál de estos órganos directivos depende de la Secretaría de Estado de Seguridad?",
+   "opciones": [
+    "La Dirección General de Tráfico.",
+    "La Dirección General de Coordinación y Estudios.",
+    "La Dirección General de Política Interior."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.5.a) RD 207/2024: también la DG de la Policía, la DG de la Guardia Civil y la DG de Relaciones Internacionales y Extranjería.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-006",
+   "enunciado": "¿De qué órgano depende la Dirección General de Tráfico?",
+   "opciones": [
+    "De la Secretaría de Estado de Seguridad.",
+    "De la Dirección General de la Guardia Civil.",
+    "De la Subsecretaría del Interior."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 1.5.d) RD 207/2024.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T07-007",
+   "enunciado": "La Dirección General de Ejecución Penal y Reinserción Social depende de:",
+   "opciones": [
+    "La Secretaría General de Instituciones Penitenciarias.",
+    "La Secretaría de Estado de Seguridad.",
+    "La Subsecretaría del Interior."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.5.b) RD 207/2024.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-008",
+   "enunciado": "Tras la modificación de 2026 del RD 207/2024, la Dirección General de Protección Civil y Emergencias depende de:",
+   "opciones": [
+    "La Subsecretaría del Interior.",
+    "La Secretaría General de Protección Civil y Emergencias.",
+    "La Secretaría de Estado de Seguridad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.5.c) RD 207/2024, en la redacción dada por el RD 328/2026.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T07-009",
+   "enunciado": "¿Qué órgano directivo de la Subsecretaría del Interior se ocupa de la protección internacional?",
+   "opciones": [
+    "La Dirección General de Relaciones Internacionales y Extranjería.",
+    "La Dirección General de la Policía.",
+    "La Dirección General de Protección Internacional."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 1.5.d) RD 207/2024.",
+   "referencia": "art. 1.5 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-010",
+   "enunciado": "¿Qué nivel orgánico tiene el Gabinete de la persona titular del Ministerio del Interior?",
+   "opciones": [
+    "Dirección general.",
+    "Subdirección general.",
+    "Secretaría de Estado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.3 RD 207/2024.",
+   "referencia": "art. 1.3 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-011",
+   "enunciado": "La Oficina de Comunicación del Ministerio del Interior tiene nivel de:",
+   "opciones": [
+    "Dirección general y depende de la Subsecretaría.",
+    "Subdirección general y depende directamente de la persona titular del Ministerio.",
+    "Secretaría general."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.4 RD 207/2024.",
+   "referencia": "art. 1.4 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-012",
+   "enunciado": "¿A qué órgano corresponde el ejercicio del mando de las Fuerzas y Cuerpos de Seguridad del Estado y la coordinación de sus servicios?",
+   "opciones": [
+    "A la Subsecretaría del Interior.",
+    "A la Dirección General de Coordinación y Estudios.",
+    "A la Secretaría de Estado de Seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.1.b) RD 207/2024, bajo la autoridad de la persona titular del Ministerio.",
+   "referencia": "art. 2.1 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-013",
+   "enunciado": "¿Qué órgano dirige y coordina la cooperación policial internacional con EUROPOL, INTERPOL y SIRENE?",
+   "opciones": [
+    "La Secretaría de Estado de Seguridad.",
+    "La Dirección General de la Guardia Civil.",
+    "El Ministerio de Asuntos Exteriores."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.1.d) RD 207/2024.",
+   "referencia": "art. 2.1 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-014",
+   "enunciado": "¿Qué rango tiene la persona titular de la Dirección General de la Guardia Civil?",
+   "opciones": [
+    "Secretario de Estado.",
+    "Subsecretario.",
+    "Director general ordinario."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.1 RD 207/2024.",
+   "referencia": "art. 4.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T07-015",
+   "enunciado": "La Dirección General de la Guardia Civil ejecuta las misiones del Cuerpo de acuerdo con las directrices de:",
+   "opciones": [
+    "Solo el Ministerio de Defensa.",
+    "Solo el Ministerio del Interior.",
+    "Los titulares de los Ministerios del Interior y de Defensa, en sus respectivas competencias."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.1 RD 207/2024.",
+   "referencia": "art. 4.1 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-016",
+   "enunciado": "¿Quién ejerce el mando directo de la Guardia Civil?",
+   "opciones": [
+    "La persona titular de la Dirección General, bajo la dependencia de la Secretaría de Estado de Seguridad.",
+    "El Jefe de Estado Mayor de la Defensa.",
+    "El Teniente General Jefe del Mando de Operaciones."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.1 RD 207/2024.",
+   "referencia": "art. 4.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T07-017",
+   "enunciado": "¿Qué órganos colegiados están adscritos a la Dirección General de la Guardia Civil?",
+   "opciones": [
+    "El Consejo de Policía y el Consejo de Estado.",
+    "El Consejo Superior de la Guardia Civil y el Consejo de la Guardia Civil.",
+    "La Junta de Jefes de Estado Mayor."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.2 RD 207/2024.",
+   "referencia": "art. 4.2 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-018",
+   "enunciado": "¿Quién preside el Consejo Superior de la Guardia Civil?",
+   "opciones": [
+    "El Ministro de Defensa.",
+    "El Secretario de Estado de Seguridad.",
+    "La persona titular de la Dirección General de la Guardia Civil."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.2 RD 207/2024; lo integran los Tenientes Generales y Generales de División en activo.",
+   "referencia": "art. 4.2 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-019",
+   "enunciado": "¿Qué órganos dependen directamente de la persona titular de la Dirección General de la Guardia Civil?",
+   "opciones": [
+    "La Dirección Adjunta Operativa, el Mando de Personal y el Mando de Apoyo.",
+    "El Mando de Operaciones y la Jefatura de Información.",
+    "Las Zonas y las Comandancias."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.3 RD 207/2024.",
+   "referencia": "art. 4.3 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-020",
+   "enunciado": "¿Qué órgano es el primer auxiliar de la persona titular de la Dirección General de la Guardia Civil y la sustituye con carácter interino o accidental?",
+   "opciones": [
+    "El Gabinete Técnico.",
+    "La Dirección Adjunta Operativa.",
+    "El Mando de Apoyo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.5 RD 207/2024; está a cargo de un Teniente General en servicio activo.",
+   "referencia": "art. 4.5 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-021",
+   "enunciado": "¿Cuál de estos órganos depende de la Dirección Adjunta Operativa?",
+   "opciones": [
+    "El Mando de Personal.",
+    "El Mando de Apoyo.",
+    "El Mando de Fronteras y Policía Marítima."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.6 RD 207/2024: también el Mando de Operaciones y las Jefaturas de Información, Policía Judicial, Cooperación Internacional y Transformación Digital y Ciberseguridad.",
+   "referencia": "art. 4.6 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-022",
+   "enunciado": "¿De qué Mando dependen las Zonas de la Guardia Civil?",
+   "opciones": [
+    "Del Mando de Operaciones.",
+    "Del Mando de Personal.",
+    "Del Mando de Apoyo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.7.f) RD 207/2024.",
+   "referencia": "art. 4.7 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-023",
+   "enunciado": "La Jefatura de la Agrupación de Tráfico depende de:",
+   "opciones": [
+    "La Dirección General de Tráfico.",
+    "El Mando de Operaciones.",
+    "El Mando de Apoyo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.7.c) RD 207/2024.",
+   "referencia": "art. 4.7 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-024",
+   "enunciado": "¿Qué Jefatura de la Guardia Civil controla las actividades sobre armas, explosivos, artículos pirotécnicos y cartuchería?",
+   "opciones": [
+    "La Jefatura Fiscal y de Fronteras.",
+    "La Jefatura de Información.",
+    "La Jefatura de Armas, Explosivos y Seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.7.e) RD 207/2024; depende del Mando de Operaciones.",
+   "referencia": "art. 4.7 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-025",
+   "enunciado": "El SEPRONA depende de la Jefatura del Servicio de Protección de la Naturaleza, que se integra en:",
+   "opciones": [
+    "El Mando de Operaciones.",
+    "El Mando de Fronteras y Policía Marítima.",
+    "El Mando de Apoyo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.7.d) RD 207/2024.",
+   "referencia": "art. 4.7 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-026",
+   "enunciado": "¿Qué Jefatura organiza el resguardo fiscal del Estado y la persecución del contrabando?",
+   "opciones": [
+    "La Jefatura de Policía Judicial, de la Dirección Adjunta Operativa.",
+    "La Jefatura Fiscal y de Fronteras, del Mando de Fronteras y Policía Marítima.",
+    "La Jefatura de Información."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.8.a) RD 207/2024.",
+   "referencia": "art. 4.8 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-027",
+   "enunciado": "La custodia y vigilancia de los espacios marítimos de soberanía española corresponde, en la Guardia Civil, a:",
+   "opciones": [
+    "La Jefatura de Unidades Especiales.",
+    "La Armada en exclusiva.",
+    "La Jefatura de Policía Marítima."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.8.b) RD 207/2024.",
+   "referencia": "art. 4.8 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-028",
+   "enunciado": "¿Qué rango tiene la persona titular de la Dirección General de la Policía?",
+   "opciones": [
+    "Subsecretario.",
+    "Secretario de Estado.",
+    "Subdirector general."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.1 RD 207/2024.",
+   "referencia": "art. 3.1 RD 207/2024",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T07-029",
+   "enunciado": "¿A qué órgano corresponde la representación ordinaria del Ministerio del Interior y la dirección de sus servicios comunes?",
+   "opciones": [
+    "A la Secretaría de Estado de Seguridad.",
+    "A la Subsecretaría del Interior.",
+    "Al Gabinete del Ministro."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 9.1 RD 207/2024.",
+   "referencia": "art. 9.1 RD 207/2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T07-030",
+   "enunciado": "A través de la Dirección General de Tráfico, el Ministerio del Interior ejerce sus competencias sobre el organismo autónomo:",
+   "opciones": [
+    "Agencia Estatal de Seguridad Vial.",
+    "Instituto Nacional de Tráfico.",
+    "Jefatura Central de Tráfico."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 12.1 RD 207/2024.",
+   "referencia": "art. 12.1 RD 207/2024",
+   "dificultad": 2
+  }
+ ]
+}

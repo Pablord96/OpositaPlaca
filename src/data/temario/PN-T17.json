@@ -1,0 +1,691 @@
+{
+  "id": "PN-T17",
+  "cuerpo": "PN",
+  "numero": 17,
+  "bloque": 0,
+  "titulo": "Derecho Penal Especial: Del homicidio y sus formas. Del aborto. De las lesiones. Delitos contra la libertad. De las torturas y otros delitos contra la integridad moral. Delitos contra la libertad sexual.",
+  "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+  "actualizado": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal (texto consolidado), Libro II, Títulos I a VIII",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"
+    }
+  ],
+  "resumen": [
+    {
+      "titulo": "Del homicidio y sus formas (arts. 138 a 143)",
+      "puntos": [
+        "Homicidio: matar a otro, prisión de diez a quince años; pena superior en grado si concurre alguna circunstancia del art. 140.1 o si además es atentado del art. 550 (art. 138).",
+        "Asesinato: matar con alevosía, por precio, recompensa o promesa, con ensañamiento o para facilitar otro delito o evitar que se descubra; prisión de quince a veinticinco años, en su mitad superior si concurren varias circunstancias (art. 139).",
+        "Prisión permanente revisable para el asesinato de menor de dieciséis años o persona especialmente vulnerable, subsiguiente a un delito contra la libertad sexual, cometido por miembro de grupo u organización criminal, o del condenado por la muerte de más de dos personas (art. 140).",
+        "Homicidio por imprudencia grave: prisión de uno a cuatro años, con privación del derecho a conducir o a tener armas si se usó vehículo o arma de fuego (art. 142.1). La imprudencia menos grave se castiga con multa (art. 142.2).",
+        "Inducción al suicidio (cuatro a ocho años), cooperación necesaria (dos a cinco) y cooperación ejecutiva (seis a diez). No hay responsabilidad si se actúa conforme a la ley orgánica de eutanasia (art. 143)."
+      ]
+    },
+    {
+      "titulo": "Del aborto (arts. 144 a 146)",
+      "puntos": [
+        "Aborto sin consentimiento de la mujer, o con consentimiento obtenido con violencia, amenaza o engaño: prisión de cuatro a ocho años e inhabilitación especial (art. 144).",
+        "Aborto con consentimiento fuera de los casos permitidos: prisión de uno a tres años para quien lo produce; multa de seis a veinticuatro meses para la mujer; mitad superior a partir de la vigésimo segunda semana (art. 145).",
+        "Aborto por imprudencia grave: prisión de tres a cinco meses o multa; la embarazada no es penada (art. 146)."
+      ]
+    },
+    {
+      "titulo": "De las lesiones (arts. 147 a 156 quinquies)",
+      "puntos": [
+        "Tipo básico: lesión que requiere objetivamente, además de una primera asistencia facultativa, tratamiento médico o quirúrgico; la simple vigilancia no es tratamiento (art. 147.1).",
+        "Lesión leve y maltrato de obra sin lesión: multa; solo perseguibles por denuncia del agraviado (art. 147.2 a 4).",
+        "Agravantes del art. 148: armas o medios peligrosos, ensañamiento o alevosía, víctima menor de catorce años o con discapacidad necesitada de especial protección, mujer pareja o expareja, persona vulnerable conviviente.",
+        "Pérdida de órgano o miembro principal, sentido, impotencia, esterilidad, grave deformidad o grave enfermedad: seis a doce años (art. 149). Miembro no principal o deformidad: tres a seis años (art. 150).",
+        "Violencia en el ámbito de la pareja y doméstico (art. 153).",
+        "El consentimiento del ofendido rebaja la pena en uno o dos grados; no vale el de menores ni el de personas con discapacidad necesitadas de especial protección (art. 155). Exime en trasplantes, esterilizaciones y cirugía transexual conforme a la ley (art. 156)."
+      ]
+    },
+    {
+      "titulo": "Delitos contra la libertad (arts. 163 a 172 ter)",
+      "puntos": [
+        "Detención ilegal por particular: prisión de cuatro a seis años; pena inferior si libera en los tres primeros días sin lograr su objeto; de cinco a ocho años si dura más de quince días (art. 163).",
+        "Aprehensión por particular fuera de los casos permitidos para presentar a la persona inmediatamente a la autoridad: multa (art. 163.4).",
+        "Secuestro (exigiendo una condición para liberar): prisión de seis a diez años (art. 164). No dar razón del paradero agrava notablemente la pena (art. 166).",
+        "Autoridad o funcionario que, fuera de los casos permitidos y sin causa por delito, detiene ilegalmente: penas en su mitad superior e inhabilitación absoluta de ocho a doce años (art. 167).",
+        "Amenazas de un mal constitutivo de delito (art. 169) o no constitutivo de delito (art. 171).",
+        "Coacciones: impedir con violencia hacer lo que la ley no prohíbe o compeler a hacer lo que no se quiere (art. 172). Matrimonio forzado (art. 172 bis) y acoso o stalking (art. 172 ter)."
+      ]
+    },
+    {
+      "titulo": "Torturas y otros delitos contra la integridad moral (arts. 173 a 177)",
+      "puntos": [
+        "Trato degradante que menoscabe gravemente la integridad moral: prisión de seis meses a dos años; incluye el acoso laboral o funcionarial reiterado y el acoso inmobiliario (art. 173.1).",
+        "Tortura: autoridad o funcionario que, abusando de su cargo, para obtener confesión o información, castigar o por discriminación, somete a una persona a sufrimientos o a la supresión de sus facultades; prisión de dos a seis años si es grave y de uno a tres si no lo es, más inhabilitación absoluta de ocho a doce años (art. 174).",
+        "Otros atentados de autoridad o funcionario contra la integridad moral (art. 175); quien lo permite faltando a sus deberes recibe las mismas penas (art. 176).",
+        "Si además se produce lesión o daño a la vida, integridad, salud, libertad sexual o bienes, los hechos se castigan separadamente (art. 177)."
+      ]
+    },
+    {
+      "titulo": "Delitos contra la libertad sexual (arts. 178 a 194 bis)",
+      "puntos": [
+        "Agresión sexual: cualquier acto contra la libertad sexual sin consentimiento, de uno a cuatro años. Solo hay consentimiento cuando se manifiesta libremente mediante actos que expresen de manera clara la voluntad de la persona (art. 178.1).",
+        "Con violencia, intimidación o víctima con la voluntad anulada: uno a cinco años (art. 178.3).",
+        "Violación (acceso carnal o introducción de miembros u objetos): cuatro a doce años; seis a doce con violencia, intimidación o voluntad anulada (art. 179).",
+        "Agravantes del art. 180: actuación conjunta, violencia extrema o trato degradante, víctima especialmente vulnerable, pareja o expareja, prevalimiento de convivencia o parentesco, uso de armas, anulación de la voluntad con drogas.",
+        "Menores de dieciséis años: actos sexuales (dos a seis años, art. 181), hacerles presenciar actos sexuales (art. 182), contacto por tecnologías para un encuentro (child grooming, art. 183). El consentimiento libre del menor excluye la responsabilidad si el autor es próximo en edad y madurez (art. 183 bis).",
+        "Acoso sexual en relación laboral, docente o de servicios (art. 184); exhibicionismo y provocación sexual (arts. 185 y 186); prostitución y explotación sexual (art. 187).",
+        "Para proceder por agresiones sexuales y acoso sexual se requiere denuncia del agraviado, de su representante o querella del Fiscal; el perdón no extingue la acción ni la responsabilidad (art. 191)."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PN-T17-001",
+      "enunciado": "¿Con qué pena se castiga el homicidio del artículo 138.1 CP?",
+      "opciones": [
+        "Prisión de diez a quince años.",
+        "Prisión de quince a veinticinco años.",
+        "Prisión de ocho a doce años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 138.1 CP.",
+      "referencia": "art. 138.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-002",
+      "enunciado": "El homicidio se castiga con la pena superior en grado cuando los hechos son además constitutivos de:",
+      "opciones": [
+        "Un delito de robo con violencia.",
+        "Un delito de atentado del artículo 550.",
+        "Un delito de desórdenes públicos."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 138.2.b) CP.",
+      "referencia": "art. 138.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-003",
+      "enunciado": "¿Cuál de las siguientes NO es una circunstancia que convierte el homicidio en asesinato?",
+      "opciones": [
+        "Alevosía.",
+        "Ensañamiento.",
+        "Cometer el hecho por motivos racistas."
+      ],
+      "correcta": 2,
+      "explicacion": "El art. 139.1 CP recoge alevosía, precio o promesa, ensañamiento y facilitar otro delito o evitar que se descubra. Los motivos racistas son una agravante genérica (art. 22.4.ª).",
+      "referencia": "art. 139.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-004",
+      "enunciado": "La pena del asesinato del artículo 139 CP es:",
+      "opciones": [
+        "Prisión de quince a veinticinco años.",
+        "Prisión de diez a quince años.",
+        "Prisión permanente revisable en todo caso."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 139.1 CP.",
+      "referencia": "art. 139.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-005",
+      "enunciado": "Si en un asesinato concurren más de una de las circunstancias del art. 139.1:",
+      "opciones": [
+        "Se impone la pena superior en grado.",
+        "La pena se impone en su mitad superior.",
+        "Se impone prisión permanente revisable."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 139.2 CP.",
+      "referencia": "art. 139.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-006",
+      "enunciado": "¿Cuál de estos asesinatos se castiga con prisión permanente revisable?",
+      "opciones": [
+        "El cometido con alevosía sobre un adulto.",
+        "El cometido por precio.",
+        "El de una víctima menor de dieciséis años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 140.1.1.ª CP.",
+      "referencia": "art. 140.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-007",
+      "enunciado": "El asesinato cometido por quien pertenece a un grupo u organización criminal se castiga con:",
+      "opciones": [
+        "Prisión permanente revisable.",
+        "Prisión de quince a veinticinco años en su mitad superior.",
+        "Prisión de veinte a treinta años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 140.1.3.ª CP.",
+      "referencia": "art. 140.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-008",
+      "enunciado": "El homicidio por imprudencia grave se castiga con:",
+      "opciones": [
+        "Prisión de tres a seis años.",
+        "Prisión de uno a cuatro años.",
+        "Multa de tres a dieciocho meses."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 142.1 CP. La multa corresponde a la imprudencia menos grave.",
+      "referencia": "art. 142.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-009",
+      "enunciado": "Si el homicidio imprudente se comete con un arma de fuego, se impone también:",
+      "opciones": [
+        "La inhabilitación absoluta.",
+        "La privación del derecho a conducir de uno a seis años.",
+        "La privación del derecho a la tenencia y porte de armas de uno a seis años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 142.1 CP.",
+      "referencia": "art. 142.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-010",
+      "enunciado": "La inducción al suicidio se castiga con prisión de:",
+      "opciones": [
+        "Cuatro a ocho años.",
+        "Dos a cinco años.",
+        "Seis a diez años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 143.1 CP. La cooperación necesaria es de dos a cinco años y la ejecutiva de seis a diez.",
+      "referencia": "art. 143.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-011",
+      "enunciado": "Quien causa la muerte de otra persona cumpliendo lo establecido en la ley orgánica reguladora de la eutanasia:",
+      "opciones": [
+        "Responde con la pena inferior en uno o dos grados.",
+        "No incurre en responsabilidad penal.",
+        "Responde por homicidio atenuado."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 143.5 CP.",
+      "referencia": "art. 143.5 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-012",
+      "enunciado": "El aborto producido sin consentimiento de la mujer se castiga con prisión de:",
+      "opciones": [
+        "Uno a tres años.",
+        "Seis a doce años.",
+        "Cuatro a ocho años, además de inhabilitación especial."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 144 CP.",
+      "referencia": "art. 144 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-013",
+      "enunciado": "La mujer que produce su aborto fuera de los casos permitidos por la ley es castigada con:",
+      "opciones": [
+        "Multa de seis a veinticuatro meses.",
+        "Prisión de uno a tres años.",
+        "No es castigada en ningún caso."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 145.2 CP.",
+      "referencia": "art. 145.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-014",
+      "enunciado": "En el aborto por imprudencia grave, la embarazada:",
+      "opciones": [
+        "Es castigada con multa.",
+        "No es penada.",
+        "Es castigada con la pena inferior en grado."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 146 CP, último inciso.",
+      "referencia": "art. 146 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-015",
+      "enunciado": "Para que exista el delito de lesiones del art. 147.1 CP la lesión debe requerir objetivamente para su sanidad:",
+      "opciones": [
+        "Solo una primera asistencia facultativa.",
+        "Hospitalización de al menos veinticuatro horas.",
+        "Además de una primera asistencia facultativa, tratamiento médico o quirúrgico."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 147.1 CP. La simple vigilancia del curso de la lesión no es tratamiento.",
+      "referencia": "art. 147.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-016",
+      "enunciado": "El maltrato de obra sin causar lesión (art. 147.3 CP):",
+      "opciones": [
+        "Solo es perseguible mediante denuncia de la persona agraviada o de su representante legal.",
+        "Es perseguible de oficio.",
+        "No es delito, sino infracción administrativa."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 147.4 CP.",
+      "referencia": "art. 147.3 y 4 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-017",
+      "enunciado": "¿Cuál de las siguientes circunstancias permite agravar las lesiones según el art. 148 CP?",
+      "opciones": [
+        "Que la víctima sea menor de dieciocho años.",
+        "Que la víctima sea menor de catorce años.",
+        "Que el autor sea reincidente."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 148.3.º CP.",
+      "referencia": "art. 148 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-018",
+      "enunciado": "Causar a otro la pérdida de un sentido se castiga con prisión de:",
+      "opciones": [
+        "Tres a seis años.",
+        "Dos a cinco años.",
+        "Seis a doce años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 149.1 CP.",
+      "referencia": "art. 149.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-019",
+      "enunciado": "La pérdida o inutilidad de un órgano o miembro NO principal se castiga con prisión de:",
+      "opciones": [
+        "Tres a seis años.",
+        "Seis a doce años.",
+        "Uno a tres años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 150 CP.",
+      "referencia": "art. 150 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-020",
+      "enunciado": "En los delitos de lesiones, el consentimiento válido del ofendido:",
+      "opciones": [
+        "Exime siempre de responsabilidad.",
+        "Rebaja la pena en uno o dos grados.",
+        "No tiene ningún efecto."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 155 CP. Exime solo en los supuestos del art. 156.",
+      "referencia": "art. 155 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-021",
+      "enunciado": "¿En cuál de estos supuestos el consentimiento válido exime de responsabilidad penal por lesiones?",
+      "opciones": [
+        "Pelea consentida entre adultos.",
+        "Lesiones causadas en una competición no reglada.",
+        "Trasplante de órganos efectuado conforme a la ley."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 156 CP: trasplantes, esterilizaciones y cirugía transexual realizadas por facultativo.",
+      "referencia": "art. 156 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-022",
+      "enunciado": "El particular que detiene ilegalmente a otro es castigado con prisión de:",
+      "opciones": [
+        "Cuatro a seis años.",
+        "Seis a diez años.",
+        "Dos a cuatro años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 163.1 CP.",
+      "referencia": "art. 163.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-023",
+      "enunciado": "Si el autor de una detención ilegal libera al detenido dentro de los tres primeros días sin haber logrado su objeto:",
+      "opciones": [
+        "Queda exento de pena.",
+        "Se impone la pena inferior en grado.",
+        "Se impone la pena en su mitad inferior."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 163.2 CP.",
+      "referencia": "art. 163.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-024",
+      "enunciado": "La detención ilegal que dura más de quince días se castiga con prisión de:",
+      "opciones": [
+        "Seis a diez años.",
+        "Diez a quince años.",
+        "Cinco a ocho años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 163.3 CP.",
+      "referencia": "art. 163.3 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-025",
+      "enunciado": "El particular que, fuera de los casos permitidos por las leyes, aprehende a una persona para presentarla inmediatamente a la autoridad, es castigado con:",
+      "opciones": [
+        "Multa de tres a seis meses.",
+        "Prisión de cuatro a seis años.",
+        "No comete delito alguno."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 163.4 CP.",
+      "referencia": "art. 163.4 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-026",
+      "enunciado": "¿Qué distingue el secuestro de la detención ilegal?",
+      "opciones": [
+        "Que la privación de libertad dura más de quince días.",
+        "Que se exige alguna condición para poner a la persona en libertad.",
+        "Que lo comete una autoridad o funcionario."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 164 CP: prisión de seis a diez años.",
+      "referencia": "art. 164 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-027",
+      "enunciado": "La autoridad o funcionario que, fuera de los casos permitidos y sin mediar causa por delito, detiene ilegalmente a una persona, recibe además la pena de:",
+      "opciones": [
+        "Suspensión de empleo de uno a tres años.",
+        "Inhabilitación especial de dos a cuatro años.",
+        "Inhabilitación absoluta de ocho a doce años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 167.1 y 3 CP.",
+      "referencia": "art. 167 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-028",
+      "enunciado": "Impedir a otro con violencia hacer lo que la ley no prohíbe constituye un delito de:",
+      "opciones": [
+        "Coacciones.",
+        "Amenazas.",
+        "Detención ilegal."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 172.1 CP.",
+      "referencia": "art. 172.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-029",
+      "enunciado": "Las coacciones se castigan en su mitad superior cuando tienen por objeto:",
+      "opciones": [
+        "Cobrar una deuda vencida.",
+        "Impedir el ejercicio de un derecho fundamental.",
+        "Obligar a cumplir un contrato."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 172.1, segundo párrafo, CP (también impedir el legítimo disfrute de la vivienda).",
+      "referencia": "art. 172.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-030",
+      "enunciado": "Vigilar, perseguir o buscar la cercanía física de una persona de forma insistente y reiterada, alterando su vida cotidiana, es un delito de:",
+      "opciones": [
+        "Coacciones leves.",
+        "Amenazas no condicionales.",
+        "Acoso (art. 172 ter)."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 172 ter.1 CP.",
+      "referencia": "art. 172 ter CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-031",
+      "enunciado": "Obligar con intimidación grave o violencia a otra persona a contraer matrimonio se castiga en el:",
+      "opciones": [
+        "Artículo 172 bis CP.",
+        "Artículo 173 CP.",
+        "Artículo 187 CP."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 172 bis.1 CP (matrimonio forzado).",
+      "referencia": "art. 172 bis CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-032",
+      "enunciado": "La amenaza no condicional de un mal constitutivo de delito se castiga con prisión de:",
+      "opciones": [
+        "Uno a cinco años.",
+        "Seis meses a dos años.",
+        "Tres meses a un año."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 169.2.º CP.",
+      "referencia": "art. 169 CP",
+      "dificultad": 3
+    },
+    {
+      "id": "PN-T17-033",
+      "enunciado": "Infligir a otra persona un trato degradante que menoscabe gravemente su integridad moral se castiga con prisión de:",
+      "opciones": [
+        "Dos a seis años.",
+        "Uno a tres años.",
+        "Seis meses a dos años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 173.1 CP.",
+      "referencia": "art. 173.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-034",
+      "enunciado": "¿Quién puede ser sujeto activo del delito de tortura del art. 174 CP?",
+      "opciones": [
+        "La autoridad o funcionario público que abusa de su cargo.",
+        "Cualquier persona.",
+        "Solo los funcionarios de instituciones penitenciarias."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 174.1 CP. El apartado 2 incluye también a funcionarios de prisiones y centros de menores.",
+      "referencia": "art. 174 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-035",
+      "enunciado": "La tortura grave se castiga con prisión de:",
+      "opciones": [
+        "Uno a tres años y suspensión de empleo.",
+        "Dos a seis años, además de inhabilitación absoluta de ocho a doce años.",
+        "Seis a diez años."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 174.1 CP.",
+      "referencia": "art. 174.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-036",
+      "enunciado": "La autoridad o funcionario que, faltando a los deberes de su cargo, permite que otras personas cometan torturas:",
+      "opciones": [
+        "Comete solo una falta disciplinaria.",
+        "Es castigado con la pena inferior en grado.",
+        "Es castigado con las mismas penas que el autor."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 176 CP.",
+      "referencia": "art. 176 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-037",
+      "enunciado": "Si en una tortura se producen además lesiones a la víctima:",
+      "opciones": [
+        "Los hechos se castigan separadamente con la pena que corresponda a cada delito.",
+        "Las lesiones quedan absorbidas por la tortura.",
+        "Se aplica solo la pena de las lesiones."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 177 CP, salvo que el resultado ya esté especialmente castigado.",
+      "referencia": "art. 177 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-038",
+      "enunciado": "Según el art. 178 CP, ¿cuándo se entiende que hay consentimiento en materia sexual?",
+      "opciones": [
+        "Cuando la víctima no se haya opuesto físicamente.",
+        "Cuando se haya manifestado libremente mediante actos que expresen de manera clara la voluntad de la persona.",
+        "Cuando exista una relación sentimental previa."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 178.1 CP.",
+      "referencia": "art. 178.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-039",
+      "enunciado": "La agresión sexual básica del art. 178.1 CP se castiga con prisión de:",
+      "opciones": [
+        "Cuatro a doce años.",
+        "Seis meses a dos años.",
+        "Uno a cuatro años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 178.1 CP.",
+      "referencia": "art. 178.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-040",
+      "enunciado": "La violación cometida con violencia o intimidación se castiga con prisión de:",
+      "opciones": [
+        "Seis a doce años.",
+        "Cuatro a doce años.",
+        "Doce a quince años."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 179.2 CP.",
+      "referencia": "art. 179.2 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-041",
+      "enunciado": "¿Cuál de las siguientes es una agravante específica de la agresión sexual del art. 180 CP?",
+      "opciones": [
+        "Que el autor sea reincidente.",
+        "Que los hechos se cometan por la actuación conjunta de dos o más personas.",
+        "Que el hecho se cometa de noche."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 180.1.1.ª CP.",
+      "referencia": "art. 180.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-042",
+      "enunciado": "Realizar actos de carácter sexual con un menor de dieciséis años se castiga con prisión de:",
+      "opciones": [
+        "Uno a tres años.",
+        "Seis meses a dos años.",
+        "Dos a seis años."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 181.1 CP.",
+      "referencia": "art. 181.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-043",
+      "enunciado": "Contactar con un menor de dieciséis años por internet y proponerle un encuentro para cometer un delito sexual, con actos materiales de acercamiento, es delito según el:",
+      "opciones": [
+        "Artículo 183.1 CP.",
+        "Artículo 185 CP.",
+        "Artículo 197 CP."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 183.1 CP.",
+      "referencia": "art. 183.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-044",
+      "enunciado": "El libre consentimiento del menor de dieciséis años excluye la responsabilidad penal por los delitos sexuales del capítulo cuando:",
+      "opciones": [
+        "El menor tiene catorce años cumplidos.",
+        "El autor es una persona próxima al menor por edad y grado de desarrollo o madurez.",
+        "Los padres del menor lo autorizan."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 183 bis CP, salvo que concurra alguna circunstancia del art. 178.2.",
+      "referencia": "art. 183 bis CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-045",
+      "enunciado": "Solicitar favores sexuales en una relación laboral provocando una situación gravemente intimidatoria, hostil o humillante es:",
+      "opciones": [
+        "Agresión sexual.",
+        "Trato degradante.",
+        "Acoso sexual."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 184.1 CP.",
+      "referencia": "art. 184.1 CP",
+      "dificultad": 1
+    },
+    {
+      "id": "PN-T17-046",
+      "enunciado": "Para proceder por un delito de agresión sexual contra un adulto se requiere:",
+      "opciones": [
+        "Denuncia de la persona agraviada, de su representante legal o querella del Ministerio Fiscal.",
+        "Querella del perjudicado en todo caso.",
+        "Nada, son siempre perseguibles de oficio por la policía."
+      ],
+      "correcta": 0,
+      "explicacion": "Art. 191.1 CP.",
+      "referencia": "art. 191.1 CP",
+      "dificultad": 2
+    },
+    {
+      "id": "PN-T17-047",
+      "enunciado": "En los delitos de agresión sexual y acoso sexual, el perdón del ofendido:",
+      "opciones": [
+        "Extingue la responsabilidad si se otorga antes de la sentencia.",
+        "No extingue la acción penal ni la responsabilidad penal.",
+        "Extingue la acción penal pero no la responsabilidad civil."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 191.2 CP.",
+      "referencia": "art. 191.2 CP",
+      "dificultad": 2
+    }
+  ]
+}

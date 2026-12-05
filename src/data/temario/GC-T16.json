@@ -1,0 +1,578 @@
+{
+ "id": "GC-T16",
+ "cuerpo": "GC",
+ "numero": 16,
+ "bloque": 1,
+ "titulo": "Materias socio-culturales. Protección civil. Desarrollo sostenible. Eficiencia",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley 17/2015, de 9 de julio, del Sistema Nacional de Protección Civil (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-7730"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Concepto y Sistema Nacional (arts. 1 a 7 quáter)",
+   "puntos": [
+    "La protección civil es un servicio público e instrumento de la política de seguridad pública que protege a personas y bienes ante emergencias y catástrofes naturales o humanas, accidentales o intencionadas (art. 1).",
+    "Definiciones (art. 2): peligro, vulnerabilidad, amenaza, riesgo (posibilidad de que la amenaza afecte), emergencia de protección civil (afectación colectiva) y catástrofe.",
+    "El Sistema integra a todas las Administraciones para prever, planificar, intervenir, recuperar y evaluar, con principios de colaboración, cooperación, coordinación, solidaridad interterritorial, subsidiariedad, eficiencia, participación, inclusión y accesibilidad (art. 3).",
+    "Derechos: protección en caso de catástrofe para todos los residentes, información y participación (arts. 5 a 7). Deberes: colaboración (prestaciones personales desde la mayoría de edad; requisas indemnizables) y cautela y autoprotección (arts. 7 bis y 7 ter)."
+   ]
+  },
+  {
+   "titulo": "Anticipación, planificación y respuesta (arts. 8 a 30)",
+   "puntos": [
+    "Red Nacional de Información y Red de Alerta Nacional, gestionadas por el Ministerio del Interior a través del Centro Nacional de Seguimiento y Coordinación de Emergencias (arts. 9, 12 y 18).",
+    "Planes: Estatal General (lo aprueba el Gobierno a propuesta del Ministro del Interior), Territoriales, Especiales (inundaciones, terremotos, incendios forestales, químicos, nucleares…) y de Autoprotección; los informa el Consejo Nacional (arts. 14 y 15).",
+    "Servicios de intervención: técnicos de protección civil, bomberos, FCS, sanitarios de emergencia, FAS y UME, agentes forestales, rescate… (art. 17).",
+    "Zona afectada gravemente: la declara el Consejo de Ministros (art. 23). Emergencia de interés nacional: estados de la LO 4/1981, varias CCAA con recursos supraautonómicos o dirección nacional; la declara el Ministro del Interior (arts. 28 y 29)."
+   ]
+  },
+  {
+   "titulo": "Competencias, órganos y sanciones (arts. 31 a 50)",
+   "puntos": [
+    "Gobierno: Norma Básica, Plan Estatal General, planes especiales estatales, zona afectada gravemente y Protocolo de la UME (art. 33). Ministro del Interior: impulsa la política, elabora los planes y declara la emergencia de interés nacional (art. 34).",
+    "La UME es el medio principal de colaboración de las FAS; la solicita el Ministro del Interior y la ordena el de Defensa (art. 37).",
+    "Consejo Nacional de Protección Civil: órgano de cooperación del Estado, CCAA, Ciudades Autónomas y FEMP, presidido por el Ministro del Interior, en Pleno y Comisión Permanente (art. 39). Escuela Nacional de Protección Civil para la formación de alto nivel (art. 32).",
+    "Infracciones muy graves, graves y leves (art. 45); multas de 30.001 a 600.000, de 1.501 a 30.000 y hasta 1.500 euros (art. 46)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T16-001",
+   "enunciado": "Según el art. 1 de la Ley 17/2015, la protección civil es, como instrumento de la política de seguridad pública:",
+   "opciones": [
+    "Un servicio privado de seguros contra catástrofes.",
+    "El servicio público que protege a personas y bienes ante emergencias y catástrofes de origen natural o humano.",
+    "Una unidad de las Fuerzas Armadas.",
+    "Un cuerpo de funcionarios del Ministerio de Defensa."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.1 Ley 17/2015.",
+   "referencia": "art. 1.1 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-002",
+   "enunciado": "Las catástrofes de las que protege la protección civil pueden derivar de la acción humana:",
+   "opciones": [
+    "Accidental o intencionada.",
+    "Solo accidental.",
+    "Solo intencionada.",
+    "En ningún caso, solo de causas naturales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1 Ley 17/2015.",
+   "referencia": "art. 1.1 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-003",
+   "enunciado": "Según el art. 2 de la Ley 17/2015, la posibilidad de que una amenaza llegue a afectar a personas o bienes se denomina:",
+   "opciones": [
+    "Peligro.",
+    "Vulnerabilidad.",
+    "Catástrofe.",
+    "Riesgo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.4 Ley 17/2015.",
+   "referencia": "art. 2.4 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-004",
+   "enunciado": "La característica de una colectividad que la hace susceptible de ser afectada por un peligro es, según la Ley 17/2015:",
+   "opciones": [
+    "La amenaza.",
+    "El riesgo.",
+    "La vulnerabilidad.",
+    "La emergencia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.2 Ley 17/2015.",
+   "referencia": "art. 2.2 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-005",
+   "enunciado": "La situación en que personas y bienes están expuestos a un peligro inminente o latente se denomina:",
+   "opciones": [
+    "Riesgo.",
+    "Amenaza.",
+    "Vulnerabilidad.",
+    "Catástrofe."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.3 Ley 17/2015.",
+   "referencia": "art. 2.3 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-006",
+   "enunciado": "La emergencia de protección civil se diferencia de la emergencia ordinaria en que:",
+   "opciones": [
+    "Tiene afectación colectiva.",
+    "Solo afecta a una persona.",
+    "No exige actuación de los poderes públicos.",
+    "Solo se produce por causas naturales."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.5 Ley 17/2015.",
+   "referencia": "art. 2.5 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-007",
+   "enunciado": "¿Cuál de estas actuaciones no figura entre las del Sistema Nacional de Protección Civil del art. 3?",
+   "opciones": [
+    "Prever los riesgos colectivos.",
+    "Planificar medios y medidas.",
+    "Adoptar medidas de recuperación.",
+    "Juzgar a los responsables de las catástrofes."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 3.1 Ley 17/2015: prever, planificar, intervenir, recuperar y coordinar.",
+   "referencia": "art. 3.1 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-008",
+   "enunciado": "¿Cuál de estos es un principio que rige las actuaciones del Sistema Nacional de Protección Civil?",
+   "opciones": [
+    "Jerarquía militar.",
+    "Secreto de actuaciones.",
+    "Solidaridad interterritorial.",
+    "Centralización exclusiva."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.2 Ley 17/2015: también colaboración, cooperación, coordinación, subsidiariedad, eficiencia, participación, inclusión y accesibilidad.",
+   "referencia": "art. 3.2 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-009",
+   "enunciado": "¿Quiénes tienen derecho a ser atendidos por las Administraciones en caso de catástrofe?",
+   "opciones": [
+    "Solo los ciudadanos españoles.",
+    "Todos los residentes en el territorio español.",
+    "Solo los empadronados en el municipio afectado.",
+    "Solo quienes tengan seguro."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.1 Ley 17/2015.",
+   "referencia": "art. 5.1 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-010",
+   "enunciado": "En emergencias, ¿desde qué edad está obligada cualquier persona a realizar las prestaciones personales que exijan las autoridades de protección civil?",
+   "opciones": [
+    "Desde la mayoría de edad.",
+    "Desde los dieciséis años.",
+    "Desde los catorce años.",
+    "Desde los veintiún años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 7 bis.2 Ley 17/2015, sin derecho a indemnización por esta causa.",
+   "referencia": "art. 7 bis.2 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-011",
+   "enunciado": "¿Tienen derecho a indemnización quienes sufren perjuicios por la requisa temporal de sus bienes en una emergencia?",
+   "opciones": [
+    "No, nunca.",
+    "Solo si son empresas.",
+    "Solo si la requisa dura más de un mes.",
+    "Sí, de acuerdo con las leyes."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 7 bis.3 Ley 17/2015.",
+   "referencia": "art. 7 bis.3 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-012",
+   "enunciado": "El art. 7 bis de la Ley 17/2015 fundamenta el deber de colaboración de los ciudadanos en el artículo de la Constitución:",
+   "opciones": [
+    "15.",
+    "104.",
+    "30.4.",
+    "116."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7 bis.1 Ley 17/2015.",
+   "referencia": "art. 7 bis.1 Ley 17/2015",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T16-013",
+   "enunciado": "¿Qué deber impone el art. 7 ter de la Ley 17/2015 a los ciudadanos?",
+   "opciones": [
+    "Formar parte obligatoriamente del voluntariado.",
+    "Tomar medidas para no generar riesgos ni exponerse a ellos y seguir las indicaciones de los servicios competentes.",
+    "Contratar un seguro de catástrofes.",
+    "Disponer de un generador eléctrico."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 7 ter.1 Ley 17/2015.",
+   "referencia": "art. 7 ter Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-014",
+   "enunciado": "¿Quién gestiona la Red de Alerta Nacional de Protección Civil?",
+   "opciones": [
+    "El Ministerio del Interior, a través del Centro Nacional de Seguimiento y Coordinación de Emergencias.",
+    "Cada Comunidad Autónoma de forma independiente.",
+    "La Agencia Estatal de Meteorología.",
+    "El Ministerio de Defensa."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 12.2 Ley 17/2015.",
+   "referencia": "art. 12.2 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-015",
+   "enunciado": "¿Cuáles son los tipos de Planes de Protección Civil según el art. 14.2 de la Ley 17/2015?",
+   "opciones": [
+    "Planes Nacionales, Regionales y Municipales.",
+    "Planes de Defensa, de Seguridad y de Emergencia.",
+    "Planes Ordinarios y Extraordinarios.",
+    "Plan Estatal General, Planes Territoriales, Planes Especiales y Planes de Autoprotección."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 14.2 Ley 17/2015.",
+   "referencia": "art. 14.2 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-016",
+   "enunciado": "¿Quién aprueba el Plan Estatal General de Protección Civil?",
+   "opciones": [
+    "Las Cortes Generales.",
+    "El Consejo Nacional de Protección Civil.",
+    "El Gobierno, a propuesta del Ministro del Interior.",
+    "El Ministro de Defensa."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15.1 Ley 17/2015.",
+   "referencia": "art. 15.1 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-017",
+   "enunciado": "Los planes para riesgos de inundaciones, terremotos o incendios forestales son:",
+   "opciones": [
+    "Planes Territoriales.",
+    "Planes Especiales.",
+    "Planes de Autoprotección.",
+    "El Plan Estatal General."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15.3 Ley 17/2015.",
+   "referencia": "art. 15.3 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-018",
+   "enunciado": "¿Qué órgano informa el Plan Estatal General y los Planes Territoriales y Especiales estatales o autonómicos?",
+   "opciones": [
+    "El Consejo Nacional de Protección Civil.",
+    "El Consejo de Estado.",
+    "El Consejo de Seguridad Nacional.",
+    "La Comisión Delegada para Situaciones de Crisis."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.3 Ley 17/2015.",
+   "referencia": "art. 14.3 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-019",
+   "enunciado": "¿Cuál de estos se considera servicio público de intervención y asistencia en emergencias según el art. 17?",
+   "opciones": [
+    "Las empresas aseguradoras.",
+    "Los colegios profesionales.",
+    "Las asociaciones de vecinos.",
+    "Las Fuerzas y Cuerpos de Seguridad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 17.1 Ley 17/2015: también bomberos, sanitarios de emergencia, FAS y UME, entre otros.",
+   "referencia": "art. 17.1 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-020",
+   "enunciado": "En las emergencias de interés nacional, actúa como Centro de Coordinación Operativa:",
+   "opciones": [
+    "El 112 de la comunidad más afectada.",
+    "El Cuartel General de la UME.",
+    "El Centro Nacional de Seguimiento y Coordinación de Emergencias de Protección Civil.",
+    "La Delegación del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 18.1.d) Ley 17/2015.",
+   "referencia": "art. 18.1 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-021",
+   "enunciado": "La declaración de zona afectada gravemente por una emergencia de protección civil corresponde a:",
+   "opciones": [
+    "El Ministro del Interior.",
+    "El Consejo de Ministros.",
+    "El Presidente de la Comunidad Autónoma.",
+    "El Congreso de los Diputados."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 23.1 Ley 17/2015.",
+   "referencia": "art. 23.1 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-022",
+   "enunciado": "¿Cuál de estas es una emergencia de interés nacional según el art. 28?",
+   "opciones": [
+    "La que requiere la aplicación de la LO 4/1981 de estados de alarma, excepción y sitio.",
+    "Cualquier incendio forestal.",
+    "Toda emergencia en un municipio de más de 50.000 habitantes.",
+    "La que afecte a una sola provincia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 28 Ley 17/2015: también las que afecten a varias CCAA y exijan recursos supraautonómicos, o requieran dirección nacional.",
+   "referencia": "art. 28 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-023",
+   "enunciado": "¿Quién declara la emergencia de interés nacional?",
+   "opciones": [
+    "El Consejo de Ministros.",
+    "El Rey.",
+    "El Presidente del Gobierno.",
+    "El titular del Ministerio del Interior."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 29 Ley 17/2015, por iniciativa propia o a instancia de las CCAA o de los Delegados del Gobierno.",
+   "referencia": "art. 29 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-024",
+   "enunciado": "¿Qué órgano aprueba la Norma Básica de Protección Civil?",
+   "opciones": [
+    "El Ministro del Interior.",
+    "El Consejo Nacional de Protección Civil.",
+    "El Gobierno.",
+    "Las Cortes Generales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 33.b) Ley 17/2015; la elabora el Ministro del Interior.",
+   "referencia": "art. 33 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-025",
+   "enunciado": "Aprobar el Protocolo de Intervención de la Unidad Militar de Emergencias es competencia de:",
+   "opciones": [
+    "El Ministro de Defensa.",
+    "El Gobierno.",
+    "El Jefe de Estado Mayor de la Defensa.",
+    "El Ministro del Interior."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 33.g) Ley 17/2015.",
+   "referencia": "art. 33 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-026",
+   "enunciado": "¿A quién corresponde impulsar, coordinar y desarrollar la política del Gobierno en protección civil?",
+   "opciones": [
+    "Al Ministro del Interior.",
+    "Al Ministro de Defensa.",
+    "Al Ministro de Política Territorial.",
+    "A las Comunidades Autónomas en exclusiva."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 34.1 Ley 17/2015.",
+   "referencia": "art. 34.1 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-027",
+   "enunciado": "La colaboración de las Fuerzas Armadas en protección civil se efectúa principalmente mediante:",
+   "opciones": [
+    "La Legión.",
+    "El Mando de Operaciones Especiales.",
+    "La Guardia Real.",
+    "La Unidad Militar de Emergencias."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 37.1 Ley 17/2015.",
+   "referencia": "art. 37.1 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-028",
+   "enunciado": "La intervención de la UME en protección civil la solicita ______ y la ordena ______.",
+   "opciones": [
+    "El Presidente autonómico; el Ministro del Interior.",
+    "El Ministro de Defensa; el JEMAD.",
+    "El Ministro del Interior; el titular del Ministerio de Defensa.",
+    "El Delegado del Gobierno; el Rey."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 37.3 Ley 17/2015.",
+   "referencia": "art. 37.3 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-029",
+   "enunciado": "¿Quién preside el Consejo Nacional de Protección Civil?",
+   "opciones": [
+    "El Presidente del Gobierno.",
+    "El Ministro del Interior.",
+    "El Ministro de Defensa.",
+    "El presidente de la FEMP."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 39.2 Ley 17/2015.",
+   "referencia": "art. 39.2 Ley 17/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T16-030",
+   "enunciado": "La Administración Local está representada en el Consejo Nacional de Protección Civil a través de:",
+   "opciones": [
+    "La Federación Española de Municipios y Provincias.",
+    "Las Diputaciones Provinciales.",
+    "Los alcaldes de las capitales de provincia.",
+    "El Senado."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 39.1 Ley 17/2015.",
+   "referencia": "art. 39.1 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-031",
+   "enunciado": "¿En qué formaciones funciona el Consejo Nacional de Protección Civil?",
+   "opciones": [
+    "En Salas y Secciones.",
+    "En Mesa y Junta de Portavoces.",
+    "En Comisiones territoriales exclusivamente.",
+    "En Pleno y en Comisión Permanente."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 39.2 Ley 17/2015.",
+   "referencia": "art. 39.2 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-032",
+   "enunciado": "¿Qué institución es el instrumento vertebrador de la formación especializada y de mandos de alto nivel en protección civil?",
+   "opciones": [
+    "La Academia General Militar.",
+    "El Instituto Nacional de Administración Pública.",
+    "La Escuela Nacional de Protección Civil.",
+    "La Universidad Nacional de Educación a Distancia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 32.1 Ley 17/2015.",
+   "referencia": "art. 32 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-033",
+   "enunciado": "La comisión de una segunda infracción grave en el plazo de un año constituye, según la Ley 17/2015:",
+   "opciones": [
+    "Una infracción grave.",
+    "Una infracción muy grave.",
+    "Una infracción leve.",
+    "Un delito."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 45.3.d) Ley 17/2015.",
+   "referencia": "art. 45.3 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-034",
+   "enunciado": "Las infracciones muy graves en materia de protección civil se sancionan con multa de:",
+   "opciones": [
+    "30.001 a 600.000 euros.",
+    "1.501 a 30.000 euros.",
+    "Hasta 1.500 euros.",
+    "600.001 a 1.000.000 euros."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 46.1 Ley 17/2015.",
+   "referencia": "art. 46.1 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-035",
+   "enunciado": "Las infracciones graves en materia de protección civil se sancionan con multa de:",
+   "opciones": [
+    "30.001 a 600.000 euros.",
+    "Hasta 1.500 euros.",
+    "601 a 10.400 euros.",
+    "1.501 a 30.000 euros."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 46.2 Ley 17/2015.",
+   "referencia": "art. 46.2 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-036",
+   "enunciado": "Las infracciones leves en materia de protección civil se sancionan con multa de:",
+   "opciones": [
+    "Hasta 600 euros.",
+    "1.501 a 30.000 euros.",
+    "Hasta 1.500 euros.",
+    "Hasta 3.000 euros."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 46.3 Ley 17/2015.",
+   "referencia": "art. 46.3 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-037",
+   "enunciado": "La respuesta inmediata a las emergencias, según el art. 16 de la Ley 17/2015, incluye:",
+   "opciones": [
+    "Solo la extinción de incendios.",
+    "La atención sanitaria, psicológica y social de urgencia, el refugio y la reparación inicial de daños.",
+    "La reconstrucción definitiva de viviendas.",
+    "El enjuiciamiento de los responsables."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 16 Ley 17/2015.",
+   "referencia": "art. 16 Ley 17/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T16-038",
+   "enunciado": "Los titulares de centros y establecimientos que generen riesgo de emergencia están obligados a:",
+   "opciones": [
+    "Adoptar las medidas de autoprotección previstas en la ley.",
+    "Contratar vigilantes de seguridad armados.",
+    "Cerrar en caso de alerta meteorológica.",
+    "Disponer de una unidad de bomberos propia en todo caso."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 7 ter.2 Ley 17/2015.",
+   "referencia": "art. 7 ter.2 Ley 17/2015",
+   "dificultad": 2
+  }
+ ]
+}

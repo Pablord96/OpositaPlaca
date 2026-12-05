@@ -1,0 +1,461 @@
+{
+ "id": "PN-T36",
+ "cuerpo": "PN",
+ "numero": 36,
+ "bloque": 1,
+ "titulo": "Gramática de la lengua española. Morfología. Sufijos, sustantivos y pronombres. Adjetivos: sus grados y tipos. Los adverbios y sus tipos. Verbos: modos y conjugación. Preposiciones y conjunciones. Sintaxis. La oración: partes y tipos. Análisis sintáctico.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "Real Academia Española y ASALE: Nueva gramática de la lengua española",
+   "url": "https://www.rae.es/gram%C3%A1tica"
+  },
+  {
+   "titulo": "Diccionario panhispánico de dudas",
+   "url": "https://www.rae.es/dpd/"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Morfología básica",
+   "puntos": [
+    "Clases de palabras: sustantivo, adjetivo, determinante, pronombre, verbo, adverbio, preposición, conjunción e interjección.",
+    "El adjetivo tiene grados: positivo, comparativo y superlativo (antiquísimo, paupérrimo, óptimo).",
+    "El adverbio modifica al verbo, al adjetivo o a otro adverbio y puede ser de lugar, tiempo, modo, cantidad, afirmación, negación o duda.",
+    "El verbo se conjuga en modo indicativo (lo real), subjuntivo (deseo, duda, posibilidad) e imperativo (mandato)."
+   ]
+  },
+  {
+   "titulo": "Errores gramaticales frecuentes",
+   "puntos": [
+    "Haber impersonal en singular: había muchas personas, hubo incidentes, hace dos años (no habían, hubieron, hacen).",
+    "Dequeísmo y queísmo: pienso que (no pienso de que); me di cuenta de que, me alegro de que, informó de que (no se omite la preposición que pide el verbo).",
+    "Condicional en la oración con si: si tuviera tiempo, iría (no si tendría). Hubiera ido si me lo hubieras dicho.",
+    "Leísmo, laísmo y concordancia del pronombre: le dije a María; les dije a mis compañeros; le escribí a mi hermano.",
+    "Adverbio y posesivo: detrás de mí, cerca de nosotros, delante de ella (no detrás mío, cerca nuestro, delante suya).",
+    "Relativo cuyo concuerda con lo poseído y no lleva artículo: cuya arma, cuyo padre (no cuyo el arma, que su padre).",
+    "Verbos irregulares: anduve, conduje, satisficieron, previó; imperativo de ir: ve (no ves); segunda persona del pretérito sin -s final: volviste.",
+    "Se vende/se venden: en la pasiva refleja el verbo concuerda con el sujeto (se venden pisos)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T36-001",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Habían muchas personas esperando en la puerta.",
+    "Informó de que la carretera estaba cortada.",
+    "Estoy seguro de que lo conseguirá."
+   ],
+   "correcta": 0,
+   "explicacion": "Haber, como verbo impersonal, se usa en singular. Forma correcta: «Había muchas personas esperando en la puerta».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-002",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Es mejor que esperemos a la patrulla.",
+    "Pienso de que deberíamos esperar al juez.",
+    "Me alegro de que hayas venido."
+   ],
+   "correcta": 1,
+   "explicacion": "Dequeísmo: pensar no rige la preposición de. Forma correcta: «Pienso que deberíamos esperar al juez».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-003",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Anduvo durante horas hasta encontrar ayuda.",
+    "Estoy seguro de que lo conseguirá.",
+    "Me di cuenta que había olvidado las llaves."
+   ],
+   "correcta": 2,
+   "explicacion": "Queísmo: darse cuenta exige la preposición de. Forma correcta: «Me di cuenta de que había olvidado las llaves».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-004",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Si tendría tiempo, iría contigo.",
+    "Se venden pisos en el centro.",
+    "Informó de que la carretera estaba cortada."
+   ],
+   "correcta": 0,
+   "explicacion": "En la condicional con si se usa el pretérito imperfecto de subjuntivo, no el condicional. Forma correcta: «Si tuviera tiempo, iría contigo».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-005",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Se venden pisos en el centro.",
+    "Le dije a mis compañeros que vinieran pronto.",
+    "Les entregué los documentos a los testigos."
+   ],
+   "correcta": 1,
+   "explicacion": "El pronombre debe concordar en número con el complemento indirecto: les. Forma correcta: «Les dije a mis compañeros que vinieran pronto».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-006",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Hay que tener en cuenta las circunstancias del caso.",
+    "El inspector previó las consecuencias de la operación.",
+    "Detrás mío había un hombre con gorra."
+   ],
+   "correcta": 2,
+   "explicacion": "Con adverbios de lugar se usa de más pronombre personal, no el posesivo. Forma correcta: «Detrás de mí había un hombre con gorra».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-007",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Hubieron varios incidentes durante el partido.",
+    "Hay que tener en cuenta las circunstancias del caso.",
+    "El inspector previó las consecuencias de la operación."
+   ],
+   "correcta": 0,
+   "explicacion": "Haber impersonal: siempre en singular. Forma correcta: «Hubo varios incidentes durante el partido».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-008",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Me alegro de que hayas venido.",
+    "Contra más corras, antes llegarás.",
+    "Lo vi salir del portal a las tres."
+   ],
+   "correcta": 1,
+   "explicacion": "La forma culta de la correlación es cuanto más. Forma correcta: «Cuanto más corras, antes llegarás».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-009",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Les entregué los documentos a los testigos.",
+    "Se venden pisos en el centro.",
+    "La dije a María que no viniera."
+   ],
+   "correcta": 2,
+   "explicacion": "Laísmo: para el complemento indirecto se usa le, también en femenino. Forma correcta: «Le dije a María que no viniera».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-010",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Ves a buscar el coche, por favor.",
+    "Insistió en que lo acompañáramos.",
+    "Me acuerdo de aquel caso."
+   ],
+   "correcta": 0,
+   "explicacion": "El imperativo de ir en segunda persona del singular es ve. Forma correcta: «Ve a buscar el coche, por favor».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-011",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Ha habido varios heridos en el accidente.",
+    "Andó durante horas hasta encontrar ayuda.",
+    "Me alegro de que hayas venido."
+   ],
+   "correcta": 1,
+   "explicacion": "El pretérito perfecto simple de andar es anduvo. Forma correcta: «Anduvo durante horas hasta encontrar ayuda».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-012",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Si tuviera tiempo, te ayudaría.",
+    "Me acuerdo de aquel caso.",
+    "Es más mejor esperar a que llegue la patrulla."
+   ],
+   "correcta": 2,
+   "explicacion": "Mejor ya es comparativo: no admite más. Forma correcta: «Es mejor esperar a que llegue la patrulla».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-013",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Volvistes muy tarde anoche.",
+    "Lo vi salir del portal a las tres.",
+    "Detrás de mí había un hombre con gorra."
+   ],
+   "correcta": 0,
+   "explicacion": "La segunda persona del singular del pretérito perfecto simple no lleva s final. Forma correcta: «Volviste muy tarde anoche».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-014",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Hay que tener en cuenta las circunstancias del caso.",
+    "El agente, cuyo el arma estaba descargada, pidió refuerzos.",
+    "Ha habido varios heridos en el accidente."
+   ],
+   "correcta": 1,
+   "explicacion": "Cuyo concuerda con lo poseído y no admite artículo detrás. Forma correcta: «El agente, cuya arma estaba descargada, pidió refuerzos».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-015",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Se venden pisos en el centro.",
+    "Ve a buscar el coche, por favor.",
+    "Este es el chico que su padre es policía."
+   ],
+   "correcta": 2,
+   "explicacion": "Quesuismo: debe usarse el relativo posesivo cuyo. Forma correcta: «Este es el chico cuyo padre es policía».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-016",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Hubiera ido si me lo habrías dicho.",
+    "Hay que tener en cuenta las circunstancias del caso.",
+    "Insistió en que lo acompañáramos."
+   ],
+   "correcta": 0,
+   "explicacion": "En la prótasis con si no se usa el condicional. Forma correcta: «Hubiera ido si me lo hubieras dicho».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-017",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Me alegro de que hayas venido.",
+    "Les escribí una carta a mi hermano.",
+    "Lo vi salir del portal a las tres."
+   ],
+   "correcta": 1,
+   "explicacion": "El pronombre debe ir en singular, como el complemento indirecto. Forma correcta: «Le escribí una carta a mi hermano».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-018",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Insistió en que lo acompañáramos.",
+    "Estoy seguro de que lo conseguirá.",
+    "Cerca nuestro hay una comisaría."
+   ],
+   "correcta": 2,
+   "explicacion": "Con adverbios de lugar no se usa el posesivo. Forma correcta: «Cerca de nosotros hay una comisaría».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-019",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Satisfacieron las demandas de los vecinos.",
+    "Es mejor que esperemos a la patrulla.",
+    "Ha habido varios heridos en el accidente."
+   ],
+   "correcta": 0,
+   "explicacion": "Satisfacer se conjuga como hacer: satisficieron. Forma correcta: «Satisficieron las demandas de los vecinos».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-020",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Insistió en que lo acompañáramos.",
+    "El inspector preveyó las consecuencias de la operación.",
+    "Informó de que la carretera estaba cortada."
+   ],
+   "correcta": 1,
+   "explicacion": "Prever se conjuga como ver, no como proveer. Forma correcta: «El inspector previó las consecuencias de la operación».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-021",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Había muchas personas esperando en la puerta.",
+    "Me alegro de que hayas venido.",
+    "Habemos muchos interesados en el puesto."
+   ],
+   "correcta": 2,
+   "explicacion": "Habemos con el sentido de somos o estamos no es propio de la lengua culta. Forma correcta: «Somos muchos los interesados en el puesto».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-022",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Delante suya se encontraba el detenido.",
+    "Informó de que la carretera estaba cortada.",
+    "Se venden pisos en el centro."
+   ],
+   "correcta": 0,
+   "explicacion": "Con adverbios de lugar se usa de más pronombre personal. Forma correcta: «Delante de ella se encontraba el detenido».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-023",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Si tuviera tiempo, te ayudaría.",
+    "Conducí durante toda la noche.",
+    "Detrás de mí había un hombre con gorra."
+   ],
+   "correcta": 1,
+   "explicacion": "El pretérito de conducir es conduje. Forma correcta: «Conduje durante toda la noche».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-024",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Si tuviera tiempo, te ayudaría.",
+    "Ve a buscar el coche, por favor.",
+    "Hacen dos años que ingresó en la academia."
+   ],
+   "correcta": 2,
+   "explicacion": "Hacer, con expresiones de tiempo, es impersonal y va en singular. Forma correcta: «Hace dos años que ingresó en la academia».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-025",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Me recuerdo de aquel caso.",
+    "Detrás de mí había un hombre con gorra.",
+    "Ve a buscar el coche, por favor."
+   ],
+   "correcta": 0,
+   "explicacion": "Recordar no es pronominal con de; se dice recuerdo aquel caso o me acuerdo de aquel caso. Forma correcta: «Me acuerdo de aquel caso».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-026",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "El inspector previó las consecuencias de la operación.",
+    "El jefe ordenó de que nadie saliera.",
+    "Cuanto más lo pienso, menos lo entiendo."
+   ],
+   "correcta": 1,
+   "explicacion": "Dequeísmo: ordenar no rige la preposición de. Forma correcta: «El jefe ordenó que nadie saliera».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-027",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Ojalá que no llueva mañana.",
+    "Se venden pisos en el centro.",
+    "Me alegro que hayas venido."
+   ],
+   "correcta": 2,
+   "explicacion": "Queísmo: alegrarse, como pronominal, exige de. Forma correcta: «Me alegro de que hayas venido».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-028",
+   "enunciado": "¿Cuál de estas oraciones es gramaticalmente incorrecta?",
+   "opciones": [
+    "Se vende pisos en el centro.",
+    "Insistió en que lo acompañáramos.",
+    "El inspector previó las consecuencias de la operación."
+   ],
+   "correcta": 0,
+   "explicacion": "En la pasiva refleja el verbo concuerda con el sujeto: pisos. Forma correcta: «Se venden pisos en el centro».",
+   "referencia": "Gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-029",
+   "enunciado": "¿Cuál es el superlativo correcto de «antiguo»?",
+   "opciones": [
+    "Antigüísimo.",
+    "Antiquísimo.",
+    "Antiguísimo."
+   ],
+   "correcta": 1,
+   "explicacion": "El superlativo en -ísimo de «antiguo» es «antiquísimo».",
+   "referencia": "Nueva gramática de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T36-030",
+   "enunciado": "En «Llegó muy tarde», la palabra «muy» es:",
+   "opciones": [
+    "Un adjetivo calificativo.",
+    "Una preposición.",
+    "Un adverbio de cantidad o grado."
+   ],
+   "correcta": 2,
+   "explicacion": "«Muy» modifica al adverbio «tarde» intensificándolo.",
+   "referencia": "Nueva gramática de la lengua española (RAE)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T36-031",
+   "enunciado": "¿Qué modo verbal se usa típicamente para expresar deseo, duda o posibilidad?",
+   "opciones": [
+    "El subjuntivo.",
+    "El indicativo.",
+    "El imperativo."
+   ],
+   "correcta": 0,
+   "explicacion": "El subjuntivo es el modo de lo no afirmado: deseo, duda, posibilidad.",
+   "referencia": "Nueva gramática de la lengua española (RAE)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T36-032",
+   "enunciado": "En la oración «Nosotros llegamos pronto», «nosotros» es:",
+   "opciones": [
+    "Un determinante posesivo.",
+    "Un pronombre personal.",
+    "Un adverbio de lugar."
+   ],
+   "correcta": 1,
+   "explicacion": "«Nosotros» es pronombre personal de primera persona del plural.",
+   "referencia": "Nueva gramática de la lengua española (RAE)",
+   "dificultad": 1
+  }
+ ]
+}
