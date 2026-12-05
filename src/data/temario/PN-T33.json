@@ -1,0 +1,460 @@
+{
+ "id": "PN-T33",
+ "cuerpo": "PN",
+ "numero": 33,
+ "bloque": 1,
+ "titulo": "La seguridad. Concepto. Seguridad individual y seguridad colectiva. Seguridad pública y seguridad privada. La inseguridad. Teorías explicativas de la delincuencia: concepto, modelos explicativos y clases de delincuencia.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "Ley 36/2015, de Seguridad Nacional",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10389"
+  },
+  {
+   "titulo": "Ley Orgánica 4/2015, de protección de la seguridad ciudadana",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+  },
+  {
+   "titulo": "Ley 5/2014, de Seguridad Privada",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649"
+  },
+  {
+   "titulo": "Departamento de Seguridad Nacional. Estrategia de Seguridad Nacional",
+   "url": "https://www.dsn.gob.es/"
+  },
+  {
+   "titulo": "Ministerio del Interior. Balance de Criminalidad",
+   "url": "https://www.interior.gob.es/"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Concepto de seguridad",
+   "puntos": [
+    "Seguridad: situación de ausencia de riesgo o amenaza y, a la vez, sentimiento de confianza (seguridad objetiva y subjetiva).",
+    "Seguridad individual: la de cada persona en su vida, integridad, bienes y derechos. Seguridad colectiva: la del conjunto de la sociedad o de los Estados (en el ámbito internacional, sistema de la ONU y alianzas).",
+    "Seguridad Nacional (Ley 36/2015): acción del Estado para proteger la libertad, los derechos y el bienestar de los ciudadanos, garantizar la defensa de España y sus valores constitucionales y contribuir a la seguridad internacional.",
+    "La seguridad ciudadana es un requisito para ejercer los derechos y libertades; su protección corresponde al Gobierno a través de las Fuerzas y Cuerpos de Seguridad (LO 4/2015)."
+   ]
+  },
+  {
+   "titulo": "Seguridad pública y privada",
+   "puntos": [
+    "Seguridad pública: competencia exclusiva del Estado (art. 149.1.29.ª CE), ejercida por las Fuerzas y Cuerpos de Seguridad (art. 104 CE).",
+    "Seguridad privada (Ley 5/2014): actividades y servicios que prestan empresas, despachos y personal privados para proteger personas y bienes. Es complementaria y está subordinada a la seguridad pública.",
+    "Personal de seguridad privada: vigilantes de seguridad (y de explosivos), escoltas privados, guardas rurales y sus especialidades, jefes y directores de seguridad y detectives privados."
+   ]
+  },
+  {
+   "titulo": "La inseguridad",
+   "puntos": [
+    "Inseguridad objetiva: riesgo real medido por los delitos registrados (Balance de Criminalidad del Ministerio del Interior) y las encuestas de victimización.",
+    "Inseguridad subjetiva o percibida: miedo al delito. No siempre coincide con la objetiva y la influyen los medios, el entorno degradado y la experiencia personal.",
+    "La cifra negra es la delincuencia que no llega a conocimiento de las autoridades."
+   ]
+  },
+  {
+   "titulo": "Teorías explicativas de la delincuencia",
+   "puntos": [
+    "Escuela clásica (Beccaria, siglo XVIII): el delincuente elige libremente; la pena debe ser proporcional, cierta y rápida.",
+    "Positivismo criminológico (Lombroso, Ferri, Garofalo): causas biológicas, psicológicas y sociales. Lombroso habló del «delincuente nato».",
+    "Teorías sociológicas: anomia (Durkheim y Merton), desorganización social (Escuela de Chicago), asociación diferencial (Sutherland: el delito se aprende), subculturas (Cohen), control social (Hirschi) y etiquetamiento (Becker).",
+    "Teorías situacionales: elección racional, actividades rutinarias (Cohen y Felson, 1979: delincuente motivado, objetivo adecuado y ausencia de guardián capaz) y ventanas rotas (Wilson y Kelling, 1982).",
+    "Clases de delincuencia: común, violenta, juvenil, organizada, de cuello blanco (concepto de Sutherland), económica, terrorista y ciberdelincuencia."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T33-001",
+   "enunciado": "La distinción entre seguridad objetiva y subjetiva se refiere a:",
+   "opciones": [
+    "El riesgo real frente a la percepción o sentimiento de seguridad.",
+    "La seguridad pública frente a la privada.",
+    "La seguridad nacional frente a la internacional."
+   ],
+   "correcta": 0,
+   "explicacion": "Pueden no coincidir: hay miedo al delito sin aumento real.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-002",
+   "enunciado": "La seguridad del conjunto de la sociedad o de los Estados, frente a la de cada persona, es la seguridad:",
+   "opciones": [
+    "Individual.",
+    "Colectiva.",
+    "Privada."
+   ],
+   "correcta": 1,
+   "explicacion": "En el ámbito internacional se articula a través de la ONU y las alianzas.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-003",
+   "enunciado": "¿Qué ley define la Seguridad Nacional como acción del Estado para proteger la libertad, los derechos y el bienestar de los ciudadanos?",
+   "opciones": [
+    "La Ley 5/2014, de Seguridad Privada.",
+    "La Ley Orgánica 2/1986.",
+    "La Ley 36/2015, de Seguridad Nacional."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3 Ley 36/2015.",
+   "referencia": "art. 3 Ley 36/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-004",
+   "enunciado": "¿Qué documento orienta la política de Seguridad Nacional y aprueba el Gobierno?",
+   "opciones": [
+    "La Estrategia de Seguridad Nacional.",
+    "El Plan General Contable.",
+    "La Directiva de Defensa Ciudadana."
+   ],
+   "correcta": 0,
+   "explicacion": "La última es de 2021.",
+   "referencia": "Ley 36/2015",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-005",
+   "enunciado": "La Ley Orgánica 4/2015 regula la protección de la:",
+   "opciones": [
+    "Seguridad privada.",
+    "Seguridad ciudadana.",
+    "Seguridad Nacional."
+   ],
+   "correcta": 1,
+   "explicacion": "Conocida popularmente como «ley mordaza».",
+   "referencia": "LO 4/2015",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-006",
+   "enunciado": "Según el art. 149.1.29.ª de la Constitución, la seguridad pública es competencia:",
+   "opciones": [
+    "Exclusiva de los ayuntamientos.",
+    "Compartida con las empresas de seguridad.",
+    "Exclusiva del Estado, sin perjuicio de las policías autonómicas."
+   ],
+   "correcta": 2,
+   "explicacion": "Las comunidades autónomas pueden crear policías en los términos de sus Estatutos.",
+   "referencia": "Constitución, art. 149.1.29.ª",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-007",
+   "enunciado": "Según la Ley 5/2014, la seguridad privada respecto de la pública es:",
+   "opciones": [
+    "Complementaria y subordinada.",
+    "Independiente y superior.",
+    "Sustitutiva y equivalente."
+   ],
+   "correcta": 0,
+   "explicacion": "Ley 5/2014 de Seguridad Privada.",
+   "referencia": "Ley 5/2014",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-008",
+   "enunciado": "¿Cuál de estos es personal de seguridad privada según la Ley 5/2014?",
+   "opciones": [
+    "El policía local.",
+    "El detective privado.",
+    "El agente forestal."
+   ],
+   "correcta": 1,
+   "explicacion": "También vigilantes, escoltas privados, guardas rurales, jefes y directores de seguridad.",
+   "referencia": "Ley 5/2014",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-009",
+   "enunciado": "La delincuencia que no llega a conocimiento de las autoridades se denomina:",
+   "opciones": [
+    "Tasa de criminalidad.",
+    "Reincidencia.",
+    "Cifra negra."
+   ],
+   "correcta": 2,
+   "explicacion": "Las encuestas de victimización intentan medirla.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-010",
+   "enunciado": "¿Qué organismo publica periódicamente el Balance de Criminalidad en España?",
+   "opciones": [
+    "El Ministerio del Interior.",
+    "El Instituto Nacional de Estadística.",
+    "El Consejo General del Poder Judicial."
+   ],
+   "correcta": 0,
+   "explicacion": "Recoge los delitos conocidos por las Fuerzas y Cuerpos de Seguridad.",
+   "referencia": "Ministerio del Interior",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-011",
+   "enunciado": "El autor de «De los delitos y de las penas» (1764), referente de la escuela clásica, es:",
+   "opciones": [
+    "Cesare Lombroso.",
+    "Cesare Beccaria.",
+    "Émile Durkheim."
+   ],
+   "correcta": 1,
+   "explicacion": "Defendió penas proporcionales, ciertas y rápidas.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-012",
+   "enunciado": "La escuela clásica entiende que el delincuente:",
+   "opciones": [
+    "Está determinado por su biología.",
+    "Es siempre un enfermo mental.",
+    "Elige libremente cometer el delito."
+   ],
+   "correcta": 2,
+   "explicacion": "Base del libre albedrío.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-013",
+   "enunciado": "¿A quién se asocia la idea del «delincuente nato»?",
+   "opciones": [
+    "A Cesare Lombroso.",
+    "A Edwin Sutherland.",
+    "A Robert Merton."
+   ],
+   "correcta": 0,
+   "explicacion": "Positivismo criminológico italiano.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-014",
+   "enunciado": "La teoría de la anomia, que explica el delito por la falta de normas o por el desajuste entre metas y medios, se asocia a:",
+   "opciones": [
+    "Beccaria y Bentham.",
+    "Durkheim y Merton.",
+    "Wilson y Kelling."
+   ],
+   "correcta": 1,
+   "explicacion": "Merton la aplicó a la tensión entre metas culturales y medios legítimos.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-015",
+   "enunciado": "La teoría de la asociación diferencial, según la cual el comportamiento delictivo se aprende, es de:",
+   "opciones": [
+    "Cesare Lombroso.",
+    "Travis Hirschi.",
+    "Edwin Sutherland."
+   ],
+   "correcta": 2,
+   "explicacion": "Sutherland también acuñó el término «delito de cuello blanco».",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-016",
+   "enunciado": "El concepto de delincuencia de «cuello blanco» se debe a:",
+   "opciones": [
+    "Edwin Sutherland.",
+    "Howard Becker.",
+    "Cesare Beccaria."
+   ],
+   "correcta": 0,
+   "explicacion": "Delitos de personas de alto estatus en su actividad profesional.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-017",
+   "enunciado": "La teoría del etiquetamiento (labelling), que estudia cómo la reacción social convierte a alguien en desviado, se asocia a:",
+   "opciones": [
+    "Émile Durkheim.",
+    "Howard Becker.",
+    "Cesare Lombroso."
+   ],
+   "correcta": 1,
+   "explicacion": "Obra «Outsiders», 1963.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T33-018",
+   "enunciado": "La teoría de la desorganización social, que vincula el delito con barrios de alta movilidad y débiles lazos, procede de:",
+   "opciones": [
+    "La escuela clásica italiana.",
+    "La escuela de Frankfurt.",
+    "La Escuela de Chicago."
+   ],
+   "correcta": 2,
+   "explicacion": "Shaw y McKay estudiaron las zonas de la ciudad.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-019",
+   "enunciado": "La teoría del control social de Hirschi explica que no delinquimos gracias a:",
+   "opciones": [
+    "Los vínculos con la sociedad (apego, compromiso, implicación y creencias).",
+    "La herencia genética.",
+    "El aprendizaje de técnicas delictivas."
+   ],
+   "correcta": 0,
+   "explicacion": "Cuando los vínculos se debilitan, aumenta la probabilidad de delinquir.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T33-020",
+   "enunciado": "Según la teoría de las actividades rutinarias (Cohen y Felson, 1979), el delito exige la coincidencia de:",
+   "opciones": [
+    "Pobreza, desempleo y baja escolarización.",
+    "Un delincuente motivado, un objetivo adecuado y la ausencia de un guardián capaz.",
+    "Un juez, un fiscal y un abogado."
+   ],
+   "correcta": 1,
+   "explicacion": "Teoría situacional de la delincuencia.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-021",
+   "enunciado": "La teoría de las «ventanas rotas» (Wilson y Kelling, 1982) sostiene que:",
+   "opciones": [
+    "El delito es siempre de origen biológico.",
+    "Solo las penas severas reducen el delito.",
+    "El deterioro y el desorden no corregidos favorecen delitos más graves."
+   ],
+   "correcta": 2,
+   "explicacion": "Inspiró políticas de mantenimiento del orden urbano.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-022",
+   "enunciado": "La teoría de la elección racional explica el delito como:",
+   "opciones": [
+    "El resultado de valorar costes y beneficios.",
+    "Un rasgo hereditario.",
+    "Una consecuencia inevitable de la pobreza."
+   ],
+   "correcta": 0,
+   "explicacion": "Base de la prevención situacional.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-023",
+   "enunciado": "La teoría de las subculturas delictivas se asocia a:",
+   "opciones": [
+    "Cesare Beccaria.",
+    "Albert Cohen.",
+    "Jeremy Bentham."
+   ],
+   "correcta": 1,
+   "explicacion": "Explica la delincuencia juvenil de grupo.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T33-024",
+   "enunciado": "La delincuencia estructurada, jerarquizada y permanente que busca beneficio económico es la delincuencia:",
+   "opciones": [
+    "Ocasional.",
+    "Juvenil.",
+    "Organizada."
+   ],
+   "correcta": 2,
+   "explicacion": "Incluye tráfico de drogas, trata de seres humanos o blanqueo.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-025",
+   "enunciado": "El miedo al delito se relaciona sobre todo con la inseguridad:",
+   "opciones": [
+    "Subjetiva o percibida.",
+    "Objetiva.",
+    "Jurídica."
+   ],
+   "correcta": 0,
+   "explicacion": "Influyen los medios, el entorno y la experiencia personal.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-026",
+   "enunciado": "El positivismo criminológico italiano está representado por:",
+   "opciones": [
+    "Beccaria y Bentham.",
+    "Lombroso, Ferri y Garofalo.",
+    "Merton y Durkheim."
+   ],
+   "correcta": 1,
+   "explicacion": "Buscaron causas biológicas, psicológicas y sociales del delito.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T33-027",
+   "enunciado": "¿Qué artículo de la Constitución encomienda a las Fuerzas y Cuerpos de Seguridad proteger el libre ejercicio de los derechos y garantizar la seguridad ciudadana?",
+   "opciones": [
+    "El artículo 1.",
+    "El artículo 155.",
+    "El artículo 104."
+   ],
+   "correcta": 2,
+   "explicacion": "Bajo la dependencia del Gobierno.",
+   "referencia": "Constitución, art. 104",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-028",
+   "enunciado": "La teoría que explica el delito por la tensión entre metas culturales (éxito) y medios legítimos disponibles es la de:",
+   "opciones": [
+    "Merton (anomia o tensión).",
+    "Lombroso.",
+    "Becker."
+   ],
+   "correcta": 0,
+   "explicacion": "Merton describió adaptaciones como la innovación.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T33-029",
+   "enunciado": "¿Qué tipo de delincuencia emplea medios informáticos o se dirige contra sistemas informáticos?",
+   "opciones": [
+    "Delincuencia rural.",
+    "Ciberdelincuencia.",
+    "Delincuencia de cuello azul."
+   ],
+   "correcta": 1,
+   "explicacion": "Uno de los tipos que más crece en el Balance de Criminalidad.",
+   "referencia": "Ministerio del Interior",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T33-030",
+   "enunciado": "Las encuestas de victimización sirven para:",
+   "opciones": [
+    "Sustituir a los tribunales.",
+    "Fijar las penas de los delitos.",
+    "Conocer delitos no denunciados y la percepción de seguridad."
+   ],
+   "correcta": 2,
+   "explicacion": "Ayudan a estimar la cifra negra.",
+   "referencia": "Teorías criminológicas",
+   "dificultad": 2
+  }
+ ]
+}

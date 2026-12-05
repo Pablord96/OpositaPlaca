@@ -1,0 +1,487 @@
+{
+ "id": "PN-T32",
+ "cuerpo": "PN",
+ "numero": 32,
+ "bloque": 1,
+ "titulo": "Concepto de geografía humana. La ciudad, corrientes de estudio de la misma. Población, estructura y grupos sociales. La demografía: densidad demográfica, tasas de natalidad y mortalidad, crecimiento vegetativo. La sociedad de masas. Contaminación y protección del medio ambiente.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "INE. Estadística Continua de Población, 1 de octubre de 2026 (provisional)",
+   "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.pdf"
+  },
+  {
+   "titulo": "INE. Estimación de defunciones semanales y mensual de nacimientos. Año 2025",
+   "url": "https://www.ine.es/dyngs/Prensa/EDES_EMN2025.pdf"
+  },
+  {
+   "titulo": "INE. Metodología de los Indicadores Demográficos Básicos",
+   "url": "https://www.ine.es/metodologia/t20/metodologia_idb.pdf"
+  },
+  {
+   "titulo": "Instituto Geográfico Nacional. Atlas Nacional de España",
+   "url": "https://atlasnacional.ign.es/"
+  },
+  {
+   "titulo": "MITECO. Calidad del aire y medio ambiente",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire.html"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Geografía humana y ciudad",
+   "puntos": [
+    "La geografía humana estudia la relación entre las sociedades y el espacio: población, poblamiento, ciudades, actividades económicas y su distribución.",
+    "Corrientes de estudio de la ciudad: la ecología urbana de la Escuela de Chicago estudia la ciudad como un ecosistema en el que los grupos compiten por el espacio.",
+    "Modelos clásicos: Burgess (1925), anillos concéntricos alrededor del centro de negocios; Hoyt (1939), sectores a lo largo de los ejes de transporte; Harris y Ullman (1945), núcleos múltiples.",
+    "Otras corrientes: la geografía cuantitativa (modelos y estadística), la radical o marxista (desigualdad y conflicto social en la ciudad) y la humanista o de la percepción (vivencia del espacio).",
+    "Partes de la ciudad: centro o casco histórico, ensanche, periferia (barrios residenciales e industriales) y área metropolitana o periurbana."
+   ]
+  },
+  {
+   "titulo": "Demografía: indicadores",
+   "puntos": [
+    "Densidad de población: habitantes por kilómetro cuadrado (hab/km²).",
+    "Tasa bruta de natalidad: nacidos vivos en un año por cada 1.000 habitantes. Tasa bruta de mortalidad: defunciones por cada 1.000 habitantes.",
+    "Crecimiento vegetativo o natural: nacimientos menos defunciones. Crecimiento real o total: crecimiento vegetativo más saldo migratorio (inmigrantes menos emigrantes).",
+    "Indicador coyuntural de fecundidad: número medio de hijos por mujer. El reemplazo generacional exige unos 2,1.",
+    "La estructura por edad y sexo se representa con la pirámide de población: progresiva (base ancha), regresiva (base estrecha, población envejecida, como la española) o estacionaria."
+   ]
+  },
+  {
+   "titulo": "Datos de España (INE)",
+   "puntos": [
+    "Población a 1 de octubre de 2026: 49.935.642 habitantes (provisional), con 7.518.237 extranjeros y 10.433.091 nacidos en el extranjero.",
+    "2025: 321.164 nacimientos (+1,0 %, primer repunte en años) y 446.982 defunciones. El crecimiento vegetativo es negativo.",
+    "El aumento de la población se debe casi por completo a la inmigración: los nacidos en el extranjero explicaron el 98,8 % del crecimiento del tercer trimestre de 2026."
+   ]
+  },
+  {
+   "titulo": "Sociedad de masas y medio ambiente",
+   "puntos": [
+    "Sociedad de masas: sociedad industrial y urbana con producción y consumo a gran escala, medios de comunicación de masas, homogeneización cultural y participación política amplia.",
+    "Contaminación: atmosférica (partículas, óxidos de nitrógeno, ozono), del agua, del suelo, acústica y lumínica; residuos.",
+    "Protección: evaluación ambiental, calidad del aire, gestión de residuos (reducir, reutilizar, reciclar), espacios naturales protegidos y lucha contra el cambio climático."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T32-001",
+   "enunciado": "La rama de la geografía que estudia la relación entre las sociedades humanas y el espacio es la geografía:",
+   "opciones": [
+    "Humana.",
+    "Física.",
+    "Astronómica."
+   ],
+   "correcta": 0,
+   "explicacion": "Población, poblamiento, ciudades y actividades económicas.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-002",
+   "enunciado": "La densidad de población se expresa en:",
+   "opciones": [
+    "Nacimientos por cada 1.000 habitantes.",
+    "Habitantes por kilómetro cuadrado.",
+    "Hijos por mujer."
+   ],
+   "correcta": 1,
+   "explicacion": "Relaciona población y superficie.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-003",
+   "enunciado": "La tasa bruta de natalidad mide:",
+   "opciones": [
+    "Los hijos por mujer en edad fértil.",
+    "Los nacimientos menos las defunciones.",
+    "Los nacidos vivos en un año por cada 1.000 habitantes."
+   ],
+   "correcta": 2,
+   "explicacion": "INE, Indicadores Demográficos Básicos.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-004",
+   "enunciado": "La tasa bruta de mortalidad se expresa:",
+   "opciones": [
+    "En defunciones por cada 1.000 habitantes y año.",
+    "En porcentaje de mayores de 65 años.",
+    "En años de esperanza de vida."
+   ],
+   "correcta": 0,
+   "explicacion": "INE, Indicadores Demográficos Básicos.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-005",
+   "enunciado": "El crecimiento vegetativo o natural es la diferencia entre:",
+   "opciones": [
+    "Inmigrantes y emigrantes.",
+    "Nacimientos y defunciones.",
+    "Población urbana y rural."
+   ],
+   "correcta": 1,
+   "explicacion": "La diferencia entre inmigrantes y emigrantes es el saldo migratorio.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-006",
+   "enunciado": "El crecimiento real o total de una población es:",
+   "opciones": [
+    "Solo el saldo migratorio.",
+    "La tasa de natalidad menos la de fecundidad.",
+    "El crecimiento vegetativo más el saldo migratorio."
+   ],
+   "correcta": 2,
+   "explicacion": "Suma del componente natural y el migratorio.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-007",
+   "enunciado": "El saldo migratorio es:",
+   "opciones": [
+    "La diferencia entre inmigrantes y emigrantes.",
+    "La diferencia entre nacimientos y defunciones.",
+    "El total de extranjeros residentes."
+   ],
+   "correcta": 0,
+   "explicacion": "Si entran más de los que salen, es positivo.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-008",
+   "enunciado": "El indicador coyuntural de fecundidad expresa:",
+   "opciones": [
+    "Los nacimientos por cada 1.000 habitantes.",
+    "El número medio de hijos por mujer.",
+    "La edad media de las madres."
+   ],
+   "correcta": 1,
+   "explicacion": "El reemplazo generacional requiere unos 2,1 hijos por mujer.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-009",
+   "enunciado": "¿Cuántos hijos por mujer se consideran necesarios para el reemplazo generacional?",
+   "opciones": [
+    "Unos 1,1.",
+    "Unos 3,5.",
+    "Unos 2,1."
+   ],
+   "correcta": 2,
+   "explicacion": "Por debajo, la población envejece y disminuye sin inmigración.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-010",
+   "enunciado": "Una pirámide de población con la base estrecha y la cúspide ancha es:",
+   "opciones": [
+    "Regresiva, propia de poblaciones envejecidas.",
+    "Progresiva, propia de poblaciones jóvenes.",
+    "Estacionaria, con natalidad alta."
+   ],
+   "correcta": 0,
+   "explicacion": "Es el perfil de España.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-011",
+   "enunciado": "Según el INE, ¿cuál era la población de España a 1 de octubre de 2026 (provisional)?",
+   "opciones": [
+    "45.200.000 habitantes.",
+    "49.935.642 habitantes.",
+    "52.800.000 habitantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Estadística Continua de Población, 1-10-2026.",
+   "referencia": "INE, ECP 1-10-2026",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-012",
+   "enunciado": "Según el INE, ¿cuántas personas nacidas en el extranjero residían en España a 1 de octubre de 2026?",
+   "opciones": [
+    "Unos 3 millones.",
+    "Unos 20 millones.",
+    "Más de 10,4 millones."
+   ],
+   "correcta": 2,
+   "explicacion": "10.433.091, de ellas 3.437.792 con nacionalidad española.",
+   "referencia": "INE, ECP 1-10-2026",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-013",
+   "enunciado": "Según el INE, ¿qué porcentaje del crecimiento de la población del tercer trimestre de 2026 se debió a nacidos en el extranjero?",
+   "opciones": [
+    "El 98,8 %.",
+    "El 25 %.",
+    "El 50 %."
+   ],
+   "correcta": 0,
+   "explicacion": "ECP, 1 de octubre de 2026.",
+   "referencia": "INE, ECP 1-10-2026",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T32-014",
+   "enunciado": "Según el INE, ¿cuántos nacimientos hubo en España en 2025 (estimación)?",
+   "opciones": [
+    "450.000, un 10 % más que en 2024.",
+    "321.164, un 1,0 % más que en 2024.",
+    "250.000, un 20 % menos que en 2024."
+   ],
+   "correcta": 1,
+   "explicacion": "Primer aumento tras años de descensos.",
+   "referencia": "INE, EDeS/EMN 2025",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T32-015",
+   "enunciado": "En España, en 2025, el crecimiento vegetativo fue:",
+   "opciones": [
+    "Positivo, por el aumento de nacimientos.",
+    "Nulo, con igual número de nacimientos y defunciones.",
+    "Negativo, porque hubo más defunciones que nacimientos."
+   ],
+   "correcta": 2,
+   "explicacion": "446.982 defunciones frente a 321.164 nacimientos.",
+   "referencia": "INE, EDeS/EMN 2025",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-016",
+   "enunciado": "¿Qué componente explica actualmente el aumento de la población española?",
+   "opciones": [
+    "El saldo migratorio positivo.",
+    "El crecimiento vegetativo.",
+    "El aumento de la fecundidad por encima de 2,1."
+   ],
+   "correcta": 0,
+   "explicacion": "El crecimiento vegetativo es negativo.",
+   "referencia": "INE, ECP 1-10-2026",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-017",
+   "enunciado": "La corriente de estudio urbano que concibe la ciudad como un ecosistema en el que los grupos compiten por el espacio es:",
+   "opciones": [
+    "La geografía regional francesa.",
+    "La ecología urbana de la Escuela de Chicago.",
+    "El determinismo climático."
+   ],
+   "correcta": 1,
+   "explicacion": "Desarrollada en los años veinte del siglo XX.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-018",
+   "enunciado": "El modelo urbano de anillos concéntricos alrededor del centro de negocios se debe a:",
+   "opciones": [
+    "Hoyt.",
+    "Harris y Ullman.",
+    "Burgess."
+   ],
+   "correcta": 2,
+   "explicacion": "Burgess lo propuso en 1925.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-019",
+   "enunciado": "El modelo urbano de sectores que crecen a lo largo de los ejes de transporte se debe a:",
+   "opciones": [
+    "Hoyt.",
+    "Burgess.",
+    "Christaller."
+   ],
+   "correcta": 0,
+   "explicacion": "Hoyt lo propuso en 1939.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T32-020",
+   "enunciado": "El modelo de núcleos múltiples de la ciudad se atribuye a:",
+   "opciones": [
+    "Burgess.",
+    "Harris y Ullman.",
+    "Hoyt."
+   ],
+   "correcta": 1,
+   "explicacion": "Lo propusieron en 1945.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T32-021",
+   "enunciado": "La corriente de geografía urbana que se centra en la desigualdad y el conflicto social es la:",
+   "opciones": [
+    "Cuantitativa.",
+    "Ecología urbana.",
+    "Radical o marxista."
+   ],
+   "correcta": 2,
+   "explicacion": "Surge en los años sesenta y setenta.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T32-022",
+   "enunciado": "La zona de crecimiento urbano planificado del siglo XIX, con trazado en cuadrícula, se denomina:",
+   "opciones": [
+    "Ensanche.",
+    "Casco histórico.",
+    "Polígono industrial."
+   ],
+   "correcta": 0,
+   "explicacion": "Ejemplos: los ensanches de Barcelona y Madrid.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-023",
+   "enunciado": "El conjunto formado por una gran ciudad y los municipios unidos a ella funcionalmente es:",
+   "opciones": [
+    "El casco antiguo.",
+    "El área metropolitana.",
+    "La comarca agraria."
+   ],
+   "correcta": 1,
+   "explicacion": "Comparten mercado de trabajo y desplazamientos diarios.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-024",
+   "enunciado": "La sociedad industrial y urbana con producción y consumo a gran escala y medios de comunicación masivos se conoce como:",
+   "opciones": [
+    "Sociedad estamental.",
+    "Sociedad agraria tradicional.",
+    "Sociedad de masas."
+   ],
+   "correcta": 2,
+   "explicacion": "También se caracteriza por la homogeneización cultural.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-025",
+   "enunciado": "¿Cuál de estos es un contaminante atmosférico típico del tráfico urbano?",
+   "opciones": [
+    "Los óxidos de nitrógeno (NOx).",
+    "El oxígeno.",
+    "El nitrógeno molecular del aire."
+   ],
+   "correcta": 0,
+   "explicacion": "MITECO, calidad del aire.",
+   "referencia": "MITECO, Calidad del aire",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-026",
+   "enunciado": "El ruido excesivo en las ciudades es una forma de contaminación:",
+   "opciones": [
+    "Lumínica.",
+    "Acústica.",
+    "Térmica."
+   ],
+   "correcta": 1,
+   "explicacion": "La lumínica es el exceso de luz artificial nocturna.",
+   "referencia": "MITECO, Calidad del aire",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-027",
+   "enunciado": "La regla de las tres erres en la gestión de residuos es:",
+   "opciones": [
+    "Recoger, repartir y regar.",
+    "Rellenar, retirar y restaurar.",
+    "Reducir, reutilizar y reciclar."
+   ],
+   "correcta": 2,
+   "explicacion": "Prioriza reducir antes que reciclar.",
+   "referencia": "MITECO, Calidad del aire",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-028",
+   "enunciado": "Una población con natalidad y mortalidad bajas y muchos mayores de 65 años está:",
+   "opciones": [
+    "Envejecida.",
+    "En plena explosión demográfica.",
+    "En la fase de crecimiento rápido."
+   ],
+   "correcta": 0,
+   "explicacion": "Es la situación de España y de la mayoría de Europa.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T32-029",
+   "enunciado": "Si una población tiene 1.000.000 de habitantes y 8.000 nacimientos en un año, su tasa bruta de natalidad es:",
+   "opciones": [
+    "0,8 por mil.",
+    "8 por mil.",
+    "80 por mil."
+   ],
+   "correcta": 1,
+   "explicacion": "8.000 / 1.000.000 × 1.000 = 8.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-030",
+   "enunciado": "Si un territorio tiene 500.000 habitantes y 5.000 km², su densidad es:",
+   "opciones": [
+    "10 hab/km².",
+    "1.000 hab/km².",
+    "100 hab/km²."
+   ],
+   "correcta": 2,
+   "explicacion": "500.000 / 5.000 = 100.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T32-031",
+   "enunciado": "Si en un año hay 10.000 nacimientos, 12.000 defunciones y un saldo migratorio de +5.000, el crecimiento real es:",
+   "opciones": [
+    "+3.000 personas.",
+    "-2.000 personas.",
+    "+27.000 personas."
+   ],
+   "correcta": 0,
+   "explicacion": "Vegetativo -2.000 más migratorio +5.000.",
+   "referencia": "INE, Metodología IDB",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T32-032",
+   "enunciado": "El paso de una población mayoritariamente rural a urbana se denomina:",
+   "opciones": [
+    "Ruralización.",
+    "Urbanización o éxodo rural.",
+    "Gentrificación."
+   ],
+   "correcta": 1,
+   "explicacion": "En España fue muy intenso entre 1950 y 1975.",
+   "referencia": "IGN, Atlas Nacional de España",
+   "dificultad": 2
+  }
+ ]
+}
