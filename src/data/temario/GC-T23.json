@@ -1,0 +1,593 @@
+{
+ "id": "GC-T23",
+ "cuerpo": "GC",
+ "numero": 23,
+ "bloque": 0,
+ "titulo": "Derecho fiscal",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 12/1995, de 12 de diciembre, de Represión del Contrabando (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-26836"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Conceptos básicos (art. 1 LO 12/1995)",
+   "puntos": [
+    "Mercancía: todo bien corporal susceptible de comercio; el efectivo y otros medios de pago lo son cuando se ocultan entre mercancías o en medios de transporte.",
+    "Géneros prohibidos: los prohibidos expresamente por tratado, ley o reglamento de la UE. Géneros estancados: los sometidos a monopolio, como las labores de tabaco.",
+    "Recinto aduanero: lugar habilitado para presentar en aduana las mercancías no comunitarias que entran en España o las comunitarias que entran en Ceuta y Melilla."
+   ]
+  },
+  {
+   "titulo": "Delito de contrabando (arts. 2 a 10)",
+   "puntos": [
+    "Umbral general de 150.000 euros: importar o exportar sin presentar en aduana, comerciar con mercancías no comunitarias sin acreditar su importación, desviar el tránsito, eludir medidas de política comercial, obtener el levante con causa falsa, buques de porte menor y alijos (art. 2.1).",
+    "Umbral de 50.000 euros: patrimonio histórico, géneros estancados o prohibidos, fauna y flora CITES, material de defensa y doble uso, productos de tortura y precursores (art. 2.2).",
+    "Sin umbral: drogas, armas, explosivos, agentes biológicos, sustancias químicas tóxicas o contrabando organizado. Tabaco: 15.000 euros (art. 2.3). Se suman las acciones de un plan preconcebido (art. 2.4). Se castiga también la imprudencia grave y responden las personas jurídicas (art. 2.5 y 2.6).",
+    "Pena: prisión de 1 a 5 años y multa del tanto al séxtuplo; un grado menos si es imprudente y uno más si se usan entidades u organizaciones (art. 3).",
+    "Comiso de mercancías, instrumentos, medios de transporte y ganancias, o por valor equivalente; no si son de lícito comercio y de un tercero de buena fe (art. 5). Intervención, uso provisional y enajenación anticipada (arts. 6 y 7). Los géneros estancados se valoran por el precio máximo de venta al público (art. 10)."
+   ]
+  },
+  {
+   "titulo": "Infracción administrativa de contrabando (arts. 11 a 16)",
+   "puntos": [
+    "Mismas conductas, con dolo o cualquier negligencia, cuando no son delito (art. 11.1).",
+    "Clases: leve, menos de 37.500 euros; grave, de 37.500 a 112.500; muy grave, más de 112.500. En el art. 2.2, 6.000 y 18.000 euros; en tabaco, 1.000 y 6.000 (art. 11.2).",
+    "Multas: leve 100-150 %, grave 150-250 %, muy grave 250-350 %, con mínimo de 500 euros; porcentajes más altos y cierre del establecimiento en tabaco (art. 12).",
+    "Competencia de la Administración aduanera de la AEAT; recurso económico-administrativo y contencioso (art. 13). Aprehensión cautelar por las fuerzas actuantes (art. 14). Prescripción de infracciones y sanciones a los 4 años (art. 15).",
+    "Los servicios de aduanas pueden reconocer y registrar vehículos, paquetes y bultos, y acceder libremente a los recintos aduaneros (art. 16)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T23-001",
+   "enunciado": "A efectos de la LO 12/1995, ¿qué se entiende por «mercancía»?",
+   "opciones": [
+    "Todo bien sujeto a aranceles aduaneros.",
+    "Todo bien corporal susceptible de ser objeto de comercio.",
+    "Solo los productos importados de terceros países.",
+    "Cualquier bien de valor superior a 150 euros."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.1 LO 12/1995.",
+   "referencia": "art. 1.1 LO 12/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T23-002",
+   "enunciado": "¿Cuándo se consideran mercancías los billetes de banco y otros medios de pago según la LO 12/1995?",
+   "opciones": [
+    "Cuando se oculten entre otras mercancías presentadas ante la aduana o en los medios de transporte.",
+    "Siempre que superen los 10.000 euros.",
+    "Nunca, porque no son bienes corporales.",
+    "Solo si están denominados en moneda extranjera."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1, segundo párrafo, LO 12/1995.",
+   "referencia": "art. 1.1 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-003",
+   "enunciado": "Según la LO 12/1995, son «géneros prohibidos» aquellos cuya importación, exportación, comercio o tenencia están prohibidos expresamente por:",
+   "opciones": [
+    "Orden ministerial del Ministerio de Hacienda.",
+    "Circular de la Agencia Tributaria.",
+    "Ordenanza municipal.",
+    "Tratado o convenio suscrito por España, disposición con rango de ley o reglamento de la Unión Europea."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1 LO 12/1995.",
+   "referencia": "art. 1 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-004",
+   "enunciado": "Con carácter general (art. 2.1), comete delito de contrabando quien importe mercancías de lícito comercio sin presentarlas en aduana siempre que su valor sea igual o superior a:",
+   "opciones": [
+    "50.000 euros.",
+    "15.000 euros.",
+    "150.000 euros.",
+    "120.000 euros."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.1 LO 12/1995.",
+   "referencia": "art. 2.1 LO 12/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T23-005",
+   "enunciado": "A efectos del delito de contrabando, la ocultación de mercancías a la acción de la Administración aduanera dentro de los recintos habilitados equivale a:",
+   "opciones": [
+    "Una infracción leve.",
+    "La no presentación de las mercancías.",
+    "Un simple error formal.",
+    "Una tentativa no punible."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.1.a) LO 12/1995.",
+   "referencia": "art. 2.1.a) LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-006",
+   "enunciado": "La exportación sin autorización de bienes del Patrimonio Histórico Español es delito de contrabando cuando su valor sea igual o superior a:",
+   "opciones": [
+    "50.000 euros.",
+    "150.000 euros.",
+    "15.000 euros.",
+    "6.000 euros."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.2.a) LO 12/1995.",
+   "referencia": "art. 2.2.a) LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-007",
+   "enunciado": "El comercio ilegal de especímenes de fauna y flora del Convenio de Washington (CITES) es delito de contrabando a partir de:",
+   "opciones": [
+    "150.000 euros.",
+    "15.000 euros.",
+    "Cualquier valor.",
+    "50.000 euros."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.2.b) LO 12/1995.",
+   "referencia": "art. 2.2.b) LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-008",
+   "enunciado": "El contrabando de labores de tabaco es delito cuando su valor es igual o superior a:",
+   "opciones": [
+    "50.000 euros.",
+    "150.000 euros.",
+    "15.000 euros.",
+    "6.000 euros."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.3.b) LO 12/1995.",
+   "referencia": "art. 2.3.b) LO 12/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T23-009",
+   "enunciado": "El contrabando de drogas, armas o explosivos es delito:",
+   "opciones": [
+    "Solo si supera 15.000 euros.",
+    "Con independencia del valor de los bienes.",
+    "Solo si supera 50.000 euros.",
+    "Solo si se comete en organización."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.3.a) LO 12/1995; también cuando el contrabando se realiza a través de una organización.",
+   "referencia": "art. 2.3.a) LO 12/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T23-010",
+   "enunciado": "Si una pluralidad de acciones de contrabando, en ejecución de un plan preconcebido, no alcanzan aisladamente los límites pero sí en su valor acumulado:",
+   "opciones": [
+    "Constituyen delito de contrabando.",
+    "Son siempre infracciones administrativas.",
+    "Quedan impunes.",
+    "Solo se sanciona la de mayor valor."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.4 LO 12/1995.",
+   "referencia": "art. 2.4 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-011",
+   "enunciado": "¿Es punible el delito de contrabando cometido por imprudencia?",
+   "opciones": [
+    "No, solo el doloso.",
+    "Sí, por cualquier imprudencia, aunque sea leve.",
+    "Solo si el objeto son armas.",
+    "Sí, cuando se comete por imprudencia grave."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.5 LO 12/1995.",
+   "referencia": "art. 2.5 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-012",
+   "enunciado": "¿Pueden las personas jurídicas ser penalmente responsables del delito de contrabando?",
+   "opciones": [
+    "No, solo las personas físicas.",
+    "Solo las sociedades públicas.",
+    "Sí, en las condiciones del art. 31 bis del Código Penal.",
+    "Solo si son extranjeras."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.6 LO 12/1995.",
+   "referencia": "art. 2.6 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-013",
+   "enunciado": "Conducir mercancías no comunitarias en buque de porte menor que el permitido en un lugar de la costa no habilitado es, si se alcanza el valor legal:",
+   "opciones": [
+    "Infracción de tráfico marítimo.",
+    "Delito de contrabando.",
+    "Delito contra la seguridad vial.",
+    "Hecho atípico."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 2.1.f) LO 12/1995.",
+   "referencia": "art. 2.1.f) LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-014",
+   "enunciado": "La pena general del delito de contrabando es:",
+   "opciones": [
+    "Prisión de uno a cinco años y multa del tanto al séxtuplo del valor de los bienes.",
+    "Prisión de seis meses a tres años y multa del tanto al triplo.",
+    "Prisión de dos a ocho años sin multa.",
+    "Multa del duplo al cuádruplo exclusivamente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3.1 LO 12/1995.",
+   "referencia": "art. 3.1 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-015",
+   "enunciado": "En el delito de contrabando cometido por imprudencia se aplica:",
+   "opciones": [
+    "La misma pena que en el doloso.",
+    "La pena superior en un grado.",
+    "Solo una multa administrativa.",
+    "La pena inferior en un grado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 3.1, último párrafo, LO 12/1995.",
+   "referencia": "art. 3.1 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-016",
+   "enunciado": "Se impone la pena superior en un grado cuando el contrabando se comete:",
+   "opciones": [
+    "Por primera vez.",
+    "Por un menor de edad.",
+    "Por medio o en beneficio de entidades u organizaciones cuya naturaleza facilite especialmente su comisión.",
+    "Con mercancías de escaso valor."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.2 LO 12/1995.",
+   "referencia": "art. 3.2 LO 12/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T23-017",
+   "enunciado": "La responsabilidad civil en el delito de contrabando comprende:",
+   "opciones": [
+    "Solo el valor de las mercancías.",
+    "La deuda tributaria no ingresada que no se haya podido liquidar, con sus intereses de demora.",
+    "Los gastos del proceso exclusivamente.",
+    "Una indemnización fija de 6.000 euros."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4 LO 12/1995.",
+   "referencia": "art. 4 LO 12/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T23-018",
+   "enunciado": "¿Cuál de estos bienes no es objeto de comiso en el delito de contrabando?",
+   "opciones": [
+    "Las mercancías de lícito comercio adquiridas por un tercero de buena fe.",
+    "Las mercancías objeto del delito.",
+    "Las ganancias obtenidas del delito.",
+    "Los instrumentos empleados para cometerlo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 5.1 y 5.3 LO 12/1995.",
+   "referencia": "art. 5 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-019",
+   "enunciado": "Si no es posible el comiso de los bienes del contrabando, el juez acordará:",
+   "opciones": [
+    "El archivo de la causa.",
+    "Una multa sustitutoria fija.",
+    "La prisión subsidiaria.",
+    "El comiso por valor equivalente de otros bienes de los responsables."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 5.2 LO 12/1995.",
+   "referencia": "art. 5.2 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-020",
+   "enunciado": "Mientras se tramita el proceso, ¿pueden utilizarse los bienes intervenidos por los servicios de persecución del contrabando?",
+   "opciones": [
+    "No, deben permanecer precintados.",
+    "Sí, si lo decide el jefe de la unidad.",
+    "Sí, provisionalmente, si lo acuerda la autoridad judicial.",
+    "Solo después de la sentencia firme."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 6.3 LO 12/1995.",
+   "referencia": "art. 6.3 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-021",
+   "enunciado": "¿Cuándo pueden enajenarse anticipadamente los bienes intervenidos?",
+   "opciones": [
+    "En todo caso, a los seis meses.",
+    "Cuando el propietario los abandone expresamente o su conservación sea peligrosa o cause importante pérdida de valor.",
+    "Cuando lo pida la acusación particular.",
+    "Nunca antes de la sentencia firme."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 7.1 LO 12/1995; la ordena la autoridad judicial.",
+   "referencia": "art. 7 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-022",
+   "enunciado": "¿Cómo se valoran los géneros estancados objeto de contrabando?",
+   "opciones": [
+    "Por el precio máximo de venta al público.",
+    "Por su coste de producción.",
+    "Por el valor declarado por el infractor.",
+    "Por el precio medio europeo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 10.1 LO 12/1995.",
+   "referencia": "art. 10.1 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-023",
+   "enunciado": "¿Cuándo se comete infracción administrativa de contrabando?",
+   "opciones": [
+    "Solo cuando el valor supera 150.000 euros.",
+    "Solo si hay dolo.",
+    "Solo cuando el objeto son labores de tabaco.",
+    "Cuando se realizan las conductas del art. 2.1 y 2.2, con dolo o cualquier grado de negligencia, y no constituyen delito."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 11.1 LO 12/1995.",
+   "referencia": "art. 11.1 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-024",
+   "enunciado": "Con carácter general, la infracción administrativa de contrabando es leve cuando el valor es inferior a:",
+   "opciones": [
+    "6.000 euros.",
+    "15.000 euros.",
+    "37.500 euros.",
+    "112.500 euros."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 11.2.a) LO 12/1995.",
+   "referencia": "art. 11.2 LO 12/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T23-025",
+   "enunciado": "Con carácter general, la infracción administrativa de contrabando es muy grave cuando el valor supera:",
+   "opciones": [
+    "37.500 euros.",
+    "112.500 euros.",
+    "150.000 euros.",
+    "18.000 euros."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 11.2.c) LO 12/1995.",
+   "referencia": "art. 11.2 LO 12/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T23-026",
+   "enunciado": "En labores de tabaco, la infracción administrativa de contrabando es leve si el valor es inferior a:",
+   "opciones": [
+    "1.000 euros.",
+    "6.000 euros.",
+    "15.000 euros.",
+    "500 euros."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 11.2.a) LO 12/1995.",
+   "referencia": "art. 11.2 LO 12/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T23-027",
+   "enunciado": "El importe mínimo de la multa por infracción administrativa de contrabando general es de:",
+   "opciones": [
+    "100 euros.",
+    "1.000 euros.",
+    "2.000 euros.",
+    "500 euros."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 12.1 LO 12/1995; 1.000 euros para el art. 2.2 y 2.000 para labores de tabaco.",
+   "referencia": "art. 12.1 LO 12/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T23-028",
+   "enunciado": "En la infracción administrativa de contrabando general, la multa por infracción grave oscila entre:",
+   "opciones": [
+    "El 100 % y el 150 % del valor.",
+    "El 250 % y el 350 % del valor.",
+    "El 150 % y el 250 % del valor.",
+    "El 50 % y el 100 % del valor."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 12.1.b) LO 12/1995.",
+   "referencia": "art. 12.1 LO 12/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T23-029",
+   "enunciado": "¿Qué sanción, además de la multa, se impone por contrabando de labores de tabaco?",
+   "opciones": [
+    "La retirada del permiso de conducir.",
+    "El cierre de los establecimientos de los que sean titulares los infractores.",
+    "La pérdida de la nacionalidad.",
+    "El arresto domiciliario."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 12.2.b) LO 12/1995.",
+   "referencia": "art. 12.2 LO 12/1995",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T23-030",
+   "enunciado": "¿Qué órganos son competentes para conocer de las infracciones administrativas de contrabando?",
+   "opciones": [
+    "Los órganos de la Administración aduanera de la Agencia Estatal de Administración Tributaria.",
+    "La Dirección General de la Guardia Civil.",
+    "Los Juzgados de lo Penal.",
+    "Las Delegaciones del Gobierno."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 13.1 LO 12/1995.",
+   "referencia": "art. 13.1 LO 12/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T23-031",
+   "enunciado": "Las resoluciones que ponen fin al expediente administrativo de contrabando pueden impugnarse:",
+   "opciones": [
+    "Directamente ante el Tribunal Supremo.",
+    "Solo ante el juez penal.",
+    "No son recurribles.",
+    "En vía económico-administrativa y después ante la jurisdicción contencioso-administrativa."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 13.2 LO 12/1995.",
+   "referencia": "art. 13.2 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-032",
+   "enunciado": "Antes de iniciarse el procedimiento sancionador, las fuerzas que conozcan hechos que puedan constituir infracción administrativa de contrabando deben:",
+   "opciones": [
+    "Esperar a la orden del juez.",
+    "Limitarse a tomar fotografías.",
+    "Proceder a la aprehensión cautelar de los bienes que puedan resultar decomisados.",
+    "Devolver los bienes a su titular."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14.2 LO 12/1995.",
+   "referencia": "art. 14.2 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-033",
+   "enunciado": "El control de los medios de pago portados por personas físicas se rige por:",
+   "opciones": [
+    "La Ley General Tributaria exclusivamente.",
+    "La legislación de prevención del blanqueo de capitales.",
+    "El Código Aduanero de la Unión exclusivamente.",
+    "La Ley de Seguridad Ciudadana."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 14.3 LO 12/1995.",
+   "referencia": "art. 14.3 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-034",
+   "enunciado": "Las infracciones administrativas de contrabando prescriben:",
+   "opciones": [
+    "A los cuatro años desde su comisión.",
+    "Al año.",
+    "A los dos años.",
+    "A los cinco años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 15.1 LO 12/1995.",
+   "referencia": "art. 15.1 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-035",
+   "enunciado": "Las sanciones por infracciones administrativas de contrabando prescriben:",
+   "opciones": [
+    "A los dos años desde la notificación.",
+    "A los seis meses.",
+    "A los diez años.",
+    "A los cuatro años desde que la resolución sea firme."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 15.2 LO 12/1995.",
+   "referencia": "art. 15.2 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-036",
+   "enunciado": "En sus funciones de control y vigilancia, los servicios de aduanas pueden:",
+   "opciones": [
+    "Entrar en domicilios sin autorización judicial.",
+    "Detener por tiempo indefinido.",
+    "Reconocer y registrar cualquier vehículo, medio de transporte, caravana, paquete o bulto.",
+    "Imponer penas de prisión."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 16.1 LO 12/1995.",
+   "referencia": "art. 16.1 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-037",
+   "enunciado": "Los funcionarios adscritos a la aduana de la que depende un recinto aduanero tienen acceso:",
+   "opciones": [
+    "Solo con cita previa.",
+    "Libre, directo e inmediato a todas sus instalaciones donde pueda haber control aduanero o fiscal.",
+    "Solo con autorización judicial.",
+    "Solo en horario de oficina."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 16.2 LO 12/1995.",
+   "referencia": "art. 16.2 LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-038",
+   "enunciado": "Alijar o transbordar clandestinamente mercancías de un buque en el mar territorial español es, si se dan los requisitos legales:",
+   "opciones": [
+    "Delito de contrabando.",
+    "Infracción de pesca.",
+    "Delito de piratería.",
+    "Una conducta permitida."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.1.g) LO 12/1995.",
+   "referencia": "art. 2.1.g) LO 12/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T23-039",
+   "enunciado": "Comete delito de contrabando quien obtiene mediante causa falsa el levante de las mercancías. ¿Qué es el levante?",
+   "opciones": [
+    "El embarque de las mercancías en el buque.",
+    "La destrucción de las mercancías intervenidas.",
+    "La subasta pública de bienes decomisados.",
+    "El acto por el que la aduana pone las mercancías a disposición del interesado para el régimen solicitado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.1.e) LO 12/1995, que remite a la normativa aduanera de la Unión.",
+   "referencia": "art. 2.1.e) LO 12/1995",
+   "dificultad": 3
+  }
+ ]
+}

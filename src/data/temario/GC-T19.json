@@ -1,0 +1,636 @@
+{
+ "id": "GC-T19",
+ "cuerpo": "GC",
+ "numero": 19,
+ "bloque": 1,
+ "titulo": "Deontología profesional",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del personal de la Guardia Civil",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-3477"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "El Real Decreto 176/2022",
+   "puntos": [
+    "Aprueba el Código de Conducta del personal de la Guardia Civil, guía de valores, principios y normas de comportamiento; el Decálogo va como anexo y compendia sus virtudes fundamentales (arts. 1 y 2).",
+    "Se aplica al personal sujeto al régimen de derechos y deberes del Cuerpo y al alumnado de los centros de formación de acceso directo a las Escalas de Oficiales y de Cabos y Guardias (art. 3).",
+    "Se incorpora a los planes de estudios y a los procesos selectivos (arts. 4 y 5) y sirve de referencia a las asociaciones profesionales para promover la deontología (art. 6)."
+   ]
+  },
+  {
+   "titulo": "Valores y principios institucionales",
+   "puntos": [
+    "Valores: honor (principal divisa), integridad (contra la corrupción y los regalos), lealtad recíproca, valor, sentido de la justicia, imparcialidad y neutralidad, responsabilidad personal, dignidad y espíritu de sacrificio (arts. 1 a 9).",
+    "Principios: defensa de la Constitución con lealtad al Rey, respeto de los derechos fundamentales, igualdad y no discriminación, neutralidad política, jerarquía (mando, subordinación y responsabilidad), disciplina (colectiva: acatar la Constitución; individual: cumplir órdenes), subordinación, pluralidad cultural, formación, cooperación, prestigio, espíritu benemérito, espíritu de Cuerpo sin encubrimiento e historia y tradiciones (arts. 10 a 23)."
+   ]
+  },
+  {
+   "titulo": "Normas de comportamiento",
+   "puntos": [
+    "Generales: disponibilidad permanente; serenidad, prudencia y firmeza con oportunidad, congruencia y proporcionalidad; eficacia y eficiencia; reserva y secreto; uso correcto del uniforme; sostenibilidad; igualdad y conciliación; saludo militar; cuidado de la salud (arts. 24 a 32).",
+    "En el servicio: cortesía e información a la ciudadanía; respeto a autoridades civiles; auxilio a jueces y fiscales; cooperación con otras FCS y con las FAS; transparencia; obligación de identificarse salvo riesgo para la misión o la seguridad; prevención de riesgos laborales (arts. 33 a 40).",
+    "Mando y liderazgo con responsabilidad; la persuasión y la fuerza moral son las primeras armas y la fuerza se usa de forma gradual y proporcionada; trato digno a víctimas, testigos, vulnerables y detenidos; investigaciones legales y con control judicial; misiones militares y en el exterior; funciones docentes y técnicas (arts. 41 a 50)."
+   ]
+  },
+  {
+   "titulo": "El Decálogo",
+   "puntos": [
+    "1.º Honor; 2.º Defensa de España y de la Constitución; 3.º Dignidad; 4.º Respeto a los derechos y libertades; 5.º Integridad; 6.º Vocación de servicio; 7.º Espíritu benemérito; 8.º Lealtad y espíritu de cuerpo; 9.º Disciplina; 10.º Serenidad y empleo de la fuerza (prudente sin debilidad y firme sin violencia)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T19-001",
+   "enunciado": "¿Qué norma aprueba el Código de Conducta del personal de la Guardia Civil?",
+   "opciones": [
+    "La Ley Orgánica 11/2007, de 22 de octubre.",
+    "El Real Decreto 176/2022, de 4 de marzo.",
+    "El Real Decreto 96/2009, de 6 de febrero.",
+    "La Orden INT/2026."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1 RD 176/2022.",
+   "referencia": "art. 1 RD 176/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-002",
+   "enunciado": "Según el art. 2 RD 176/2022, el Código de Conducta es:",
+   "opciones": [
+    "La guía que define los valores, principios y normas de comportamiento que rigen la actuación de los miembros del Cuerpo.",
+    "Un reglamento disciplinario con sanciones.",
+    "Un manual técnico de procedimientos policiales.",
+    "Una norma sobre uniformidad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.1 RD 176/2022.",
+   "referencia": "art. 2.1 RD 176/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-003",
+   "enunciado": "¿Dónde se recoge el Decálogo de los miembros de la Guardia Civil?",
+   "opciones": [
+    "En la Ley de Fuerzas y Cuerpos de Seguridad.",
+    "En la Cartilla de 1845 exclusivamente.",
+    "En la Constitución.",
+    "Como anexo al Código de Conducta."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.2 RD 176/2022.",
+   "referencia": "art. 2.2 RD 176/2022",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-004",
+   "enunciado": "¿A quién se aplica el Código de Conducta, además del personal sujeto al régimen de derechos y deberes del Cuerpo?",
+   "opciones": [
+    "A los vigilantes de seguridad privada.",
+    "A los policías locales.",
+    "Al alumnado de los centros de formación de acceso directo a las Escalas de Oficiales y de Cabos y Guardias.",
+    "A los familiares de los guardias civiles."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3 RD 176/2022.",
+   "referencia": "art. 3 RD 176/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-005",
+   "enunciado": "Según el art. 6 RD 176/2022, el Código servirá de referencia para el fomento de la deontología a:",
+   "opciones": [
+    "Los sindicatos de policía.",
+    "Las asociaciones profesionales de guardias civiles.",
+    "Los partidos políticos.",
+    "Las empresas de seguridad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 6 RD 176/2022, en relación con el art. 36 LO 11/2007.",
+   "referencia": "art. 6 RD 176/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-006",
+   "enunciado": "¿Qué valor ha de ser la principal divisa de los hombres y mujeres de la Guardia Civil?",
+   "opciones": [
+    "El honor.",
+    "La disciplina.",
+    "La lealtad.",
+    "El valor."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1 del Código y punto primero del Decálogo.",
+   "referencia": "art. 1 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-007",
+   "enunciado": "Oponerse resueltamente a cualquier forma de corrupción y no aceptar regalos que comprometan la honestidad corresponde al valor de:",
+   "opciones": [
+    "Lealtad.",
+    "Dignidad.",
+    "Prestigio.",
+    "Integridad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2 del Código de Conducta.",
+   "referencia": "art. 2 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-008",
+   "enunciado": "Según el Código de Conducta, la lealtad entre superiores y subordinados es:",
+   "opciones": [
+    "Solo exigible al subordinado.",
+    "Solo exigible al superior.",
+    "Recíproca.",
+    "Voluntaria."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3 del Código de Conducta.",
+   "referencia": "art. 3 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-009",
+   "enunciado": "La voluntad de afrontar resuelta y racionalmente los peligros del deber, incluso a riesgo de sufrir daño, es el valor de:",
+   "opciones": [
+    "Espíritu de sacrificio.",
+    "Valor.",
+    "Responsabilidad.",
+    "Serenidad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4 del Código de Conducta.",
+   "referencia": "art. 4 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-010",
+   "enunciado": "Anteponer el bien común al propio, aceptando con abnegación las exigencias del deber, define:",
+   "opciones": [
+    "El espíritu de sacrificio.",
+    "El espíritu benemérito.",
+    "La disponibilidad permanente.",
+    "La subordinación."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 9 del Código de Conducta.",
+   "referencia": "art. 9 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-011",
+   "enunciado": "En el Código de Conducta, la defensa de la Constitución incluye llevar a cabo la actividad profesional con lealtad:",
+   "opciones": [
+    "Al Gobierno de turno.",
+    "Al Director General exclusivamente.",
+    "Al partido mayoritario.",
+    "Al Rey."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 10.1 del Código de Conducta.",
+   "referencia": "art. 10 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-012",
+   "enunciado": "¿Qué principio institucional exige mantenerse alejados del discurso político y del debate partidista?",
+   "opciones": [
+    "La jerarquía.",
+    "La cooperación.",
+    "La neutralidad ideológica y política.",
+    "La reserva."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 13 del Código de Conducta.",
+   "referencia": "art. 13 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-013",
+   "enunciado": "Según el Código de Conducta, la disciplina tiene su expresión colectiva en:",
+   "opciones": [
+    "El cumplimiento de las órdenes recibidas.",
+    "El acatamiento de la Constitución.",
+    "El saludo militar.",
+    "La uniformidad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15 del Código: su manifestación individual es el cumplimiento de las órdenes.",
+   "referencia": "art. 15 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-014",
+   "enunciado": "La manifestación individual de la disciplina es, según el Código de Conducta:",
+   "opciones": [
+    "El cumplimiento de las órdenes recibidas.",
+    "El acatamiento de la Constitución.",
+    "La lealtad al Rey.",
+    "El espíritu de Cuerpo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 15 del Código de Conducta.",
+   "referencia": "art. 15 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-015",
+   "enunciado": "El orden jerárquico define la situación relativa entre los componentes del Cuerpo en lo concerniente a:",
+   "opciones": [
+    "Retribuciones y destinos.",
+    "Vacaciones y permisos.",
+    "Uniformidad y saludo.",
+    "Mando, subordinación y responsabilidad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 14 del Código de Conducta.",
+   "referencia": "art. 14 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-016",
+   "enunciado": "Respetar las singularidades de cada territorio y los símbolos del Estado, de las CCAA y de las entidades locales corresponde al principio de:",
+   "opciones": [
+    "Neutralidad política.",
+    "Prestigio.",
+    "Respeto y consideración a la pluralidad cultural de España.",
+    "Cooperación."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 17 del Código de Conducta.",
+   "referencia": "art. 17 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-017",
+   "enunciado": "Prestar auxilio a quien lo necesite, se esté o no de servicio, con especial atención a los más vulnerables, es el:",
+   "opciones": [
+    "Espíritu de Cuerpo.",
+    "Espíritu benemérito.",
+    "Espíritu de sacrificio.",
+    "Principio de cooperación."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 21 del Código de Conducta.",
+   "referencia": "art. 21 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-018",
+   "enunciado": "Según el Código de Conducta, un compañerismo mal entendido:",
+   "opciones": [
+    "Nunca puede dar cabida al encubrimiento de conductas que incumplan la ley.",
+    "Justifica callar las faltas leves de los compañeros.",
+    "Es un valor que prima sobre la legalidad.",
+    "Obliga a defender al compañero en todo caso."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 22.2 del Código de Conducta.",
+   "referencia": "art. 22 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-019",
+   "enunciado": "¿Qué deber recoge el art. 23 del Código respecto de quienes precedieron a los actuales guardias civiles?",
+   "opciones": [
+    "Mantener sus mismos destinos.",
+    "Publicar sus biografías.",
+    "Usar sus antiguos uniformes.",
+    "Conservar y transmitir la historia y tradiciones del Cuerpo como deber de gratitud."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 23 del Código de Conducta.",
+   "referencia": "art. 23 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-020",
+   "enunciado": "¿Qué compromiso recoge el art. 24 del Código de Conducta?",
+   "opciones": [
+    "Jornada máxima de 35 horas semanales.",
+    "Residencia obligatoria en el acuartelamiento.",
+    "Disponibilidad permanente para el servicio y total dedicación profesional.",
+    "Prohibición de tener otras aficiones."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 24 del Código de Conducta.",
+   "referencia": "art. 24 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-021",
+   "enunciado": "En sus intervenciones, el art. 25 pide actuar con serenidad y prudencia siguiendo los principios de:",
+   "opciones": [
+    "Rapidez, contundencia y ejemplaridad.",
+    "Oportunidad, congruencia y proporcionalidad.",
+    "Jerarquía, disciplina y obediencia.",
+    "Legalidad, publicidad y transparencia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 25 del Código de Conducta.",
+   "referencia": "art. 25 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-022",
+   "enunciado": "El deber de sigilo sobre lo que se conoce por razón del servicio se denomina, en el Código de Conducta:",
+   "opciones": [
+    "Deber de reserva.",
+    "Deber de identificación.",
+    "Deber de cooperación.",
+    "Conciencia informativa."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 27.1 del Código: a él se suma el deber de secreto.",
+   "referencia": "art. 27 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-023",
+   "enunciado": "¿Qué artículo del Código de Conducta se refiere al compromiso con la protección del medio ambiente frente al cambio climático?",
+   "opciones": [
+    "El de eficacia y eficiencia.",
+    "El de prestigio.",
+    "El de cuidado de la salud.",
+    "El de sostenibilidad corporativa."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 29 del Código de Conducta.",
+   "referencia": "art. 29 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-024",
+   "enunciado": "Según el Código de Conducta, el saludo militar se utiliza también:",
+   "opciones": [
+    "Solo entre guardias civiles.",
+    "Solo ante autoridades militares.",
+    "En las relaciones con la ciudadanía.",
+    "Únicamente en actos oficiales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 31 del Código de Conducta.",
+   "referencia": "art. 31 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-025",
+   "enunciado": "En sus relaciones con la ciudadanía, los guardias civiles deben, cuando las circunstancias lo permitan:",
+   "opciones": [
+    "Evitar dar explicaciones.",
+    "Informar de forma comprensible de lo que les afecte o tengan derecho a conocer.",
+    "Remitir siempre a la oficina de prensa.",
+    "Solicitar documentación en todo caso."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 33.2 del Código de Conducta.",
+   "referencia": "art. 33 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-026",
+   "enunciado": "Desde su condición de policía judicial, los guardias civiles auxiliarán a jueces y fiscales respetando su:",
+   "opciones": [
+    "Independencia e imparcialidad.",
+    "Horario de trabajo.",
+    "Afiliación política.",
+    "Jerarquía militar."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 35 del Código de Conducta.",
+   "referencia": "art. 35 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-027",
+   "enunciado": "¿En qué principios basan los guardias civiles sus relaciones con otras Fuerzas y Cuerpos de Seguridad?",
+   "opciones": [
+    "Competencia y rivalidad profesional.",
+    "Subordinación de los demás cuerpos a la Guardia Civil.",
+    "Independencia absoluta y no colaboración.",
+    "Cooperación y colaboración recíproca, coordinación orgánica, lealtad institucional y respeto competencial."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 36 del Código de Conducta.",
+   "referencia": "art. 36 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-028",
+   "enunciado": "¿Cuándo puede obviarse la obligación de identificarse?",
+   "opciones": [
+    "Cuando el ciudadano no lo pida por escrito.",
+    "Siempre que se vista de uniforme.",
+    "Cuando la naturaleza de la misión o determinados factores pongan en peligro la misión o la seguridad propia o de terceros.",
+    "Cuando lo decida libremente el agente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 39.2 del Código de Conducta.",
+   "referencia": "art. 39 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-029",
+   "enunciado": "Según el art. 41 del Código, la autoridad en el ejercicio del mando va acompañada en todo caso de:",
+   "opciones": [
+    "Una gratificación económica.",
+    "La asunción de la consiguiente responsabilidad.",
+    "La exención de responsabilidad disciplinaria.",
+    "La potestad de imponer sanciones penales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 41.1 del Código de Conducta.",
+   "referencia": "art. 41 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-030",
+   "enunciado": "¿Cuáles serán las primeras armas del guardia civil según el art. 43 del Código de Conducta?",
+   "opciones": [
+    "La persuasión y la fuerza moral.",
+    "El arma reglamentaria y la defensa.",
+    "Los grilletes y el bastón extensible.",
+    "La autoridad y la sanción."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 43.1 del Código de Conducta.",
+   "referencia": "art. 43 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-031",
+   "enunciado": "El recurso a la fuerza, según el Código de Conducta, se limita a los casos en que:",
+   "opciones": [
+    "Lo pida un superior, sin más requisitos.",
+    "El ciudadano se niegue a identificarse.",
+    "Se trate de cualquier infracción administrativa.",
+    "No exista un modo menos lesivo, y se emplea de forma gradual y proporcionada."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 43.1 del Código de Conducta: principios de congruencia, oportunidad y proporcionalidad.",
+   "referencia": "art. 43 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-032",
+   "enunciado": "Desde el primer contacto con una víctima o testigo, el trato debe ser:",
+   "opciones": [
+    "Distante y estrictamente formal.",
+    "Limitado a tomar declaración.",
+    "Respetuoso, personalizado, profesional y nunca discriminatorio.",
+    "Delegado siempre en servicios sociales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 44.1 del Código de Conducta.",
+   "referencia": "art. 44 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-033",
+   "enunciado": "La detención de una persona debe hacerse, según el art. 45 del Código:",
+   "opciones": [
+    "Siempre con grilletes y en público.",
+    "De la forma más respetuosa con su reputación, imagen y dignidad.",
+    "Con la mayor rapidez, sin otras consideraciones.",
+    "Solo en presencia de un abogado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 45.1 del Código de Conducta.",
+   "referencia": "art. 45 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-034",
+   "enunciado": "Según el art. 46 del Código, las investigaciones serán rigurosas, exhaustivas e imparciales y estarán sujetas:",
+   "opciones": [
+    "Al principio de legalidad y al control judicial.",
+    "Solo al criterio del investigador.",
+    "Al control del Ministerio del Interior exclusivamente.",
+    "A la aprobación previa de la víctima."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 46.2 del Código de Conducta.",
+   "referencia": "art. 46 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-035",
+   "enunciado": "En misiones de carácter militar, además de las ordenanzas de las FAS, los guardias civiles actúan conforme a las reglas de comportamiento de:",
+   "opciones": [
+    "El Código Penal Militar exclusivamente.",
+    "El Reglamento de Armas.",
+    "La Ley de Seguridad Privada.",
+    "El art. 6 de la LO 9/2011, de derechos y deberes de los miembros de las Fuerzas Armadas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 47 del Código de Conducta.",
+   "referencia": "art. 47 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T19-036",
+   "enunciado": "En misiones en el exterior, los guardias civiles actúan como:",
+   "opciones": [
+    "Representantes de su asociación profesional.",
+    "Agentes privados contratados.",
+    "Instrumento de la Nación española.",
+    "Observadores sin funciones."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 48 del Código de Conducta.",
+   "referencia": "art. 48 Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-037",
+   "enunciado": "Según el punto primero del Decálogo, una vez perdido el honor:",
+   "opciones": [
+    "Se recupera con el tiempo.",
+    "No se recobra jamás.",
+    "Se recupera con una condecoración.",
+    "Se restablece cumpliendo una sanción."
+   ],
+   "correcta": 1,
+   "explicacion": "Decálogo, punto primero.",
+   "referencia": "Decálogo, 1.º Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-038",
+   "enunciado": "¿Cuál es el primer deber según el punto segundo del Decálogo?",
+   "opciones": [
+    "Defender a España, guardando y haciendo guardar la Constitución y las leyes, con lealtad al Rey.",
+    "Obedecer al superior inmediato en todo caso.",
+    "Proteger el patrimonio del Cuerpo.",
+    "Mantener el uniforme impecable."
+   ],
+   "correcta": 0,
+   "explicacion": "Decálogo, punto segundo.",
+   "referencia": "Decálogo, 2.º Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-039",
+   "enunciado": "Según el Decálogo, ¿cuál será la mayor recompensa del guardia civil?",
+   "opciones": [
+    "El ascenso.",
+    "Las condecoraciones.",
+    "El reconocimiento público.",
+    "La satisfacción del deber cumplido."
+   ],
+   "correcta": 3,
+   "explicacion": "Decálogo, punto quinto (Integridad).",
+   "referencia": "Decálogo, 5.º Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-040",
+   "enunciado": "El punto décimo del Decálogo (Serenidad y empleo de la fuerza) termina pidiendo ser:",
+   "opciones": [
+    "Rápido y contundente.",
+    "Implacable con el delincuente.",
+    "Prudente sin debilidad y firme sin violencia.",
+    "Obediente sin reservas."
+   ],
+   "correcta": 2,
+   "explicacion": "Decálogo, punto décimo.",
+   "referencia": "Decálogo, 10.º Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T19-041",
+   "enunciado": "Ayudar siempre a quienes lo necesiten, en especial a los más vulnerables o desprotegidos, corresponde en el Decálogo al punto:",
+   "opciones": [
+    "Tercero, dignidad.",
+    "Séptimo, espíritu benemérito.",
+    "Sexto, vocación de servicio.",
+    "Octavo, lealtad y espíritu de cuerpo."
+   ],
+   "correcta": 1,
+   "explicacion": "Decálogo, punto séptimo.",
+   "referencia": "Decálogo, 7.º Código de Conducta GC (RD 176/2022)",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T19-042",
+   "enunciado": "¿Cuántos puntos tiene el Decálogo de los miembros de la Guardia Civil?",
+   "opciones": [
+    "Diez.",
+    "Doce.",
+    "Siete.",
+    "Cinco."
+   ],
+   "correcta": 0,
+   "explicacion": "Anexo del Código de Conducta: de primero (Honor) a décimo (Serenidad y empleo de la fuerza).",
+   "referencia": "Decálogo Código de Conducta GC (RD 176/2022)",
+   "dificultad": 1
+  }
+ ]
+}

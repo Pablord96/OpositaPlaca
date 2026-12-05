@@ -13,9 +13,15 @@ import GC_T10 from './GC-T10.json';
 import GC_T11 from './GC-T11.json';
 import GC_T12 from './GC-T12.json';
 import GC_T13 from './GC-T13.json';
+import GC_T14 from './GC-T14.json';
 import GC_T15 from './GC-T15.json';
+import GC_T16 from './GC-T16.json';
 import GC_T18 from './GC-T18.json';
+import GC_T19 from './GC-T19.json';
+import GC_T20 from './GC-T20.json';
 import GC_T21 from './GC-T21.json';
+import GC_T22 from './GC-T22.json';
+import GC_T23 from './GC-T23.json';
 import GC_T24 from './GC-T24.json';
 import GC_T25 from './GC-T25.json';
 import PN_T01 from './PN-T01.json';
@@ -55,9 +61,15 @@ export const TEMARIO: Tema[] = [
   GC_T11 as Tema,
   GC_T12 as Tema,
   GC_T13 as Tema,
+  GC_T14 as Tema,
   GC_T15 as Tema,
+  GC_T16 as Tema,
   GC_T18 as Tema,
+  GC_T19 as Tema,
+  GC_T20 as Tema,
   GC_T21 as Tema,
+  GC_T22 as Tema,
+  GC_T23 as Tema,
   GC_T24 as Tema,
   GC_T25 as Tema,
   PN_T01 as Tema,

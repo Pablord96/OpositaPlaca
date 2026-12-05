@@ -1,0 +1,844 @@
+{
+ "id": "GC-T20",
+ "cuerpo": "GC",
+ "numero": 20,
+ "bloque": 0,
+ "titulo": "Responsabilidad penal de los menores",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-641"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Ámbito de aplicación (arts. 1 a 6)",
+   "puntos": [
+    "Se aplica a mayores de 14 y menores de 18 años por hechos tipificados como delito; la edad se toma al cometer el hecho (arts. 1 y 5.3).",
+    "Los menores de 14 años no responden con esta ley: se aplican las normas de protección de menores y el Fiscal avisa a la entidad pública de protección (art. 3).",
+    "Competencia: Juez de Menores del lugar de los hechos; el Juzgado Central de Menores de la Audiencia Nacional conoce del terrorismo y de delitos cometidos en el extranjero (art. 2).",
+    "El Ministerio Fiscal defiende los derechos del menor y dirige personalmente la investigación con la policía judicial (art. 6). Fiscal y Juez velan también por las víctimas (art. 4)."
+   ]
+  },
+  {
+   "titulo": "Medidas (arts. 7 a 15)",
+   "puntos": [
+    "Ordenadas de mayor a menor restricción: internamiento cerrado, semiabierto, abierto, terapéutico; tratamiento ambulatorio; centro de día; permanencia de fin de semana (hasta 36 horas); libertad vigilada; alejamiento; convivencia con otra persona o grupo; prestaciones en beneficio de la comunidad (con consentimiento); tareas socio-educativas; amonestación; privación del permiso de conducir o licencias; inhabilitación absoluta (art. 7.1).",
+    "El internamiento tiene dos periodos: centro y libertad vigilada (art. 7.2). No cabe más de una medida de la misma clase en una resolución (art. 7.4).",
+    "Principio acusatorio: el Juez no puede superar la medida pedida por la acusación (art. 8).",
+    "Internamiento cerrado solo para delitos graves, menos graves con violencia, intimidación o grave riesgo, o cometidos en grupo o banda; nunca para imprudencia (art. 9). Regla general: hasta 2 años, 100 horas de prestaciones, 8 fines de semana.",
+    "Reglas especiales (art. 10): 14-15 años hasta 3 años; 16-17 hasta 6 años. Delitos muy graves (asesinato, homicidio, ciertos delitos sexuales, terrorismo, penas de 15 años o más): internamiento cerrado de 1 a 5 años (14-15) o de 1 a 8 años (16-17), más libertad vigilada.",
+    "Mayoría de edad: puede pasar a centro penitenciario a los 18 años si no responde a los objetivos, y como regla a los 21 años (art. 14).",
+    "Prescripción (art. 15): delito grave con pena superior a 10 años, 5 años; otro grave, 3 años; menos grave, 1 año. Medidas de más de 2 años prescriben a los 3; las demás a los 2, y amonestación, prestaciones y fin de semana al año."
+   ]
+  },
+  {
+   "titulo": "Instrucción (arts. 16 a 30)",
+   "puntos": [
+    "Instruye el Ministerio Fiscal y da cuenta de la incoación al Juez de Menores, que abre la pieza de responsabilidad civil (art. 16).",
+    "Detención: en la forma que menos perjudique, informando en lenguaje claro de hechos, razones y derechos; aviso inmediato a representantes legales y Fiscal; declaración con letrado; dependencias separadas de adultos; máximo 24 horas hasta libertad o puesta a disposición del Fiscal, que resuelve en 48 horas desde la detención (art. 17).",
+    "Desistimiento por corrección educativa y familiar en delitos menos graves sin violencia ni intimidación (art. 18). Sobreseimiento por conciliación o reparación, con mediación del equipo técnico (art. 19).",
+    "Derechos del menor desde la incoación y designación de letrado en 3 días (art. 22). El Fiscal pide al Juez las diligencias restrictivas de derechos fundamentales (art. 23.3).",
+    "Informe del equipo técnico en 10 días, prorrogable hasta un mes (art. 27). Medidas cautelares: internamiento, libertad vigilada, alejamiento o convivencia; internamiento cautelar hasta 6 meses más 3 de prórroga (art. 28)."
+   ]
+  },
+  {
+   "titulo": "Audiencia, sentencia, recursos y ejecución",
+   "puntos": [
+    "La audiencia puede no ser pública y nunca se permite difundir imágenes o datos que identifiquen al menor (art. 35).",
+    "Suspensión de la ejecución del fallo para medidas de hasta 2 años, por un máximo de 2 años (art. 40).",
+    "Apelación ante la Audiencia Provincial en 5 días; reforma contra autos y providencias en 3 días; casación para unificación de doctrina ante la Sala Segunda del Tribunal Supremo (arts. 41 y 42).",
+    "Ejecutan las Comunidades Autónomas y Ceuta y Melilla (art. 45), en centros específicos para menores (art. 54). Se prohíbe la contención mecánica a cama u objeto fijo (art. 59.3).",
+    "Responsabilidad civil: la ejercita el Fiscal salvo renuncia, ejercicio propio o reserva; responden solidariamente padres, tutores, acogedores y guardadores, por este orden (art. 61); los aseguradores son responsables civiles directos (art. 63)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T20-001",
+   "enunciado": "¿A qué personas se aplica la LO 5/2000 para exigirles responsabilidad penal?",
+   "opciones": [
+    "Mayores de doce años y menores de dieciocho.",
+    "Mayores de catorce años y menores de dieciocho.",
+    "Mayores de catorce años y menores de veintiuno.",
+    "Mayores de dieciséis años y menores de dieciocho."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.1 LO 5/2000.",
+   "referencia": "art. 1.1 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-002",
+   "enunciado": "Si el autor de un hecho delictivo es menor de catorce años:",
+   "opciones": [
+    "No se le exige responsabilidad con arreglo a la LO 5/2000 y se aplican las normas de protección de menores.",
+    "Se le aplica la LO 5/2000 con medidas reducidas a la mitad.",
+    "Responden penalmente sus padres en su lugar.",
+    "Se le juzga conforme al Código Penal con atenuante de edad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 3 LO 5/2000: el Fiscal remite testimonio a la entidad pública de protección de menores.",
+   "referencia": "art. 3 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-003",
+   "enunciado": "¿Qué órgano es competente para conocer de los delitos de terrorismo (arts. 571 a 580 CP) cometidos por menores?",
+   "opciones": [
+    "El Juzgado de Menores del lugar de los hechos.",
+    "La Sala de lo Penal del Tribunal Supremo.",
+    "El Juzgado Central de Instrucción.",
+    "El Juzgado Central de Menores de la Audiencia Nacional."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.4 LO 5/2000.",
+   "referencia": "art. 2.4 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-004",
+   "enunciado": "Con carácter general, ¿qué Juez de Menores es competente territorialmente?",
+   "opciones": [
+    "El del domicilio de la víctima.",
+    "El del lugar de la detención.",
+    "El del lugar donde se haya cometido el hecho delictivo.",
+    "El que elija el Ministerio Fiscal."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.3 LO 5/2000, sin perjuicio del art. 20.3 (unidad de expediente).",
+   "referencia": "art. 2.3 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-005",
+   "enunciado": "Las edades a que se refiere la LO 5/2000 se entienden referidas siempre:",
+   "opciones": [
+    "Al momento de la detención.",
+    "Al momento de la comisión de los hechos.",
+    "Al momento de dictarse sentencia.",
+    "Al inicio del procedimiento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.3 LO 5/2000.",
+   "referencia": "art. 5.3 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-006",
+   "enunciado": "¿Quién dirige personalmente la investigación de los hechos cometidos por menores?",
+   "opciones": [
+    "El Ministerio Fiscal.",
+    "El Juez de Menores.",
+    "La Policía Judicial.",
+    "El equipo técnico."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6 LO 5/2000: el Fiscal ordena a la policía judicial las actuaciones necesarias.",
+   "referencia": "art. 6 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-007",
+   "enunciado": "¿Cuál es la medida más restrictiva de derechos en la enumeración del art. 7.1 LO 5/2000?",
+   "opciones": [
+    "Internamiento en régimen semiabierto.",
+    "Libertad vigilada.",
+    "Permanencia de fin de semana.",
+    "Internamiento en régimen cerrado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 7.1 LO 5/2000: las medidas se ordenan según la restricción de derechos que suponen.",
+   "referencia": "art. 7.1 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-008",
+   "enunciado": "¿Qué medida consiste en residir en el centro como domicilio habitual realizando todas las actividades en los servicios normalizados del entorno?",
+   "opciones": [
+    "Internamiento en régimen semiabierto.",
+    "Asistencia a un centro de día.",
+    "Internamiento en régimen abierto.",
+    "Convivencia con grupo educativo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7.1.c) LO 5/2000.",
+   "referencia": "art. 7.1.c) LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-009",
+   "enunciado": "En la medida de asistencia a un centro de día, la persona:",
+   "opciones": [
+    "Reside en el centro y sale solo los fines de semana.",
+    "Reside en su domicilio habitual y acude a un centro integrado en la comunidad.",
+    "Reside con otra familia distinta a la suya.",
+    "Permanece en su domicilio un máximo de 36 horas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 7.1.f) LO 5/2000.",
+   "referencia": "art. 7.1.f) LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-010",
+   "enunciado": "La permanencia de fin de semana supone permanecer en el domicilio o en un centro hasta un máximo de:",
+   "opciones": [
+    "Treinta y seis horas entre la tarde o noche del viernes y la noche del domingo.",
+    "Cuarenta y ocho horas desde el viernes a mediodía.",
+    "Veinticuatro horas del sábado.",
+    "Setenta y dos horas de viernes a lunes."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 7.1.g) LO 5/2000.",
+   "referencia": "art. 7.1.g) LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-011",
+   "enunciado": "¿Qué medida no puede imponerse sin el consentimiento del menor?",
+   "opciones": [
+    "Libertad vigilada.",
+    "Amonestación.",
+    "Internamiento terapéutico.",
+    "Prestaciones en beneficio de la comunidad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 7.1.k) LO 5/2000.",
+   "referencia": "art. 7.1.k) LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-012",
+   "enunciado": "La reprensión del menor llevada a cabo por el Juez para hacerle comprender la gravedad de los hechos es la medida de:",
+   "opciones": [
+    "Tareas socio-educativas.",
+    "Libertad vigilada.",
+    "Amonestación.",
+    "Inhabilitación absoluta."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7.1.m) LO 5/2000.",
+   "referencia": "art. 7.1.m) LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-013",
+   "enunciado": "¿Cuál de estas es una regla de conducta que puede imponerse con la libertad vigilada?",
+   "opciones": [
+    "Ingreso en un centro penitenciario.",
+    "Prohibición de ausentarse del lugar de residencia sin autorización judicial previa.",
+    "Pago de una multa al Estado.",
+    "Pérdida de la nacionalidad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 7.1.h).4.ª LO 5/2000.",
+   "referencia": "art. 7.1.h) LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-014",
+   "enunciado": "Las medidas de internamiento constan de dos periodos. El segundo se cumple en régimen de:",
+   "opciones": [
+    "Libertad vigilada.",
+    "Permanencia de fin de semana.",
+    "Internamiento abierto.",
+    "Tareas socio-educativas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 7.2 LO 5/2000: el Juez expresa la duración de cada periodo en la sentencia.",
+   "referencia": "art. 7.2 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-015",
+   "enunciado": "En una misma resolución, ¿se puede imponer a un menor más de una medida de la misma clase?",
+   "opciones": [
+    "Sí, si se trata de varios hechos.",
+    "Sí, con informe favorable del equipo técnico.",
+    "Sí, si lo solicita la acusación particular.",
+    "No, en ningún caso."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 7.4 LO 5/2000.",
+   "referencia": "art. 7.4 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-016",
+   "enunciado": "Si la medida se impone por un delito contra la libertad sexual (capítulos I y II del título VIII CP), el Juez impondrá de forma accesoria:",
+   "opciones": [
+    "Internamiento terapéutico en todo caso.",
+    "La inhabilitación absoluta.",
+    "Programas formativos de educación sexual y de educación en igualdad.",
+    "La privación del permiso de conducir."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7.5 LO 5/2000.",
+   "referencia": "art. 7.5 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-017",
+   "enunciado": "Según el principio acusatorio del art. 8 LO 5/2000, el Juez de Menores:",
+   "opciones": [
+    "Puede agravar la medida si lo aconseja el equipo técnico.",
+    "No puede imponer una medida más restrictiva ni por más tiempo que la solicitada por el Fiscal o el acusador particular.",
+    "Debe imponer siempre la medida pedida por la víctima.",
+    "Puede imponer cualquier medida con independencia de lo solicitado."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 8 LO 5/2000.",
+   "referencia": "art. 8 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-018",
+   "enunciado": "Para delitos menos graves, el internamiento en régimen cerrado solo cabe si:",
+   "opciones": [
+    "Se empleó violencia o intimidación o se generó grave riesgo para la vida o integridad física de las personas.",
+    "El menor tiene dieciséis años cumplidos.",
+    "Lo solicita la víctima.",
+    "El daño patrimonial supera cierta cuantía."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 9.2.b) LO 5/2000; también cabe para delitos graves o cometidos en grupo o banda.",
+   "referencia": "art. 9.2 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-019",
+   "enunciado": "¿Pueden sancionarse con internamiento en régimen cerrado las acciones u omisiones imprudentes?",
+   "opciones": [
+    "Sí, si el resultado es la muerte.",
+    "Sí, si el menor es reincidente.",
+    "Sí, si el menor es mayor de dieciséis años.",
+    "No."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 9.4 LO 5/2000.",
+   "referencia": "art. 9.4 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-020",
+   "enunciado": "Como regla general, la duración de las medidas no puede exceder de:",
+   "opciones": [
+    "Un año.",
+    "Tres años.",
+    "Dos años.",
+    "Cinco años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.3 LO 5/2000: se computa el tiempo cumplido en medida cautelar.",
+   "referencia": "art. 9.3 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-021",
+   "enunciado": "Con carácter general, las prestaciones en beneficio de la comunidad no pueden superar:",
+   "opciones": [
+    "Cincuenta horas.",
+    "Cien horas.",
+    "Ciento cincuenta horas.",
+    "Doscientas horas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 9.3 LO 5/2000.",
+   "referencia": "art. 9.3 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-022",
+   "enunciado": "Con carácter general, la permanencia de fin de semana no puede superar:",
+   "opciones": [
+    "Ocho fines de semana.",
+    "Cuatro fines de semana.",
+    "Doce fines de semana.",
+    "Dieciséis fines de semana."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 9.3 LO 5/2000.",
+   "referencia": "art. 9.3 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-023",
+   "enunciado": "En los supuestos del art. 9.2, si el menor tenía catorce o quince años al cometer los hechos, la medida puede alcanzar:",
+   "opciones": [
+    "Dos años.",
+    "Seis años.",
+    "Cinco años.",
+    "Tres años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 10.1.a) LO 5/2000.",
+   "referencia": "art. 10.1.a) LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-024",
+   "enunciado": "En los supuestos del art. 9.2, si el menor tenía dieciséis o diecisiete años, la duración máxima de la medida es de:",
+   "opciones": [
+    "Tres años.",
+    "Ocho años.",
+    "Seis años.",
+    "Diez años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 10.1.b) LO 5/2000.",
+   "referencia": "art. 10.1.b) LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-025",
+   "enunciado": "A efectos del art. 10.1.b) LO 5/2000, se consideran siempre supuestos de extrema gravedad aquellos en que se aprecie:",
+   "opciones": [
+    "Nocturnidad.",
+    "Reincidencia.",
+    "Ensañamiento.",
+    "Ánimo de lucro."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 10.1.b) LO 5/2000, último párrafo.",
+   "referencia": "art. 10.1.b) LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-026",
+   "enunciado": "Por un asesinato cometido con dieciséis o diecisiete años, el Juez debe imponer internamiento en régimen cerrado de:",
+   "opciones": [
+    "Uno a ocho años, complementado en su caso con libertad vigilada de hasta cinco años.",
+    "Uno a cinco años, complementado con libertad vigilada de hasta tres años.",
+    "Dos a diez años sin libertad vigilada.",
+    "Seis meses a seis años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 10.2.b) LO 5/2000.",
+   "referencia": "art. 10.2.b) LO 5/2000",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T20-027",
+   "enunciado": "Por un homicidio cometido con catorce o quince años, el Juez debe imponer internamiento en régimen cerrado de:",
+   "opciones": [
+    "Uno a ocho años, complementado con libertad vigilada de hasta cinco años.",
+    "Seis meses a dos años.",
+    "Tres a seis años.",
+    "Uno a cinco años, complementado en su caso con libertad vigilada de hasta tres años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 10.2.a) LO 5/2000.",
+   "referencia": "art. 10.2.a) LO 5/2000",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T20-028",
+   "enunciado": "En delitos de terrorismo, además de otras medidas, se impone al menor la inhabilitación absoluta por un tiempo superior al del internamiento en régimen cerrado de:",
+   "opciones": [
+    "Entre uno y cinco años.",
+    "Entre dos y diez años.",
+    "Entre cuatro y quince años.",
+    "Entre diez y veinte años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 10.3 LO 5/2000.",
+   "referencia": "art. 10.3 LO 5/2000",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T20-029",
+   "enunciado": "Si el menor que cumple internamiento en régimen cerrado alcanza los dieciocho años y su conducta no responde a los objetivos de la sentencia, el Juez:",
+   "opciones": [
+    "Debe dejar sin efecto la medida.",
+    "Puede ordenar, por auto motivado, que siga cumpliéndolo en un centro penitenciario.",
+    "Debe trasladarlo a un centro de día.",
+    "Debe sustituirla siempre por libertad vigilada."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 14.2 LO 5/2000.",
+   "referencia": "art. 14.2 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-030",
+   "enunciado": "¿A qué edad, como regla general, el internamiento en régimen cerrado pendiente se cumple en centro penitenciario?",
+   "opciones": [
+    "Veintiún años.",
+    "Dieciocho años.",
+    "Veinte años.",
+    "Veinticinco años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.3 LO 5/2000, salvo que excepcionalmente el Juez acuerde otra cosa.",
+   "referencia": "art. 14.3 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-031",
+   "enunciado": "Un delito menos grave cometido por un menor prescribe:",
+   "opciones": [
+    "A los tres meses.",
+    "A los tres años.",
+    "A los cinco años.",
+    "Al año."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 15.1.4.º LO 5/2000.",
+   "referencia": "art. 15.1 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-032",
+   "enunciado": "Un delito grave sancionado en el Código Penal con pena superior a diez años, cometido por un menor, prescribe:",
+   "opciones": [
+    "A los tres años.",
+    "Al año.",
+    "A los cinco años.",
+    "A los diez años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15.1.2.º LO 5/2000.",
+   "referencia": "art. 15.1 LO 5/2000",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T20-033",
+   "enunciado": "Las medidas de duración superior a dos años prescriben:",
+   "opciones": [
+    "A los dos años.",
+    "A los tres años.",
+    "Al año.",
+    "A los cinco años."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15.2 LO 5/2000.",
+   "referencia": "art. 15.2 LO 5/2000",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T20-034",
+   "enunciado": "¿Qué medidas prescriben al año según el art. 15.2 LO 5/2000?",
+   "opciones": [
+    "Amonestación, prestaciones en beneficio de la comunidad y permanencia de fin de semana.",
+    "Internamiento cerrado y semiabierto.",
+    "Libertad vigilada y convivencia con grupo educativo.",
+    "Inhabilitación absoluta y privación del permiso de conducir."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 15.2 LO 5/2000.",
+   "referencia": "art. 15.2 LO 5/2000",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T20-035",
+   "enunciado": "¿A quién corresponde la instrucción de los procedimientos de la LO 5/2000?",
+   "opciones": [
+    "Al Juez de Menores.",
+    "Al Juez de Instrucción.",
+    "Al Letrado de la Administración de Justicia.",
+    "Al Ministerio Fiscal."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 16.1 LO 5/2000.",
+   "referencia": "art. 16.1 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-036",
+   "enunciado": "La detención de un menor por funcionarios de policía debe terminar, como máximo, en:",
+   "opciones": [
+    "Setenta y dos horas, poniéndolo a disposición judicial.",
+    "Cuarenta y ocho horas, poniéndolo a disposición del Juez de Menores.",
+    "Veinticuatro horas, poniéndolo en libertad o a disposición del Ministerio Fiscal.",
+    "Doce horas, entregándolo a sus padres."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 17.4 LO 5/2000.",
+   "referencia": "art. 17.4 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-037",
+   "enunciado": "Puesto el menor detenido a disposición del Fiscal, este debe resolver sobre su situación dentro de:",
+   "opciones": [
+    "Las veinticuatro horas desde que lo recibe.",
+    "Las cuarenta y ocho horas a partir de la detención.",
+    "Las setenta y dos horas desde la detención.",
+    "Los cinco días siguientes."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.5 LO 5/2000.",
+   "referencia": "art. 17.5 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-038",
+   "enunciado": "A quién se notifica inmediatamente la detención de un menor y el lugar de custodia?",
+   "opciones": [
+    "A sus representantes legales y al Ministerio Fiscal.",
+    "Solo al Juez de Menores.",
+    "Al director del centro escolar.",
+    "A la entidad pública de protección exclusivamente."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 17.1 LO 5/2000; si es extranjero, también a las autoridades consulares en los casos previstos.",
+   "referencia": "art. 17.1 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-039",
+   "enunciado": "Si no están presentes quienes ejercen la patria potestad, tutela o guarda, la declaración del menor detenido se hace en presencia de:",
+   "opciones": [
+    "El Juez de Menores.",
+    "Un trabajador social del ayuntamiento.",
+    "El jefe de la unidad policial.",
+    "El Ministerio Fiscal, representado por persona distinta del instructor del expediente."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 17.2 LO 5/2000; siempre en presencia de su letrado.",
+   "referencia": "art. 17.2 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-040",
+   "enunciado": "Durante la detención, los menores deben estar custodiados:",
+   "opciones": [
+    "En los calabozos ordinarios junto a los adultos.",
+    "En su domicilio bajo vigilancia policial.",
+    "En dependencias adecuadas y separadas de las de los mayores de edad.",
+    "En un centro penitenciario de jóvenes."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 17.3 LO 5/2000.",
+   "referencia": "art. 17.3 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-041",
+   "enunciado": "¿Qué juez es competente para el hábeas corpus de un menor?",
+   "opciones": [
+    "El Juez de Menores del domicilio del menor.",
+    "El Juez de Instrucción del lugar donde se encuentre el menor privado de libertad.",
+    "El Juez Central de Menores.",
+    "El Juez de Paz del lugar de detención."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.6 LO 5/2000.",
+   "referencia": "art. 17.6 LO 5/2000",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T20-042",
+   "enunciado": "El Fiscal puede desistir de incoar el expediente cuando los hechos sean:",
+   "opciones": [
+    "Delitos menos graves sin violencia o intimidación en las personas.",
+    "Delitos graves cometidos sin armas.",
+    "Cualquier delito si lo pide la familia.",
+    "Delitos cometidos en grupo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 18 LO 5/2000; no cabe si el menor cometió antes hechos de la misma naturaleza.",
+   "referencia": "art. 18 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-043",
+   "enunciado": "Según el art. 19 LO 5/2000, se entiende producida la conciliación cuando:",
+   "opciones": [
+    "El menor paga una indemnización fijada por el Fiscal.",
+    "Los padres del menor firman un acuerdo con la policía.",
+    "El Juez dicta sentencia absolutoria.",
+    "El menor reconoce el daño, se disculpa ante la víctima y esta acepta las disculpas."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 19.2 LO 5/2000.",
+   "referencia": "art. 19.2 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-044",
+   "enunciado": "¿Quién realiza las funciones de mediación entre el menor y la víctima?",
+   "opciones": [
+    "El Ministerio Fiscal.",
+    "El Juez de Menores.",
+    "El equipo técnico.",
+    "La Policía Judicial."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 19.3 LO 5/2000.",
+   "referencia": "art. 19.3 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-045",
+   "enunciado": "Desde la incoación del expediente, el Fiscal requiere al menor y a sus representantes para que designen letrado en el plazo de:",
+   "opciones": [
+    "Veinticuatro horas.",
+    "Tres días.",
+    "Cinco días.",
+    "Diez días."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 22.2 LO 5/2000; si no lo hacen, se nombra de oficio del turno de especialistas.",
+   "referencia": "art. 22.2 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-046",
+   "enunciado": "¿Puede el Fiscal practicar por sí mismo diligencias restrictivas de derechos fundamentales en el expediente de menores?",
+   "opciones": [
+    "No, debe solicitarlas al Juez de Menores, que resuelve por auto motivado.",
+    "Sí, siempre que haya urgencia.",
+    "Sí, con autorización del equipo técnico.",
+    "Sí, si el menor es mayor de dieciséis años."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 23.3 LO 5/2000.",
+   "referencia": "art. 23.3 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-047",
+   "enunciado": "El equipo técnico debe entregar su informe al Fiscal en el plazo máximo de:",
+   "opciones": [
+    "Cinco días improrrogables.",
+    "Un mes, prorrogable por otro mes.",
+    "Tres días, prorrogables por tres más.",
+    "Diez días, prorrogable hasta un mes en casos de gran complejidad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 27.1 LO 5/2000.",
+   "referencia": "art. 27.1 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-048",
+   "enunciado": "¿Cuál de estas no figura entre las medidas cautelares del art. 28.1 LO 5/2000?",
+   "opciones": [
+    "Internamiento en centro en el régimen adecuado.",
+    "Libertad vigilada.",
+    "Prestaciones en beneficio de la comunidad.",
+    "Convivencia con otra persona, familia o grupo educativo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 28.1 LO 5/2000: también la prohibición de aproximarse o comunicarse con la víctima.",
+   "referencia": "art. 28.1 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-049",
+   "enunciado": "La medida cautelar de internamiento tiene una duración máxima de:",
+   "opciones": [
+    "Tres meses, prorrogables por otros tres.",
+    "Seis meses, prorrogables por otros tres como máximo.",
+    "Un año improrrogable.",
+    "Dos años, como las medidas definitivas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 28.3 LO 5/2000.",
+   "referencia": "art. 28.3 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-050",
+   "enunciado": "¿Ante quién se recurre en apelación la sentencia de un Juez de Menores?",
+   "opciones": [
+    "Ante la Audiencia Provincial, en el plazo de cinco días.",
+    "Ante el Tribunal Superior de Justicia, en diez días.",
+    "Ante el Tribunal Supremo, en quince días.",
+    "Ante el propio Juez, en tres días."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 41.1 LO 5/2000.",
+   "referencia": "art. 41.1 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-051",
+   "enunciado": "El Juez puede suspender la ejecución del fallo cuando la medida impuesta no supere:",
+   "opciones": [
+    "Un año, por un tiempo máximo de un año.",
+    "Tres años, por un tiempo máximo de cinco años.",
+    "Seis meses, por un tiempo máximo de un año.",
+    "Dos años, por un tiempo máximo de dos años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 40.1 LO 5/2000; la responsabilidad civil queda excluida de la suspensión.",
+   "referencia": "art. 40.1 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-052",
+   "enunciado": "¿A quién corresponde la ejecución de las medidas impuestas en sentencia firme por los Jueces de Menores?",
+   "opciones": [
+    "Al Ministerio del Interior.",
+    "A la Secretaría General de Instituciones Penitenciarias.",
+    "A las Comunidades Autónomas y a las Ciudades de Ceuta y Melilla.",
+    "A los ayuntamientos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 45.1 LO 5/2000.",
+   "referencia": "art. 45.1 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-053",
+   "enunciado": "Las medidas privativas de libertad impuestas a menores se ejecutan en:",
+   "opciones": [
+    "Módulos de jóvenes de los centros penitenciarios.",
+    "Centros específicos para menores infractores, distintos de los penitenciarios.",
+    "Comisarías habilitadas.",
+    "Centros de internamiento de extranjeros."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 54.1 LO 5/2000.",
+   "referencia": "art. 54.1 LO 5/2000",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T20-054",
+   "enunciado": "¿Qué tipo de contención prohíbe expresamente el art. 59.3 LO 5/2000 en los centros de menores?",
+   "opciones": [
+    "La sujeción de una persona a una cama articulada o a un objeto fijo o anclado.",
+    "La sujeción de las muñecas con equipos homologados.",
+    "La separación temporal del grupo.",
+    "El registro de ropas y enseres."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 59.3 LO 5/2000.",
+   "referencia": "art. 59.3 LO 5/2000",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T20-055",
+   "enunciado": "¿Quién ejercita, como regla general, la acción de responsabilidad civil en el procedimiento de menores?",
+   "opciones": [
+    "Exclusivamente el perjudicado.",
+    "El Juez de Menores de oficio.",
+    "La entidad pública de protección de menores.",
+    "El Ministerio Fiscal, salvo renuncia, ejercicio propio o reserva del perjudicado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 61.1 LO 5/2000.",
+   "referencia": "art. 61.1 LO 5/2000",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T20-056",
+   "enunciado": "¿Quiénes responden solidariamente con el menor de los daños y perjuicios causados?",
+   "opciones": [
+    "Solo el Estado.",
+    "El centro escolar en todo caso.",
+    "Sus padres, tutores, acogedores y guardadores legales o de hecho, por este orden.",
+    "Únicamente el propio menor con su patrimonio."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 61.3 LO 5/2000; el Juez puede moderar su responsabilidad si no hubo dolo o negligencia grave.",
+   "referencia": "art. 61.3 LO 5/2000",
+   "dificultad": 2
+  }
+ ]
+}
