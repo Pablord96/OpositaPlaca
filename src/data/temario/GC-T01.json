@@ -1,0 +1,610 @@
+{
+ "id": "GC-T01",
+ "cuerpo": "GC",
+ "numero": 1,
+ "bloque": 0,
+ "titulo": "Derechos humanos",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Textos refundidos del Convenio para la protección de los derechos y de las libertades fundamentales (Roma, 1950) y sus Protocolos (BOE de 6 de mayo de 1999, texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-10148"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "El Convenio Europeo de Derechos Humanos",
+   "puntos": [
+    "Convenio para la Protección de los Derechos Humanos y de las Libertades Fundamentales, firmado en Roma el 4 de noviembre de 1950 en el seno del Consejo de Europa; España lo ratificó en 1979 y el BOE publicó en 1999 su texto refundido.",
+    "Los Estados reconocen los derechos a toda persona dependiente de su jurisdicción (art. 1)."
+   ]
+  },
+  {
+   "titulo": "Derechos y libertades (título I)",
+   "puntos": [
+    "Vida, con excepciones por uso de fuerza absolutamente necesario (art. 2); prohibición de tortura y tratos inhumanos o degradantes (art. 3); de esclavitud y trabajo forzado (art. 4).",
+    "Libertad y seguridad, con supuestos tasados de privación de libertad (art. 5); proceso equitativo, público y en plazo razonable, presunción de inocencia y derechos del acusado (art. 6); no hay pena sin ley (art. 7).",
+    "Vida privada y familiar (8), pensamiento, conciencia y religión (9), expresión (10), reunión y asociación (11), matrimonio (12), recurso efectivo (13), no discriminación (14).",
+    "Derogación en guerra o peligro público, salvo arts. 2 (excepto actos lícitos de guerra), 3, 4.1 y 7, informando al Secretario General del Consejo de Europa (art. 15). Prohibición del abuso de derecho (art. 17)."
+   ]
+  },
+  {
+   "titulo": "Tribunal Europeo de Derechos Humanos (título II)",
+   "puntos": [
+    "Permanente; un juez por Estado parte, elegido por la Asamblea Parlamentaria de una terna, por nueve años y sin reelección (arts. 19 a 23).",
+    "Formaciones: juez único, Comités de 3, Salas de 7 y Gran Sala de 17 (art. 26).",
+    "Demandas individuales de personas, ONG o grupos que se consideren víctimas (art. 34), tras agotar los recursos internos y en cuatro meses; no se admiten demandas anónimas (art. 35).",
+    "Satisfacción equitativa (art. 41); las sentencias definitivas obligan y su ejecución la supervisa el Comité de Ministros (art. 46)."
+   ]
+  },
+  {
+   "titulo": "Protocolos",
+   "puntos": [
+    "Protocolo adicional: propiedad, instrucción y elecciones libres. Protocolo n.º 4: prisión por deudas, libertad de circulación, no expulsión de nacionales y prohibición de expulsiones colectivas de extranjeros. Protocolo n.º 6: abolición de la pena de muerte, salvo previsión para tiempo de guerra."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T01-001",
+   "enunciado": "¿Dónde y cuándo se firmó el Convenio Europeo de Derechos Humanos (CEDH)?",
+   "opciones": [
+    "En París, el 10 de diciembre de 1948.",
+    "En Roma, el 4 de noviembre de 1950.",
+    "En Estrasburgo, el 5 de mayo de 1949.",
+    "En Niza, el 7 de diciembre de 2000."
+   ],
+   "correcta": 1,
+   "explicacion": "Título del Convenio (texto refundido publicado en el BOE de 6 de mayo de 1999).",
+   "referencia": "BOE-A-1999-10148",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-002",
+   "enunciado": "¿En el marco de qué organización internacional se adoptó el CEDH?",
+   "opciones": [
+    "El Consejo de Europa.",
+    "La Unión Europea.",
+    "Las Naciones Unidas.",
+    "La OSCE."
+   ],
+   "correcta": 0,
+   "explicacion": "El Convenio remite al Secretario General y al Comité de Ministros del Consejo de Europa (arts. 15 y 46).",
+   "referencia": "arts. 15 y 46 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-003",
+   "enunciado": "Según el art. 1 CEDH, los Estados reconocen los derechos del Convenio a:",
+   "opciones": [
+    "Solo a sus nacionales.",
+    "Solo a los ciudadanos de la Unión Europea.",
+    "Solo a los residentes legales.",
+    "Toda persona dependiente de su jurisdicción."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 1 CEDH.",
+   "referencia": "art. 1 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-004",
+   "enunciado": "¿En cuál de estos casos no se considera infringido el derecho a la vida del art. 2 CEDH, si la fuerza es absolutamente necesaria?",
+   "opciones": [
+    "Para castigar una falta disciplinaria.",
+    "Para obtener una confesión.",
+    "Para reprimir, de acuerdo con la ley, una revuelta o insurrección.",
+    "Para disolver una reunión pacífica."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2.2 CEDH: también en legítima defensa de una persona y para detener o impedir la evasión de un detenido.",
+   "referencia": "art. 2.2 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-005",
+   "enunciado": "¿Qué prohíbe el art. 3 CEDH?",
+   "opciones": [
+    "La pena de prisión permanente.",
+    "La tortura y las penas o tratos inhumanos o degradantes.",
+    "La extradición en todo caso.",
+    "El trabajo de los presos."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3 CEDH.",
+   "referencia": "art. 3 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-006",
+   "enunciado": "Según el art. 4 CEDH, ¿cuál de estos no se considera trabajo forzado u obligatorio?",
+   "opciones": [
+    "El servicio exigido cuando una emergencia o calamidad amenaza la vida o el bienestar de la comunidad.",
+    "El trabajo impuesto a una persona por su origen étnico.",
+    "La servidumbre doméstica.",
+    "El trabajo no remunerado impuesto por un particular."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.3.c) CEDH; tampoco el trabajo normal de los presos ni el servicio militar.",
+   "referencia": "art. 4.3 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-007",
+   "enunciado": "¿Cuál de estos es un supuesto legítimo de privación de libertad según el art. 5.1 CEDH?",
+   "opciones": [
+    "La detención por opiniones políticas.",
+    "La detención por deudas civiles.",
+    "La detención indefinida sin causa.",
+    "El internamiento de una persona susceptible de propagar una enfermedad contagiosa."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 5.1.e) CEDH.",
+   "referencia": "art. 5.1 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-008",
+   "enunciado": "¿Qué artículo del CEDH reconoce el derecho a la libertad y a la seguridad?",
+   "opciones": [
+    "El artículo 3.",
+    "El artículo 6.",
+    "El artículo 5.",
+    "El artículo 8."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5 CEDH.",
+   "referencia": "art. 5 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-009",
+   "enunciado": "Según el art. 6 CEDH, toda persona tiene derecho a que su causa sea oída por un tribunal independiente e imparcial:",
+   "opciones": [
+    "En secreto y sin plazo.",
+    "Equitativa, públicamente y dentro de un plazo razonable.",
+    "Solo por escrito.",
+    "Ante un jurado en todo caso."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 6.1 CEDH.",
+   "referencia": "art. 6.1 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-010",
+   "enunciado": "¿Qué principio recoge el art. 6.2 CEDH?",
+   "opciones": [
+    "La presunción de inocencia.",
+    "El principio de legalidad penal.",
+    "El derecho al recurso.",
+    "El non bis in idem."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.2 CEDH.",
+   "referencia": "art. 6.2 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-011",
+   "enunciado": "Según el art. 6.3 CEDH, todo acusado tiene derecho a ser informado de la acusación:",
+   "opciones": [
+    "Solo al inicio del juicio oral.",
+    "Siempre en la lengua del tribunal.",
+    "Solo si lo solicita por escrito.",
+    "En el más breve plazo, en una lengua que comprenda y detalladamente."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 6.3.a) CEDH.",
+   "referencia": "art. 6.3 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-012",
+   "enunciado": "El principio «no hay pena sin ley» se recoge en el CEDH en el artículo:",
+   "opciones": [
+    "5.",
+    "6.",
+    "7.",
+    "13."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 7 CEDH.",
+   "referencia": "art. 7 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-013",
+   "enunciado": "¿Qué derecho reconoce el art. 8 CEDH?",
+   "opciones": [
+    "La libertad de expresión.",
+    "El respeto a la vida privada y familiar.",
+    "El derecho a contraer matrimonio.",
+    "La libertad de reunión."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 8 CEDH.",
+   "referencia": "art. 8 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-014",
+   "enunciado": "La libertad de pensamiento, de conciencia y de religión se recoge en el art.:",
+   "opciones": [
+    "9 CEDH.",
+    "10 CEDH.",
+    "11 CEDH.",
+    "14 CEDH."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 9 CEDH.",
+   "referencia": "art. 9 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-015",
+   "enunciado": "¿Qué artículo del CEDH reconoce el derecho a un recurso efectivo ante una instancia nacional?",
+   "opciones": [
+    "El artículo 6.",
+    "El artículo 34.",
+    "El artículo 41.",
+    "El artículo 13."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 13 CEDH.",
+   "referencia": "art. 13 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-016",
+   "enunciado": "La prohibición de discriminación en el goce de los derechos del Convenio está en el art.:",
+   "opciones": [
+    "12 CEDH.",
+    "17 CEDH.",
+    "14 CEDH.",
+    "3 CEDH."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14 CEDH.",
+   "referencia": "art. 14 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-017",
+   "enunciado": "¿En qué casos puede un Estado derogar obligaciones del CEDH según su art. 15?",
+   "opciones": [
+    "En cualquier crisis económica.",
+    "En caso de guerra o de otro peligro público que amenace la vida de la nación.",
+    "Cuando lo decida su Parlamento por mayoría simple.",
+    "Durante los procesos electorales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15.1 CEDH, en la medida estricta en que lo exija la situación.",
+   "referencia": "art. 15.1 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-018",
+   "enunciado": "¿Cuál de estos artículos no admite derogación ni siquiera en estado de urgencia?",
+   "opciones": [
+    "El art. 3, prohibición de la tortura.",
+    "El art. 5, libertad y seguridad.",
+    "El art. 8, vida privada.",
+    "El art. 11, reunión y asociación."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 15.2 CEDH: tampoco los arts. 2 (salvo actos lícitos de guerra), 4.1 y 7.",
+   "referencia": "art. 15.2 CEDH",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T01-019",
+   "enunciado": "¿A quién debe informar el Estado que ejerza el derecho de derogación del art. 15 CEDH?",
+   "opciones": [
+    "Al Secretario General de la ONU.",
+    "Al Presidente de la Comisión Europea.",
+    "Al Presidente del Tribunal de Justicia de la UE.",
+    "Al Secretario General del Consejo de Europa."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 15.3 CEDH.",
+   "referencia": "art. 15.3 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-020",
+   "enunciado": "¿Qué tribunal instituye el CEDH para asegurar el respeto de sus compromisos?",
+   "opciones": [
+    "El Tribunal de Justicia de la Unión Europea.",
+    "La Corte Internacional de Justicia.",
+    "El Tribunal Europeo de Derechos Humanos.",
+    "El Tribunal Penal Internacional."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 19 CEDH; funciona de manera permanente.",
+   "referencia": "art. 19 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-021",
+   "enunciado": "¿Cuántos jueces componen el Tribunal Europeo de Derechos Humanos?",
+   "opciones": [
+    "Quince.",
+    "Un número igual al de las Altas Partes Contratantes.",
+    "Diecisiete.",
+    "Nueve."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 20 CEDH.",
+   "referencia": "art. 20 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-022",
+   "enunciado": "¿Quién elige a los jueces del Tribunal Europeo de Derechos Humanos?",
+   "opciones": [
+    "La Asamblea Parlamentaria, de una lista de tres candidatos de cada Estado.",
+    "El Comité de Ministros por unanimidad.",
+    "Los Gobiernos de común acuerdo.",
+    "El Parlamento Europeo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 22 CEDH, por mayoría absoluta de votos.",
+   "referencia": "art. 22 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-023",
+   "enunciado": "¿Por cuánto tiempo son elegidos los jueces del TEDH?",
+   "opciones": [
+    "Seis años, renovables.",
+    "Cinco años, renovables una vez.",
+    "Doce años, sin reelección.",
+    "Nueve años, sin posibilidad de reelección."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 23.1 CEDH.",
+   "referencia": "art. 23.1 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-024",
+   "enunciado": "¿De cuántos jueces se compone la Gran Sala del TEDH?",
+   "opciones": [
+    "Siete.",
+    "Tres.",
+    "Diecisiete.",
+    "Quince."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 26.1 CEDH.",
+   "referencia": "art. 26.1 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-025",
+   "enunciado": "Las Salas del TEDH se componen, como regla general, de:",
+   "opciones": [
+    "Tres jueces.",
+    "Siete jueces.",
+    "Cinco jueces.",
+    "Nueve jueces."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 26.1 CEDH; los Comités son de tres jueces.",
+   "referencia": "art. 26.1 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-026",
+   "enunciado": "Cuando actúa como juez único, un juez del TEDH no puede examinar demandas contra:",
+   "opciones": [
+    "El Estado en cuya representación fue elegido.",
+    "Estados de la Unión Europea.",
+    "Estados vecinos del suyo.",
+    "Ningún Estado, porque el juez único no resuelve demandas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 26.3 CEDH.",
+   "referencia": "art. 26.3 CEDH",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T01-027",
+   "enunciado": "¿Quién puede presentar una demanda individual ante el TEDH?",
+   "opciones": [
+    "Solo los Estados parte.",
+    "Solo los abogados colegiados.",
+    "Solo los nacionales del Estado demandado.",
+    "Cualquier persona física, ONG o grupo de particulares que se considere víctima de una violación."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 34 CEDH.",
+   "referencia": "art. 34 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-028",
+   "enunciado": "¿Qué requisito previo exige el art. 35 CEDH para acudir al TEDH?",
+   "opciones": [
+    "Obtener autorización del Gobierno.",
+    "Haber acudido antes a la ONU.",
+    "Agotar las vías de recurso internas.",
+    "Tener una sentencia del TJUE."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 35.1 CEDH.",
+   "referencia": "art. 35.1 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-029",
+   "enunciado": "¿En qué plazo debe presentarse la demanda ante el TEDH desde la resolución interna definitiva?",
+   "opciones": [
+    "Seis meses.",
+    "Cuatro meses.",
+    "Un año.",
+    "Treinta días."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 35.1 CEDH, en la redacción vigente.",
+   "referencia": "art. 35.1 CEDH",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T01-030",
+   "enunciado": "¿Qué demandas individuales no admite el TEDH según el art. 35.2?",
+   "opciones": [
+    "Las anónimas.",
+    "Las presentadas por extranjeros.",
+    "Las presentadas por ONG.",
+    "Las redactadas en español."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 35.2.a) CEDH; tampoco las esencialmente iguales a otras ya examinadas sin hechos nuevos.",
+   "referencia": "art. 35.2 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-031",
+   "enunciado": "Si hay violación y el derecho interno solo permite repararla de forma imperfecta, el TEDH concederá:",
+   "opciones": [
+    "La anulación automática de la ley nacional.",
+    "La destitución de los jueces nacionales.",
+    "Una sanción penal al Estado.",
+    "Una satisfacción equitativa a la parte perjudicada."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 41 CEDH.",
+   "referencia": "art. 41 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-032",
+   "enunciado": "¿Qué órgano vela por la ejecución de las sentencias definitivas del TEDH?",
+   "opciones": [
+    "La Asamblea Parlamentaria.",
+    "El Tribunal Constitucional de cada Estado.",
+    "El Comité de Ministros del Consejo de Europa.",
+    "La Comisión Europea."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 46.2 CEDH.",
+   "referencia": "art. 46.2 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-033",
+   "enunciado": "Según el art. 46.1 CEDH, los Estados se comprometen a:",
+   "opciones": [
+    "Recurrir siempre ante el Comité de Ministros.",
+    "Acatar las sentencias definitivas del TEDH en los litigios en que sean partes.",
+    "Aplicar solo las sentencias favorables.",
+    "Ratificar cada sentencia en su Parlamento."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 46.1 CEDH.",
+   "referencia": "art. 46.1 CEDH",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-034",
+   "enunciado": "El Protocolo n.º 6 al CEDH se refiere a:",
+   "opciones": [
+    "La abolición de la pena de muerte.",
+    "La protección de la propiedad.",
+    "La libertad de circulación.",
+    "El derecho a la instrucción."
+   ],
+   "correcta": 0,
+   "explicacion": "Protocolo n.º 6, art. 1.",
+   "referencia": "Protocolo n.º 6 CEDH, art. 1",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T01-035",
+   "enunciado": "Según el Protocolo n.º 6, ¿puede un Estado prever la pena de muerte en algún caso?",
+   "opciones": [
+    "No, en ningún caso.",
+    "Sí, para delitos de terrorismo.",
+    "Sí, si lo aprueba un referéndum.",
+    "Sí, por actos cometidos en tiempo de guerra o de peligro inminente de guerra."
+   ],
+   "correcta": 3,
+   "explicacion": "Protocolo n.º 6, art. 2.",
+   "referencia": "Protocolo n.º 6 CEDH, art. 2",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T01-036",
+   "enunciado": "¿Qué derechos reconoce el Protocolo adicional (n.º 1) al CEDH?",
+   "opciones": [
+    "La abolición de la pena de muerte.",
+    "La prohibición de la prisión por deudas.",
+    "La protección de la propiedad, el derecho a la instrucción y el derecho a elecciones libres.",
+    "El derecho de asilo."
+   ],
+   "correcta": 2,
+   "explicacion": "Protocolo adicional, arts. 1 a 3.",
+   "referencia": "Protocolo adicional CEDH, arts. 1-3",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-037",
+   "enunciado": "La prohibición de la prisión por deudas y la libertad de circulación se recogen en:",
+   "opciones": [
+    "El Protocolo n.º 6 al CEDH.",
+    "El Protocolo n.º 4 al CEDH.",
+    "El artículo 5 del CEDH original.",
+    "El Protocolo adicional n.º 1."
+   ],
+   "correcta": 1,
+   "explicacion": "Protocolo n.º 4, arts. 1 y 2.",
+   "referencia": "Protocolo n.º 4 CEDH",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T01-038",
+   "enunciado": "¿Qué prohíbe el art. 4 del Protocolo n.º 4 al CEDH?",
+   "opciones": [
+    "Las expulsiones colectivas de extranjeros.",
+    "La expulsión de cualquier extranjero.",
+    "La extradición de nacionales.",
+    "La entrada de extranjeros sin visado."
+   ],
+   "correcta": 0,
+   "explicacion": "Protocolo n.º 4, art. 4.",
+   "referencia": "Protocolo n.º 4 CEDH, art. 4",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T01-039",
+   "enunciado": "El art. 17 CEDH prohíbe:",
+   "opciones": [
+    "La doble nacionalidad.",
+    "La objeción de conciencia.",
+    "La crítica a las autoridades.",
+    "El abuso de derecho para destruir los derechos o libertades reconocidos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 17 CEDH.",
+   "referencia": "art. 17 CEDH",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T01-040",
+   "enunciado": "¿Qué artículo del CEDH reconoce el derecho a contraer matrimonio?",
+   "opciones": [
+    "El artículo 8.",
+    "El artículo 14.",
+    "El artículo 12.",
+    "El artículo 9."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 12 CEDH.",
+   "referencia": "art. 12 CEDH",
+   "dificultad": 2
+  }
+ ]
+}

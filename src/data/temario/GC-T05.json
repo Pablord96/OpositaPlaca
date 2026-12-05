@@ -1,0 +1,665 @@
+{
+ "id": "GC-T05",
+ "cuerpo": "GC",
+ "numero": 5,
+ "bloque": 0,
+ "titulo": "Derecho de la Unión Europea",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Tratado de la Unión Europea y Tratado de Funcionamiento de la Unión Europea, versiones consolidadas (DOUE núm. 202, de 7 de junio de 2016)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Fundamentos de la Unión (arts. 1 a 6 TUE)",
+   "puntos": [
+    "La Unión se fundamenta en el TUE y el TFUE, con el mismo valor jurídico, y sucede a la Comunidad Europea (art. 1).",
+    "Valores: dignidad humana, libertad, democracia, igualdad, Estado de Derecho y derechos humanos, incluidos los de las minorías (art. 2).",
+    "Objetivos: paz, valores y bienestar; espacio de libertad, seguridad y justicia sin fronteras interiores; mercado interior; desarrollo sostenible; unión económica y monetaria (art. 3).",
+    "Competencias: lo no atribuido corresponde a los Estados; la seguridad nacional es responsabilidad exclusiva de cada Estado; principios de atribución, subsidiariedad y proporcionalidad; cooperación leal (arts. 4 y 5).",
+    "La Carta de Derechos Fundamentales tiene el mismo valor que los Tratados y la Unión se adherirá al Convenio Europeo de Derechos Humanos (art. 6)."
+   ]
+  },
+  {
+   "titulo": "Instituciones (arts. 10 a 19 TUE)",
+   "puntos": [
+    "Democracia representativa: los ciudadanos, en el Parlamento; los Estados, en el Consejo Europeo y en el Consejo (art. 10).",
+    "Siete instituciones: Parlamento Europeo, Consejo Europeo, Consejo, Comisión, TJUE, BCE y Tribunal de Cuentas (art. 13).",
+    "Parlamento: legisla y aprueba el presupuesto con el Consejo, elige al Presidente de la Comisión; máximo 750 más el Presidente, entre 6 y 96 por Estado, mandato de 5 años (art. 14).",
+    "Consejo Europeo: impulso político sin función legislativa; Jefes de Estado o de Gobierno, su Presidente y el de la Comisión; dos reuniones por semestre; consenso; Presidente por 2 años y medio renovable una vez (art. 15).",
+    "Consejo: un ministro por Estado; mayoría cualificada del 55 % de los miembros (al menos 15) y 65 % de la población; minoría de bloqueo de al menos 4 (art. 16).",
+    "Comisión: interés general, vela por los Tratados, ejecuta el presupuesto, tiene la iniciativa legislativa; mandato de 5 años (art. 17). Alto Representante: lo nombra el Consejo Europeo, preside el Consejo de Asuntos Exteriores y es Vicepresidente de la Comisión (art. 18).",
+    "TJUE: Tribunal de Justicia (un juez por Estado y abogados generales), Tribunal General y tribunales especializados; mandatos de 6 años (art. 19)."
+   ]
+  },
+  {
+   "titulo": "Otras disposiciones",
+   "puntos": [
+    "Cooperaciones reforzadas en competencias no exclusivas (art. 20 TUE).",
+    "Adhesión: Estado europeo que respete los valores del art. 2; decide el Consejo por unanimidad con aprobación del Parlamento (art. 49). Retirada: notificación al Consejo Europeo; sin acuerdo, salida a los dos años (art. 50).",
+    "Actos (art. 288 TFUE): reglamento (general, obligatorio y directamente aplicable), directiva (obliga en el resultado), decisión (obligatoria, para sus destinatarios si los designa), recomendaciones y dictámenes (no vinculantes). Procedimiento legislativo ordinario: Parlamento y Consejo a propuesta de la Comisión (art. 289)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T05-001",
+   "enunciado": "Según el art. 1 TUE, ¿en qué Tratados se fundamenta la Unión Europea?",
+   "opciones": [
+    "Solo en el Tratado de Lisboa.",
+    "En el Tratado de la Unión Europea y en el Tratado de Funcionamiento de la Unión Europea, con el mismo valor jurídico.",
+    "En el Tratado de Roma y el Acta Única.",
+    "En la Carta de Derechos Fundamentales exclusivamente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1 TUE.",
+   "referencia": "art. 1 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-002",
+   "enunciado": "¿A quién sustituye y sucede la Unión Europea según el art. 1 TUE?",
+   "opciones": [
+    "A la Comunidad Europea.",
+    "Al Consejo de Europa.",
+    "A la OTAN.",
+    "A la Asociación Europea de Libre Comercio."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1 TUE.",
+   "referencia": "art. 1 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-003",
+   "enunciado": "¿Cuál de estos no figura entre los valores de la Unión del art. 2 TUE?",
+   "opciones": [
+    "El Estado de Derecho.",
+    "La dignidad humana.",
+    "La democracia.",
+    "La economía planificada."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2 TUE: dignidad humana, libertad, democracia, igualdad, Estado de Derecho y derechos humanos.",
+   "referencia": "art. 2 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-004",
+   "enunciado": "Según el art. 3 TUE, la Unión tiene como finalidad promover:",
+   "opciones": [
+    "La unión militar de los Estados.",
+    "Una moneda única para todo el mundo.",
+    "La paz, sus valores y el bienestar de sus pueblos.",
+    "La supresión de los Estados nacionales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3.1 TUE.",
+   "referencia": "art. 3.1 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-005",
+   "enunciado": "El espacio de libertad, seguridad y justicia sin fronteras interiores que ofrece la Unión incluye medidas en materia de:",
+   "opciones": [
+    "Defensa nacional y servicio militar.",
+    "Control de fronteras exteriores, asilo, inmigración y lucha contra la delincuencia.",
+    "Educación primaria obligatoria.",
+    "Organización territorial de los Estados."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3.2 TUE.",
+   "referencia": "art. 3.2 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-006",
+   "enunciado": "Según el art. 4 TUE, toda competencia no atribuida a la Unión en los Tratados corresponde a:",
+   "opciones": [
+    "Los Estados miembros.",
+    "La Comisión Europea.",
+    "El Parlamento Europeo.",
+    "El Tribunal de Justicia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.1 y 5.2 TUE.",
+   "referencia": "art. 4.1 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-007",
+   "enunciado": "Según el art. 4.2 TUE, la seguridad nacional es responsabilidad:",
+   "opciones": [
+    "Compartida con la Unión.",
+    "Exclusiva de la Unión.",
+    "De la OTAN.",
+    "Exclusiva de cada Estado miembro."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 4.2 TUE.",
+   "referencia": "art. 4.2 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-008",
+   "enunciado": "¿Qué principio rige la delimitación de las competencias de la Unión?",
+   "opciones": [
+    "El principio de subsidiariedad.",
+    "El principio de proporcionalidad.",
+    "El principio de atribución.",
+    "El principio de primacía."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 5.1 TUE: el ejercicio se rige por subsidiariedad y proporcionalidad.",
+   "referencia": "art. 5.1 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-009",
+   "enunciado": "Según el principio de subsidiariedad, en los ámbitos que no son de su competencia exclusiva la Unión interviene:",
+   "opciones": [
+    "Siempre que lo pida la Comisión.",
+    "Solo si los objetivos no pueden alcanzarse suficientemente por los Estados y se logran mejor a escala de la Unión.",
+    "En todo caso, con preferencia sobre los Estados.",
+    "Nunca."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 5.3 TUE.",
+   "referencia": "art. 5.3 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-010",
+   "enunciado": "¿Qué valor jurídico tiene la Carta de los Derechos Fundamentales de la Unión Europea?",
+   "opciones": [
+    "El mismo que los Tratados.",
+    "Inferior al de los reglamentos.",
+    "Meramente declarativo.",
+    "Superior al de los Tratados."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 6.1 TUE.",
+   "referencia": "art. 6.1 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-011",
+   "enunciado": "¿A qué Convenio se adherirá la Unión según el art. 6.2 TUE?",
+   "opciones": [
+    "Al Tratado del Atlántico Norte.",
+    "Al Convenio de Schengen.",
+    "A la Convención de Viena sobre relaciones diplomáticas.",
+    "Al Convenio Europeo para la Protección de los Derechos Humanos y de las Libertades Fundamentales."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 6.2 TUE.",
+   "referencia": "art. 6.2 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-012",
+   "enunciado": "Según el art. 10 TUE, el funcionamiento de la Unión se basa en:",
+   "opciones": [
+    "La democracia directa.",
+    "El sistema presidencialista.",
+    "La democracia representativa.",
+    "La representación corporativa."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 10.1 TUE.",
+   "referencia": "art. 10.1 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-013",
+   "enunciado": "¿A través de qué institución están directamente representados los ciudadanos en la Unión?",
+   "opciones": [
+    "El Consejo Europeo.",
+    "El Parlamento Europeo.",
+    "La Comisión Europea.",
+    "El Comité de las Regiones."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 10.2 TUE.",
+   "referencia": "art. 10.2 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-014",
+   "enunciado": "¿Cuál de estas no es una institución de la Unión según el art. 13 TUE?",
+   "opciones": [
+    "El Comité Económico y Social.",
+    "El Tribunal de Cuentas.",
+    "El Banco Central Europeo.",
+    "El Consejo Europeo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 13.1 TUE: Parlamento, Consejo Europeo, Consejo, Comisión, TJUE, BCE y Tribunal de Cuentas.",
+   "referencia": "art. 13.1 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-015",
+   "enunciado": "¿Cuántas instituciones enumera el art. 13 TUE?",
+   "opciones": [
+    "Cinco.",
+    "Seis.",
+    "Nueve.",
+    "Siete."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 13.1 TUE.",
+   "referencia": "art. 13.1 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-016",
+   "enunciado": "¿Quién elige al Presidente de la Comisión?",
+   "opciones": [
+    "El Consejo.",
+    "El Tribunal de Justicia.",
+    "El Parlamento Europeo.",
+    "Los ciudadanos por sufragio directo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14.1 TUE.",
+   "referencia": "art. 14.1 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-017",
+   "enunciado": "¿Qué número máximo de miembros fija el art. 14.2 TUE para el Parlamento Europeo?",
+   "opciones": [
+    "Seiscientos, más el Presidente.",
+    "Setecientos cincuenta, más el Presidente.",
+    "Ochocientos.",
+    "Setecientos, incluido el Presidente."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 14.2 TUE.",
+   "referencia": "art. 14.2 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-018",
+   "enunciado": "¿Cuál es el número mínimo y máximo de diputados al Parlamento Europeo por Estado miembro?",
+   "opciones": [
+    "Mínimo seis y máximo noventa y seis.",
+    "Mínimo uno y máximo cien.",
+    "Mínimo cuatro y máximo ochenta.",
+    "Mínimo diez y máximo setenta y cinco."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 14.2 TUE.",
+   "referencia": "art. 14.2 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-019",
+   "enunciado": "¿Por cuánto tiempo son elegidos los diputados al Parlamento Europeo?",
+   "opciones": [
+    "Cuatro años.",
+    "Seis años.",
+    "Dos años y medio.",
+    "Cinco años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 14.3 TUE, por sufragio universal directo, libre y secreto.",
+   "referencia": "art. 14.3 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-020",
+   "enunciado": "¿Qué institución da a la Unión los impulsos necesarios y define sus orientaciones políticas generales sin ejercer función legislativa?",
+   "opciones": [
+    "El Consejo.",
+    "La Comisión.",
+    "El Consejo Europeo.",
+    "El Parlamento Europeo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 15.1 TUE.",
+   "referencia": "art. 15.1 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-021",
+   "enunciado": "¿Cuántas veces se reúne ordinariamente el Consejo Europeo?",
+   "opciones": [
+    "Una vez al mes.",
+    "Dos veces por semestre.",
+    "Una vez al año.",
+    "Cuatro veces por semestre."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 15.3 TUE.",
+   "referencia": "art. 15.3 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-022",
+   "enunciado": "Salvo que los Tratados dispongan otra cosa, el Consejo Europeo se pronuncia:",
+   "opciones": [
+    "Por consenso.",
+    "Por mayoría simple.",
+    "Por mayoría cualificada.",
+    "Por unanimidad de los ministros."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 15.4 TUE.",
+   "referencia": "art. 15.4 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-023",
+   "enunciado": "¿Cuál es el mandato del Presidente del Consejo Europeo?",
+   "opciones": [
+    "Cinco años, renovable una vez.",
+    "Seis meses rotatorios.",
+    "Cuatro años sin renovación.",
+    "Dos años y medio, renovable una sola vez."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 15.5 TUE; lo elige el Consejo Europeo por mayoría cualificada.",
+   "referencia": "art. 15.5 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-024",
+   "enunciado": "¿Qué institución ejerce conjuntamente con el Parlamento Europeo la función legislativa y presupuestaria?",
+   "opciones": [
+    "El Consejo Europeo.",
+    "La Comisión.",
+    "El Consejo.",
+    "El Tribunal de Cuentas."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 16.1 TUE.",
+   "referencia": "art. 16.1 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-025",
+   "enunciado": "¿Cómo está compuesto el Consejo?",
+   "opciones": [
+    "Por los Jefes de Estado o de Gobierno.",
+    "Por un representante de cada Estado miembro de rango ministerial.",
+    "Por un comisario de cada Estado.",
+    "Por diputados nacionales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 16.2 TUE.",
+   "referencia": "art. 16.2 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-026",
+   "enunciado": "Desde el 1 de noviembre de 2014, la mayoría cualificada en el Consejo exige como mínimo:",
+   "opciones": [
+    "El 55 % de los miembros, al menos quince, que representen el 65 % de la población.",
+    "El 50 % de los miembros y el 50 % de la población.",
+    "Dos tercios de los miembros.",
+    "El 65 % de los miembros y el 55 % de la población."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 16.4 TUE.",
+   "referencia": "art. 16.4 TUE",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T05-027",
+   "enunciado": "Una minoría de bloqueo en el Consejo debe estar compuesta por al menos:",
+   "opciones": [
+    "Tres miembros.",
+    "Cinco miembros.",
+    "Diez miembros.",
+    "Cuatro miembros del Consejo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 16.4 TUE.",
+   "referencia": "art. 16.4 TUE",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T05-028",
+   "enunciado": "¿Qué institución vela por la aplicación de los Tratados y ejecuta el presupuesto?",
+   "opciones": [
+    "El Consejo.",
+    "El Parlamento Europeo.",
+    "La Comisión.",
+    "El Banco Central Europeo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 17.1 TUE.",
+   "referencia": "art. 17.1 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-029",
+   "enunciado": "Salvo que los Tratados dispongan otra cosa, los actos legislativos de la Unión solo pueden adoptarse a propuesta de:",
+   "opciones": [
+    "El Consejo Europeo.",
+    "La Comisión.",
+    "El Parlamento Europeo.",
+    "Cualquier Estado miembro."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 17.2 TUE.",
+   "referencia": "art. 17.2 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-030",
+   "enunciado": "¿Cuál es el mandato de la Comisión?",
+   "opciones": [
+    "Cinco años.",
+    "Cuatro años.",
+    "Seis años.",
+    "Dos años y medio."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 17.3 TUE.",
+   "referencia": "art. 17.3 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-031",
+   "enunciado": "¿Quién nombra al Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad?",
+   "opciones": [
+    "El Parlamento Europeo por mayoría absoluta.",
+    "El Consejo por unanimidad.",
+    "La Comisión a propuesta de su Presidente.",
+    "El Consejo Europeo por mayoría cualificada, con la aprobación del Presidente de la Comisión."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 18.1 TUE.",
+   "referencia": "art. 18.1 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-032",
+   "enunciado": "El Alto Representante preside:",
+   "opciones": [
+    "El Consejo Europeo.",
+    "La Comisión.",
+    "El Consejo de Asuntos Exteriores.",
+    "El Parlamento Europeo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 18.3 TUE; además es uno de los Vicepresidentes de la Comisión.",
+   "referencia": "art. 18.3 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-033",
+   "enunciado": "¿Qué órganos comprende el Tribunal de Justicia de la Unión Europea?",
+   "opciones": [
+    "El Tribunal Europeo de Derechos Humanos y el Tribunal de Cuentas.",
+    "El Tribunal de Justicia, el Tribunal General y los tribunales especializados.",
+    "El Tribunal Penal Internacional y el Tribunal de Justicia.",
+    "Los tribunales supremos nacionales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 19.1 TUE.",
+   "referencia": "art. 19.1 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-034",
+   "enunciado": "¿Cuántos jueces por Estado miembro tiene el Tribunal de Justicia?",
+   "opciones": [
+    "Uno, asistido por abogados generales.",
+    "Dos.",
+    "Tres.",
+    "Uno por cada diez millones de habitantes."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 19.2 TUE.",
+   "referencia": "art. 19.2 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-035",
+   "enunciado": "¿Por cuánto tiempo son nombrados los jueces del Tribunal de Justicia?",
+   "opciones": [
+    "Cinco años.",
+    "Nueve años.",
+    "Cuatro años.",
+    "Seis años."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 19.2 TUE, de común acuerdo por los Gobiernos de los Estados miembros.",
+   "referencia": "art. 19.2 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-036",
+   "enunciado": "Las cooperaciones reforzadas del art. 20 TUE solo pueden establecerse en el marco de:",
+   "opciones": [
+    "Las competencias exclusivas de la Unión.",
+    "La política monetaria.",
+    "Las competencias no exclusivas de la Unión.",
+    "Las competencias exclusivas de los Estados."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 20.1 TUE.",
+   "referencia": "art. 20.1 TUE",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T05-037",
+   "enunciado": "¿Qué requisito debe cumplir un Estado europeo para solicitar el ingreso en la Unión?",
+   "opciones": [
+    "Pertenecer a la OTAN.",
+    "Respetar los valores del art. 2 TUE y comprometerse a promoverlos.",
+    "Tener el euro como moneda.",
+    "Tener más de cinco millones de habitantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 49 TUE.",
+   "referencia": "art. 49 TUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-038",
+   "enunciado": "La solicitud de ingreso en la Unión se dirige al Consejo, que se pronuncia:",
+   "opciones": [
+    "Por unanimidad, tras consultar a la Comisión y con la aprobación del Parlamento Europeo.",
+    "Por mayoría cualificada, sin consultar a nadie.",
+    "Por mayoría simple tras un referéndum europeo.",
+    "Por consenso del Consejo Europeo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 49 TUE.",
+   "referencia": "art. 49 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-039",
+   "enunciado": "El Estado miembro que decide retirarse de la Unión notifica su intención a:",
+   "opciones": [
+    "El Parlamento Europeo.",
+    "La Comisión.",
+    "El Tribunal de Justicia.",
+    "El Consejo Europeo."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 50.2 TUE.",
+   "referencia": "art. 50.2 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-040",
+   "enunciado": "A falta de acuerdo de retirada, los Tratados dejan de aplicarse al Estado que se retira a los:",
+   "opciones": [
+    "Seis meses.",
+    "Cinco años.",
+    "Dos años de la notificación, salvo prórroga unánime del Consejo Europeo.",
+    "Diez años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 50.3 TUE.",
+   "referencia": "art. 50.3 TUE",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T05-041",
+   "enunciado": "Según el art. 288 TFUE, el acto de alcance general, obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro es:",
+   "opciones": [
+    "La directiva.",
+    "El reglamento.",
+    "La decisión.",
+    "La recomendación."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 288 TFUE.",
+   "referencia": "art. 288 TFUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-042",
+   "enunciado": "¿Qué acto obliga al Estado destinatario en cuanto al resultado, dejándole la elección de la forma y los medios?",
+   "opciones": [
+    "La directiva.",
+    "El reglamento.",
+    "El dictamen.",
+    "La decisión."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 288 TFUE.",
+   "referencia": "art. 288 TFUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-043",
+   "enunciado": "¿Qué actos de la Unión no son vinculantes según el art. 288 TFUE?",
+   "opciones": [
+    "Los reglamentos y las directivas.",
+    "Las decisiones.",
+    "Las directivas y las decisiones.",
+    "Las recomendaciones y los dictámenes."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 288 TFUE.",
+   "referencia": "art. 288 TFUE",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T05-044",
+   "enunciado": "El procedimiento legislativo ordinario consiste en la adopción conjunta, a propuesta de la Comisión, por:",
+   "opciones": [
+    "El Consejo Europeo y la Comisión.",
+    "El Consejo y el Tribunal de Justicia.",
+    "El Parlamento Europeo y el Consejo.",
+    "El Parlamento Europeo y los Parlamentos nacionales."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 289.1 TFUE.",
+   "referencia": "art. 289 TFUE",
+   "dificultad": 2
+  }
+ ]
+}

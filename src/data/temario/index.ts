@@ -3,9 +3,12 @@
  * no lo edites a mano. Cada tema se valida con validarTema en npm test.
  */
 import type { Tema } from '@/domain/temario';
+import GC_T01 from './GC-T01.json';
 import GC_T02 from './GC-T02.json';
 import GC_T03 from './GC-T03.json';
 import GC_T04 from './GC-T04.json';
+import GC_T05 from './GC-T05.json';
+import GC_T06 from './GC-T06.json';
 import GC_T07 from './GC-T07.json';
 import GC_T08 from './GC-T08.json';
 import GC_T09 from './GC-T09.json';
@@ -16,6 +19,7 @@ import GC_T13 from './GC-T13.json';
 import GC_T14 from './GC-T14.json';
 import GC_T15 from './GC-T15.json';
 import GC_T16 from './GC-T16.json';
+import GC_T17 from './GC-T17.json';
 import GC_T18 from './GC-T18.json';
 import GC_T19 from './GC-T19.json';
 import GC_T20 from './GC-T20.json';
@@ -51,9 +55,12 @@ import PN_T26 from './PN-T26.json';
 import PN_T43 from './PN-T43.json';
 
 export const TEMARIO: Tema[] = [
+  GC_T01 as Tema,
   GC_T02 as Tema,
   GC_T03 as Tema,
   GC_T04 as Tema,
+  GC_T05 as Tema,
+  GC_T06 as Tema,
   GC_T07 as Tema,
   GC_T08 as Tema,
   GC_T09 as Tema,
@@ -64,6 +71,7 @@ export const TEMARIO: Tema[] = [
   GC_T14 as Tema,
   GC_T15 as Tema,
   GC_T16 as Tema,
+  GC_T17 as Tema,
   GC_T18 as Tema,
   GC_T19 as Tema,
   GC_T20 as Tema,

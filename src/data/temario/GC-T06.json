@@ -1,0 +1,563 @@
+{
+ "id": "GC-T06",
+ "cuerpo": "GC",
+ "numero": 6,
+ "bloque": 0,
+ "titulo": "Instituciones internacionales",
+ "convocatoria": "Resolución 160/38243/2026, de 5 de mayo, de la Dirección General de la Guardia Civil (BOE nº 112, de 8 de mayo de 2026)",
+ "actualizado": "2026-12-04",
+ "fuentes": [
+  {
+   "titulo": "Carta de las Naciones Unidas y Estatuto de la Corte Internacional de Justicia (BOE de 16 de noviembre de 1990, junto a la declaración española de aceptación de la jurisdicción obligatoria de la Corte)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-27553"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "La Carta de las Naciones Unidas: propósitos, principios y miembros",
+   "puntos": [
+    "Propósitos: mantener la paz y la seguridad internacionales, fomentar relaciones de amistad basadas en la igualdad de derechos y la libre determinación, cooperar en problemas económicos, sociales, culturales y humanitarios y armonizar los esfuerzos de las naciones (art. 1).",
+    "Principios: igualdad soberana, buena fe, arreglo pacífico de controversias, abstención de la amenaza o el uso de la fuerza (art. 2).",
+    "Miembros originarios: los de la Conferencia de San Francisco o la Declaración de 1942 (art. 3). Nuevos miembros: los admite la Asamblea General a recomendación del Consejo de Seguridad (art. 4)."
+   ]
+  },
+  {
+   "titulo": "Órganos principales (art. 7)",
+   "puntos": [
+    "Asamblea General: todos los Miembros, hasta cinco representantes y un voto cada uno; cuestiones importantes por dos tercios de presentes y votantes (arts. 9 y 18).",
+    "Consejo de Seguridad: 15 miembros, 5 permanentes (China, Francia, Rusia, Reino Unido y EE. UU.) y 10 no permanentes elegidos por la Asamblea por dos años; responsabilidad primordial en la paz y la seguridad; sus decisiones obligan; procedimiento con 9 votos y fondo con 9 votos que incluyan a todos los permanentes (arts. 23 a 27).",
+    "Legítima defensa individual o colectiva ante un ataque armado, hasta que actúe el Consejo de Seguridad (art. 51).",
+    "ECOSOC: 54 miembros elegidos por tres años (art. 61). Consejo de Administración Fiduciaria (art. 86).",
+    "Corte Internacional de Justicia: órgano judicial principal; todos los Miembros son parte en su Estatuto (arts. 92 y 93). Secretaría: el Secretario General, nombrado por la Asamblea a recomendación del Consejo, es el más alto funcionario administrativo (art. 97).",
+    "Reforma de la Carta: dos tercios de la Asamblea y ratificación de dos tercios de los Miembros, incluidos todos los permanentes (art. 108)."
+   ]
+  },
+  {
+   "titulo": "Estatuto de la Corte Internacional de Justicia",
+   "puntos": [
+    "15 magistrados independientes, sin dos del mismo Estado, por nueve años y reelegibles (arts. 2, 3 y 13).",
+    "Solo los Estados pueden ser partes en casos contenciosos (art. 34). Jurisdicción obligatoria por declaración con reciprocidad (art. 36.2); España la aceptó en 1990."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "GC-T06-001",
+   "enunciado": "Según el art. 1 de la Carta de las Naciones Unidas, el primero de los propósitos de la Organización es:",
+   "opciones": [
+    "Crear una moneda mundial.",
+    "Mantener la paz y la seguridad internacionales.",
+    "Establecer un ejército mundial permanente.",
+    "Unificar las legislaciones nacionales."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 1.1 Carta ONU.",
+   "referencia": "art. 1 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-002",
+   "enunciado": "¿En qué principio está basada la Organización de las Naciones Unidas según el art. 2.1 de la Carta?",
+   "opciones": [
+    "La igualdad soberana de todos sus Miembros.",
+    "La primacía de los miembros permanentes.",
+    "El voto ponderado por población.",
+    "La supremacía del Secretario General."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2.1 Carta ONU.",
+   "referencia": "art. 2.1 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-003",
+   "enunciado": "Según el art. 2.3 de la Carta, los Miembros arreglarán sus controversias internacionales:",
+   "opciones": [
+    "Por la fuerza si es necesario.",
+    "Solo mediante el Consejo de Seguridad.",
+    "Mediante sanciones económicas unilaterales.",
+    "Por medios pacíficos."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 2.3 Carta ONU.",
+   "referencia": "art. 2.3 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-004",
+   "enunciado": "¿Quiénes son Miembros originarios de la ONU según el art. 3 de la Carta?",
+   "opciones": [
+    "Los cinco miembros permanentes del Consejo de Seguridad.",
+    "Los Estados europeos y americanos.",
+    "Los Estados que participaron en la Conferencia de San Francisco o firmaron la Declaración de 1 de enero de 1942 y ratificaron la Carta.",
+    "Todos los Estados existentes en 1945."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 3 Carta ONU.",
+   "referencia": "art. 3 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-005",
+   "enunciado": "La admisión de nuevos Miembros en la ONU se decide por:",
+   "opciones": [
+    "El Consejo de Seguridad en exclusiva.",
+    "La Asamblea General a recomendación del Consejo de Seguridad.",
+    "El Secretario General.",
+    "La Corte Internacional de Justicia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.2 Carta ONU.",
+   "referencia": "art. 4.2 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-006",
+   "enunciado": "¿Cuál de estos no es un órgano principal de las Naciones Unidas según el art. 7?",
+   "opciones": [
+    "La Organización Mundial de la Salud.",
+    "El Consejo Económico y Social.",
+    "La Secretaría.",
+    "El Consejo de Administración Fiduciaria."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 7.1 Carta ONU: Asamblea General, Consejo de Seguridad, ECOSOC, Consejo de Administración Fiduciaria, CIJ y Secretaría.",
+   "referencia": "art. 7.1 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-007",
+   "enunciado": "¿Cuántos órganos principales enumera el art. 7 de la Carta de la ONU?",
+   "opciones": [
+    "Cinco.",
+    "Siete.",
+    "Cuatro.",
+    "Seis."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 7.1 Carta ONU.",
+   "referencia": "art. 7.1 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-008",
+   "enunciado": "¿Por quiénes está integrada la Asamblea General?",
+   "opciones": [
+    "Por quince Miembros elegidos.",
+    "Por los miembros permanentes.",
+    "Por todos los Miembros de las Naciones Unidas.",
+    "Por cincuenta y cuatro Miembros."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 9.1 Carta ONU.",
+   "referencia": "art. 9.1 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-009",
+   "enunciado": "¿Cuántos representantes puede tener como máximo cada Miembro en la Asamblea General?",
+   "opciones": [
+    "Uno.",
+    "Cinco.",
+    "Tres.",
+    "Diez."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 9.2 Carta ONU; cada Miembro tiene un voto (art. 18.1).",
+   "referencia": "art. 9.2 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-010",
+   "enunciado": "Las decisiones de la Asamblea General en cuestiones importantes se toman por:",
+   "opciones": [
+    "Mayoría de dos tercios de los miembros presentes y votantes.",
+    "Unanimidad.",
+    "Mayoría simple.",
+    "Mayoría absoluta de todos los Miembros."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 18.2 Carta ONU.",
+   "referencia": "art. 18.2 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-011",
+   "enunciado": "¿Cuál de estas es una cuestión importante que la Asamblea General decide por mayoría de dos tercios?",
+   "opciones": [
+    "La elección de su Presidente por sorteo.",
+    "La aprobación de las actas de cada sesión.",
+    "El orden de intervención de los oradores.",
+    "La admisión de nuevos Miembros."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 18.2 Carta ONU: también la elección de miembros no permanentes del Consejo de Seguridad y del ECOSOC, entre otras.",
+   "referencia": "art. 18.2 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-012",
+   "enunciado": "¿De cuántos miembros se compone el Consejo de Seguridad?",
+   "opciones": [
+    "Cinco.",
+    "Diez.",
+    "Quince.",
+    "Cincuenta y cuatro."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 23.1 Carta ONU.",
+   "referencia": "art. 23.1 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-013",
+   "enunciado": "¿Cuántos miembros permanentes tiene el Consejo de Seguridad?",
+   "opciones": [
+    "Diez.",
+    "Cinco.",
+    "Tres.",
+    "Siete."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 23.1 Carta ONU.",
+   "referencia": "art. 23.1 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-014",
+   "enunciado": "¿Cuál de estos Estados es miembro permanente del Consejo de Seguridad según el art. 23 de la Carta?",
+   "opciones": [
+    "Francia.",
+    "Alemania.",
+    "Japón.",
+    "España."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 23.1 Carta ONU: China, Francia, la URSS (hoy Rusia), Reino Unido y Estados Unidos.",
+   "referencia": "art. 23.1 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-015",
+   "enunciado": "¿Quién elige a los diez miembros no permanentes del Consejo de Seguridad?",
+   "opciones": [
+    "Los miembros permanentes.",
+    "El Secretario General.",
+    "El ECOSOC.",
+    "La Asamblea General."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 23.1 Carta ONU.",
+   "referencia": "art. 23.1 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-016",
+   "enunciado": "Los miembros no permanentes del Consejo de Seguridad son elegidos por un periodo de:",
+   "opciones": [
+    "Un año.",
+    "Tres años.",
+    "Dos años.",
+    "Cinco años."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 23.2 Carta ONU.",
+   "referencia": "art. 23.2 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-017",
+   "enunciado": "¿A qué órgano confieren los Miembros la responsabilidad primordial de mantener la paz y la seguridad internacionales?",
+   "opciones": [
+    "A la Asamblea General.",
+    "Al Consejo de Seguridad.",
+    "A la Corte Internacional de Justicia.",
+    "Al Secretario General."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 24.1 Carta ONU.",
+   "referencia": "art. 24.1 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-018",
+   "enunciado": "Según el art. 25 de la Carta, los Miembros convienen en aceptar y cumplir las decisiones de:",
+   "opciones": [
+    "El Consejo de Seguridad.",
+    "La Asamblea General.",
+    "El ECOSOC.",
+    "El Consejo de Administración Fiduciaria."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 25 Carta ONU.",
+   "referencia": "art. 25 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-019",
+   "enunciado": "Las decisiones del Consejo de Seguridad sobre cuestiones de procedimiento requieren:",
+   "opciones": [
+    "La unanimidad.",
+    "El voto afirmativo de los cinco permanentes.",
+    "Mayoría simple de ocho miembros.",
+    "El voto afirmativo de nueve miembros."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 27.2 Carta ONU.",
+   "referencia": "art. 27.2 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-020",
+   "enunciado": "Las decisiones del Consejo de Seguridad sobre cuestiones no procedimentales requieren:",
+   "opciones": [
+    "Nueve votos afirmativos, sin más requisitos.",
+    "La unanimidad de los quince.",
+    "Nueve votos afirmativos, incluidos los de todos los miembros permanentes.",
+    "Dos tercios de la Asamblea General."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 27.3 Carta ONU (base del llamado derecho de veto).",
+   "referencia": "art. 27.3 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-021",
+   "enunciado": "¿Qué artículo de la Carta reconoce el derecho inmanente de legítima defensa individual o colectiva?",
+   "opciones": [
+    "El artículo 2.",
+    "El artículo 51.",
+    "El artículo 24.",
+    "El artículo 42."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 51 Carta ONU: las medidas se comunican de inmediato al Consejo de Seguridad.",
+   "referencia": "art. 51 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-022",
+   "enunciado": "La legítima defensa del art. 51 de la Carta se ejerce en caso de ataque armado y:",
+   "opciones": [
+    "Hasta que el Consejo de Seguridad haya tomado las medidas necesarias.",
+    "Sin límite temporal.",
+    "Solo con autorización previa de la Asamblea General.",
+    "Solo si lo autoriza la Corte Internacional de Justicia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 51 Carta ONU.",
+   "referencia": "art. 51 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-023",
+   "enunciado": "¿De cuántos miembros se compone el Consejo Económico y Social (ECOSOC)?",
+   "opciones": [
+    "Quince.",
+    "Veintisiete.",
+    "Treinta.",
+    "Cincuenta y cuatro."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 61.1 Carta ONU; los elige la Asamblea General.",
+   "referencia": "art. 61.1 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-024",
+   "enunciado": "Los miembros del ECOSOC se eligen por un periodo de:",
+   "opciones": [
+    "Dos años, eligiéndose cinco cada año.",
+    "Cinco años.",
+    "Tres años, eligiéndose dieciocho cada año.",
+    "Un año."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 61.2 Carta ONU.",
+   "referencia": "art. 61.2 Carta ONU",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T06-025",
+   "enunciado": "¿Cuál es el órgano judicial principal de las Naciones Unidas?",
+   "opciones": [
+    "El Tribunal Penal Internacional.",
+    "La Corte Internacional de Justicia.",
+    "El Tribunal Europeo de Derechos Humanos.",
+    "El Tribunal Permanente de Arbitraje."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 92 Carta ONU.",
+   "referencia": "art. 92 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-026",
+   "enunciado": "¿Quiénes son partes en el Estatuto de la Corte Internacional de Justicia?",
+   "opciones": [
+    "Todos los Miembros de las Naciones Unidas, ipso facto.",
+    "Solo los Estados que lo ratifiquen expresamente.",
+    "Solo los miembros permanentes.",
+    "Solo los Estados europeos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 93.1 Carta ONU.",
+   "referencia": "art. 93.1 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-027",
+   "enunciado": "¿Quién nombra al Secretario General de las Naciones Unidas?",
+   "opciones": [
+    "El Consejo de Seguridad por mayoría simple.",
+    "Los miembros permanentes.",
+    "La Corte Internacional de Justicia.",
+    "La Asamblea General a recomendación del Consejo de Seguridad."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 97 Carta ONU.",
+   "referencia": "art. 97 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-028",
+   "enunciado": "Según el art. 97 de la Carta, el Secretario General es:",
+   "opciones": [
+    "El jefe militar de las fuerzas de paz.",
+    "El presidente del Consejo de Seguridad.",
+    "El más alto funcionario administrativo de la Organización.",
+    "El juez supremo de la ONU."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 97 Carta ONU.",
+   "referencia": "art. 97 Carta ONU",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-029",
+   "enunciado": "El personal de la Secretaría lo nombra:",
+   "opciones": [
+    "Cada Estado miembro.",
+    "El Secretario General, según las reglas de la Asamblea General.",
+    "El Consejo de Seguridad.",
+    "El ECOSOC."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 101.1 Carta ONU.",
+   "referencia": "art. 101.1 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-030",
+   "enunciado": "Las reformas de la Carta entran en vigor cuando las aprueban dos tercios de la Asamblea General y las ratifican dos tercios de los Miembros, incluyendo:",
+   "opciones": [
+    "Todos los miembros permanentes del Consejo de Seguridad.",
+    "La mayoría de los Estados europeos.",
+    "El Secretario General.",
+    "La Corte Internacional de Justicia."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 108 Carta ONU.",
+   "referencia": "art. 108 Carta ONU",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-031",
+   "enunciado": "¿De cuántos miembros se compone la Corte Internacional de Justicia?",
+   "opciones": [
+    "Nueve.",
+    "Diecisiete.",
+    "Uno por cada Estado miembro.",
+    "Quince, sin que puedan ser dos del mismo Estado."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 3.1 Estatuto CIJ.",
+   "referencia": "art. 3 Estatuto CIJ",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-032",
+   "enunciado": "¿Por cuánto tiempo desempeñan su cargo los magistrados de la Corte Internacional de Justicia?",
+   "opciones": [
+    "Seis años, sin reelección.",
+    "Cinco años, renovables.",
+    "Nueve años, con posibilidad de reelección.",
+    "De forma vitalicia."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 13.1 Estatuto CIJ.",
+   "referencia": "art. 13 Estatuto CIJ",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-033",
+   "enunciado": "¿Quiénes pueden ser partes en casos contenciosos ante la Corte Internacional de Justicia?",
+   "opciones": [
+    "Los particulares y las empresas.",
+    "Solo los Estados.",
+    "Las ONG.",
+    "Las organizaciones internacionales y los particulares."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 34.1 Estatuto CIJ.",
+   "referencia": "art. 34 Estatuto CIJ",
+   "dificultad": 1
+  },
+  {
+   "id": "GC-T06-034",
+   "enunciado": "Los magistrados de la CIJ se eligen:",
+   "opciones": [
+    "Sin tener en cuenta su nacionalidad, entre personas de alta consideración moral y competencia jurídica.",
+    "Uno por cada miembro permanente.",
+    "Por sorteo entre jueces nacionales.",
+    "Solo entre nacionales de los miembros permanentes."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 2 Estatuto CIJ.",
+   "referencia": "art. 2 Estatuto CIJ",
+   "dificultad": 2
+  },
+  {
+   "id": "GC-T06-035",
+   "enunciado": "Según el art. 36.2 del Estatuto, los Estados pueden declarar que reconocen como obligatoria ipso facto la jurisdicción de la Corte:",
+   "opciones": [
+    "Respecto de todos los Estados del mundo sin reciprocidad.",
+    "Solo respecto de los miembros permanentes.",
+    "Solo en asuntos penales.",
+    "Respecto de cualquier otro Estado que acepte la misma obligación."
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 36.2 Estatuto CIJ. España hizo esta declaración en 1990.",
+   "referencia": "art. 36 Estatuto CIJ",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T06-036",
+   "enunciado": "El Consejo de Administración Fiduciaria está integrado, entre otros, por:",
+   "opciones": [
+    "Todos los Miembros de la ONU.",
+    "Cincuenta y cuatro Miembros elegidos.",
+    "Los Miembros que administren territorios fideicometidos.",
+    "Los magistrados de la CIJ."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 86.1 Carta ONU.",
+   "referencia": "art. 86 Carta ONU",
+   "dificultad": 3
+  },
+  {
+   "id": "GC-T06-037",
+   "enunciado": "¿En qué ciudad se celebró la conferencia en la que se elaboró la Carta de las Naciones Unidas?",
+   "opciones": [
+    "Nueva York.",
+    "San Francisco.",
+    "Ginebra.",
+    "Londres."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3 Carta ONU: Conferencia de las Naciones Unidas sobre Organización Internacional celebrada en San Francisco.",
+   "referencia": "art. 3 Carta ONU",
+   "dificultad": 1
+  }
+ ]
+}
