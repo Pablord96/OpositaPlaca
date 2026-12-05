@@ -14,6 +14,7 @@ import { pendientes } from '@/domain/repaso';
 import { useColoresCalendario } from '@/hooks/use-colores-calendario';
 import { usePlan } from '@/hooks/use-plan';
 import { useTema } from '@/hooks/use-tema';
+import { NOMBRE_PLAN_PRUEBA, PLAN_PRUEBA } from '@/lib/plan-prueba';
 import { useAppStore, useCuerpoActual } from '@/store/app-store';
 
 export default function Inicio() {
@@ -42,6 +43,11 @@ export default function Inicio() {
   return (
     <Pantalla>
       <CabeceraPestana subtitulo={reglas.escala} titulo={reglas.nombre} />
+      {PLAN_PRUEBA ? (
+        <View style={{ alignSelf: 'flex-start', backgroundColor: t.acentoSuave, borderRadius: 999, paddingHorizontal: 10, paddingVertical: 4, marginBottom: 8 }}>
+          <Text style={{ color: t.acento, fontWeight: '700', fontSize: 12 }}>Prueba · plan {NOMBRE_PLAN_PRUEBA[PLAN_PRUEBA].toLowerCase()}</Text>
+        </View>
+      ) : null}
       <SelectorCuerpo />
 
       <Tarjeta destacada>

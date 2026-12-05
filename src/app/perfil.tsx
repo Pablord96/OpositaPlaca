@@ -11,6 +11,7 @@ import type { Derecho } from '@/domain/acceso';
 import { REGLAS } from '@/domain/reglas';
 import { CUERPOS } from '@/domain/tipos';
 import { restaurarCompras, useCompras, useDerechos } from '@/lib/compras';
+import { NOMBRE_PLAN_PRUEBA, PLAN_PRUEBA } from '@/lib/plan-prueba';
 import { useTema } from '@/hooks/use-tema';
 import { useAppStore } from '@/store/app-store';
 
@@ -117,6 +118,7 @@ export default function Perfil() {
           <Texto>Plan actual</Texto>
           <Text style={{ fontWeight: '700', color: t.acento }}>{planTexto}</Text>
         </Fila>
+        {PLAN_PRUEBA ? <Nota>Rama de prueba: la app arranca con el plan {NOMBRE_PLAN_PRUEBA[PLAN_PRUEBA].toLowerCase()}.</Nota> : null}
         {derechos.has('entrevista') ? <Nota>Incluye la preparación de la entrevista.</Nota> : null}
         <Boton titulo="Ver planes" style={{ marginTop: 12 }} onPress={() => router.push('/suscripcion')} />
         <Boton titulo="Restaurar compras" variante="secundario" style={{ marginTop: 8 }} onPress={restaurar} />

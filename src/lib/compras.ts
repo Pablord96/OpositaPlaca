@@ -5,6 +5,8 @@ import { create } from 'zustand';
 import type { Derecho } from '@/domain/acceso';
 import type { CuerpoId } from '@/domain/tipos';
 
+import { derechosPrueba, PLAN_PRUEBA } from './plan-prueba';
+
 /**
  * Suscripciones con RevenueCat.
  *
@@ -32,7 +34,8 @@ interface EstadoCompras {
 export const useCompras = create<EstadoCompras>()((set) => ({
   configurado: false,
   derechos: new Set(),
-  simulado: null,
+  // En las ramas de prueba la app arranca ya con el plan de la rama.
+  simulado: derechosPrueba(PLAN_PRUEBA),
   fijarDerechos: (derechos) => set({ derechos }),
   simular: (simulado) => set({ simulado }),
 }));
