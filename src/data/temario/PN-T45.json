@@ -1,0 +1,481 @@
+{
+ "id": "PN-T45",
+ "cuerpo": "PN",
+ "numero": 45,
+ "bloque": 2,
+ "titulo": "Prevención de Riesgos Laborales en Seguridad Vial. Factores del Tráfico y su influencia en la siniestralidad vial. Factor Humano, Factor Ambiental y Factor Vehículo. Riesgos Laborales en la conducción de vehículos prioritarios. Equipos de Protección Individual del conductor y pasajeros de vehículos policiales. Estrategias y mantenimiento preventivo del vehículo prioritario.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "INSST. NTP 1091: Riesgos laborales viarios. Marco conceptual (II)",
+   "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/31-serie-ntp-numeros-1066-a-1101-ano-2016/ntp-1.091-riesgos-laborales-viarios-marco-conceptual-ii-"
+  },
+  {
+   "titulo": "INSST. Seguridad vial laboral",
+   "url": "https://www.insst.es/materias/transversales/seguridad-vial-laboral"
+  },
+  {
+   "titulo": "Ley 31/1995, de Prevención de Riesgos Laborales",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+  },
+  {
+   "titulo": "Real Decreto 2/2006, PRL en el Cuerpo Nacional de Policía",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-624"
+  },
+  {
+   "titulo": "Texto refundido de la Ley General de la Seguridad Social (RDLeg 8/2015), art. 156",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+  },
+  {
+   "titulo": "Reglamento General de Circulación (RD 1428/2003)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Marco de prevención",
+   "puntos": [
+    "Riesgo laboral: posibilidad de que un trabajador sufra un daño derivado del trabajo; su gravedad se valora con la probabilidad y la severidad (art. 4 Ley 31/1995).",
+    "La Ley 31/1995 no se aplica a las actividades de policía cuyas particularidades lo impidan, pero inspira su normativa específica (art. 3.2).",
+    "En la Policía Nacional rige el RD 2/2006, que adapta los principios de la Ley 31/1995: evitar los riesgos, evaluar los inevitables, combatirlos en su origen, adaptar el trabajo al funcionario y priorizar la protección colectiva sobre la individual.",
+    "La Dirección General de la Policía garantiza formación teórica y práctica en prevención en el ingreso, la promoción y la especialización (art. 8 RD 2/2006).",
+    "Accidente de trabajo in itinere: el sufrido al ir o volver del trabajo (art. 156.2.a LGSS). Accidente en misión: el ocurrido conduciendo durante la jornada, como en el patrullaje."
+   ]
+  },
+  {
+   "titulo": "Factores del tráfico",
+   "puntos": [
+    "Factor humano: el más influyente. Alcohol, drogas y psicofármacos, fatiga y somnolencia, estrés, distracciones (móvil) y exceso de velocidad.",
+    "Factor vehículo (material): estado de frenos, neumáticos, alumbrado, dirección y suspensión; seguridad de la carga.",
+    "Factor ambiental: vía (trazado, firme, señalización), entorno y meteorología adversa (lluvia, niebla, hielo, deslumbramiento).",
+    "El INSST añade el factor organizativo: horarios, carga de trabajo, urgencias y previsión de descansos."
+   ]
+  },
+  {
+   "titulo": "Riesgos en la conducción de vehículos prioritarios",
+   "puntos": [
+    "Velocidad elevada y presión de tiempo en servicios urgentes, con mayor distancia de frenado y menos margen de reacción.",
+    "Paso por cruces y semáforos en rojo: el art. 67.2 RGC exige extremar las precauciones.",
+    "Reacciones imprevisibles de otros usuarios ante las señales de emergencia.",
+    "Turnos, nocturnidad y fatiga; estrés de la intervención; uso simultáneo de emisora y otros equipos.",
+    "Tasa máxima de alcohol para conductores de servicio de urgencia: 0,3 g/l en sangre o 0,15 mg/l en aire espirado (art. 20 RGC)."
+   ]
+  },
+  {
+   "titulo": "Equipos de protección y mantenimiento preventivo",
+   "puntos": [
+    "EPI: equipo que el trabajador lleva o sujeta para protegerse de riesgos para su seguridad o salud (art. 4.8 Ley 31/1995). Se usa cuando la protección colectiva no basta.",
+    "En turismo policial: cinturón (protección del vehículo) y chaleco reflectante de alta visibilidad al salir a la calzada o arcén en interurbanas (art. 118.4 RGC).",
+    "En motocicleta: casco homologado, guantes, calzado cerrado, ropa con protecciones y elementos reflectantes.",
+    "Mantenimiento preventivo: revisión diaria antes del servicio (luces, señales prioritarias, neumáticos, frenos, niveles), revisiones periódicas según el fabricante e ITV.",
+    "Estrategias: planificar rutas, formación en conducción segura, descansos, control de alcohol y psicofármacos y protocolos ante accidentes."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T45-001",
+   "enunciado": "Según la Ley 31/1995, la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo es:",
+   "opciones": [
+    "El riesgo laboral.",
+    "El daño derivado del trabajo.",
+    "La condición de trabajo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.2.º Ley 31/1995.",
+   "referencia": "art. 4 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-002",
+   "enunciado": "Para calificar la gravedad de un riesgo laboral se valoran conjuntamente:",
+   "opciones": [
+    "El coste económico y la duración de la baja.",
+    "La probabilidad de que se produzca el daño y su severidad.",
+    "El número de trabajadores y la antigüedad."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4.2.º Ley 31/1995.",
+   "referencia": "art. 4 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-003",
+   "enunciado": "¿Cómo define la Ley 31/1995 el equipo de protección individual?",
+   "opciones": [
+    "Cualquier máquina o instalación utilizada en el trabajo.",
+    "El conjunto de medidas colectivas de la empresa.",
+    "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para protegerle de uno o varios riesgos."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.8.º Ley 31/1995. La máquina o instalación es «equipo de trabajo».",
+   "referencia": "art. 4 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-004",
+   "enunciado": "El riesgo que resulta racionalmente probable que se materialice en un futuro inmediato y puede causar un daño grave es el riesgo:",
+   "opciones": [
+    "Grave e inminente.",
+    "Potencialmente peligroso.",
+    "Leve y tolerable."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.4.º Ley 31/1995.",
+   "referencia": "art. 4 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-005",
+   "enunciado": "¿Se aplica directamente la Ley 31/1995 a las actividades de policía cuyas particularidades lo impidan?",
+   "opciones": [
+    "Sí, sin ninguna excepción.",
+    "No, pero la ley inspira su normativa específica.",
+    "Solo en las comunidades autónomas con policía propia."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 3.2 Ley 31/1995.",
+   "referencia": "art. 3.2 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-006",
+   "enunciado": "¿Qué norma regula la prevención de riesgos laborales en la actividad de los funcionarios de la Policía Nacional?",
+   "opciones": [
+    "El Real Decreto 39/1997, de 17 de enero.",
+    "La Ley Orgánica 9/2015, de 28 de julio.",
+    "El Real Decreto 2/2006, de 16 de enero."
+   ],
+   "correcta": 2,
+   "explicacion": "El RD 2/2006 aplica los principios de la Ley 31/1995 a las peculiaridades de la función policial.",
+   "referencia": "RD 2/2006",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-007",
+   "enunciado": "Entre los principios de la acción preventiva del RD 2/2006 figura:",
+   "opciones": [
+    "Priorizar la protección colectiva sobre la individual.",
+    "Priorizar la protección individual sobre la colectiva.",
+    "Adaptar siempre el funcionario al puesto, no el puesto al funcionario."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4 RD 2/2006.",
+   "referencia": "art. 4 RD 2/2006",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-008",
+   "enunciado": "Según el RD 2/2006, ¿quién debe garantizar la formación en prevención de los policías durante el ingreso y la promoción?",
+   "opciones": [
+    "Cada funcionario por su cuenta.",
+    "La Dirección General de la Policía.",
+    "El Instituto Nacional de Seguridad y Salud en el Trabajo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 8 RD 2/2006.",
+   "referencia": "art. 8 RD 2/2006",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-009",
+   "enunciado": "El accidente que sufre el trabajador al ir o al volver del lugar de trabajo se denomina:",
+   "opciones": [
+    "Accidente en misión.",
+    "Enfermedad profesional.",
+    "Accidente in itinere."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 156.2.a LGSS lo considera accidente de trabajo.",
+   "referencia": "art. 156 LGSS (RDLeg 8/2015)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-010",
+   "enunciado": "El accidente de tráfico que sufre un policía mientras patrulla durante su jornada es un accidente:",
+   "opciones": [
+    "En misión.",
+    "In itinere.",
+    "Doméstico."
+   ],
+   "correcta": 0,
+   "explicacion": "Ocurre conduciendo como parte del propio trabajo.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-011",
+   "enunciado": "¿Cuál de los factores del tráfico interviene con más frecuencia en los siniestros?",
+   "opciones": [
+    "El factor vehículo.",
+    "El factor humano.",
+    "El factor ambiental."
+   ],
+   "correcta": 1,
+   "explicacion": "Comportamiento del conductor: velocidad, distracción, alcohol, fatiga.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-012",
+   "enunciado": "La somnolencia, el estrés y las distracciones se encuadran en el factor:",
+   "opciones": [
+    "Ambiental.",
+    "Vehículo.",
+    "Humano."
+   ],
+   "correcta": 2,
+   "explicacion": "NTP 1091 del INSST.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-013",
+   "enunciado": "La niebla, el hielo o un firme deteriorado forman parte del factor:",
+   "opciones": [
+    "Ambiental.",
+    "Humano.",
+    "Organizativo."
+   ],
+   "correcta": 0,
+   "explicacion": "Incluye vía, entorno y meteorología.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-014",
+   "enunciado": "El mal estado de los frenos o los neumáticos corresponde al factor:",
+   "opciones": [
+    "Humano.",
+    "Vehículo o material.",
+    "Ambiental."
+   ],
+   "correcta": 1,
+   "explicacion": "El INSST lo denomina factor material.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-015",
+   "enunciado": "Además de los factores humano, vehículo y ambiental, el INSST considera en la seguridad vial laboral el factor:",
+   "opciones": [
+    "Económico (salario del conductor).",
+    "Político (normativa municipal).",
+    "Organizativo (horarios, carga de trabajo, descansos)."
+   ],
+   "correcta": 2,
+   "explicacion": "NTP 1091.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-016",
+   "enunciado": "¿Qué tasa máxima de alcohol en sangre se aplica a los conductores de vehículos de servicio de urgencia?",
+   "opciones": [
+    "0,3 gramos por litro.",
+    "0,5 gramos por litro.",
+    "0,8 gramos por litro."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 20 RGC: 0,3 g/l en sangre o 0,15 mg/l en aire espirado.",
+   "referencia": "art. 20 RGC (RD 1428/2003)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-017",
+   "enunciado": "La tasa máxima general de alcohol en aire espirado para un conductor de turismo con más de dos años de permiso es:",
+   "opciones": [
+    "0,15 miligramos por litro.",
+    "0,25 miligramos por litro.",
+    "0,50 miligramos por litro."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 20 RGC: 0,5 g/l en sangre o 0,25 mg/l en aire.",
+   "referencia": "art. 20 RGC (RD 1428/2003)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-018",
+   "enunciado": "Durante los dos años siguientes a obtener el permiso, la tasa máxima de alcohol en sangre es:",
+   "opciones": [
+    "0,5 gramos por litro.",
+    "0,0 gramos por litro.",
+    "0,3 gramos por litro."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 20 RGC.",
+   "referencia": "art. 20 RGC (RD 1428/2003)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-019",
+   "enunciado": "Cuando un conductor de turismo sale del vehículo y ocupa la calzada o el arcén de una vía interurbana debe llevar:",
+   "opciones": [
+    "Un chaleco reflectante de alta visibilidad.",
+    "Un casco homologado.",
+    "Guantes de protección."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 118.4 RGC.",
+   "referencia": "art. 118.4 RGC (RD 1428/2003)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-020",
+   "enunciado": "¿Cuál es la jerarquía correcta en prevención?",
+   "opciones": [
+    "Primero entregar EPI y después evaluar el riesgo.",
+    "Primero evitar o reducir el riesgo con medidas colectivas y, si no basta, usar EPI.",
+    "Usar solo EPI y prescindir de otras medidas."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 4 RD 2/2006: priorizar la protección colectiva sobre la individual.",
+   "referencia": "art. 4 RD 2/2006",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-021",
+   "enunciado": "En un vehículo prioritario, uno de los momentos de mayor riesgo es:",
+   "opciones": [
+    "El estacionamiento en la comisaría.",
+    "La circulación a velocidad reducida en zona peatonal vacía.",
+    "El paso por intersecciones y semáforos en rojo durante un servicio urgente."
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 67.2 RGC exige extremar precauciones hasta comprobar que no hay riesgo.",
+   "referencia": "art. 67.2 RGC (RD 1428/2003)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-022",
+   "enunciado": "¿Qué medida es propia del mantenimiento preventivo del vehículo policial?",
+   "opciones": [
+    "Revisar luces, señales prioritarias, neumáticos y frenos antes de cada servicio.",
+    "Esperar a que aparezca una avería para revisarlo.",
+    "Aumentar la presión de los neumáticos por encima de lo indicado."
+   ],
+   "correcta": 0,
+   "explicacion": "El mantenimiento preventivo se anticipa al fallo.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-023",
+   "enunciado": "Según el INSST, entre las medidas materiales de un plan de seguridad vial laboral está:",
+   "opciones": [
+    "Eliminar los descansos para reducir la exposición.",
+    "Gestionar la flota con criterios de seguridad, mantenimiento y revisiones (ITV).",
+    "Prohibir la formación práctica."
+   ],
+   "correcta": 1,
+   "explicacion": "NTP 1091, medidas materiales.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-024",
+   "enunciado": "Planificar rutas seguras, prever descansos y controlar el consumo de alcohol y psicofármacos son medidas:",
+   "opciones": [
+    "Materiales.",
+    "Ambientales.",
+    "Organizativas."
+   ],
+   "correcta": 2,
+   "explicacion": "NTP 1091, medidas organizativas.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-025",
+   "enunciado": "¿Qué EPI es imprescindible para un policía que conduce una motocicleta?",
+   "opciones": [
+    "Casco homologado.",
+    "Chaleco antibalas pesado.",
+    "Gafas de sol polarizadas."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 118.1 RGC exige casco homologado UNECE R22 en todo tipo de vías.",
+   "referencia": "art. 118.1 RGC (RD 1428/2003)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-026",
+   "enunciado": "La fatiga en conducción policial se relaciona sobre todo con:",
+   "opciones": [
+    "El uso del cinturón de seguridad.",
+    "Turnos largos, nocturnidad y falta de descanso.",
+    "La presencia del control de estabilidad."
+   ],
+   "correcta": 1,
+   "explicacion": "Factor humano y organizativo.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-027",
+   "enunciado": "Según la Ley 31/1995, la «prevención» es:",
+   "opciones": [
+    "La indemnización tras un accidente laboral.",
+    "La sanción al trabajador que no usa EPI.",
+    "El conjunto de actividades o medidas adoptadas en cada fase de la actividad para evitar o disminuir los riesgos del trabajo."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 4.1.º Ley 31/1995.",
+   "referencia": "art. 4 Ley 31/1995",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-028",
+   "enunciado": "¿Qué son las «condiciones de trabajo» según la Ley 31/1995?",
+   "opciones": [
+    "Cualquier característica del trabajo que pueda influir significativamente en la generación de riesgos.",
+    "Únicamente el salario y el horario.",
+    "Solo las herramientas del puesto."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.7.º Ley 31/1995; incluye la organización del trabajo.",
+   "referencia": "art. 4 Ley 31/1995",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-029",
+   "enunciado": "El uso del teléfono móvil durante la conducción es un riesgo que se encuadra en:",
+   "opciones": [
+    "El factor ambiental.",
+    "La distracción, dentro del factor humano.",
+    "El factor vehículo."
+   ],
+   "correcta": 1,
+   "explicacion": "Las distracciones son una de las principales causas de siniestros.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T45-030",
+   "enunciado": "El plan de movilidad de una organización busca, entre otros fines:",
+   "opciones": [
+    "Aumentar los desplazamientos en vehículo privado.",
+    "Suprimir el transporte público.",
+    "Reducir los accidentes in itinere disminuyendo la exposición al riesgo."
+   ],
+   "correcta": 2,
+   "explicacion": "NTP 1091 del INSST.",
+   "referencia": "INSST, NTP 1091",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T45-031",
+   "enunciado": "Según el RD 2/2006, adaptar el trabajo al funcionario incluye:",
+   "opciones": [
+    "La concepción de los puestos y la elección de los equipos para reducir efectos negativos en la salud.",
+    "Exigir al funcionario que se adapte a cualquier equipo.",
+    "Suprimir la evaluación de riesgos."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 4.d RD 2/2006.",
+   "referencia": "art. 4 RD 2/2006",
+   "dificultad": 2
+  }
+ ]
+}

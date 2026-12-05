@@ -1,0 +1,481 @@
+{
+ "id": "PN-T44",
+ "cuerpo": "PN",
+ "numero": 44,
+ "bloque": 2,
+ "titulo": "La Seguridad en la Conducción de Vehículos Prioritarios. Definición de Seguridad Activa y Pasiva. Sistemas de Seguridad Activa y Pasiva en vehículos tipo turismo y motocicleta. Influencia de los Sistemas de Seguridad en los accidentes de tráfico. Repercusión de los Sistemas de Seguridad en la conducción policial y traslado de detenidos.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "DGT. Estudio sobre la efectividad de los sistemas de seguridad en los distintos vehículos",
+   "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/conocimiento-e-investigacion/Efectividad-Sistemas-de-Seguridad_V20221108-accesible-Con-Meta.pdf"
+  },
+  {
+   "titulo": "DGT. Viaja seguro en moto",
+   "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-moto/"
+  },
+  {
+   "titulo": "Reglamento General de Circulación (RD 1428/2003), arts. 67-69 y 117-119",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Seguridad activa, pasiva y terciaria",
+   "puntos": [
+    "Seguridad activa o primaria: sistemas que actúan antes del accidente para evitarlo (frenos, ABS, control de estabilidad, alumbrado, neumáticos, asistentes ADAS).",
+    "Seguridad pasiva o secundaria: se activan cuando el accidente ocurre para reducir los daños de los ocupantes (cinturón, airbag, estructura deformable, reposacabezas, protección al peatón).",
+    "Seguridad terciaria: actúa después del accidente para reducir su gravedad y facilitar la asistencia; el ejemplo típico es la llamada automática eCall."
+   ]
+  },
+  {
+   "titulo": "Sistemas en turismos y su efectividad (estudio DGT)",
+   "puntos": [
+    "ESC (control electrónico de estabilidad): reduce un 71 % los accidentes de un solo vehículo y entre un 30 y un 50 % los mortales en turismos.",
+    "ABS: evita el bloqueo de ruedas y permite mantener la dirección al frenar; reduce un 5 % los accidentes con lesionados.",
+    "AEB (frenada autónoma de emergencia): un 38 % menos de alcances según Euro NCAP. FCW avisa de colisión frontal.",
+    "ISA (asistente de velocidad), LDW y LKA (aviso y mantenimiento de carril), BSM (ángulo muerto), TPMS (presión de neumáticos), DDR (detector de somnolencia y distracción).",
+    "Cinturón: reduce entre un 40 y un 50 % la mortalidad en plazas delanteras y entre un 25 y un 40 % en traseras. Airbag de cortina: más del 40 % en vuelcos.",
+    "eCall: estimación de unas 2.500 muertes menos al año en Europa."
+   ]
+  },
+  {
+   "titulo": "Motocicleta",
+   "puntos": [
+    "Activa: frenos y ABS (sin ABS, bloquear la rueda delantera reduce drásticamente la frenada), neumáticos, alumbrado y visibilidad.",
+    "Pasiva: casco, guantes, calzado y ropa de protección. El casco reduce casi un 30 % las lesiones mortales y el 80 % de los motoristas fallecidos lo son por impactos en la cabeza.",
+    "RGC art. 118 (desde el 1-10-2026): casco homologado UNECE R22 en todo tipo de vías, guantes en interurbanas y calzado cerrado en todas las vías.",
+    "El casco se cambia tras un accidente o una caída de más de 1,5 m; los de policarbonato caducan a los dos años de su fabricación."
+   ]
+  },
+  {
+   "titulo": "Conducción policial y traslado de detenidos",
+   "puntos": [
+    "Vehículos prioritarios (RGC art. 68.2): policía, extinción de incendios, protección civil y salvamento y asistencia sanitaria, en servicio urgente y con señal luminosa y acústica simultáneas.",
+    "Uso ponderado del régimen especial (art. 67.2): extremar precauciones en cruces y semáforos hasta asegurarse de que no hay riesgo. Las órdenes de los agentes se cumplen siempre (art. 68.1).",
+    "Si no hay peligro, la señal luminosa puede usarse sola, sin la acústica (art. 68.2).",
+    "Cinturón (art. 119.2): los conductores y pasajeros de vehículos en servicio de urgencia solo están exentos en poblado, nunca en autopistas, autovías o carreteras convencionales.",
+    "En el traslado de detenidos, los sistemas de seguridad protegen a agentes y detenidos: cinturón abrochado, airbag y habitáculo en buen estado, conducción suave sin maniobras bruscas."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T44-001",
+   "enunciado": "Los sistemas de seguridad que actúan antes de que se produzca el accidente, para evitarlo, son de seguridad:",
+   "opciones": [
+    "Activa o primaria.",
+    "Pasiva o secundaria.",
+    "Terciaria."
+   ],
+   "correcta": 0,
+   "explicacion": "La pasiva actúa durante el accidente y la terciaria después.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T44-002",
+   "enunciado": "Los sistemas que se activan cuando el accidente tiene lugar para minimizar los daños de los ocupantes son de seguridad:",
+   "opciones": [
+    "Activa o primaria.",
+    "Pasiva o secundaria.",
+    "Preventiva."
+   ],
+   "correcta": 1,
+   "explicacion": "Ejemplos: cinturón, airbag, protección al peatón.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T44-003",
+   "enunciado": "El sistema eCall, que avisa automáticamente a emergencias tras un accidente, es de seguridad:",
+   "opciones": [
+    "Activa.",
+    "Pasiva.",
+    "Terciaria."
+   ],
+   "correcta": 2,
+   "explicacion": "Actúa una vez ocurrido el accidente para facilitar la asistencia.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-004",
+   "enunciado": "¿Cuál de estos es un sistema de seguridad pasiva?",
+   "opciones": [
+    "El airbag.",
+    "El ABS.",
+    "El control de estabilidad (ESC)."
+   ],
+   "correcta": 0,
+   "explicacion": "ABS y ESC son de seguridad activa.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T44-005",
+   "enunciado": "¿Cuál de estos es un sistema de seguridad activa?",
+   "opciones": [
+    "El cinturón de seguridad.",
+    "El sistema antibloqueo de frenos (ABS).",
+    "El reposacabezas."
+   ],
+   "correcta": 1,
+   "explicacion": "El ABS evita el bloqueo de las ruedas y permite mantener el control direccional.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T44-006",
+   "enunciado": "La función principal del ABS es:",
+   "opciones": [
+    "Acortar siempre la distancia de frenado en cualquier superficie.",
+    "Frenar automáticamente ante un obstáculo.",
+    "Impedir que las ruedas se bloqueen al frenar, manteniendo la capacidad de dirigir el vehículo."
+   ],
+   "correcta": 2,
+   "explicacion": "La frenada autónoma ante obstáculos es el AEB.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-007",
+   "enunciado": "Según el estudio de la DGT, ¿qué sistema reduce un 71 % los accidentes de un solo vehículo?",
+   "opciones": [
+    "El control electrónico de estabilidad (ESC).",
+    "El ABS.",
+    "El airbag frontal."
+   ],
+   "correcta": 0,
+   "explicacion": "El ESC también reduce entre un 30 y un 50 % los accidentes mortales en turismos.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T44-008",
+   "enunciado": "Las siglas AEB corresponden a:",
+   "opciones": [
+    "El aviso de salida de carril.",
+    "La frenada autónoma de emergencia.",
+    "El detector de ángulo muerto."
+   ],
+   "correcta": 1,
+   "explicacion": "Según Euro NCAP reduce un 38 % los alcances.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-009",
+   "enunciado": "El sistema LKA:",
+   "opciones": [
+    "Solo avisa con una señal acústica de la salida del carril.",
+    "Controla la presión de los neumáticos.",
+    "Corrige la trayectoria para mantener el vehículo en su carril."
+   ],
+   "correcta": 2,
+   "explicacion": "El LDW avisa; el LKA, además, interviene sobre la dirección.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-010",
+   "enunciado": "El sistema TPMS vigila:",
+   "opciones": [
+    "La presión de los neumáticos.",
+    "La somnolencia del conductor.",
+    "El ángulo muerto."
+   ],
+   "correcta": 0,
+   "explicacion": "Reduce entre un 3 y un 6 % los accidentes por fallo de neumáticos.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-011",
+   "enunciado": "El sistema ISA es un asistente de:",
+   "opciones": [
+    "Aparcamiento automático.",
+    "Velocidad, que informa o limita según el límite de la vía.",
+    "Iluminación nocturna."
+   ],
+   "correcta": 1,
+   "explicacion": "Reduce entre un 4,5 y un 12,6 % las lesiones mortales según el estudio DGT.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-012",
+   "enunciado": "El sistema BSM avisa de:",
+   "opciones": [
+    "Fatiga del conductor.",
+    "Pérdida de adherencia en curva.",
+    "Vehículos situados en el ángulo muerto."
+   ],
+   "correcta": 2,
+   "explicacion": "Reduce un 14 % los accidentes por cambio de carril.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-013",
+   "enunciado": "El sistema DDR detecta:",
+   "opciones": [
+    "La somnolencia y la distracción del conductor.",
+    "La presencia de alcohol en el aliento.",
+    "La distancia con el vehículo de delante."
+   ],
+   "correcta": 0,
+   "explicacion": "Su objetivo son los accidentes por distracción o fatiga.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-014",
+   "enunciado": "Según el estudio de la DGT, el cinturón de seguridad reduce la mortalidad en las plazas delanteras entre un:",
+   "opciones": [
+    "5 y un 10 %.",
+    "40 y un 50 %.",
+    "80 y un 95 %."
+   ],
+   "correcta": 1,
+   "explicacion": "En las plazas traseras, entre un 25 y un 40 %.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T44-015",
+   "enunciado": "¿Qué tipo de airbag tiene mayor efectividad en caso de vuelco según el estudio de la DGT?",
+   "opciones": [
+    "El airbag frontal.",
+    "El airbag de rodilla.",
+    "El airbag de cortina."
+   ],
+   "correcta": 2,
+   "explicacion": "El de cortina reduce más de un 40 % la mortalidad en vuelcos.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T44-016",
+   "enunciado": "Según la DGT, el uso del casco reduce la posibilidad de sufrir lesiones mortales en casi un:",
+   "opciones": [
+    "30 %.",
+    "5 %.",
+    "90 %."
+   ],
+   "correcta": 0,
+   "explicacion": "Además, la probabilidad de salir ileso aumenta un 20 %.",
+   "referencia": "DGT, Viaja seguro en moto",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-017",
+   "enunciado": "Según la DGT, ¿qué porcentaje de los motoristas fallecidos lo son por impactos en la cabeza?",
+   "opciones": [
+    "El 20 %.",
+    "El 80 %.",
+    "El 50 %."
+   ],
+   "correcta": 1,
+   "explicacion": "De ahí la importancia del casco bien abrochado.",
+   "referencia": "DGT, Viaja seguro en moto",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-018",
+   "enunciado": "Según la DGT, un casco debe sustituirse tras una caída desde más de:",
+   "opciones": [
+    "5 metros.",
+    "0,5 metros.",
+    "1,5 metros."
+   ],
+   "correcta": 2,
+   "explicacion": "Aunque no tenga daños visibles. También tras un accidente.",
+   "referencia": "DGT, Viaja seguro en moto",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T44-019",
+   "enunciado": "Según la DGT, los cascos de policarbonato caducan:",
+   "opciones": [
+    "A los dos años de su fabricación.",
+    "A los diez años de su fabricación.",
+    "Nunca, si no sufren golpes."
+   ],
+   "correcta": 0,
+   "explicacion": "Recomendación de la DGT para motoristas.",
+   "referencia": "DGT, Viaja seguro en moto",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T44-020",
+   "enunciado": "Según el RGC (redacción vigente desde el 1 de octubre de 2026), los conductores de motocicleta deben llevar guantes de protección:",
+   "opciones": [
+    "Solo en vías urbanas.",
+    "Cuando circulen por vías interurbanas.",
+    "Únicamente de noche."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 118.1.b RGC. El calzado cerrado es obligatorio en todas las vías.",
+   "referencia": "art. 118.1 RGC (RD 1428/2003)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T44-021",
+   "enunciado": "El casco de los motoristas debe estar homologado conforme al:",
+   "opciones": [
+    "Reglamento UNECE R44.",
+    "Reglamento UNECE R129.",
+    "Reglamento UNECE R22."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 118.1.a RGC. Los R44 y R129 regulan sistemas de retención infantil.",
+   "referencia": "art. 118.1 RGC (RD 1428/2003)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T44-022",
+   "enunciado": "¿Qué vehículos tienen carácter de prioritarios según el art. 68.2 del RGC?",
+   "opciones": [
+    "Policía, extinción de incendios, protección civil y salvamento, y asistencia sanitaria en servicio urgente.",
+    "Cualquier vehículo oficial de la Administración.",
+    "Los taxis y autobuses de línea en horario punta."
+   ],
+   "correcta": 0,
+   "explicacion": "Siempre que circulen en servicio urgente y avisen con señales especiales.",
+   "referencia": "art. 68.2 RGC (RD 1428/2003)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T44-023",
+   "enunciado": "Para tener carácter de prioritario, el conductor debe advertir su presencia, como regla general, mediante:",
+   "opciones": [
+    "Solo el claxon ordinario.",
+    "La señal luminosa y la acústica especial de forma simultánea.",
+    "Las luces de emergencia del vehículo."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 68.2 RGC. Si no hay peligro, puede usarse solo la luminosa.",
+   "referencia": "art. 68.2 RGC (RD 1428/2003)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-024",
+   "enunciado": "Los conductores de vehículos prioritarios pueden dejar de cumplir las normas de circulación, salvo:",
+   "opciones": [
+    "Los límites de velocidad, que nunca pueden superar.",
+    "La obligación de circular por la derecha.",
+    "Las órdenes y señales de los agentes, que son siempre obligatorias."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 68.1 RGC, siempre bajo su exclusiva responsabilidad y sin poner en peligro a nadie.",
+   "referencia": "art. 68.1 RGC (RD 1428/2003)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-025",
+   "enunciado": "La instalación de luces y señales acústicas especiales en un vehículo prioritario requiere autorización de:",
+   "opciones": [
+    "La Jefatura Provincial de Tráfico.",
+    "El ayuntamiento.",
+    "La Dirección General de la Policía."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 67.3 RGC.",
+   "referencia": "art. 67.3 RGC (RD 1428/2003)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-026",
+   "enunciado": "En autopista o autovía y en servicio urgente, un vehículo prioritario puede circular en sentido contrario:",
+   "opciones": [
+    "Por cualquier carril.",
+    "Siempre que lo haga por el arcén.",
+    "Nunca."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 68.1 RGC, con carácter excepcional y sin comprometer la seguridad.",
+   "referencia": "art. 68.1 RGC (RD 1428/2003)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T44-027",
+   "enunciado": "¿Cuándo están exentos del cinturón los conductores de vehículos en servicio de urgencia?",
+   "opciones": [
+    "En cualquier tipo de vía.",
+    "Solo en autopistas y autovías.",
+    "Solo cuando circulen en poblado."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 119.2 RGC: nunca en autopistas, autovías o carreteras convencionales.",
+   "referencia": "art. 119.2 RGC (RD 1428/2003)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-028",
+   "enunciado": "Al percibir las señales de un vehículo prioritario, los demás conductores deben normalmente:",
+   "opciones": [
+    "Apartarse a su derecha o detenerse si es preciso.",
+    "Acelerar para dejar libre el carril.",
+    "Detenerse siempre en el carril izquierdo."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 69 RGC.",
+   "referencia": "art. 69 RGC (RD 1428/2003)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T44-029",
+   "enunciado": "Si un vehículo policial se coloca detrás y activa una luz roja intermitente hacia delante, el conductor debe:",
+   "opciones": [
+    "Bajar del vehículo y acercarse al agente.",
+    "Detenerse con precaución a la derecha, delante del vehículo policial, y permanecer en su interior.",
+    "Continuar hasta la siguiente salida."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 69 RGC.",
+   "referencia": "art. 69 RGC (RD 1428/2003)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T44-030",
+   "enunciado": "El uso del régimen especial de los vehículos prioritarios debe ser:",
+   "opciones": [
+    "Libre en cualquier servicio.",
+    "Obligatorio en todo desplazamiento.",
+    "Ponderado y únicamente en servicio urgente."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 67.2 RGC.",
+   "referencia": "art. 67.2 RGC (RD 1428/2003)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T44-031",
+   "enunciado": "Durante el traslado de un detenido en vehículo policial, ¿qué medida de seguridad pasiva es clave?",
+   "opciones": [
+    "Que todos los ocupantes lleven el cinturón abrochado.",
+    "Circular con las ventanillas bajadas.",
+    "Retirar los reposacabezas traseros."
+   ],
+   "correcta": 0,
+   "explicacion": "El cinturón protege a agentes y detenidos; fuera de poblado no hay exención.",
+   "referencia": "art. 117 y 119 RGC (RD 1428/2003)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T44-032",
+   "enunciado": "En la conducción policial, la mayor velocidad de un servicio urgente obliga a:",
+   "opciones": [
+    "Desconectar el ABS para frenar antes.",
+    "Aumentar la distancia de seguridad y anticipar las maniobras.",
+    "Desactivar el control de estabilidad."
+   ],
+   "correcta": 1,
+   "explicacion": "Los sistemas de seguridad activa no anulan las leyes físicas: a más velocidad, más distancia de frenado.",
+   "referencia": "DGT, Efectividad de los sistemas de seguridad",
+   "dificultad": 2
+  }
+ ]
+}
