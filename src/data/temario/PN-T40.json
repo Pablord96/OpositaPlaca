@@ -1,0 +1,480 @@
+{
+ "id": "PN-T40",
+ "cuerpo": "PN",
+ "numero": 40,
+ "bloque": 2,
+ "titulo": "Inteligencia: dato, información e inteligencia. Tipologías de Inteligencia. Ciclo de la Inteligencia. Inteligencia de Fuentes Abiertas (OSINT). Surface Web. Deep Web. Dark Web. Dark Net.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "Centro Nacional de Inteligencia. La Inteligencia (ciclo de Inteligencia)",
+   "url": "https://www.cni.es/la-inteligencia"
+  },
+  {
+   "titulo": "INCIBE. Deep web y dark web: descubre qué son y en qué se diferencian",
+   "url": "https://www.incibe.es/ciudadania/blog/deep-web-y-dark-web-descubre-que-son-y-en-que-se-diferencian"
+  },
+  {
+   "titulo": "Ley 11/2002, reguladora del Centro Nacional de Inteligencia",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Dato, información e inteligencia",
+   "puntos": [
+    "Dato: hecho o elemento aislado, en bruto, sin elaborar.",
+    "Información: conjunto de datos organizados y con contexto.",
+    "Inteligencia: producto que resulta de valorar, analizar, integrar e interpretar la información para facilitar la toma de decisiones a quien la necesita.",
+    "En España, el CNI entrega la Inteligencia a las autoridades del Gobierno. Ese es el resultado final de su trabajo."
+   ]
+  },
+  {
+   "titulo": "Tipologías",
+   "puntos": [
+    "Por la fuente (las cuatro que cita el CNI): HUMINT (fuentes humanas), SIGINT (fuentes técnicas, señales y comunicaciones), OSINT (fuentes abiertas) y GEOINT (imágenes e información geográfica).",
+    "Otras disciplinas habituales: IMINT (imágenes), SOCMINT (redes sociales) y CYBINT (ciberespacio).",
+    "Por el nivel o la finalidad: estratégica (largo plazo, alta dirección), táctica (operaciones concretas) y operacional (nivel intermedio).",
+    "Por el ámbito: interior y exterior. En seguridad pública destaca la inteligencia criminal."
+   ]
+  },
+  {
+   "titulo": "Ciclo de Inteligencia (CNI)",
+   "puntos": [
+    "1. Dirección. Empieza con la aprobación anual de la Directiva de Inteligencia por la Comisión Delegada del Gobierno para Asuntos de Inteligencia y el presidente del Gobierno. Es un documento secreto con los objetivos del Gobierno. Sigue la planificación de recursos.",
+    "2. Obtención: se reúne información de fuentes HUMINT, OSINT, SIGINT y GEOINT.",
+    "3. Elaboración: valoración (calidad y origen de la información), examen, integración, interpretación y redacción del producto final.",
+    "4. Difusión: fin del ciclo; la Inteligencia se distribuye a las autoridades que deciden. Sus necesidades nuevas reinician el ciclo."
+   ]
+  },
+  {
+   "titulo": "OSINT y capas de Internet",
+   "puntos": [
+    "OSINT: inteligencia obtenida de fuentes abiertas, de acceso público y legal (medios, webs, redes sociales, registros públicos, publicaciones).",
+    "Surface web: contenido indexado por los buscadores convencionales.",
+    "Deep web: contenido no indexado (bases de datos, intranets, áreas con usuario y contraseña, correo web). Es la mayor parte de Internet y casi todo es legítimo.",
+    "Dark web: parte de la deep web a la que solo se accede con software específico que anonimiza, como Tor (dominios .onion).",
+    "Darknet: cada red superpuesta a Internet que exige ese software o configuración (Tor, I2P, Freenet). La dark web es el contenido alojado en las darknets."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T40-001",
+   "enunciado": "El hecho aislado, en bruto y sin elaborar se denomina:",
+   "opciones": [
+    "Dato.",
+    "Información.",
+    "Inteligencia."
+   ],
+   "correcta": 0,
+   "explicacion": "La información organiza los datos y la inteligencia los analiza e interpreta.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-002",
+   "enunciado": "El producto que resulta de valorar, analizar e interpretar la información para facilitar la toma de decisiones es:",
+   "opciones": [
+    "El dato.",
+    "La inteligencia.",
+    "La fuente."
+   ],
+   "correcta": 1,
+   "explicacion": "Según el CNI, la Inteligencia se entrega a las autoridades para decidir.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-003",
+   "enunciado": "¿Cuál es el orden correcto de menor a mayor elaboración?",
+   "opciones": [
+    "Información, dato, inteligencia.",
+    "Inteligencia, información, dato.",
+    "Dato, información, inteligencia."
+   ],
+   "correcta": 2,
+   "explicacion": "El dato se transforma en información y esta en inteligencia.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-004",
+   "enunciado": "Según el CNI, el ciclo de Inteligencia se compone de las fases de:",
+   "opciones": [
+    "Dirección, obtención, elaboración y difusión.",
+    "Planificación, ejecución, control y archivo.",
+    "Recogida, cifrado, envío y destrucción."
+   ],
+   "correcta": 0,
+   "explicacion": "CNI, La Inteligencia.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-005",
+   "enunciado": "¿Con qué se inicia el ciclo de Inteligencia en España?",
+   "opciones": [
+    "Con una orden del Ministerio del Interior.",
+    "Con la aprobación anual de la Directiva de Inteligencia.",
+    "Con la petición de un juez de instrucción."
+   ],
+   "correcta": 1,
+   "explicacion": "Fase de dirección, según el CNI.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-006",
+   "enunciado": "¿Quién aprueba la Directiva de Inteligencia?",
+   "opciones": [
+    "Las Cortes Generales.",
+    "El director del CNI en solitario.",
+    "La Comisión Delegada del Gobierno para Asuntos de Inteligencia y el presidente del Gobierno."
+   ],
+   "correcta": 2,
+   "explicacion": "CNI, fase de dirección.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-007",
+   "enunciado": "La Directiva de Inteligencia tiene carácter:",
+   "opciones": [
+    "Secreto.",
+    "Público, en el BOE.",
+    "Reservado solo a las Fuerzas Armadas."
+   ],
+   "correcta": 0,
+   "explicacion": "Recoge los objetivos o necesidades de Inteligencia del Gobierno.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-008",
+   "enunciado": "¿Con qué periodicidad se aprueba la Directiva de Inteligencia?",
+   "opciones": [
+    "Cada cuatro años.",
+    "Anual.",
+    "Mensual."
+   ],
+   "correcta": 1,
+   "explicacion": "CNI, La Inteligencia.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-009",
+   "enunciado": "En el ciclo de Inteligencia del CNI, la planificación de recursos forma parte de la fase de:",
+   "opciones": [
+    "Obtención.",
+    "Difusión.",
+    "Dirección."
+   ],
+   "correcta": 2,
+   "explicacion": "Tras aprobarse la Directiva, el CNI planifica y organiza sus recursos.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T40-010",
+   "enunciado": "La fase del ciclo en la que se recurre a fuentes HUMINT, OSINT, SIGINT y GEOINT es la de:",
+   "opciones": [
+    "Obtención.",
+    "Elaboración.",
+    "Difusión."
+   ],
+   "correcta": 0,
+   "explicacion": "CNI, La Inteligencia.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-011",
+   "enunciado": "Analizar la calidad y el origen de la información es, dentro de la elaboración, la tarea de:",
+   "opciones": [
+    "Redacción.",
+    "Valoración.",
+    "Difusión."
+   ],
+   "correcta": 1,
+   "explicacion": "La elaboración incluye valoración, examen, integración, interpretación y redacción.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-012",
+   "enunciado": "Unir la información procedente de distintas fuentes es, dentro de la elaboración, la:",
+   "opciones": [
+    "Valoración.",
+    "Obtención.",
+    "Integración."
+   ],
+   "correcta": 2,
+   "explicacion": "CNI, fase de elaboración.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-013",
+   "enunciado": "¿Cuál es la fase final del ciclo de Inteligencia?",
+   "opciones": [
+    "La difusión a las autoridades que deben decidir.",
+    "La obtención de nuevas fuentes.",
+    "La destrucción de la información."
+   ],
+   "correcta": 0,
+   "explicacion": "CNI: la difusión es el final del ciclo, resultado de todo el proceso.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-014",
+   "enunciado": "La información procedente de fuentes humanas se denomina:",
+   "opciones": [
+    "SIGINT.",
+    "HUMINT.",
+    "GEOINT."
+   ],
+   "correcta": 1,
+   "explicacion": "Human Intelligence.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-015",
+   "enunciado": "Según el CNI, la información procedente de fuentes técnicas es:",
+   "opciones": [
+    "HUMINT.",
+    "OSINT.",
+    "SIGINT."
+   ],
+   "correcta": 2,
+   "explicacion": "Signals Intelligence: señales y comunicaciones.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-016",
+   "enunciado": "La información procedente de la explotación de imágenes e información geográfica es:",
+   "opciones": [
+    "GEOINT.",
+    "HUMINT.",
+    "SOCMINT."
+   ],
+   "correcta": 0,
+   "explicacion": "Geospatial Intelligence.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-017",
+   "enunciado": "La inteligencia obtenida de fuentes abiertas, de acceso público, se conoce como:",
+   "opciones": [
+    "SIGINT.",
+    "OSINT.",
+    "HUMINT."
+   ],
+   "correcta": 1,
+   "explicacion": "Open Source Intelligence.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-018",
+   "enunciado": "¿Cuál de estas es una fuente OSINT?",
+   "opciones": [
+    "Un confidente infiltrado.",
+    "Una interceptación de comunicaciones autorizada.",
+    "Los perfiles públicos de redes sociales."
+   ],
+   "correcta": 2,
+   "explicacion": "El confidente es HUMINT y la interceptación, SIGINT.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-019",
+   "enunciado": "La inteligencia obtenida específicamente de redes sociales se suele denominar:",
+   "opciones": [
+    "SOCMINT.",
+    "MASINT.",
+    "GEOINT."
+   ],
+   "correcta": 0,
+   "explicacion": "Social Media Intelligence, una rama de la OSINT.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-020",
+   "enunciado": "La inteligencia orientada a decisiones de largo plazo de la alta dirección es la:",
+   "opciones": [
+    "Táctica.",
+    "Estratégica.",
+    "Técnica."
+   ],
+   "correcta": 1,
+   "explicacion": "La táctica sirve a operaciones concretas a corto plazo.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-021",
+   "enunciado": "La inteligencia que apoya una operación concreta e inmediata es la:",
+   "opciones": [
+    "Estratégica.",
+    "Prospectiva.",
+    "Táctica."
+   ],
+   "correcta": 2,
+   "explicacion": "Corto plazo y nivel de ejecución.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-022",
+   "enunciado": "¿Qué ley regula el Centro Nacional de Inteligencia?",
+   "opciones": [
+    "La Ley 11/2002, de 6 de mayo.",
+    "La Ley Orgánica 2/1986, de 13 de marzo.",
+    "La Ley 36/2015, de 28 de septiembre."
+   ],
+   "correcta": 0,
+   "explicacion": "El control judicial previo lo regula la LO 2/2002.",
+   "referencia": "Ley 11/2002",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-023",
+   "enunciado": "El contenido de Internet indexado por los buscadores convencionales es la:",
+   "opciones": [
+    "Deep web.",
+    "Surface web.",
+    "Dark web."
+   ],
+   "correcta": 1,
+   "explicacion": "INCIBE.",
+   "referencia": "INCIBE, Deep web y dark web",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-024",
+   "enunciado": "El contenido de Internet que no indexan los buscadores, como intranets o bases de datos con contraseña, es la:",
+   "opciones": [
+    "Surface web.",
+    "Clearnet indexada.",
+    "Deep web."
+   ],
+   "correcta": 2,
+   "explicacion": "La mayor parte de su contenido es legítimo.",
+   "referencia": "INCIBE, Deep web y dark web",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-025",
+   "enunciado": "¿Cuál de estas afirmaciones sobre la deep web es correcta?",
+   "opciones": [
+    "Es mayor que la surface web y en su mayoría contiene información legítima.",
+    "Solo contiene actividades ilegales.",
+    "Es la parte de Internet que indexa Google."
+   ],
+   "correcta": 0,
+   "explicacion": "Incluye correo web, banca online o áreas privadas.",
+   "referencia": "INCIBE, Deep web y dark web",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-026",
+   "enunciado": "La parte de la deep web a la que solo se accede con software específico de anonimato, como Tor, es la:",
+   "opciones": [
+    "Surface web.",
+    "Dark web.",
+    "Intranet."
+   ],
+   "correcta": 1,
+   "explicacion": "INCIBE.",
+   "referencia": "INCIBE, Deep web y dark web",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-027",
+   "enunciado": "Los dominios .onion pertenecen a la red:",
+   "opciones": [
+    "I2P.",
+    "Freenet.",
+    "Tor."
+   ],
+   "correcta": 2,
+   "explicacion": "Tor (The Onion Router) es la darknet más conocida.",
+   "referencia": "INCIBE, Deep web y dark web",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-028",
+   "enunciado": "Una red superpuesta a Internet que requiere software o configuración especial para acceder, como Tor o I2P, es una:",
+   "opciones": [
+    "Darknet.",
+    "Surface web.",
+    "Red de área local."
+   ],
+   "correcta": 0,
+   "explicacion": "La dark web es el contenido alojado en las darknets.",
+   "referencia": "INCIBE, Deep web y dark web",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-029",
+   "enunciado": "¿Cuál de estas es una darknet?",
+   "opciones": [
+    "Wikipedia.",
+    "I2P.",
+    "La intranet de una empresa."
+   ],
+   "correcta": 1,
+   "explicacion": "Tor, I2P y Freenet son darknets.",
+   "referencia": "INCIBE, Deep web y dark web",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-030",
+   "enunciado": "La relación correcta entre dark web y deep web es:",
+   "opciones": [
+    "La deep web es una parte de la dark web.",
+    "Son exactamente lo mismo.",
+    "La dark web es una pequeña parte de la deep web."
+   ],
+   "correcta": 2,
+   "explicacion": "La deep web es todo lo no indexado; la dark web, lo que exige software específico.",
+   "referencia": "INCIBE, Deep web y dark web",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T40-031",
+   "enunciado": "En una investigación, consultar el registro mercantil público o la prensa es una actividad de:",
+   "opciones": [
+    "OSINT.",
+    "HUMINT.",
+    "SIGINT."
+   ],
+   "correcta": 0,
+   "explicacion": "Fuentes abiertas de acceso legal.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T40-032",
+   "enunciado": "Interpretar la información según distintos contextos forma parte de la fase de:",
+   "opciones": [
+    "Dirección.",
+    "Elaboración.",
+    "Difusión."
+   ],
+   "correcta": 1,
+   "explicacion": "CNI: valoración, examen, integración, interpretación y redacción.",
+   "referencia": "CNI, La Inteligencia",
+   "dificultad": 2
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "id": "PN-T34",
+ "cuerpo": "PN",
+ "numero": 34,
+ "bloque": 1,
+ "titulo": "Drogodependencias. Conceptos de droga, consumidor, métodos de administración, adicción, dependencia, tolerancia, politoxicomanías. Clasificación de las drogas. Últimas tendencias en el consumo de drogas en nuestra sociedad.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "Plan Nacional sobre Drogas. Información sobre drogas y otras conductas adictivas",
+   "url": "https://pnsd.sanidad.gob.es/ciudadanos/informacion/home.htm"
+  },
+  {
+   "titulo": "PNSD. Cocaína",
+   "url": "https://pnsd.sanidad.gob.es/ciudadanos/informacion/cocaina/home.htm"
+  },
+  {
+   "titulo": "PNSD. Cannabis",
+   "url": "https://pnsd.sanidad.gob.es/ciudadanos/informacion/cannabis/home.htm"
+  },
+  {
+   "titulo": "PNSD. Alcohol",
+   "url": "https://pnsd.sanidad.gob.es/ciudadanos/informacion/alcohol/home.htm"
+  },
+  {
+   "titulo": "PNSD. Tabaco",
+   "url": "https://pnsd.sanidad.gob.es/ciudadanos/informacion/tabaco/home.htm"
+  },
+  {
+   "titulo": "PNSD. Heroína",
+   "url": "https://pnsd.sanidad.gob.es/ciudadanos/informacion/heroina/home.htm"
+  },
+  {
+   "titulo": "PNSD. Drogas de síntesis",
+   "url": "https://pnsd.sanidad.gob.es/ciudadanos/informacion/drogasSintesis/home.htm"
+  },
+  {
+   "titulo": "PNSD. Guía de prevención de drogodependencias en atención primaria",
+   "url": "https://pnsd.sanidad.gob.es/en/profesionales/publicaciones/catalogo/bibliotecaDigital/publicaciones/pdf/GuiaPrevDrogAtencionPrimaria.pdf"
+  },
+  {
+   "titulo": "DGPNSD. EDADES 2024, resumen ejecutivo",
+   "url": "https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2024_Informe_Ejecutivo_EDADES_es.pdf"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Conceptos básicos",
+   "puntos": [
+    "Droga: toda sustancia que, introducida en el organismo vivo, puede modificar una o más de sus funciones.",
+    "Uso: consumo experimental, ocasional o habitual que no genera adicción ni daños. Abuso: uso inadecuado que puede dañar física, psíquica o socialmente a la persona.",
+    "Drogodependencia (OMS): estado psíquico y a veces físico que resulta de la interacción entre el organismo y la droga, con impulso irreprimible de consumir, tolerancia y dependencia.",
+    "Dependencia física: estado alterado del organismo que aparece al suprimir bruscamente la sustancia (síndrome de abstinencia, distinto para cada droga). Dependencia psíquica: necesidad irreprimible de buscar y volver a consumir.",
+    "Tolerancia: el organismo se habitúa y necesita dosis cada vez mayores para lograr el mismo efecto. En la heroína pueden llegar a necesitarse hasta 10 veces más.",
+    "Politoxicomanía o policonsumo: consumo de varias sustancias. Aumenta riesgos; la mezcla cocaína y alcohol genera etileno de cocaína, más tóxico y duradero."
+   ]
+  },
+  {
+   "titulo": "Vías de administración",
+   "puntos": [
+    "Oral (ingerida), pulmonar (fumada), nasal (esnifada o inhalada) e intravenosa (inyectada).",
+    "Fumada e inyectada son las vías que llegan antes al cerebro y producen efectos más rápidos.",
+    "La vía inyectada añade riesgo de infecciones (VIH, hepatitis) y de reacciones a los adulterantes; la nasal puede perforar el tabique."
+   ]
+  },
+  {
+   "titulo": "Clasificación por efectos sobre el sistema nervioso central",
+   "puntos": [
+    "Depresoras: alcohol, opiáceos (heroína, morfina), hipnosedantes (benzodiacepinas, barbitúricos).",
+    "Estimulantes: cocaína, anfetaminas, nicotina, cafeína y algunas drogas de síntesis.",
+    "Perturbadoras o alucinógenas (psicodislépticas): LSD, setas, cannabis y otras que alteran la percepción. El éxtasis (MDMA) es estimulante y alucinógeno a la vez.",
+    "Otras clasificaciones: legales e ilegales, naturales y sintéticas."
+   ]
+  },
+  {
+   "titulo": "Sustancias principales",
+   "puntos": [
+    "Alcohol: depresor del SNC; el componente es el etanol. Fermentadas entre 1,2º y 14º (vino, cerveza, sidra); destiladas por encima de 15º. Se elimina por el hígado y puede permanecer en sangre hasta 18 horas.",
+    "Tabaco: estimulante; la nicotina causa la dependencia (vida media de unas dos horas). Su combustión genera más de 4.000 tóxicos: alquitranes (cáncer), monóxido de carbono (enfermedad cardiovascular) e irritantes.",
+    "Cannabis: de la planta Cannabis sativa; principio activo THC, muy soluble en grasa y con vida media de una semana. Marihuana (flores, hojas y tallos), hachís (resina) y aceite de hachís. Es la droga ilegal más consumida.",
+    "Cocaína: estimulante obtenido de la hoja de Erythroxylum coca. Clorhidrato (polvo, esnifado, efecto de 2 a 3 horas), basuko o pasta de coca (sulfato, fumado) y crack o cocaína base (fumado). Con heroína inyectada se llama speed-ball.",
+    "Heroína: opiáceo sintetizado en 1874 a partir de la morfina, derivada del opio de Papaver somniferum. Muy adictiva y con rápida tolerancia.",
+    "Drogas de síntesis: producidas en laboratorio (éxtasis o MDMA, GHB, ketamina, PCP o «polvo de ángel»). Su composición incierta las hace especialmente peligrosas."
+   ]
+  },
+  {
+   "titulo": "Últimas tendencias (EDADES 2024, 15 a 64 años)",
+   "puntos": [
+    "Encuesta bienal desde 1995 de la Delegación del Gobierno para el PNSD; en 2024, 26.878 personas.",
+    "Último año: alcohol 76,5 %, tabaco 36,8 %, cannabis 12,6 %, hipnosedantes con o sin receta 12,0 %, cocaína 2,5 %, éxtasis 0,7 %.",
+    "Edad media de inicio: alcohol 16,4 años y tabaco 16,6 años.",
+    "Binge drinking (atracón) en los últimos 30 días: 16,0 %, sobre todo entre 20 y 29 años.",
+    "Sube el cannabis en el último año y el cigarrillo electrónico alguna vez (de 12,1 % a 19,0 %); bajan tabaco e hipnosedantes; aumenta la disponibilidad percibida."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T34-001",
+   "enunciado": "Según la definición recogida por el Plan Nacional sobre Drogas, droga es:",
+   "opciones": [
+    "Toda sustancia que, introducida en el organismo vivo, puede modificar una o más de sus funciones.",
+    "Únicamente la sustancia cuyo consumo está prohibido por la ley.",
+    "Toda sustancia que produce siempre dependencia física."
+   ],
+   "correcta": 0,
+   "explicacion": "La definición no depende de la legalidad: el alcohol o el tabaco también son drogas.",
+   "referencia": "PNSD, Guía de prevención en atención primaria",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-002",
+   "enunciado": "El proceso por el que el organismo se habitúa a una sustancia y necesita dosis mayores para el mismo efecto se llama:",
+   "opciones": [
+    "Abstinencia.",
+    "Tolerancia.",
+    "Habituación social."
+   ],
+   "correcta": 1,
+   "explicacion": "La tolerancia obliga a aumentar la dosis para obtener el mismo efecto.",
+   "referencia": "PNSD, Guía de prevención en atención primaria",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-003",
+   "enunciado": "La necesidad irreprimible de buscar, obtener y volver a consumir una sustancia define la:",
+   "opciones": [
+    "Dependencia física.",
+    "Tolerancia cruzada.",
+    "Dependencia psíquica."
+   ],
+   "correcta": 2,
+   "explicacion": "La dependencia psíquica está ligada a la habituación; la física se manifiesta al retirar la sustancia.",
+   "referencia": "PNSD, Guía de prevención en atención primaria",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-004",
+   "enunciado": "El conjunto de síntomas físicos y psíquicos que aparece al dejar bruscamente una droga de la que se depende es:",
+   "opciones": [
+    "El síndrome de abstinencia.",
+    "La tolerancia.",
+    "La intoxicación aguda."
+   ],
+   "correcta": 0,
+   "explicacion": "El síndrome de abstinencia es específico de cada droga.",
+   "referencia": "PNSD, Guía de prevención en atención primaria",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-005",
+   "enunciado": "El consumo experimental u ocasional que no produce adicción ni efectos negativos se denomina:",
+   "opciones": [
+    "Abuso.",
+    "Uso.",
+    "Dependencia."
+   ],
+   "correcta": 1,
+   "explicacion": "El abuso es el uso inadecuado que daña a la persona; la dependencia implica necesidad de consumir.",
+   "referencia": "PNSD, Guía de prevención en atención primaria",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-006",
+   "enunciado": "El consumo de varias drogas por una misma persona se conoce como:",
+   "opciones": [
+    "Tolerancia inversa.",
+    "Monoconsumo.",
+    "Politoxicomanía o policonsumo."
+   ],
+   "correcta": 2,
+   "explicacion": "Mezclar sustancias aumenta los riesgos y las consecuencias negativas.",
+   "referencia": "PNSD, Cocaína",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-007",
+   "enunciado": "¿Qué vías de administración llegan antes al cerebro y producen efectos más rápidos?",
+   "opciones": [
+    "La fumada y la inyectada.",
+    "La oral y la nasal.",
+    "La oral y la cutánea."
+   ],
+   "correcta": 0,
+   "explicacion": "El PNSD lo señala, por ejemplo, para la heroína.",
+   "referencia": "PNSD, Heroína",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-008",
+   "enunciado": "El alcohol es una droga:",
+   "opciones": [
+    "Estimulante del sistema nervioso central.",
+    "Depresora del sistema nervioso central.",
+    "Alucinógena."
+   ],
+   "correcta": 1,
+   "explicacion": "Inhibe las funciones cerebrales; la desinhibición inicial puede confundirse con un efecto estimulante.",
+   "referencia": "PNSD, Alcohol",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-009",
+   "enunciado": "El principal componente de las bebidas alcohólicas es:",
+   "opciones": [
+    "El metanol.",
+    "El propanol.",
+    "El etanol o alcohol etílico."
+   ],
+   "correcta": 2,
+   "explicacion": "La concentración de etanol varía según la elaboración.",
+   "referencia": "PNSD, Alcohol",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-010",
+   "enunciado": "Las bebidas fermentadas como el vino, la cerveza o la sidra tienen una graduación aproximada de:",
+   "opciones": [
+    "Entre 1,2º y 14º.",
+    "Entre 15º y 25º.",
+    "Más de 30º."
+   ],
+   "correcta": 0,
+   "explicacion": "Las destiladas superan los 15º.",
+   "referencia": "PNSD, Alcohol",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-011",
+   "enunciado": "Una botella de vino de 12º contiene:",
+   "opciones": [
+    "12 gramos de alcohol por litro.",
+    "Un 12 % de alcohol puro en volumen.",
+    "Un 1,2 % de alcohol puro."
+   ],
+   "correcta": 1,
+   "explicacion": "La graduación indica el volumen de etanol que contiene la bebida.",
+   "referencia": "PNSD, Alcohol",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-012",
+   "enunciado": "El alcohol se elimina principalmente a través de:",
+   "opciones": [
+    "Los riñones.",
+    "Los pulmones.",
+    "El hígado."
+   ],
+   "correcta": 2,
+   "explicacion": "Puede permanecer en la circulación sanguínea hasta 18 horas.",
+   "referencia": "PNSD, Alcohol",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-013",
+   "enunciado": "El tabaco es una droga:",
+   "opciones": [
+    "Estimulante del sistema nervioso central.",
+    "Depresora del sistema nervioso central.",
+    "Perturbadora."
+   ],
+   "correcta": 0,
+   "explicacion": "Su componente adictivo es la nicotina.",
+   "referencia": "PNSD, Tabaco",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-014",
+   "enunciado": "¿Qué componente del humo del tabaco es el principal responsable de los distintos tipos de cáncer?",
+   "opciones": [
+    "La nicotina.",
+    "Los alquitranes.",
+    "El monóxido de carbono."
+   ],
+   "correcta": 1,
+   "explicacion": "El monóxido de carbono favorece la enfermedad cardiovascular y la nicotina causa la dependencia.",
+   "referencia": "PNSD, Tabaco",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-015",
+   "enunciado": "¿Qué componente del tabaco causa la dependencia?",
+   "opciones": [
+    "Los alquitranes.",
+    "El amoníaco.",
+    "La nicotina."
+   ],
+   "correcta": 2,
+   "explicacion": "La nicotina tiene una vida media de unas dos horas y, al bajar, aumenta el deseo de fumar.",
+   "referencia": "PNSD, Tabaco",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-016",
+   "enunciado": "En la combustión del tabaco se originan:",
+   "opciones": [
+    "Más de 4.000 productos tóxicos diferentes.",
+    "Unos 40 productos tóxicos.",
+    "Solo nicotina y monóxido de carbono."
+   ],
+   "correcta": 0,
+   "explicacion": "Entre ellos alquitranes, monóxido de carbono, irritantes y metales como cadmio o níquel.",
+   "referencia": "PNSD, Tabaco",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-017",
+   "enunciado": "El principal principio activo del cannabis es:",
+   "opciones": [
+    "La MDMA.",
+    "El tetrahidrocannabinol (THC).",
+    "La psilocibina."
+   ],
+   "correcta": 1,
+   "explicacion": "El THC es muy soluble en grasa y se elimina muy lentamente.",
+   "referencia": "PNSD, Cannabis",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-018",
+   "enunciado": "El hachís se elabora a partir de:",
+   "opciones": [
+    "La trituración de hojas y tallos secos.",
+    "La destilación de las semillas.",
+    "La resina de las flores de la planta hembra."
+   ],
+   "correcta": 2,
+   "explicacion": "La marihuana procede de flores, hojas y tallos secos triturados.",
+   "referencia": "PNSD, Cannabis",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-019",
+   "enunciado": "La vida media aproximada del THC en el organismo es de:",
+   "opciones": [
+    "Una semana.",
+    "Dos horas.",
+    "Un mes."
+   ],
+   "correcta": 0,
+   "explicacion": "Una semana después del consumo solo se ha eliminado la mitad, por lo que se acumula.",
+   "referencia": "PNSD, Cannabis",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T34-020",
+   "enunciado": "¿Cuál es la droga ilegal más consumida en España según el PNSD?",
+   "opciones": [
+    "La cocaína.",
+    "El cannabis (hachís y marihuana).",
+    "El éxtasis."
+   ],
+   "correcta": 1,
+   "explicacion": "EDADES 2024: 12,6 % en el último año, frente al 2,5 % de la cocaína.",
+   "referencia": "PNSD, Cannabis",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-021",
+   "enunciado": "La cocaína se obtiene de:",
+   "opciones": [
+    "La adormidera Papaver somniferum.",
+    "La planta Cannabis sativa.",
+    "Las hojas del arbusto Erythroxylum coca."
+   ],
+   "correcta": 2,
+   "explicacion": "Es un potente estimulante del sistema nervioso central.",
+   "referencia": "PNSD, Cocaína",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-022",
+   "enunciado": "La forma más habitual de presentación de la cocaína en España es:",
+   "opciones": [
+    "El clorhidrato de cocaína en polvo.",
+    "El crack.",
+    "El basuko."
+   ],
+   "correcta": 0,
+   "explicacion": "Se suele esnifar y sus efectos duran entre 2 y 3 horas.",
+   "referencia": "PNSD, Cocaína",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-023",
+   "enunciado": "La mezcla de cocaína y heroína por vía inyectada se conoce como:",
+   "opciones": [
+    "Crack.",
+    "Speed-ball.",
+    "Basuko."
+   ],
+   "correcta": 1,
+   "explicacion": "También llamada «pelotazo» en el argot.",
+   "referencia": "PNSD, Cocaína",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-024",
+   "enunciado": "El basuko o pasta de coca es químicamente:",
+   "opciones": [
+    "Clorhidrato de cocaína.",
+    "Cocaína base pura.",
+    "Sulfato de cocaína."
+   ],
+   "correcta": 2,
+   "explicacion": "Se fuma mezclado con tabaco o marihuana; su consumo en España es minoritario.",
+   "referencia": "PNSD, Cocaína",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T34-025",
+   "enunciado": "¿Qué sustancia se forma al combinar cocaína y alcohol?",
+   "opciones": [
+    "Etileno de cocaína.",
+    "Metanol.",
+    "Morfina."
+   ],
+   "correcta": 0,
+   "explicacion": "Es más duradero y más tóxico que cada droga por separado.",
+   "referencia": "PNSD, Cocaína",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T34-026",
+   "enunciado": "La heroína se sintetiza a partir de:",
+   "opciones": [
+    "La hoja de coca.",
+    "La morfina, derivada del opio.",
+    "La resina del cannabis."
+   ],
+   "correcta": 1,
+   "explicacion": "El opio se obtiene de Papaver somniferum; la heroína se incluye en los opiáceos.",
+   "referencia": "PNSD, Heroína",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-027",
+   "enunciado": "¿En qué año se sintetizó la heroína?",
+   "opciones": [
+    "En 1945.",
+    "En 1912.",
+    "En 1874."
+   ],
+   "correcta": 2,
+   "explicacion": "Se buscaba un analgésico tan potente como la morfina pero sin su capacidad adictiva.",
+   "referencia": "PNSD, Heroína",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T34-028",
+   "enunciado": "La heroína pertenece al grupo de drogas:",
+   "opciones": [
+    "Depresoras (opiáceos).",
+    "Estimulantes.",
+    "Alucinógenas."
+   ],
+   "correcta": 0,
+   "explicacion": "Actúa sobre el sistema opioide, que regula el placer, el dolor y la respiración.",
+   "referencia": "PNSD, Heroína",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-029",
+   "enunciado": "Según el PNSD, con el tiempo un consumidor de heroína puede necesitar:",
+   "opciones": [
+    "La misma dosis indefinidamente.",
+    "Hasta 10 veces más dosis por la tolerancia.",
+    "Dosis cada vez menores."
+   ],
+   "correcta": 1,
+   "explicacion": "La tolerancia aparece rápidamente con la heroína.",
+   "referencia": "PNSD, Heroína",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-030",
+   "enunciado": "La MDMA es el nombre químico abreviado de:",
+   "opciones": [
+    "El LSD.",
+    "La ketamina.",
+    "El éxtasis."
+   ],
+   "correcta": 2,
+   "explicacion": "3,4-metilendioximetanfetamina, con efectos estimulantes y alucinógenos a la vez.",
+   "referencia": "PNSD, Drogas de síntesis",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-031",
+   "enunciado": "¿Qué hace especialmente peligrosas a las drogas de síntesis?",
+   "opciones": [
+    "Su fabricación clandestina y el desconocimiento de su composición.",
+    "Que solo se consumen por vía inyectada.",
+    "Que no producen ningún efecto alucinógeno."
+   ],
+   "correcta": 0,
+   "explicacion": "El consumidor nunca sabe exactamente qué ingiere.",
+   "referencia": "PNSD, Drogas de síntesis",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-032",
+   "enunciado": "El LSD y las setas alucinógenas se clasifican como drogas:",
+   "opciones": [
+    "Depresoras.",
+    "Perturbadoras o psicodislépticas.",
+    "Estimulantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Alteran la percepción y producen el llamado viaje psicodélico.",
+   "referencia": "PNSD, Drogas de síntesis",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-033",
+   "enunciado": "Las benzodiacepinas son drogas:",
+   "opciones": [
+    "Estimulantes.",
+    "Alucinógenas.",
+    "Depresoras (hipnosedantes o tranquilizantes)."
+   ],
+   "correcta": 2,
+   "explicacion": "Pertenecen al grupo de los tranquilizantes, con efecto depresor del SNC.",
+   "referencia": "PNSD, Guía de prevención en atención primaria",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-034",
+   "enunciado": "¿Cuál de estas sustancias es estimulante?",
+   "opciones": [
+    "La anfetamina.",
+    "La morfina.",
+    "El alcohol."
+   ],
+   "correcta": 0,
+   "explicacion": "Estimulantes: cocaína, anfetaminas, cafeína, nicotina.",
+   "referencia": "PNSD, Guía de prevención en atención primaria",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-035",
+   "enunciado": "La encuesta EDADES estudia el consumo de drogas en la población de:",
+   "opciones": [
+    "14 a 18 años.",
+    "15 a 64 años.",
+    "Mayores de 65 años."
+   ],
+   "correcta": 1,
+   "explicacion": "Los estudiantes de 14 a 18 años se estudian en la encuesta ESTUDES.",
+   "referencia": "EDADES 2024 (DGPNSD)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-036",
+   "enunciado": "Según EDADES 2024, ¿cuál es la droga más consumida en el último año?",
+   "opciones": [
+    "El tabaco.",
+    "El cannabis.",
+    "El alcohol."
+   ],
+   "correcta": 2,
+   "explicacion": "Alcohol 76,5 %, tabaco 36,8 % y cannabis 12,6 %.",
+   "referencia": "EDADES 2024 (DGPNSD)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T34-037",
+   "enunciado": "Según EDADES 2024, la edad media de inicio en el consumo de alcohol es de:",
+   "opciones": [
+    "16,4 años.",
+    "13,2 años.",
+    "19,8 años."
+   ],
+   "correcta": 0,
+   "explicacion": "En el tabaco es de 16,6 años.",
+   "referencia": "EDADES 2024 (DGPNSD)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T34-038",
+   "enunciado": "Según EDADES 2024, ¿qué consumo ha crecido de forma notable alguna vez en la vida?",
+   "opciones": [
+    "La heroína, del 1 % al 8 %.",
+    "El cigarrillo electrónico, del 12,1 % al 19,0 %.",
+    "El tabaco, del 36 % al 60 %."
+   ],
+   "correcta": 1,
+   "explicacion": "En cambio, tabaco e hipnosedantes bajan en el último año.",
+   "referencia": "EDADES 2024 (DGPNSD)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T34-039",
+   "enunciado": "En EDADES 2024, el consumo en atracón (binge drinking) se concentra en el grupo de:",
+   "opciones": [
+    "50 a 64 años.",
+    "15 a 17 años.",
+    "20 a 29 años."
+   ],
+   "correcta": 2,
+   "explicacion": "Afectó al 16,0 % en los últimos 30 días.",
+   "referencia": "EDADES 2024 (DGPNSD)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T34-040",
+   "enunciado": "¿Qué organismo elabora las encuestas EDADES y ESTUDES?",
+   "opciones": [
+    "La Delegación del Gobierno para el Plan Nacional sobre Drogas.",
+    "El Instituto Nacional de Estadística.",
+    "La Dirección General de Tráfico."
+   ],
+   "correcta": 0,
+   "explicacion": "A través del Observatorio Español de las Drogas y las Adicciones.",
+   "referencia": "EDADES 2024 (DGPNSD)",
+   "dificultad": 2
+  }
+ ]
+}
