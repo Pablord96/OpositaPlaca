@@ -1,0 +1,435 @@
+{
+ "id": "PN-T37",
+ "cuerpo": "PN",
+ "numero": 37,
+ "bloque": 1,
+ "titulo": "Ortografía de la lengua española. Reglas ortográficas. Uso de las letras o grafemas. Uso de la tilde, de los signos ortográficos y de las letras mayúsculas y minúsculas. Representación gráfica de las unidades léxicas. Ortografía de las expresiones procedentes de otras lenguas, de nombres propios y expresiones numéricas.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "Real Academia Española: Ortografía de la lengua española (2010)",
+   "url": "https://www.rae.es/ortograf%C3%ADa"
+  },
+  {
+   "titulo": "Real Academia Española y ASALE: Nueva gramática de la lengua española",
+   "url": "https://www.rae.es/gram%C3%A1tica"
+  },
+  {
+   "titulo": "Diccionario panhispánico de dudas",
+   "url": "https://www.rae.es/dpd/"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Acentuación",
+   "puntos": [
+    "Agudas: llevan tilde si terminan en vocal, -n o -s (negó, disposición, jamás). Llanas: llevan tilde si no terminan en vocal, -n o -s (ámbar, lápiz). Esdrújulas y sobresdrújulas: siempre (vehículo, matrícula).",
+    "Hiato de vocal cerrada tónica con abierta: lleva tilde aunque contradiga las reglas generales (día, policía, oír).",
+    "Monosílabos sin tilde salvo la diacrítica (sé de saber, más adverbio, tú, él, mí, sí, té, dé). Vio, fue, dio y fui no llevan tilde.",
+    "Interrogativos y exclamativos llevan tilde también en estilo indirecto (no sé dónde está, le preguntó cómo). Los adverbios en -mente conservan la tilde del adjetivo (rápidamente)."
+   ]
+  },
+  {
+   "titulo": "Grafías que más se confunden",
+   "puntos": [
+    "B: imperfecto de los verbos en -ar (iba, esperaba), formas de haber y de tener con b o v según el verbo (hubo, había; tuvo), y palabras como debajo o abalanzarse. V: después de n (conveniente, invierno) y en revolver, avisar o valla (cerca).",
+    "H: echar y sus formas no llevan h; haber sí (ha abierto, hubo). Exhibir y exhibición llevan h intercalada.",
+    "G y J: acoger y sus formas con g (acogió); los verbos en -jear con j. X y S: expediente, exhibición; acceso con cc.",
+    "Homófonos: a ver (ver) / haber; vaya (ir) / valla (cerca) / baya (fruto); hayan (haber) / hallan (hallar); tubo / tuvo; echo (echar) / hecho (hacer); por qué / porque / porqué / por que."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T37-001",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Ayer hechó la carta al buzón antes de que cerraran la oficina»?",
+   "opciones": [
+    "hechó",
+    "buzón",
+    "cerraran"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «echó». El verbo echar se escribe sin h.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-002",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El agente tubo que intervenir porque el conductor se negó a soplar en el etilómetro»?",
+   "opciones": [
+    "intervenir",
+    "tubo",
+    "negó"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «tuvo». Pretérito de tener: se escribe con v. Tubo es una pieza hueca y cilíndrica.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-003",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Hay que valorar si el vehículo havía sido revisado antes del accidente»?",
+   "opciones": [
+    "valorar",
+    "vehículo",
+    "havía"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «había». Las formas del verbo haber terminadas en -aba/-ía se escriben con b: había.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-004",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La víctima declaró que no sabía porqué el agresor la había seguido hasta su casa»?",
+   "opciones": [
+    "porqué",
+    "víctima",
+    "agresor"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «por qué». En interrogativas indirectas se escribe por qué, separado y con tilde. Porqué es un sustantivo (el motivo).",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-005",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Se a abierto una investigación para esclarecer los hechos ocurridos el sábado»?",
+   "opciones": [
+    "investigación",
+    "a abierto",
+    "esclarecer"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «ha abierto». El auxiliar del pretérito perfecto es el verbo haber: ha abierto.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-006",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El detenido se nego a firmar el acta y exigió la presencia de su abogado»?",
+   "opciones": [
+    "acta",
+    "exigió",
+    "nego"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «negó». Aguda terminada en vocal: debe llevar tilde.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-007",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Encontraron una navaja escondida devajo del asiento del copiloto»?",
+   "opciones": [
+    "devajo",
+    "navaja",
+    "escondida"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «debajo». Debajo se escribe con b.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-008",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Es imprecindible que el informe se entregue antes del viernes»?",
+   "opciones": [
+    "informe",
+    "imprecindible",
+    "entregue"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «imprescindible». Se escribe con sc: imprescindible, de prescindir.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-009",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La patrulla acudió rápidamente al lugar del sinestro»?",
+   "opciones": [
+    "acudió",
+    "rápidamente",
+    "sinestro"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «siniestro». La palabra correcta es siniestro.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-010",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El juez ordenó la excarcelación del preso tras revisar su espediente»?",
+   "opciones": [
+    "espediente",
+    "juez",
+    "excarcelación"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «expediente». Se escribe con x: expediente.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-011",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Vamos a haber si conseguimos abrir la puerta sin romper la cerradura»?",
+   "opciones": [
+    "conseguimos",
+    "a haber si",
+    "romper"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «a ver si». Se trata del verbo ver: a ver si.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-012",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El conductor iva a más de ciento veinte kilómetros por hora»?",
+   "opciones": [
+    "más",
+    "ciento veinte",
+    "iva"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «iba». El pretérito imperfecto de ir se escribe con b: iba.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-013",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El atracador huyó en un ciclomotor sin matricula y con el casco puesto»?",
+   "opciones": [
+    "matricula",
+    "huyó",
+    "ciclomotor"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «matrícula». El sustantivo es esdrújulo y lleva tilde: matrícula.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-014",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La aglomeración de gente dificultó el aceso de la ambulancia»?",
+   "opciones": [
+    "aglomeración",
+    "aceso",
+    "dificultó"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «acceso». Se escribe con cc: acceso.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-015",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «No se si el sospechoso volverá a la escena del crimen»?",
+   "opciones": [
+    "sospechoso",
+    "volverá",
+    "No se si"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «No sé si». Sé, del verbo saber, lleva tilde diacrítica.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-016",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El vigilante ojeó el periodico mientras esperaba el relevo»?",
+   "opciones": [
+    "periodico",
+    "ojeó",
+    "esperaba"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «periódico». Esdrújula: debe llevar tilde.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-017",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Huvo varios heridos leves y uno grave que fue trasladado al hospital»?",
+   "opciones": [
+    "heridos",
+    "Huvo",
+    "trasladado"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «Hubo». El pretérito de haber se escribe con b: hubo.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-018",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Los vecinos oyeron gritos y abisaron a la policía de inmediato»?",
+   "opciones": [
+    "oyeron",
+    "policía",
+    "abisaron"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «avisaron». Avisar se escribe con v.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-019",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El presunto autor fue puesto a disposicion judicial en el plazo legal»?",
+   "opciones": [
+    "disposicion",
+    "presunto",
+    "judicial"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «disposición». Aguda terminada en n: debe llevar tilde.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-020",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Tenía la absoluta certeza de que alguien había forsado la ventana»?",
+   "opciones": [
+    "Tenía",
+    "forsado",
+    "certeza"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «forzado». Forzar se escribe con z.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-021",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La exibición de fuegos artificiales se suspendió por el viento»?",
+   "opciones": [
+    "artificiales",
+    "suspendió",
+    "exibición"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «exhibición». Se escribe con h intercalada: exhibición.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-022",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El sospechoso se avalanzó sobre el agente y le arrebató la porra»?",
+   "opciones": [
+    "avalanzó",
+    "agente",
+    "arrebató"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «abalanzó». Abalanzarse se escribe con b.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-023",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Al llegar, comprobaron que la puerta estaba entreabierta y el piso rebuelto»?",
+   "opciones": [
+    "llegar",
+    "rebuelto",
+    "comprobaron"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «revuelto». Revolver y revuelto se escriben con v.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-024",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Es necesario que vallas a la comisaría a ratificar la denuncia»?",
+   "opciones": [
+    "comisaría",
+    "ratificar",
+    "vallas"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «vayas». Del verbo ir: vayas. Valla es una cerca.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-025",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El portavoz explico el motivo por el que se había retrasado la operación»?",
+   "opciones": [
+    "explico",
+    "portavoz",
+    "por el que"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «explicó». Pretérito en tercera persona: aguda terminada en vocal, con tilde.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-026",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Hoy en dia, la ciberdelincuencia es una de las mayores amenazas»?",
+   "opciones": [
+    "ciberdelincuencia",
+    "dia",
+    "mayores"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «día». Lleva tilde para marcar el hiato: día.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-027",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Hecharon al alborotador del local porque estaba molestando a los clientes»?",
+   "opciones": [
+    "alborotador",
+    "porque",
+    "Hecharon"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «Echaron». El verbo echar se escribe sin h.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-028",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «Iremos a la reunión aunque no nos hallan invitado formalmente»?",
+   "opciones": [
+    "hallan",
+    "reunión",
+    "aunque"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe escribirse «hayan». Del verbo haber: hayan. Hallan es del verbo hallar.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-029",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «El acusado se acojió a su derecho a no declarar ante el tribunal»?",
+   "opciones": [
+    "derecho",
+    "acojió",
+    "declarar"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe escribirse «acogió». Acoger se escribe con g.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T37-030",
+   "enunciado": "¿Qué palabra o expresión está mal escrita en la frase: «La declaración del testigo fue decisiba para resolver el caso»?",
+   "opciones": [
+    "declaración",
+    "testigo",
+    "decisiba"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe escribirse «decisiva». Los adjetivos terminados en -ivo/-iva se escriben con v.",
+   "referencia": "Ortografía de la lengua española (RAE)",
+   "dificultad": 2
+  }
+ ]
+}

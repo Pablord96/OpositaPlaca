@@ -31,8 +31,10 @@ import GC_T25 from './GC-T25.json';
 import PN_T01 from './PN-T01.json';
 import PN_T02 from './PN-T02.json';
 import PN_T03 from './PN-T03.json';
+import PN_T04 from './PN-T04.json';
 import PN_T05 from './PN-T05.json';
 import PN_T06 from './PN-T06.json';
+import PN_T07 from './PN-T07.json';
 import PN_T08 from './PN-T08.json';
 import PN_T09 from './PN-T09.json';
 import PN_T10 from './PN-T10.json';
@@ -52,6 +54,10 @@ import PN_T23 from './PN-T23.json';
 import PN_T24 from './PN-T24.json';
 import PN_T25 from './PN-T25.json';
 import PN_T26 from './PN-T26.json';
+import PN_T27 from './PN-T27.json';
+import PN_T36 from './PN-T36.json';
+import PN_T37 from './PN-T37.json';
+import PN_T42 from './PN-T42.json';
 import PN_T43 from './PN-T43.json';
 
 export const TEMARIO: Tema[] = [
@@ -83,8 +89,10 @@ export const TEMARIO: Tema[] = [
   PN_T01 as Tema,
   PN_T02 as Tema,
   PN_T03 as Tema,
+  PN_T04 as Tema,
   PN_T05 as Tema,
   PN_T06 as Tema,
+  PN_T07 as Tema,
   PN_T08 as Tema,
   PN_T09 as Tema,
   PN_T10 as Tema,
@@ -104,5 +112,9 @@ export const TEMARIO: Tema[] = [
   PN_T24 as Tema,
   PN_T25 as Tema,
   PN_T26 as Tema,
+  PN_T27 as Tema,
+  PN_T36 as Tema,
+  PN_T37 as Tema,
+  PN_T42 as Tema,
   PN_T43 as Tema,
 ];
