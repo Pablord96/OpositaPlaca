@@ -55,7 +55,14 @@ import PN_T24 from './PN-T24.json';
 import PN_T25 from './PN-T25.json';
 import PN_T26 from './PN-T26.json';
 import PN_T27 from './PN-T27.json';
+import PN_T28 from './PN-T28.json';
+import PN_T29 from './PN-T29.json';
+import PN_T30 from './PN-T30.json';
+import PN_T31 from './PN-T31.json';
+import PN_T32 from './PN-T32.json';
+import PN_T33 from './PN-T33.json';
 import PN_T34 from './PN-T34.json';
+import PN_T35 from './PN-T35.json';
 import PN_T36 from './PN-T36.json';
 import PN_T37 from './PN-T37.json';
 import PN_T38 from './PN-T38.json';
@@ -120,7 +127,14 @@ export const TEMARIO: Tema[] = [
   PN_T25 as Tema,
   PN_T26 as Tema,
   PN_T27 as Tema,
+  PN_T28 as Tema,
+  PN_T29 as Tema,
+  PN_T30 as Tema,
+  PN_T31 as Tema,
+  PN_T32 as Tema,
+  PN_T33 as Tema,
   PN_T34 as Tema,
+  PN_T35 as Tema,
   PN_T36 as Tema,
   PN_T37 as Tema,
   PN_T38 as Tema,

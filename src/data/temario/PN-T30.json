@@ -1,0 +1,460 @@
+{
+ "id": "PN-T30",
+ "cuerpo": "PN",
+ "numero": 30,
+ "bloque": 1,
+ "titulo": "Principios éticos de la sociedad actual. Transmisión de valores en la sociedad actual: proceso de socialización. Libertad responsabilidad. Igualdadsolidaridad. Tolerancia. Contravalores, reacciones sociales a los valores mayoritarios: Racismo, fanatismo, fundamentalismo, sectarismo, hooliganismo. Especial consideración de los delitos de odio.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "UNESCO. Declaración de Principios sobre la Tolerancia (1995)",
+   "url": "https://www.unesco.org/es/legal-affairs/declaration-principles-tolerance"
+  },
+  {
+   "titulo": "OBERAXE. Los delitos e incidentes de odio aumentaron un 23,63 % en 2025 (informe del Ministerio del Interior)",
+   "url": "https://www.inclusion.gob.es/en/web/oberaxe/w/los-delitos-e-incidentes-de-odio-aumentaron-un-23-63-en-2025-segun-el-ultimo-informe-del-ministerio-del-interior"
+  },
+  {
+   "titulo": "Ministerio del Interior. Oficina Nacional de Lucha contra los Delitos de Odio",
+   "url": "https://oficinanacional-delitosdeodio.ses.mir.es/"
+  },
+  {
+   "titulo": "Código Penal (LO 10/1995), arts. 22.4 y 510",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444"
+  },
+  {
+   "titulo": "Ley 19/2007, contra la violencia, el racismo, la xenofobia y la intolerancia en el deporte",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13408"
+  },
+  {
+   "titulo": "Constitución Española",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Principios éticos y socialización",
+   "puntos": [
+    "La sociedad democrática se apoya en la dignidad de la persona y en los valores de libertad, justicia, igualdad y pluralismo político (arts. 1.1 y 10.1 CE).",
+    "Socialización: proceso por el que la persona aprende e interioriza los valores, normas y pautas de su sociedad.",
+    "Socialización primaria: en la infancia, sobre todo en la familia. Secundaria: escuela, grupo de iguales, trabajo, medios de comunicación y redes sociales.",
+    "Libertad y responsabilidad van unidas: ser libre implica responder de los propios actos y respetar los derechos de los demás.",
+    "Igualdad ante la ley sin discriminación (art. 14 CE) y solidaridad entre personas y territorios (art. 2 CE)."
+   ]
+  },
+  {
+   "titulo": "Tolerancia y contravalores",
+   "puntos": [
+    "Tolerancia (UNESCO, 1995): respeto, aceptación y aprecio de la diversidad de culturas y formas de expresión. No es concesión ni indiferencia. El 16 de noviembre es el Día Internacional para la Tolerancia.",
+    "Racismo: creencia en la superioridad de unos grupos humanos sobre otros por raza, etnia u origen, con desprecio o discriminación.",
+    "Fanatismo: adhesión ciega y apasionada a una idea, que no admite crítica y puede llevar a la violencia.",
+    "Fundamentalismo: interpretación literal e intransigente de una doctrina, normalmente religiosa, que se quiere imponer a toda la sociedad.",
+    "Sectarismo: adhesión cerrada a un grupo que rechaza a quien no pertenece a él; las sectas destructivas manipulan y anulan a sus miembros.",
+    "Hooliganismo: violencia de grupos radicales asociada al deporte, sobre todo al fútbol. En España la combate la Ley 19/2007."
+   ]
+  },
+  {
+   "titulo": "Delitos de odio",
+   "puntos": [
+    "Delito de odio (OSCE): infracción penal cuya víctima, lugar u objeto se elige por su pertenencia, real o supuesta, a un grupo con una característica común. Tiene dos elementos: un delito base y una motivación de prejuicio.",
+    "Agravante del art. 22.4 CP: motivos racistas, antisemitas, antigitanos u otra discriminación por ideología, religión o creencias, etnia, raza o nación, sexo, edad, orientación o identidad sexual o de género, razones de género, aporofobia o exclusión social, enfermedad o discapacidad. Se aplica aunque la víctima no reúna realmente esa condición.",
+    "Art. 510 CP: delito de incitación pública al odio, la hostilidad, la discriminación o la violencia contra grupos o personas por esos motivos.",
+    "Ministerio del Interior, 2025: 2.417 delitos e incidentes de odio (+23,63 %, máximo de la serie). Por ámbitos: racismo y xenofobia 934 (el mayor, 38,64 %), orientación sexual e identidad de género 571 e ideología 241. Se esclareció el 65,66 %.",
+    "La Oficina Nacional de Lucha contra los Delitos de Odio coordina la respuesta policial; está vigente el III Plan de Acción 2025-2028."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T30-001",
+   "enunciado": "El proceso por el que una persona aprende e interioriza los valores y normas de su sociedad se denomina:",
+   "opciones": [
+    "Socialización.",
+    "Aculturación forzosa.",
+    "Globalización."
+   ],
+   "correcta": 0,
+   "explicacion": "Se desarrolla durante toda la vida.",
+   "referencia": "UNESCO, Declaración de Principios sobre la Tolerancia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-002",
+   "enunciado": "¿Cuál es el principal agente de la socialización primaria?",
+   "opciones": [
+    "Los medios de comunicación.",
+    "La familia.",
+    "El trabajo."
+   ],
+   "correcta": 1,
+   "explicacion": "La socialización primaria se produce en la infancia.",
+   "referencia": "UNESCO, Declaración de Principios sobre la Tolerancia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-003",
+   "enunciado": "La escuela, el grupo de iguales y los medios de comunicación son agentes de socialización:",
+   "opciones": [
+    "Primaria.",
+    "Terciaria exclusiva.",
+    "Secundaria."
+   ],
+   "correcta": 2,
+   "explicacion": "Actúan tras la familia.",
+   "referencia": "UNESCO, Declaración de Principios sobre la Tolerancia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-004",
+   "enunciado": "Según el art. 1.1 de la Constitución, los valores superiores del ordenamiento jurídico son:",
+   "opciones": [
+    "La libertad, la justicia, la igualdad y el pluralismo político.",
+    "El orden, la autoridad y la tradición.",
+    "La riqueza, el progreso y la unidad."
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 1.1 CE.",
+   "referencia": "art. 1.1 Constitución Española",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-005",
+   "enunciado": "El artículo de la Constitución que proclama la igualdad ante la ley sin discriminación es el:",
+   "opciones": [
+    "2.",
+    "14.",
+    "20."
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 14 CE.",
+   "referencia": "art. 14 Constitución Española",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-006",
+   "enunciado": "La solidaridad entre las nacionalidades y regiones se reconoce en el artículo de la Constitución:",
+   "opciones": [
+    "14.",
+    "104.",
+    "2."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 2 CE.",
+   "referencia": "art. 2 Constitución Española",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-007",
+   "enunciado": "La relación entre libertad y responsabilidad implica que:",
+   "opciones": [
+    "Quien actúa libremente debe responder de las consecuencias de sus actos.",
+    "La libertad excluye cualquier límite.",
+    "La responsabilidad anula la libertad."
+   ],
+   "correcta": 0,
+   "explicacion": "La libertad propia termina donde empiezan los derechos ajenos.",
+   "referencia": "UNESCO, Declaración de Principios sobre la Tolerancia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-008",
+   "enunciado": "Según la UNESCO, la tolerancia consiste en:",
+   "opciones": [
+    "La indiferencia ante cualquier conducta.",
+    "El respeto, la aceptación y el aprecio de la diversidad.",
+    "La concesión de quien se siente superior."
+   ],
+   "correcta": 1,
+   "explicacion": "Declaración de Principios sobre la Tolerancia, 1995.",
+   "referencia": "UNESCO, Declaración de Principios sobre la Tolerancia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-009",
+   "enunciado": "¿Qué día se celebra el Día Internacional para la Tolerancia?",
+   "opciones": [
+    "El 10 de diciembre.",
+    "El 8 de marzo.",
+    "El 16 de noviembre."
+   ],
+   "correcta": 2,
+   "explicacion": "Fecha de la Declaración de la UNESCO de 1995.",
+   "referencia": "UNESCO, Declaración de Principios sobre la Tolerancia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-010",
+   "enunciado": "La creencia en la superioridad de unos grupos humanos sobre otros por su origen o raza es el:",
+   "opciones": [
+    "Racismo.",
+    "Sectarismo.",
+    "Pluralismo."
+   ],
+   "correcta": 0,
+   "explicacion": "Contravalor contrario a la igualdad.",
+   "referencia": "Ministerio del Interior, informe delitos de odio 2025 (OBERAXE)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-011",
+   "enunciado": "La adhesión ciega y apasionada a una idea, sin admitir crítica, se denomina:",
+   "opciones": [
+    "Tolerancia.",
+    "Fanatismo.",
+    "Escepticismo."
+   ],
+   "correcta": 1,
+   "explicacion": "Puede conducir a la violencia.",
+   "referencia": "UNESCO, Declaración de Principios sobre la Tolerancia",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-012",
+   "enunciado": "La interpretación literal e intransigente de una doctrina que se pretende imponer a toda la sociedad es el:",
+   "opciones": [
+    "Relativismo.",
+    "Laicismo.",
+    "Fundamentalismo."
+   ],
+   "correcta": 2,
+   "explicacion": "Suele referirse a doctrinas religiosas.",
+   "referencia": "UNESCO, Declaración de Principios sobre la Tolerancia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-013",
+   "enunciado": "La violencia de grupos radicales asociada al deporte se conoce como:",
+   "opciones": [
+    "Hooliganismo.",
+    "Sectarismo religioso.",
+    "Fundamentalismo."
+   ],
+   "correcta": 0,
+   "explicacion": "Ley 19/2007 contra la violencia en el deporte.",
+   "referencia": "Ley 19/2007",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-014",
+   "enunciado": "¿Qué ley combate en España la violencia, el racismo, la xenofobia y la intolerancia en el deporte?",
+   "opciones": [
+    "La Ley Orgánica 4/2015.",
+    "La Ley 19/2007, de 11 de julio.",
+    "La Ley 5/2014."
+   ],
+   "correcta": 1,
+   "explicacion": "Ley 19/2007.",
+   "referencia": "Ley 19/2007",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-015",
+   "enunciado": "La adhesión cerrada a un grupo que rechaza a los no miembros, y que en sus formas destructivas manipula a sus integrantes, es el:",
+   "opciones": [
+    "Cosmopolitismo.",
+    "Altruismo.",
+    "Sectarismo."
+   ],
+   "correcta": 2,
+   "explicacion": "Las sectas destructivas anulan la voluntad de sus miembros.",
+   "referencia": "UNESCO, Declaración de Principios sobre la Tolerancia",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-016",
+   "enunciado": "Según la definición de la OSCE, un delito de odio tiene dos elementos:",
+   "opciones": [
+    "Un delito base y una motivación de prejuicio.",
+    "Una víctima extranjera y un autor reincidente.",
+    "Un insulto y una denuncia administrativa."
+   ],
+   "correcta": 0,
+   "explicacion": "Sin delito base no hay delito de odio, aunque pueda haber incidente.",
+   "referencia": "Ministerio del Interior, informe delitos de odio 2025 (OBERAXE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-017",
+   "enunciado": "¿Qué artículo del Código Penal recoge la agravante por motivos discriminatorios?",
+   "opciones": [
+    "El artículo 21.1.ª",
+    "El artículo 22.4.ª",
+    "El artículo 510."
+   ],
+   "correcta": 1,
+   "explicacion": "El 510 tipifica la incitación al odio.",
+   "referencia": "art. 22.4 Código Penal",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-018",
+   "enunciado": "¿Cuál de estos motivos está incluido en la agravante del art. 22.4 del Código Penal?",
+   "opciones": [
+    "La profesión liberal de la víctima.",
+    "La afición deportiva de la víctima.",
+    "La aporofobia o exclusión social."
+   ],
+   "correcta": 2,
+   "explicacion": "Introducida por la LO 8/2021.",
+   "referencia": "art. 22.4 Código Penal",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-019",
+   "enunciado": "¿Cuál de estos motivos aparece de forma expresa en el art. 22.4 del Código Penal?",
+   "opciones": [
+    "Los motivos antigitanos.",
+    "Los motivos económicos.",
+    "La pertenencia a un club deportivo."
+   ],
+   "correcta": 0,
+   "explicacion": "Redacción vigente desde julio de 2022.",
+   "referencia": "art. 22.4 Código Penal",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T30-020",
+   "enunciado": "La agravante de discriminación del art. 22.4 se aplica:",
+   "opciones": [
+    "Solo si la víctima pertenece de verdad al colectivo.",
+    "Con independencia de que la condición concurra realmente en la víctima.",
+    "Solo si la víctima es extranjera."
+   ],
+   "correcta": 1,
+   "explicacion": "Lo decisivo es la motivación del autor.",
+   "referencia": "art. 22.4 Código Penal",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T30-021",
+   "enunciado": "El delito de incitación pública al odio, la hostilidad o la violencia contra un grupo se tipifica en el artículo:",
+   "opciones": [
+    "22 del Código Penal.",
+    "138 del Código Penal.",
+    "510 del Código Penal."
+   ],
+   "correcta": 2,
+   "explicacion": "El 138 es el homicidio.",
+   "referencia": "art. 510 Código Penal",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-022",
+   "enunciado": "Según el Ministerio del Interior, ¿cuántos delitos e incidentes de odio se registraron en España en 2025?",
+   "opciones": [
+    "2.417.",
+    "417.",
+    "12.417."
+   ],
+   "correcta": 0,
+   "explicacion": "Un 23,63 % más que en 2024, máximo de la serie.",
+   "referencia": "Ministerio del Interior, informe delitos de odio 2025 (OBERAXE)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T30-023",
+   "enunciado": "Según el informe de 2025, ¿cuál fue el ámbito con más delitos e incidentes de odio?",
+   "opciones": [
+    "Discriminación generacional.",
+    "Racismo y xenofobia.",
+    "Aporofobia."
+   ],
+   "correcta": 1,
+   "explicacion": "934 hechos, el 38,64 % del total.",
+   "referencia": "Ministerio del Interior, informe delitos de odio 2025 (OBERAXE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-024",
+   "enunciado": "Según el informe de 2025, el segundo ámbito con más hechos fue:",
+   "opciones": [
+    "Discapacidad.",
+    "Antisemitismo.",
+    "Orientación sexual e identidad de género."
+   ],
+   "correcta": 2,
+   "explicacion": "571 hechos.",
+   "referencia": "Ministerio del Interior, informe delitos de odio 2025 (OBERAXE)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T30-025",
+   "enunciado": "Según el informe de 2025, ¿qué porcentaje de los delitos e incidentes de odio se esclareció?",
+   "opciones": [
+    "El 65,66 %.",
+    "El 15 %.",
+    "El 99 %."
+   ],
+   "correcta": 0,
+   "explicacion": "Informe del Ministerio del Interior.",
+   "referencia": "Ministerio del Interior, informe delitos de odio 2025 (OBERAXE)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T30-026",
+   "enunciado": "¿Qué órgano del Ministerio del Interior coordina la lucha policial contra los delitos de odio?",
+   "opciones": [
+    "El Consejo de Seguridad Nuclear.",
+    "La Oficina Nacional de Lucha contra los Delitos de Odio.",
+    "La Agencia Española de Protección de Datos."
+   ],
+   "correcta": 1,
+   "explicacion": "Integrada en la Secretaría de Estado de Seguridad.",
+   "referencia": "Ministerio del Interior, informe delitos de odio 2025 (OBERAXE)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T30-027",
+   "enunciado": "¿Qué plan está vigente contra los delitos de odio según el Ministerio del Interior?",
+   "opciones": [
+    "El I Plan de Acción 2010-2012.",
+    "El Plan Nacional de Carreteras.",
+    "El III Plan de Acción 2025-2028."
+   ],
+   "correcta": 2,
+   "explicacion": "Sitúa a las víctimas en el centro.",
+   "referencia": "Ministerio del Interior, informe delitos de odio 2025 (OBERAXE)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T30-028",
+   "enunciado": "El rechazo u hostilidad hacia las personas pobres se denomina:",
+   "opciones": [
+    "Aporofobia.",
+    "Xenofobia.",
+    "Homofobia."
+   ],
+   "correcta": 0,
+   "explicacion": "Término incorporado al Código Penal en 2021.",
+   "referencia": "art. 22.4 Código Penal",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-029",
+   "enunciado": "El rechazo hacia los extranjeros se denomina:",
+   "opciones": [
+    "Aporofobia.",
+    "Xenofobia.",
+    "Misoginia."
+   ],
+   "correcta": 1,
+   "explicacion": "Uno de los ámbitos del informe de delitos de odio.",
+   "referencia": "Ministerio del Interior, informe delitos de odio 2025 (OBERAXE)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T30-030",
+   "enunciado": "Según el art. 10.1 de la Constitución, el fundamento del orden político y de la paz social es:",
+   "opciones": [
+    "La unidad de mercado.",
+    "La fuerza del Estado.",
+    "La dignidad de la persona y los derechos inviolables que le son inherentes."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 10.1 CE.",
+   "referencia": "art. 10.1 Constitución Española",
+   "dificultad": 2
+  }
+ ]
+}
