@@ -7,7 +7,7 @@ import type { Derecho } from '@/domain/acceso';
  */
 export type PlanPrueba = 'anual' | 'mensual' | 'gratis';
 
-export const PLAN_PRUEBA: PlanPrueba | null = null;
+export const PLAN_PRUEBA: PlanPrueba | null = 'mensual';
 
 export const NOMBRE_PLAN_PRUEBA: Record<PlanPrueba, string> = {
   anual: 'Anual, dos cuerpos (119 €/año)',
