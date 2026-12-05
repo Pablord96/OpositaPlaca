@@ -1,0 +1,478 @@
+{
+ "id": "PN-T35",
+ "cuerpo": "PN",
+ "numero": 35,
+ "bloque": 1,
+ "titulo": "El desarrollo sostenible. Concepto. Coordinación y cooperación internacional. Sociedad y desarrollo sostenible. Instrumentos de gestión ambiental.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "Naciones Unidas. Objetivos de Desarrollo Sostenible (Agenda 2030)",
+   "url": "https://www.un.org/sustainabledevelopment/es/"
+  },
+  {
+   "titulo": "Naciones Unidas. Informe Brundtland, «Nuestro futuro común» (A/42/427, 1987)",
+   "url": "https://undocs.org/es/A/42/427"
+  },
+  {
+   "titulo": "CMNUCC. El Acuerdo de París",
+   "url": "https://unfccc.int/es/acerca-de-las-ndc/el-acuerdo-de-paris"
+  },
+  {
+   "titulo": "MITECO. Evaluación ambiental",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/evaluacion-ambiental.html"
+  },
+  {
+   "titulo": "MITECO. Sistema comunitario de gestión y auditoría medioambientales (EMAS)",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/sistema-comunitario-de-ecogestion-y-ecoauditoria-emas/que_es_emas.html"
+  },
+  {
+   "titulo": "Ley 7/2021, de cambio climático y transición energética",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Concepto",
+   "puntos": [
+    "Desarrollo sostenible (Informe Brundtland, «Nuestro futuro común», ONU, 1987): el que satisface las necesidades del presente sin comprometer la capacidad de las generaciones futuras para satisfacer las suyas.",
+    "Tiene tres dimensiones o pilares: económica, social y ambiental.",
+    "Lo presidió la noruega Gro Harlem Brundtland, al frente de la Comisión Mundial sobre el Medio Ambiente y el Desarrollo."
+   ]
+  },
+  {
+   "titulo": "Coordinación y cooperación internacional",
+   "puntos": [
+    "Estocolmo, 1972: primera conferencia de la ONU sobre el medio humano; nace el PNUMA (Programa de las Naciones Unidas para el Medio Ambiente).",
+    "Cumbre de la Tierra de Río de Janeiro, 1992: Agenda 21, Convención Marco sobre el Cambio Climático (CMNUCC) y Convenio sobre la Diversidad Biológica.",
+    "Protocolo de Kioto, 1997: primeros compromisos obligatorios de reducción de gases de efecto invernadero para países desarrollados.",
+    "Johannesburgo, 2002 (Río+10) y Río+20, 2012 («El futuro que queremos»).",
+    "Agenda 2030 (Asamblea General de la ONU, septiembre de 2015): 17 Objetivos de Desarrollo Sostenible y 169 metas, sucesores de los Objetivos de Desarrollo del Milenio.",
+    "Acuerdo de París (COP21, 2015): limitar el aumento de la temperatura muy por debajo de 2 °C y esforzarse por 1,5 °C, con contribuciones determinadas a nivel nacional (NDC)."
+   ]
+  },
+  {
+   "titulo": "Sociedad y desarrollo sostenible",
+   "puntos": [
+    "Implica a gobiernos, empresas y ciudadanos: consumo responsable, economía circular, eficiencia energética, movilidad sostenible y reducción de residuos.",
+    "ODS de ejemplo: 1 fin de la pobreza, 5 igualdad de género, 7 energía asequible y no contaminante, 13 acción por el clima, 16 paz, justicia e instituciones sólidas, 17 alianzas.",
+    "España: Ley 7/2021 de cambio climático y transición energética, con el objetivo de neutralidad climática no más tarde de 2050."
+   ]
+  },
+  {
+   "titulo": "Instrumentos de gestión ambiental",
+   "puntos": [
+    "Evaluación de impacto ambiental: procedimiento previo que analiza los efectos de planes, programas y proyectos sobre el medio ambiente (Ley 21/2013, de evaluación ambiental).",
+    "Sistemas de gestión ambiental: ISO 14001 (norma internacional) y EMAS (reglamento europeo de gestión y auditoría medioambientales, que exige declaración ambiental pública y verificada).",
+    "Etiqueta ecológica de la UE (la flor), auditorías ambientales, autorización ambiental integrada para instalaciones industriales y huella de carbono.",
+    "Principio «quien contamina paga» y responsabilidad medioambiental (Ley 26/2007)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T35-001",
+   "enunciado": "¿Qué documento definió en 1987 el desarrollo sostenible?",
+   "opciones": [
+    "El Informe Brundtland, «Nuestro futuro común».",
+    "El Protocolo de Kioto.",
+    "La Agenda 2030."
+   ],
+   "correcta": 0,
+   "explicacion": "Comisión Mundial sobre el Medio Ambiente y el Desarrollo de la ONU.",
+   "referencia": "Informe Brundtland (ONU, 1987)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T35-002",
+   "enunciado": "Según el Informe Brundtland, el desarrollo sostenible es el que:",
+   "opciones": [
+    "Maximiza el crecimiento económico a corto plazo.",
+    "Satisface las necesidades del presente sin comprometer las de las generaciones futuras.",
+    "Prohíbe cualquier explotación de recursos naturales."
+   ],
+   "correcta": 1,
+   "explicacion": "Definición clásica de 1987.",
+   "referencia": "Informe Brundtland (ONU, 1987)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T35-003",
+   "enunciado": "¿Cuáles son las tres dimensiones del desarrollo sostenible?",
+   "opciones": [
+    "Política, militar y religiosa.",
+    "Local, regional y estatal.",
+    "Económica, social y ambiental."
+   ],
+   "correcta": 2,
+   "explicacion": "Deben equilibrarse entre sí.",
+   "referencia": "Informe Brundtland (ONU, 1987)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T35-004",
+   "enunciado": "¿Quién presidió la comisión que elaboró «Nuestro futuro común»?",
+   "opciones": [
+    "Gro Harlem Brundtland.",
+    "Kofi Annan.",
+    "Al Gore."
+   ],
+   "correcta": 0,
+   "explicacion": "Ex primera ministra de Noruega.",
+   "referencia": "Informe Brundtland (ONU, 1987)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-005",
+   "enunciado": "¿Cuántos Objetivos de Desarrollo Sostenible tiene la Agenda 2030?",
+   "opciones": [
+    "8.",
+    "17.",
+    "21."
+   ],
+   "correcta": 1,
+   "explicacion": "Con 169 metas.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T35-006",
+   "enunciado": "¿Cuántas metas incluye la Agenda 2030?",
+   "opciones": [
+    "17.",
+    "50.",
+    "169."
+   ],
+   "correcta": 2,
+   "explicacion": "Asociadas a los 17 ODS.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-007",
+   "enunciado": "¿Cuándo aprobó la Asamblea General de la ONU la Agenda 2030?",
+   "opciones": [
+    "En septiembre de 2015.",
+    "En junio de 1992.",
+    "En diciembre de 1997."
+   ],
+   "correcta": 0,
+   "explicacion": "Sucede a los Objetivos de Desarrollo del Milenio.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-008",
+   "enunciado": "Los Objetivos de Desarrollo Sostenible sustituyeron a:",
+   "opciones": [
+    "La Agenda 21.",
+    "Los Objetivos de Desarrollo del Milenio.",
+    "El Protocolo de Montreal."
+   ],
+   "correcta": 1,
+   "explicacion": "Los ODM tenían horizonte 2015.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-009",
+   "enunciado": "El ODS 13 se refiere a:",
+   "opciones": [
+    "La igualdad de género.",
+    "El agua limpia y el saneamiento.",
+    "La acción por el clima."
+   ],
+   "correcta": 2,
+   "explicacion": "ONU, Agenda 2030.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-010",
+   "enunciado": "El ODS 5 se refiere a:",
+   "opciones": [
+    "La igualdad de género.",
+    "La vida submarina.",
+    "El hambre cero."
+   ],
+   "correcta": 0,
+   "explicacion": "ONU, Agenda 2030.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-011",
+   "enunciado": "El ODS 16 se dedica a:",
+   "opciones": [
+    "Ciudades y comunidades sostenibles.",
+    "Paz, justicia e instituciones sólidas.",
+    "Industria, innovación e infraestructura."
+   ],
+   "correcta": 1,
+   "explicacion": "Muy ligado a la seguridad y el Estado de derecho.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-012",
+   "enunciado": "El último ODS, el 17, trata de:",
+   "opciones": [
+    "El fin de la pobreza.",
+    "La educación de calidad.",
+    "Las alianzas para lograr los objetivos."
+   ],
+   "correcta": 2,
+   "explicacion": "Cooperación entre gobiernos, sector privado y sociedad civil.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-013",
+   "enunciado": "¿Qué conferencia de 1972 se considera la primera gran cumbre de la ONU sobre el medio ambiente?",
+   "opciones": [
+    "La Conferencia de Estocolmo sobre el Medio Humano.",
+    "La Cumbre de Río.",
+    "La COP21 de París."
+   ],
+   "correcta": 0,
+   "explicacion": "Dio lugar al PNUMA.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-014",
+   "enunciado": "¿Qué organismo nació tras la Conferencia de Estocolmo de 1972?",
+   "opciones": [
+    "La Organización Mundial del Comercio.",
+    "El Programa de las Naciones Unidas para el Medio Ambiente (PNUMA).",
+    "El Fondo Monetario Internacional."
+   ],
+   "correcta": 1,
+   "explicacion": "Con sede en Nairobi.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T35-015",
+   "enunciado": "La Cumbre de la Tierra de 1992 se celebró en:",
+   "opciones": [
+    "Estocolmo.",
+    "Johannesburgo.",
+    "Río de Janeiro."
+   ],
+   "correcta": 2,
+   "explicacion": "Aprobó la Agenda 21.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T35-016",
+   "enunciado": "¿Cuál de estos acuerdos surgió de la Cumbre de Río de 1992?",
+   "opciones": [
+    "La Convención Marco de las Naciones Unidas sobre el Cambio Climático.",
+    "El Acuerdo de París.",
+    "El Protocolo de Kioto."
+   ],
+   "correcta": 0,
+   "explicacion": "También el Convenio sobre la Diversidad Biológica y la Agenda 21.",
+   "referencia": "CMNUCC, Acuerdo de París",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-017",
+   "enunciado": "El Protocolo de Kioto (1997) estableció:",
+   "opciones": [
+    "La prohibición total de los combustibles fósiles.",
+    "Compromisos obligatorios de reducción de gases de efecto invernadero para países desarrollados.",
+    "Los 17 Objetivos de Desarrollo Sostenible."
+   ],
+   "correcta": 1,
+   "explicacion": "Desarrolla la Convención Marco de 1992.",
+   "referencia": "CMNUCC, Acuerdo de París",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-018",
+   "enunciado": "La Cumbre de Johannesburgo de 2002 también se conoce como:",
+   "opciones": [
+    "Río+20.",
+    "COP21.",
+    "Río+10."
+   ],
+   "correcta": 2,
+   "explicacion": "Río+20 fue en 2012.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-019",
+   "enunciado": "¿En qué conferencia se adoptó el Acuerdo de París?",
+   "opciones": [
+    "En la COP21, en 2015.",
+    "En la COP3, en 1997.",
+    "En la Cumbre de Río, en 1992."
+   ],
+   "correcta": 0,
+   "explicacion": "CMNUCC.",
+   "referencia": "CMNUCC, Acuerdo de París",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T35-020",
+   "enunciado": "El Acuerdo de París busca limitar el aumento de la temperatura media global:",
+   "opciones": [
+    "Por debajo de 4 °C.",
+    "Muy por debajo de 2 °C y, si es posible, a 1,5 °C.",
+    "Exactamente a 0 °C respecto a hoy."
+   ],
+   "correcta": 1,
+   "explicacion": "Respecto a los niveles preindustriales.",
+   "referencia": "CMNUCC, Acuerdo de París",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-021",
+   "enunciado": "En el Acuerdo de París, los compromisos que presenta cada país se denominan:",
+   "opciones": [
+    "Cuotas de emisión de Kioto.",
+    "Metas del Milenio.",
+    "Contribuciones determinadas a nivel nacional (NDC)."
+   ],
+   "correcta": 2,
+   "explicacion": "Se revisan periódicamente al alza.",
+   "referencia": "CMNUCC, Acuerdo de París",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T35-022",
+   "enunciado": "La Ley 7/2021, de cambio climático y transición energética, fija como objetivo para España:",
+   "opciones": [
+    "La neutralidad climática no más tarde de 2050.",
+    "La neutralidad climática en 2025.",
+    "Duplicar las emisiones de 1990."
+   ],
+   "correcta": 0,
+   "explicacion": "Ley 7/2021.",
+   "referencia": "Ley 7/2021",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-023",
+   "enunciado": "El procedimiento que analiza antes de autorizarlos los efectos de proyectos sobre el medio ambiente es la:",
+   "opciones": [
+    "Auditoría contable.",
+    "Evaluación de impacto ambiental.",
+    "Licencia de actividad comercial."
+   ],
+   "correcta": 1,
+   "explicacion": "Regulada por la Ley 21/2013.",
+   "referencia": "MITECO, Evaluación ambiental",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T35-024",
+   "enunciado": "La norma internacional de sistemas de gestión ambiental es la:",
+   "opciones": [
+    "ISO 9001.",
+    "ISO 27001.",
+    "ISO 14001."
+   ],
+   "correcta": 2,
+   "explicacion": "La 9001 es de calidad y la 27001 de seguridad de la información.",
+   "referencia": "MITECO, EMAS",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-025",
+   "enunciado": "El EMAS es:",
+   "opciones": [
+    "El sistema europeo de gestión y auditoría medioambientales.",
+    "Una agencia española de emergencias.",
+    "Un impuesto sobre emisiones de vehículos."
+   ],
+   "correcta": 0,
+   "explicacion": "Exige una declaración ambiental pública verificada.",
+   "referencia": "MITECO, EMAS",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-026",
+   "enunciado": "¿Qué diferencia al EMAS de la ISO 14001?",
+   "opciones": [
+    "La ISO 14001 es obligatoria para cualquier empresa.",
+    "El EMAS exige publicar una declaración ambiental verificada.",
+    "El EMAS solo se aplica fuera de Europa."
+   ],
+   "correcta": 1,
+   "explicacion": "MITECO, EMAS.",
+   "referencia": "MITECO, EMAS",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T35-027",
+   "enunciado": "La etiqueta ecológica de la Unión Europea se identifica con el símbolo de:",
+   "opciones": [
+    "Un árbol.",
+    "Una gota de agua.",
+    "Una flor."
+   ],
+   "correcta": 2,
+   "explicacion": "Distingue productos con menor impacto ambiental.",
+   "referencia": "MITECO, EMAS",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T35-028",
+   "enunciado": "El principio según el cual quien causa un daño ambiental debe asumir su coste es:",
+   "opciones": [
+    "Quien contamina paga.",
+    "Precaución inversa.",
+    "Libre circulación."
+   ],
+   "correcta": 0,
+   "explicacion": "Base de la Ley 26/2007 de responsabilidad medioambiental.",
+   "referencia": "MITECO, Evaluación ambiental",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T35-029",
+   "enunciado": "La economía circular busca:",
+   "opciones": [
+    "Producir, usar y tirar.",
+    "Mantener el valor de productos y materiales el mayor tiempo posible y reducir residuos.",
+    "Aumentar el uso de materias primas vírgenes."
+   ],
+   "correcta": 1,
+   "explicacion": "Frente al modelo lineal.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T35-030",
+   "enunciado": "La Agenda 21 es un programa de acción aprobado en:",
+   "opciones": [
+    "La COP21 de París de 2015.",
+    "La Conferencia de Estocolmo de 1972.",
+    "La Cumbre de Río de 1992."
+   ],
+   "correcta": 2,
+   "explicacion": "El 21 alude al siglo XXI.",
+   "referencia": "ONU, Agenda 2030",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T35-031",
+   "enunciado": "¿Qué instrumento mide la cantidad de gases de efecto invernadero emitidos por una actividad u organización?",
+   "opciones": [
+    "La huella de carbono.",
+    "El índice de precios al consumo.",
+    "La tasa de natalidad."
+   ],
+   "correcta": 0,
+   "explicacion": "Se expresa en toneladas de CO2 equivalente.",
+   "referencia": "MITECO, Evaluación ambiental",
+   "dificultad": 1
+  }
+ ]
+}

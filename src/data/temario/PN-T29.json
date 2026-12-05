@@ -1,0 +1,460 @@
+{
+ "id": "PN-T29",
+ "cuerpo": "PN",
+ "numero": 29,
+ "bloque": 1,
+ "titulo": "Actitudes y valores sociales. Formación de las actitudes: concepto, componentes y funciones. Estereotipos, prejuicios y discriminación. Actitudes de la personalidad autoritaria: xenofobia y dogmatismo. Los grupos sociales.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "OBERAXE. Observatorio Español del Racismo y la Xenofobia",
+   "url": "https://www.inclusion.gob.es/web/oberaxe"
+  },
+  {
+   "titulo": "Ley 15/2022, integral para la igualdad de trato y la no discriminación",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-11589"
+  },
+  {
+   "titulo": "Constitución Española, art. 14",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+   "titulo": "UNESCO. Declaración sobre la Raza y los Prejuicios Raciales (1978)",
+   "url": "https://www.unesco.org/es/legal-affairs/declaration-race-and-racial-prejudice"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Actitudes y valores",
+   "puntos": [
+    "Valores: creencias duraderas sobre lo que es deseable o importante, que orientan la conducta (libertad, igualdad, justicia, solidaridad).",
+    "Actitud: predisposición aprendida y relativamente estable a valorar de forma favorable o desfavorable a una persona, grupo, objeto o idea.",
+    "Componentes (modelo tripartito): cognitivo (creencias y conocimientos), afectivo (sentimientos de agrado o rechazo) y conductual (tendencia a actuar).",
+    "Formación: se aprenden por experiencia directa, condicionamiento, observación e imitación de modelos y socialización (familia, escuela, iguales, medios).",
+    "Funciones (Katz): adaptativa o utilitaria, de conocimiento, expresiva de valores y defensiva del yo."
+   ]
+  },
+  {
+   "titulo": "Estereotipos, prejuicios y discriminación",
+   "puntos": [
+    "Estereotipo: creencia simplificada y generalizada sobre las características de los miembros de un grupo. Es el componente cognitivo.",
+    "Prejuicio: actitud, normalmente negativa, hacia un grupo y sus miembros sin base suficiente. Es el componente afectivo. Allport lo estudió en «La naturaleza del prejuicio» (1954).",
+    "Discriminación: trato desfavorable a una persona por pertenecer a un grupo. Es el componente conductual.",
+    "La Ley 15/2022 distingue la discriminación directa (trato menos favorable por un motivo protegido) y la indirecta (criterio aparentemente neutro que perjudica a un grupo), además del acoso discriminatorio.",
+    "El art. 14 CE prohíbe la discriminación por nacimiento, raza, sexo, religión, opinión o cualquier otra condición personal o social."
+   ]
+  },
+  {
+   "titulo": "Personalidad autoritaria: xenofobia y dogmatismo",
+   "puntos": [
+    "Adorno y su equipo, en «La personalidad autoritaria» (1950), describieron un tipo de personalidad rígida, sumisa ante la autoridad y hostil hacia los grupos externos. La midieron con la escala F.",
+    "Rasgos: convencionalismo, sumisión y agresión autoritarias, pensamiento estereotipado, culto a la fuerza y rechazo de lo diferente.",
+    "Xenofobia: miedo, rechazo u hostilidad hacia los extranjeros o lo extranjero.",
+    "Dogmatismo (Rokeach, 1960): mentalidad cerrada que acepta creencias como verdades absolutas y no admite otras opiniones, sea cual sea su ideología."
+   ]
+  },
+  {
+   "titulo": "Los grupos sociales",
+   "puntos": [
+    "Grupo social: conjunto de personas que interactúan, comparten normas y objetivos y tienen conciencia de pertenencia.",
+    "Primarios (Cooley): pequeños, con relaciones cara a cara, afectivas y duraderas (familia, amigos). Secundarios: más amplios, impersonales y orientados a fines (empresa, asociación).",
+    "Formales (estructura y normas establecidas) e informales (surgen espontáneamente).",
+    "Endogrupo (al que se pertenece) y exogrupo (al que no se pertenece); el favoritismo endogrupal alimenta los prejuicios.",
+    "Grupo de referencia: aquel con el que la persona se compara o al que aspira a pertenecer."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T29-001",
+   "enunciado": "La predisposición aprendida y relativamente estable a valorar favorable o desfavorablemente algo se denomina:",
+   "opciones": [
+    "Actitud.",
+    "Instinto.",
+    "Reflejo."
+   ],
+   "correcta": 0,
+   "explicacion": "Las actitudes se aprenden, no son innatas.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-002",
+   "enunciado": "¿Cuáles son los tres componentes de la actitud en el modelo tripartito?",
+   "opciones": [
+    "Biológico, genético y hereditario.",
+    "Cognitivo, afectivo y conductual.",
+    "Económico, político y social."
+   ],
+   "correcta": 1,
+   "explicacion": "Creencias, sentimientos y tendencia a actuar.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-003",
+   "enunciado": "El componente de la actitud formado por las creencias y conocimientos sobre el objeto es el:",
+   "opciones": [
+    "Afectivo.",
+    "Conductual.",
+    "Cognitivo."
+   ],
+   "correcta": 2,
+   "explicacion": "El afectivo recoge sentimientos; el conductual, la tendencia a actuar.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-004",
+   "enunciado": "El componente de la actitud que expresa agrado o rechazo es el:",
+   "opciones": [
+    "Afectivo.",
+    "Cognitivo.",
+    "Conductual."
+   ],
+   "correcta": 0,
+   "explicacion": "Es el componente emocional.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-005",
+   "enunciado": "Las creencias duraderas sobre lo que es deseable y que orientan la conducta son:",
+   "opciones": [
+    "Los reflejos.",
+    "Los valores.",
+    "Los estímulos."
+   ],
+   "correcta": 1,
+   "explicacion": "Ejemplos: libertad, igualdad, solidaridad.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-006",
+   "enunciado": "¿Cuál de estas es una forma de adquirir actitudes?",
+   "opciones": [
+    "La herencia genética directa.",
+    "El crecimiento físico.",
+    "La observación e imitación de modelos."
+   ],
+   "correcta": 2,
+   "explicacion": "También la experiencia directa y la socialización.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-007",
+   "enunciado": "Según Katz, la función de las actitudes que ayuda a proteger la autoestima es la:",
+   "opciones": [
+    "Defensiva del yo.",
+    "Utilitaria.",
+    "De conocimiento."
+   ],
+   "correcta": 0,
+   "explicacion": "Otras funciones: adaptativa, de conocimiento y expresiva de valores.",
+   "referencia": "Psicología social",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T29-008",
+   "enunciado": "La creencia simplificada y generalizada sobre las características de un grupo es un:",
+   "opciones": [
+    "Prejuicio.",
+    "Estereotipo.",
+    "Valor."
+   ],
+   "correcta": 1,
+   "explicacion": "Es el componente cognitivo.",
+   "referencia": "OBERAXE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-009",
+   "enunciado": "La actitud negativa hacia un grupo y sus miembros sin base suficiente es un:",
+   "opciones": [
+    "Estereotipo.",
+    "Valor democrático.",
+    "Prejuicio."
+   ],
+   "correcta": 2,
+   "explicacion": "Es el componente afectivo.",
+   "referencia": "OBERAXE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-010",
+   "enunciado": "El trato desfavorable a una persona por pertenecer a un grupo es la:",
+   "opciones": [
+    "Discriminación.",
+    "Tolerancia.",
+    "Socialización."
+   ],
+   "correcta": 0,
+   "explicacion": "Es el componente conductual.",
+   "referencia": "OBERAXE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-011",
+   "enunciado": "¿Qué relación hay entre estereotipo, prejuicio y discriminación?",
+   "opciones": [
+    "Son sinónimos exactos.",
+    "Corresponden a los componentes cognitivo, afectivo y conductual.",
+    "Solo el prejuicio tiene consecuencias sociales."
+   ],
+   "correcta": 1,
+   "explicacion": "Del pensamiento al sentimiento y a la acción.",
+   "referencia": "OBERAXE",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T29-012",
+   "enunciado": "¿Quién escribió «La naturaleza del prejuicio» (1954)?",
+   "opciones": [
+    "Theodor Adorno.",
+    "Milton Rokeach.",
+    "Gordon Allport."
+   ],
+   "correcta": 2,
+   "explicacion": "Obra clásica sobre el prejuicio.",
+   "referencia": "Psicología social",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T29-013",
+   "enunciado": "Según la Ley 15/2022, cuando un criterio aparentemente neutro perjudica de forma particular a un grupo hay discriminación:",
+   "opciones": [
+    "Indirecta.",
+    "Directa.",
+    "Positiva."
+   ],
+   "correcta": 0,
+   "explicacion": "La directa es el trato menos favorable por un motivo protegido.",
+   "referencia": "Ley 15/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T29-014",
+   "enunciado": "¿Qué ley regula en España la igualdad de trato y la no discriminación con carácter integral?",
+   "opciones": [
+    "La Ley 19/2007, de 11 de julio.",
+    "La Ley 15/2022, de 12 de julio.",
+    "La Ley 5/2014, de 4 de abril."
+   ],
+   "correcta": 1,
+   "explicacion": "Ley integral para la igualdad de trato y la no discriminación.",
+   "referencia": "Ley 15/2022",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T29-015",
+   "enunciado": "El art. 14 de la Constitución prohíbe la discriminación por:",
+   "opciones": [
+    "Únicamente el sexo.",
+    "Únicamente la nacionalidad.",
+    "Nacimiento, raza, sexo, religión, opinión o cualquier otra condición personal o social."
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 14 CE.",
+   "referencia": "art. 14 Constitución Española",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-016",
+   "enunciado": "¿Quién dirigió el estudio «La personalidad autoritaria» (1950)?",
+   "opciones": [
+    "Theodor Adorno.",
+    "Gordon Allport.",
+    "Charles Cooley."
+   ],
+   "correcta": 0,
+   "explicacion": "Con Frenkel-Brunswik, Levinson y Sanford.",
+   "referencia": "Psicología social",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T29-017",
+   "enunciado": "La escala que medía la personalidad autoritaria se llamó:",
+   "opciones": [
+    "Escala de Likert.",
+    "Escala F.",
+    "Escala de Richter."
+   ],
+   "correcta": 1,
+   "explicacion": "La F alude a «fascismo».",
+   "referencia": "Psicología social",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T29-018",
+   "enunciado": "¿Cuál es un rasgo de la personalidad autoritaria?",
+   "opciones": [
+    "La apertura a ideas nuevas.",
+    "La aceptación de la diversidad.",
+    "La sumisión ante la autoridad y la hostilidad hacia los grupos externos."
+   ],
+   "correcta": 2,
+   "explicacion": "También convencionalismo y pensamiento estereotipado.",
+   "referencia": "Psicología social",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T29-019",
+   "enunciado": "El miedo, rechazo u hostilidad hacia los extranjeros se denomina:",
+   "opciones": [
+    "Xenofobia.",
+    "Aporofobia.",
+    "Misantropía."
+   ],
+   "correcta": 0,
+   "explicacion": "OBERAXE.",
+   "referencia": "OBERAXE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-020",
+   "enunciado": "La mentalidad cerrada que acepta creencias como verdades absolutas y no admite otras opiniones es el:",
+   "opciones": [
+    "Escepticismo.",
+    "Dogmatismo.",
+    "Pluralismo."
+   ],
+   "correcta": 1,
+   "explicacion": "Estudiado por Rokeach (1960).",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-021",
+   "enunciado": "¿Qué autor estudió el dogmatismo como mentalidad cerrada con independencia de la ideología?",
+   "opciones": [
+    "Cesare Lombroso.",
+    "Émile Durkheim.",
+    "Milton Rokeach."
+   ],
+   "correcta": 2,
+   "explicacion": "«The Open and Closed Mind», 1960.",
+   "referencia": "Psicología social",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T29-022",
+   "enunciado": "Un grupo pequeño con relaciones cara a cara, afectivas y duraderas, como la familia, es un grupo:",
+   "opciones": [
+    "Primario.",
+    "Secundario.",
+    "Formal."
+   ],
+   "correcta": 0,
+   "explicacion": "Concepto de Charles Cooley.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-023",
+   "enunciado": "Una empresa o una asociación profesional, con relaciones impersonales y orientadas a fines, es un grupo:",
+   "opciones": [
+    "Primario.",
+    "Secundario.",
+    "De pares."
+   ],
+   "correcta": 1,
+   "explicacion": "Relaciones más instrumentales.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-024",
+   "enunciado": "El grupo al que una persona pertenece y con el que se identifica es el:",
+   "opciones": [
+    "Exogrupo.",
+    "Grupo de control.",
+    "Endogrupo."
+   ],
+   "correcta": 2,
+   "explicacion": "El exogrupo es al que no pertenece.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-025",
+   "enunciado": "El grupo con el que una persona se compara o al que aspira a pertenecer es el grupo de:",
+   "opciones": [
+    "Referencia.",
+    "Pertenencia obligatoria.",
+    "Control."
+   ],
+   "correcta": 0,
+   "explicacion": "Influye en sus actitudes y conducta.",
+   "referencia": "Psicología social",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T29-026",
+   "enunciado": "El sociólogo que distinguió los grupos primarios es:",
+   "opciones": [
+    "Theodor Adorno.",
+    "Charles Cooley.",
+    "Edwin Sutherland."
+   ],
+   "correcta": 1,
+   "explicacion": "Lo hizo en 1909.",
+   "referencia": "Psicología social",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T29-027",
+   "enunciado": "Un grupo que surge espontáneamente, sin estructura establecida, es un grupo:",
+   "opciones": [
+    "Formal.",
+    "Institucional.",
+    "Informal."
+   ],
+   "correcta": 2,
+   "explicacion": "Como una pandilla de amigos.",
+   "referencia": "Psicología social",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-028",
+   "enunciado": "La tendencia a valorar mejor al propio grupo que a los demás se llama:",
+   "opciones": [
+    "Favoritismo endogrupal.",
+    "Altruismo.",
+    "Disonancia cognitiva."
+   ],
+   "correcta": 0,
+   "explicacion": "Contribuye a los prejuicios hacia el exogrupo.",
+   "referencia": "Psicología social",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T29-029",
+   "enunciado": "¿Qué organismo español estudia y analiza el racismo y la xenofobia?",
+   "opciones": [
+    "El Instituto Nacional de Estadística.",
+    "El Observatorio Español del Racismo y la Xenofobia (OBERAXE).",
+    "La Dirección General de Tráfico."
+   ],
+   "correcta": 1,
+   "explicacion": "Dependiente del Ministerio de Inclusión.",
+   "referencia": "OBERAXE",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T29-030",
+   "enunciado": "La Declaración de la UNESCO de 1978 que rechaza las teorías de superioridad racial es la:",
+   "opciones": [
+    "Declaración Universal de Derechos Humanos.",
+    "Carta de las Naciones Unidas.",
+    "Declaración sobre la Raza y los Prejuicios Raciales."
+   ],
+   "correcta": 2,
+   "explicacion": "UNESCO, 27 de noviembre de 1978.",
+   "referencia": "UNESCO, Declaración sobre la Raza y los Prejuicios Raciales",
+   "dificultad": 3
+  }
+ ]
+}

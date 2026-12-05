@@ -1,0 +1,478 @@
+{
+ "id": "PN-T31",
+ "cuerpo": "PN",
+ "numero": 31,
+ "bloque": 1,
+ "titulo": "Inmigración. Movimientos migratorios: concepto y causas de las migraciones. Tipos y efectos. Las grandes migraciones a través de la historia. Las migraciones en la actualidad. Integración social: factor esencial de la cohesión social.",
+ "convocatoria": "Resolución de 7 de julio de 2026, de la Dirección General de la Policía (BOE nº 167, de 10 de julio de 2026)",
+ "actualizado": "2026-12-05",
+ "fuentes": [
+  {
+   "titulo": "OIM (ONU Migración). Términos fundamentales sobre migración",
+   "url": "https://www.iom.int/es/terminos-fundamentales-sobre-migracion"
+  },
+  {
+   "titulo": "OIM. Informe sobre las Migraciones en el Mundo 2024",
+   "url": "https://worldmigrationreport.iom.int/msite/wmr-2024-interactive/?lang=ES"
+  },
+  {
+   "titulo": "ACNUR. Convención de 1951 sobre el Estatuto de los Refugiados",
+   "url": "https://www.acnur.org/media/convencion-sobre-el-estatuto-de-los-refugiados"
+  },
+  {
+   "titulo": "INE. Estadística Continua de Población, 1 de octubre de 2026",
+   "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.pdf"
+  },
+  {
+   "titulo": "Ministerio de Inclusión. Observatorio Permanente de la Inmigración",
+   "url": "https://www.inclusion.gob.es/web/opi"
+  }
+ ],
+ "resumen": [
+  {
+   "titulo": "Concepto y causas",
+   "puntos": [
+    "Migración (OIM): movimiento de personas fuera de su lugar de residencia habitual, a través de una frontera internacional o dentro de un mismo país.",
+    "Inmigración es la llegada a un territorio; emigración, la salida de él.",
+    "Causas: económicas (empleo, salarios), políticas (persecución, conflictos), demográficas, ambientales (desastres, cambio climático), sociales y familiares (reagrupación) y educativas.",
+    "Teoría de los factores de expulsión (push) en el origen y de atracción (pull) en el destino."
+   ]
+  },
+  {
+   "titulo": "Tipos y efectos",
+   "puntos": [
+    "Por el espacio: interiores (dentro del país, como el éxodo rural) o exteriores (internacionales).",
+    "Por la duración: temporales, estacionales o permanentes. Por la voluntad: voluntarias o forzosas (refugiados y desplazados).",
+    "Por la situación legal: regulares o irregulares.",
+    "Refugiado (Convención de Ginebra de 1951 y Protocolo de 1967): persona fuera de su país por temores fundados de persecución por raza, religión, nacionalidad, grupo social u opinión política. Lo protege ACNUR, creado en 1950.",
+    "Desplazado interno: huye de forma forzosa sin cruzar una frontera internacional.",
+    "Efectos en el origen: menos presión sobre el empleo, remesas, pero envejecimiento y pérdida de población joven y cualificada (fuga de cerebros).",
+    "Efectos en el destino: más población activa y natalidad, rejuvenecimiento y diversidad cultural; también retos de integración y riesgo de discriminación."
+   ]
+  },
+  {
+   "titulo": "Grandes migraciones de la historia",
+   "puntos": [
+    "Invasiones de pueblos germánicos en el Imperio romano (siglos IV y V).",
+    "Colonización europea de América desde el siglo XVI y trata transatlántica de esclavos africanos (siglos XVI a XIX).",
+    "Gran emigración europea a América entre mediados del siglo XIX y 1930.",
+    "España: emigración a América (siglos XIX y XX), exilio de 1939, emigración a Europa occidental en los años sesenta y primeros setenta, y éxodo rural interior entre 1950 y 1975.",
+    "Desde finales del siglo XX, España pasa a ser país de inmigración."
+   ]
+  },
+  {
+   "titulo": "Migraciones actuales e integración",
+   "puntos": [
+    "OIM: unos 281 millones de migrantes internacionales en 2020, el 3,6 % de la población mundial.",
+    "España, 1 de octubre de 2026 (INE): 7.518.237 extranjeros y 10.433.091 nacidos en el extranjero. Las principales llegadas del trimestre fueron colombianas, españolas (retorno) y venezolanas.",
+    "La integración social es un proceso bidireccional entre las personas inmigrantes y la sociedad de acogida: acceso a derechos, empleo, educación, sanidad, vivienda y participación. Es un factor esencial de la cohesión social.",
+    "Modelos clásicos: asimilación (abandono de la cultura de origen), multiculturalismo (coexistencia de comunidades) e interculturalidad (interacción e intercambio en igualdad)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "PN-T31-001",
+   "enunciado": "Según la OIM, la migración es:",
+   "opciones": [
+    "El movimiento de personas fuera de su lugar de residencia habitual, dentro de un país o a través de una frontera.",
+    "Solo el desplazamiento entre continentes.",
+    "Únicamente la salida de refugiados."
+   ],
+   "correcta": 0,
+   "explicacion": "Incluye migraciones internas e internacionales.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-002",
+   "enunciado": "La llegada de personas a un país para establecerse en él se denomina:",
+   "opciones": [
+    "Emigración.",
+    "Inmigración.",
+    "Éxodo rural."
+   ],
+   "correcta": 1,
+   "explicacion": "La emigración es la salida.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-003",
+   "enunciado": "La teoría que explica las migraciones por factores del lugar de origen y del de destino distingue entre factores de:",
+   "opciones": [
+    "Producción y consumo.",
+    "Natalidad y mortalidad.",
+    "Expulsión (push) y atracción (pull)."
+   ],
+   "correcta": 2,
+   "explicacion": "El paro en origen expulsa; el empleo en destino atrae.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-004",
+   "enunciado": "¿Cuál de estos es un factor de atracción para un migrante?",
+   "opciones": [
+    "La oferta de empleo en el país de destino.",
+    "Un conflicto armado en su país.",
+    "Una sequía prolongada en su región."
+   ],
+   "correcta": 0,
+   "explicacion": "Los otros dos son factores de expulsión.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-005",
+   "enunciado": "El desplazamiento masivo del campo a la ciudad dentro de un mismo país es una migración:",
+   "opciones": [
+    "Exterior.",
+    "Interior.",
+    "Transoceánica."
+   ],
+   "correcta": 1,
+   "explicacion": "En España fue intenso entre 1950 y 1975.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-006",
+   "enunciado": "Las migraciones de temporeros para campañas agrícolas son migraciones:",
+   "opciones": [
+    "Permanentes.",
+    "Forzosas por persecución.",
+    "Estacionales o temporales."
+   ],
+   "correcta": 2,
+   "explicacion": "Duran el tiempo de la campaña.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-007",
+   "enunciado": "Según la Convención de Ginebra de 1951, refugiado es quien está fuera de su país por temores fundados de persecución por motivos de:",
+   "opciones": [
+    "Raza, religión, nacionalidad, pertenencia a un grupo social u opiniones políticas.",
+    "Búsqueda de un empleo mejor pagado.",
+    "Estudios universitarios."
+   ],
+   "correcta": 0,
+   "explicacion": "La migración económica no da derecho al estatuto de refugiado.",
+   "referencia": "Convención de Ginebra de 1951 (ACNUR)",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-008",
+   "enunciado": "¿Qué instrumento amplió en 1967 el alcance de la Convención sobre el Estatuto de los Refugiados?",
+   "opciones": [
+    "El Tratado de Lisboa.",
+    "El Protocolo de Nueva York.",
+    "La Carta de las Naciones Unidas."
+   ],
+   "correcta": 1,
+   "explicacion": "Eliminó los límites temporales y geográficos de la Convención.",
+   "referencia": "Convención de Ginebra de 1951 (ACNUR)",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T31-009",
+   "enunciado": "¿Qué organismo de Naciones Unidas protege a los refugiados?",
+   "opciones": [
+    "La OMS.",
+    "La UNESCO.",
+    "ACNUR, el Alto Comisionado de las Naciones Unidas para los Refugiados."
+   ],
+   "correcta": 2,
+   "explicacion": "Creado en 1950.",
+   "referencia": "Convención de Ginebra de 1951 (ACNUR)",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-010",
+   "enunciado": "La persona que huye de forma forzosa pero sin cruzar una frontera internacional es:",
+   "opciones": [
+    "Un desplazado interno.",
+    "Un refugiado.",
+    "Un apátrida."
+   ],
+   "correcta": 0,
+   "explicacion": "OIM. Sigue bajo la jurisdicción de su propio Estado.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-011",
+   "enunciado": "La organización conocida como «ONU Migración» es:",
+   "opciones": [
+    "El ACNUR.",
+    "La Organización Internacional para las Migraciones (OIM).",
+    "La Organización Internacional del Trabajo."
+   ],
+   "correcta": 1,
+   "explicacion": "La OIM se integró en el sistema de la ONU en 2016.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-012",
+   "enunciado": "Según la OIM, ¿cuántos migrantes internacionales había en el mundo en 2020?",
+   "opciones": [
+    "Unos 28 millones.",
+    "Unos 1.000 millones.",
+    "Unos 281 millones."
+   ],
+   "correcta": 2,
+   "explicacion": "Informe sobre las Migraciones en el Mundo 2024.",
+   "referencia": "OIM, Informe sobre las Migraciones en el Mundo 2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-013",
+   "enunciado": "Según la OIM, los migrantes internacionales representaban en 2020 aproximadamente:",
+   "opciones": [
+    "El 3,6 % de la población mundial.",
+    "El 25 % de la población mundial.",
+    "El 0,1 % de la población mundial."
+   ],
+   "correcta": 0,
+   "explicacion": "Informe sobre las Migraciones en el Mundo 2024.",
+   "referencia": "OIM, Informe sobre las Migraciones en el Mundo 2024",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T31-014",
+   "enunciado": "El dinero que los emigrantes envían a sus familias en el país de origen se denomina:",
+   "opciones": [
+    "Aranceles.",
+    "Remesas.",
+    "Subvenciones."
+   ],
+   "correcta": 1,
+   "explicacion": "Es uno de los principales efectos económicos en el origen.",
+   "referencia": "OIM, Informe sobre las Migraciones en el Mundo 2024",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-015",
+   "enunciado": "La salida de profesionales muy cualificados hacia otros países se conoce como:",
+   "opciones": [
+    "Éxodo rural.",
+    "Reagrupación familiar.",
+    "Fuga de cerebros."
+   ],
+   "correcta": 2,
+   "explicacion": "Es un efecto negativo para el país de origen.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-016",
+   "enunciado": "¿Cuál es un efecto habitual de la inmigración en el país de destino?",
+   "opciones": [
+    "El rejuvenecimiento de la población y el aumento de la población activa.",
+    "El envejecimiento acelerado de la población.",
+    "La disminución de la diversidad cultural."
+   ],
+   "correcta": 0,
+   "explicacion": "Aporta población joven y en edad de trabajar.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-017",
+   "enunciado": "La llegada de un familiar para reunirse con un migrante ya establecido es la:",
+   "opciones": [
+    "Repatriación.",
+    "Reagrupación familiar.",
+    "Expulsión."
+   ],
+   "correcta": 1,
+   "explicacion": "Una de las vías principales de migración regular.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-018",
+   "enunciado": "La gran emigración europea hacia América se produjo principalmente entre:",
+   "opciones": [
+    "Los siglos X y XII.",
+    "1990 y 2010.",
+    "Mediados del siglo XIX y 1930."
+   ],
+   "correcta": 2,
+   "explicacion": "Destinos principales: Estados Unidos, Argentina, Brasil.",
+   "referencia": "OIM, Informe sobre las Migraciones en el Mundo 2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-019",
+   "enunciado": "En los años sesenta del siglo XX, la emigración española se dirigió sobre todo a:",
+   "opciones": [
+    "Países de Europa occidental como Francia, Alemania y Suiza.",
+    "Australia y Nueva Zelanda.",
+    "Japón y China."
+   ],
+   "correcta": 0,
+   "explicacion": "Hasta la crisis del petróleo de 1973.",
+   "referencia": "OIM, Informe sobre las Migraciones en el Mundo 2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-020",
+   "enunciado": "¿Desde cuándo España se convierte en un país de inmigración?",
+   "opciones": [
+    "Desde el siglo XVI.",
+    "Desde finales del siglo XX.",
+    "Desde 1939."
+   ],
+   "correcta": 1,
+   "explicacion": "La llegada se intensificó a principios del siglo XXI.",
+   "referencia": "INE, ECP 1-10-2026",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-021",
+   "enunciado": "La trata transatlántica de esclavos africanos se desarrolló principalmente entre los siglos:",
+   "opciones": [
+    "IV y V.",
+    "XX y XXI.",
+    "XVI y XIX."
+   ],
+   "correcta": 2,
+   "explicacion": "Es una de las mayores migraciones forzosas de la historia.",
+   "referencia": "OIM, Informe sobre las Migraciones en el Mundo 2024",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-022",
+   "enunciado": "Las invasiones de los pueblos germánicos en el Imperio romano se produjeron en los siglos:",
+   "opciones": [
+    "IV y V.",
+    "XV y XVI.",
+    "XVIII y XIX."
+   ],
+   "correcta": 0,
+   "explicacion": "Contribuyeron a la caída del Imperio romano de Occidente.",
+   "referencia": "OIM, Informe sobre las Migraciones en el Mundo 2024",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T31-023",
+   "enunciado": "Según el INE, ¿cuántos extranjeros residían en España a 1 de octubre de 2026?",
+   "opciones": [
+    "Unos 2 millones.",
+    "Unos 7,5 millones.",
+    "Unos 15 millones."
+   ],
+   "correcta": 1,
+   "explicacion": "7.518.237 según la Estadística Continua de Población.",
+   "referencia": "INE, ECP 1-10-2026",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-024",
+   "enunciado": "Según el INE, ¿cuál fue la nacionalidad con más llegadas a España en el tercer trimestre de 2026?",
+   "opciones": [
+    "La francesa.",
+    "La china.",
+    "La colombiana."
+   ],
+   "correcta": 2,
+   "explicacion": "Seguida de la española (retorno) y la venezolana.",
+   "referencia": "INE, ECP 1-10-2026",
+   "dificultad": 3
+  },
+  {
+   "id": "PN-T31-025",
+   "enunciado": "La integración social de los inmigrantes se entiende como un proceso:",
+   "opciones": [
+    "Bidireccional entre las personas inmigrantes y la sociedad de acogida.",
+    "Que solo exige esfuerzo a la persona inmigrante.",
+    "Que solo depende de la Administración."
+   ],
+   "correcta": 0,
+   "explicacion": "Es un factor esencial de la cohesión social.",
+   "referencia": "Ministerio de Inclusión, OPI",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-026",
+   "enunciado": "El modelo que pretende que el inmigrante abandone su cultura de origen y adopte la de acogida es el de:",
+   "opciones": [
+    "Interculturalidad.",
+    "Asimilación.",
+    "Multiculturalismo."
+   ],
+   "correcta": 1,
+   "explicacion": "La interculturalidad apuesta por la interacción en igualdad.",
+   "referencia": "Ministerio de Inclusión, OPI",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-027",
+   "enunciado": "El modelo de integración basado en la interacción y el intercambio entre culturas en igualdad es la:",
+   "opciones": [
+    "Asimilación.",
+    "Segregación.",
+    "Interculturalidad."
+   ],
+   "correcta": 2,
+   "explicacion": "El multiculturalismo se centra en la coexistencia de comunidades.",
+   "referencia": "Ministerio de Inclusión, OPI",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-028",
+   "enunciado": "La migración que se realiza sin cumplir los requisitos legales de entrada o estancia es:",
+   "opciones": [
+    "Irregular.",
+    "Regular.",
+    "Estacional."
+   ],
+   "correcta": 0,
+   "explicacion": "La OIM evita el término «ilegal» para referirse a personas.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-029",
+   "enunciado": "Las migraciones causadas por desastres naturales o el cambio climático tienen causas:",
+   "opciones": [
+    "Económicas.",
+    "Ambientales.",
+    "Educativas."
+   ],
+   "correcta": 1,
+   "explicacion": "OIM, migración por motivos ambientales.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 1
+  },
+  {
+   "id": "PN-T31-030",
+   "enunciado": "¿Qué organismo español analiza los datos de inmigración a través del Observatorio Permanente de la Inmigración?",
+   "opciones": [
+    "El Ministerio de Defensa.",
+    "El Ministerio de Agricultura.",
+    "El Ministerio de Inclusión, Seguridad Social y Migraciones."
+   ],
+   "correcta": 2,
+   "explicacion": "Ministerio de Inclusión, OPI.",
+   "referencia": "Ministerio de Inclusión, OPI",
+   "dificultad": 2
+  },
+  {
+   "id": "PN-T31-031",
+   "enunciado": "La persona que no es considerada nacional por ningún Estado se denomina:",
+   "opciones": [
+    "Apátrida.",
+    "Refugiada.",
+    "Desplazada interna."
+   ],
+   "correcta": 0,
+   "explicacion": "OIM, términos fundamentales.",
+   "referencia": "OIM, Términos fundamentales sobre migración",
+   "dificultad": 2
+  }
+ ]
+}
